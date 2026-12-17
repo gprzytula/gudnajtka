@@ -90,7 +90,7 @@ async function loadCases() {
 const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, theory: theoryScreen,
   solution: solutionScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen };
 
-function go(v) { view = v; render(); }
+function go(v) { view = v; render(); if (v === 'title') applyUpdate(); }
 
 function applySettings() {
   const root = document.documentElement;
@@ -800,6 +800,11 @@ function settingsScreen() {
     sel = null; go('title');
   });
   box.append(h('div', 'setrow col', h('div', 'settext', h('span', 'otitle', 'Reset'), h('span', 'odesc', 'Erases ink, words and the saved night on this phone.')), reset));
+  const ver = h('p', 'odesc', 'Version: not installed for offline use yet');
+  ver.id = 'appver';
+  box.append(ver);
+  const ctl = navigator.serviceWorker && navigator.serviceWorker.controller;
+  if (ctl) ctl.postMessage('version');
   s.append(box);
   return s;
 }
@@ -837,7 +842,37 @@ window.addEventListener('beforeinstallprompt', (e) => {
 document.addEventListener('pointerdown', () => dismissCard(), true);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSheet(); dismissCard(); } });
 
+// ---------------------------------------------------------------- updates
+// A new version downloads in the background. It is switched on only while the
+// title screen shows, so a page in progress is never reloaded.
+let swReg = null, swReloading = false;
+function applyUpdate() {
+  if (swReg && swReg.waiting && view === 'title') swReg.waiting.postMessage('skipWaiting');
+}
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || swReloading) return;
+    swReloading = true; location.reload();
+  });
+  navigator.serviceWorker.addEventListener('message', (e) => {
+    const el = document.getElementById('appver');
+    if (el && e.data && e.data.version) el.textContent = 'Version ' + e.data.version;
+  });
+  window.addEventListener('load', async () => {
+    try {
+      swReg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
+      swReg.addEventListener('updatefound', () => {
+        const w = swReg.installing;
+        if (w) w.addEventListener('statechange', () => { if (w.state === 'installed') applyUpdate(); });
+      });
+      applyUpdate();
+      swReg.update().catch(() => {});
+    } catch (e) { /* offline or unsupported: the app still works */ }
+  });
+  // an installed app often stays open in the background: check again when it returns
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && swReg) swReg.update().catch(() => {});
+  });
 }
 init();

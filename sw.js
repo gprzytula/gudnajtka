@@ -1,5 +1,6 @@
-// Release an update by bumping APP_VERSION. The new version applies on the next launch.
-const APP_VERSION = '1.0.1';
+// Release an update by bumping APP_VERSION. The app applies a new version
+// the next time it shows the title screen (never in the middle of a page).
+const APP_VERSION = '1.0.2';
 const CACHE = 'nightlog-' + APP_VERSION;
 
 const CORE = [
@@ -10,18 +11,26 @@ const CORE = [
 ];
 
 self.addEventListener('install', (e) => {
-  // No skipWaiting: the old version keeps running until the app is closed.
+  // No automatic skipWaiting: the page asks for it when it is safe (title screen).
+  // cache: 'reload' skips the browser's HTTP cache, so a new version never
+  // stores old copies of the files.
+  const fresh = (u) => new Request(u, { cache: 'reload' });
   e.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(CORE);
+    await cache.addAll(CORE.map(fresh));
     try {
-      await cache.add('cases/index.json');
+      await cache.add(fresh('cases/index.json'));
       const idx = await (await cache.match('cases/index.json')).json();
       for (const c of idx.cases) {
-        if (/^[\w\-.]+\.json$/.test(c.file)) await cache.add('cases/' + c.file);
+        if (/^[\w\-.]+\.json$/.test(c.file)) await cache.add(fresh('cases/' + c.file));
       }
     } catch (err) { /* cases are cached on first use instead */ }
   })());
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data === 'skipWaiting') self.skipWaiting();
+  if (e.data === 'version' && e.source) e.source.postMessage({ version: APP_VERSION });
 });
 
 self.addEventListener('activate', (e) => {
