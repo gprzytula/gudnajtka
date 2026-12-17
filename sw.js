@@ -1,12 +1,12 @@
 // Release an update by bumping APP_VERSION. The new version applies on the next launch.
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.0.1';
 const CACHE = 'nightlog-' + APP_VERSION;
 
 const CORE = [
   './', 'index.html', 'css/app.css',
   'js/app.js', 'js/wheel.js', 'js/economy.js', 'js/store.js', 'js/lexicon.js',
   'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'
+  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'
 ];
 
 self.addEventListener('install', (e) => {
