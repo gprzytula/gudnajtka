@@ -17,7 +17,7 @@ A calm bedtime word-puzzle mystery PWA for Android. Each night: solve letter whe
 
 ## Layout
 
-`index.html` shell · `css/app.css` · `js/app.js` (screens, navigation, SW registration and updates) · `js/wheel.js` (tap + drag input) · `js/economy.js` (`ECONOMY` constants, earn/spend) · `js/store.js` (save/load) · `js/lexicon.js` · `sw.js` (precache, cache-first; `APP_VERSION`) · `manifest.webmanifest` · `icons/` (`icon.svg` source → 192/512/maskable PNGs) · `cases/index.json` + `cases/<id>.json` · `tools/check-cases.mjs` (content validator) · `tools/serve.mjs` (dev server) · `tests/dev-case.json` (small test case, not deployed) · `docs/prototype.html` (first prototype) · `.github/workflows/pages.yml` (copies the app files to Pages, no build).
+`index.html` shell · `css/app.css` · `js/app.js` (screens, navigation, SW registration and updates) · `js/wheel.js` (tap + drag input) · `js/economy.js` (`ECONOMY` constants, earn/spend) · `js/store.js` (save/load) · `js/lexicon.js` · `sw.js` (precache, cache-first; `APP_VERSION`) · `manifest.webmanifest` · `icons/` (`icon.svg` source → 192/512/maskable PNGs) · `cases/index.json` + `cases/<id>.json` · `tools/check-cases.mjs` (content validator) · `tools/serve.mjs` (dev server) · `tests/dev-case.json` (small test case, not deployed) · `.github/workflows/pages.yml` (copies the app files to Pages, no build).
 
 ## Workflows
 

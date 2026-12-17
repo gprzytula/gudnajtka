@@ -37,4 +37,4 @@ The app checks for updates when it opens and when it comes back to the front. A 
 
 ## Files
 
-`index.html` shell, `css/app.css`, `js/` (app, wheel, economy, store, lexicon), `sw.js` offline cache, `manifest.webmanifest`, `icons/`, `cases/`, `docs/prototype.html` (the first single-file prototype), `tests/dev-case.json` (small case for testing).
+`index.html` shell, `css/app.css`, `js/` (app, wheel, economy, store, lexicon), `sw.js` offline cache, `manifest.webmanifest`, `icons/`, `cases/`, `tests/dev-case.json` (small case for testing).

@@ -2,7 +2,7 @@
 
 A calm bedtime word-puzzle mystery for Android, installed as a PWA. Each night you solve letter wheels to fill the torn pages of a detective case, learn the words you find, and end on a cliffhanger. It has no ads, no account, no server and no npm packages.
 
-> App and repo name: **Gudnajtka** (github.com/gprzytula/gudnajtka). The first prototype is `docs/prototype.html` (case "The Lighthouse Keeper", night 1).
+> App and repo name: **Gudnajtka** (github.com/gprzytula/gudnajtka).
 
 ---
 
@@ -135,7 +135,7 @@ A new night unlocks **after midnight local time** following the finished night, 
 
 ## 7. Visual design
 
-- Near-black background (`#0b0a08`), amber/sepia ink (`#e8c48a`), slightly lighter paper for pages, and a serif font stack (Georgia), as in the prototype.
+- Near-black background (`#0b0a08`), amber/sepia ink (`#e8c48a`), slightly lighter paper for pages, and a serif font stack (Georgia).
 - Big tap targets (48 px or more), and the wheel fits a 360 px wide screen.
 - Each page dims about 8% more than the last. A setting controls this.
 - Keeps working when the phone's system font size is large.
