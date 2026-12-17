@@ -24,6 +24,7 @@ export function createWheel(host, { letters, onChange, onSubmit }) {
     b.className = 'letter';
     b.textContent = ch;
     b.dataset.i = String(i);
+    b.style.animationDelay = (120 + i * 70) + 'ms';
     b.setAttribute('role', 'button');
     b.setAttribute('aria-label', 'Letter ' + ch);
     el.appendChild(b);

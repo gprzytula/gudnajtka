@@ -1,0 +1,100 @@
+# Writing a new case
+
+A case is one mystery: 5 nights, 3 pages per night, 4 core words per page. Target: about 18 cases, 1,000+ words. Cases are plain JSON in `cases/<id>.json`, listed in `cases/index.json`. Full schema: `DESIGN.md`.
+
+## Story rules
+
+- Gentle and non-violent. Cosy stakes: a missing person who turns out safe, a lost object, a secret kept out of pride or kindness. No death, weapons, gore or cruelty.
+- 4 suspects, each with a motive and an alibi. Exactly one is the answer; `solution.text` explains it and why the other three are cleared.
+- Fair, deducible clues. Every fact needed to solve it must appear in the page text or bonus lines before the end. Do not rely on a surprise fact first stated in the solution.
+- 5 nights, one chapter each. Each night has an `intro` (80-120 words, calm, second person, ends with a settled mood) and a `cliffhanger` (one sentence, a small hook, not a scare).
+- Each page's text is 2-4 sentences with exactly 4 `{BLANKS}` that fit the context. The context must make each blank guessable but not obvious.
+- Night 5 must let the player name the culprit; the reveal comes after.
+- Bedtime tone: slow, sensory, no urgency. The story gets quieter toward the end of each night.
+- Settings should differ between cases (lighthouse, train, bookshop, greenhouse...).
+
+## Schema (minimal)
+
+```json
+{
+  "id": "greenhouse",
+  "title": "The Greenhouse Key",
+  "suspects": [{ "id": "ada", "name": "Ada Finch", "line": "The gardener, who talks to her plants." }],
+  "solution": { "suspect": "ada", "text": "Why it was Ada, and why the others are cleared." },
+  "nights": [
+    {
+      "intro": "80-120 words...",
+      "cliffhanger": "One sentence.",
+      "pages": [
+        {
+          "wheel": "RENGAD",
+          "text": "The {GARDEN} lay flat after rain. He knew every {DANGER} here. A kettle sat on the {RANGE}, and an {AGED} clock ticked.",
+          "words": { "GARDEN": { "type": "noun", "def": "A piece of land near a house where flowers grow.", "ex": "She grows beans in her garden.", "pl": "ogród" } },
+          "bonus": { "word": "GEAR", "line": "An extra clue line shown when found.", "type": "noun", "def": "...", "ex": "...", "pl": "sprzęt" },
+          "extras": { "DEAR": { "def": "Loved by someone.", "pl": "drogi" } }
+        }
+      ]
+    }
+  ]
+}
+```
+
+`words` needs all 4 blanks (the example shows one). `solution` and `suspects` are required, and `nights` must be 5 long with 3 pages each. Copy `cases/lighthouse.json` for a complete example. Then add `{ "id", "file", "title" }` to `cases/index.json` (file name must match `^[\w\-.]+\.json$`).
+
+## Wheels and words
+
+- Wheel: 6 letters on night 1, 7 letters on nights 2-5, uppercase, a scramble (never a blank spelled in order).
+- Pick a 7-letter word or a letter set with many anagrams and sub-words (for example LANTERN gives ALERT, LEARNT, LATER, LEARN). One blank should use the whole wheel (night 2: the longest blank is 6 letters).
+- Blanks: 4 per page, all different within the case. Letters can be reused only as the wheel allows (a letter used twice in the word needs it twice on the wheel).
+- Bonus: 1 per page, 4+ letters, spellable from the wheel, not a blank. It carries a clue line.
+- Extras: 3-10 common words per page that can be spelled from the wheel and are not blanks or the bonus. Short definition and Polish only. List every common word the wheel allows, so players are not rejected for valid words.
+- British spelling. `def` in simple B1 English (short, no harder words than the word being defined). `ex` is one natural sentence. `type` is noun, verb, adjective, adverb...
+- Polish (`pl`): accurate, with diacritics, the sense used in the sentence. Give two short options with a comma when helpful. Flag any doubtful translation for a native speaker.
+- Do not repeat any core or bonus word across cases (the checker enforces it). Extras may repeat.
+
+## Difficulty across cases
+
+| Night | Wheel | Blank length | Rarity |
+|---|---|---|---|
+| 1 | 6 | 4-6 | Everyday |
+| 2 | 7 | 4-6 | Everyday + 1 less common |
+| 3-5 | 7 | 5-7 | Mixed, rising |
+
+Across cases, aim for gently rising difficulty: later cases use somewhat longer, less common words (the checker warns when a later case's average core word length is below an earlier one's). Case 1 is the easiest; keep the first night of every case approachable.
+
+## Run the checker
+
+```
+node tools/check-cases.mjs                      # all cases in index.json
+node tools/check-cases.mjs path/to/draft.json   # a draft, cross-checked against the index cases
+```
+
+Errors give a non-zero exit code, and CI runs the checker before deploying. It checks structure, spellability, blank counts and lengths, duplicates inside and across cases, and prints a per-case summary line. It cannot judge story quality, Polish or definitions: review those yourself.
+
+## Review checklist
+
+- [ ] Checker passes with no errors; warnings understood.
+- [ ] Story is gentle, solvable, and every clue is stated before the solution.
+- [ ] 4 suspects, culprit not guessable from night 1; others genuinely cleared.
+- [ ] Every blank is deducible from its sentence; wording is natural, no stuffing.
+- [ ] Definitions are B1 and accurate; examples are natural; British spelling.
+- [ ] Polish checked for sense, diacritics, part of speech.
+- [ ] Extras cover the obvious common words of the wheel.
+- [ ] Added to `cases/index.json`; `APP_VERSION` in `sw.js` bumped on release; `docs/ROADMAP.md` updated.
+- [ ] No personal data or secrets.
+
+## Prompt template
+
+```
+Write a new case for Gudnajtka, a calm bedtime word-wheel mystery. Follow docs/WRITING-CASES.md and the schema in DESIGN.md; use cases/lighthouse.json as the format example.
+
+Setting: <place and era>
+Tone: <for example cosy, wistful, a little funny>
+Culprit idea (optional): <suspect and gentle motive>
+Difficulty: case number <N> of ~18; core words should average slightly longer than the previous case (<avg length>).
+Words already used in other cases (do not reuse as core or bonus): run `node tools/check-cases.mjs` for the list, or read cases/*.json.
+
+Requirements: 4 suspects, 5 nights x 3 pages, 4 {BLANKS} per page, 80-120 word intros, one-sentence cliffhangers, fair clues, no violence. British spelling, B1 definitions, accurate Polish with diacritics.
+
+Write it to cases/<id>.json, add it to cases/index.json, run `node tools/check-cases.mjs`, and fix every error. Then list the Polish translations you are least sure about.
+```

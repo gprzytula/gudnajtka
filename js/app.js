@@ -115,6 +115,8 @@ function render() {
   $veil.className = '';
   $veil.style.opacity = '';
   $app.replaceChildren(SCREENS[view]());
+  const cd = $app.querySelector('.candle');
+  if (cd) cd.style.opacity = (Math.max(0.3, 1 - dimLevel() * 0.13)).toFixed(2);
   if (view === 'goodnight') startVeil();
 }
 
@@ -135,24 +137,36 @@ function setInkShown(glow) {
   if (glow && !reduce()) { n.classList.remove('glow'); void n.offsetWidth; n.classList.add('glow'); }
 }
 
-function lampSvg() {
+function owlSvg() {
   const NS = 'http://www.w3.org/2000/svg';
   const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
-  const svg = mk('svg', { viewBox: '0 0 120 120', width: '96', height: '96', 'aria-hidden': 'true', class: 'lamp' });
-  const defs = mk('defs', {});
-  const gl = mk('linearGradient', { id: 'beamL', x1: '1', y1: '0', x2: '0', y2: '0' });
-  gl.append(mk('stop', { offset: '0', 'stop-color': '#f3d9a6', 'stop-opacity': '0.5' }), mk('stop', { offset: '1', 'stop-color': '#f3d9a6', 'stop-opacity': '0' }));
-  const gr = mk('linearGradient', { id: 'beamR', x1: '0', y1: '0', x2: '1', y2: '0' });
-  gr.append(mk('stop', { offset: '0', 'stop-color': '#f3d9a6', 'stop-opacity': '0.5' }), mk('stop', { offset: '1', 'stop-color': '#f3d9a6', 'stop-opacity': '0' }));
-  defs.append(gl, gr);
-  svg.append(defs,
-    mk('polygon', { points: '60,42 4,24 4,60', fill: 'url(#beamL)' }),
-    mk('polygon', { points: '60,42 116,24 116,60', fill: 'url(#beamR)' }),
-    mk('polygon', { points: '49,112 71,112 66,54 54,54', fill: '#2a2118', stroke: '#a47a42', 'stroke-width': '1.2' }),
-    mk('rect', { x: '50', y: '49', width: '20', height: '5', fill: '#3a2c1b', stroke: '#a47a42', 'stroke-width': '1' }),
-    mk('rect', { x: '54', y: '37', width: '12', height: '12', fill: '#3a2c1b', stroke: '#a47a42', 'stroke-width': '1' }),
-    mk('circle', { cx: '60', cy: '43', r: '4', fill: '#f6dfb0' }),
-    mk('polygon', { points: '54,37 60,29 66,37', fill: '#a47a42' }));
+  const svg = mk('svg', { viewBox: '60 60 400 410', width: '132', height: '135', 'aria-hidden': 'true', class: 'lamp owl' });
+  const body = mk('g', { class: 'owl-body' });
+  const eye = (cx) => {
+    const g = mk('g', { class: 'owl-eye' });
+    g.append(mk('ellipse', { cx, cy: '272', rx: '15', ry: '13', fill: '#3a2a1a' }));
+    return g;
+  };
+  body.append(
+    mk('path', { d: 'M122 205 L108 150 L168 178 Z', fill: '#b07a3c' }),
+    mk('path', { d: 'M390 205 L404 150 L344 178 Z', fill: '#b07a3c' }),
+    mk('ellipse', { cx: '256', cy: '300', rx: '152', ry: '150', fill: '#d9a35c' }),
+    mk('ellipse', { cx: '256', cy: '345', rx: '100', ry: '85', fill: '#e8c48a' }),
+    mk('circle', { cx: '203', cy: '265', r: '47', fill: '#e8c48a' }),
+    mk('circle', { cx: '309', cy: '265', r: '47', fill: '#e8c48a' }),
+    eye('203'), eye('309'),
+    mk('path', { d: 'M172 262 Q203 292 234 262', fill: 'none', stroke: '#3a2a1a', 'stroke-width': '11', 'stroke-linecap': 'round', class: 'owl-lid' }),
+    mk('path', { d: 'M278 262 Q309 292 340 262', fill: 'none', stroke: '#3a2a1a', 'stroke-width': '11', 'stroke-linecap': 'round', class: 'owl-lid' }),
+    mk('path', { d: 'M243 290 Q256 286 269 290 Q265 312 256 318 Q247 312 243 290 Z', fill: '#b07a3c' }),
+    mk('path', { d: 'M112 214 C120 120 200 80 285 92 C352 102 398 140 424 214 C370 178 320 184 256 192 C196 200 150 206 112 214 Z', fill: '#b07a3c' }),
+    mk('path', { d: 'M108 218 Q256 180 428 218', fill: 'none', stroke: '#e8c48a', 'stroke-width': '26', 'stroke-linecap': 'round' }),
+    mk('circle', { cx: '438', cy: '236', r: '27', fill: '#f5e6c8' }),
+    mk('path', { d: 'M140 384 Q198 366 256 388 L256 456 Q198 436 140 452 Z', fill: '#f5e6c8' }),
+    mk('path', { d: 'M372 384 Q314 366 256 388 L256 456 Q314 436 372 452 Z', fill: '#f5e6c8' }),
+    mk('path', { d: 'M256 388 L256 456', stroke: '#b07a3c', 'stroke-width': '5' }),
+    mk('ellipse', { cx: '128', cy: '395', rx: '30', ry: '58', fill: '#b07a3c', transform: 'rotate(14 128 395)' }),
+    mk('ellipse', { cx: '384', cy: '395', rx: '30', ry: '58', fill: '#b07a3c', transform: 'rotate(-14 384 395)' }));
+  svg.append(body);
   return svg;
 }
 
@@ -179,7 +193,7 @@ function titleScreen() {
   const s = screen('center title');
   s.append(h('div', 'glow'));
   const top = h('div', 'topright', inkEl());
-  s.append(top, lampSvg(), h('h1', '', 'Gudnajtka'), h('p', 'tagline', 'A quiet mystery for the end of the day.'));
+  s.append(top, owlSvg(), h('h1', '', 'Gudnajtka'), h('p', 'tagline', 'A quiet mystery for the end of the day.'));
 
   const c = curCase();
   const st = caseStatus();
@@ -224,9 +238,12 @@ function introScreen() {
 }
 
 // ---------------------------------------------------------------- page screen
+let turning = false;
 function pageScreen() {
   const p = curPage();
-  const s = screen('pagescreen');
+  const s = screen('pagescreen' + (turning ? ' turn' : ''));
+  turning = false;
+  s.append(h('div', 'candle', h('i', '')));
   const head = h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), inkEl());
   s.append(head);
 
@@ -300,7 +317,7 @@ function blankEl(w, fresh) {
   }
   return sp;
 }
-const ECONOMY_LETTER_MS = 60;
+const ECONOMY_LETTER_MS = 70;
 
 function renderBody(fresh) {
   const body = $('pagebody');
@@ -357,7 +374,7 @@ function renderBody(fresh) {
 
 function nextPage() {
   sel = null;
-  if (S.page < curNight().pages.length - 1) { S.page += 1; S.screen = 'page'; save(); go('page'); }
+  if (S.page < curNight().pages.length - 1) { S.page += 1; S.screen = 'page'; save(); turning = true; go('page'); }
   else { S.screen = 'theory'; save(); go('theory'); }
 }
 
@@ -375,11 +392,13 @@ function submitWord(raw) {
   const p = curPage(), f = foundSet();
   if (blanksOf(p).includes(word)) {
     if (f.has(word)) return miss();
+    pulseWheel();
     if (wheel) wheel.clear();
     return foundBlank(word, false);
   }
   if (word === p.bonus.word.toUpperCase()) {
     if (f.has(word)) return miss();
+    pulseWheel();
     if (wheel) wheel.clear();
     return foundBonus();
   }
@@ -389,6 +408,13 @@ function submitWord(raw) {
     return foundExtra(word, ex);
   }
   miss();
+}
+
+function pulseWheel() {
+  if (!wheel || reduce()) return;
+  const p = h('div', 'pulse');
+  wheel.el.append(p);
+  later(() => p.remove(), 1600);
 }
 
 function wasHelped(w) {
@@ -752,6 +778,99 @@ function lexiconScreen() {
 }
 
 // ---------------------------------------------------------------- settings
+// "Your progress": save / copy / restore a backup (no network, all local)
+function backupSection() {
+  const msg = h('p', 'odesc bkmsg');
+  msg.setAttribute('role', 'status');
+  const area = h('div', 'bkarea');
+  const say = (t) => { msg.textContent = t; };
+  const clear = () => { area.replaceChildren(); say(''); };
+
+  const saveFile = btn('Save a backup file', () => {
+    clear();
+    try {
+      const day = new Date().toISOString().slice(0, 10);
+      const url = URL.createObjectURL(new Blob([store.makeBackup(S)], { type: 'application/json' }));
+      const a = document.createElement('a');
+      a.href = url; a.download = `gudnajtka-backup-${day}.json`;
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      say('Backup file saved. Keep it somewhere safe.');
+    } catch (e) { say('The file could not be saved. Try the backup code instead.'); }
+  });
+
+  const copy = btn('Copy backup code', async () => {
+    clear();
+    const code = store.toCode(store.makeBackup(S));
+    try {
+      await navigator.clipboard.writeText(code);
+      say('Backup code copied. Paste it somewhere safe, such as a note to yourself.');
+    } catch (e) {
+      const ta = h('textarea', 'bkta');
+      ta.readOnly = true; ta.value = code; ta.rows = 5;
+      ta.setAttribute('aria-label', 'Backup code');
+      ta.onfocus = () => ta.select();
+      area.replaceChildren(ta);
+      say('Copying is not available here. Select the code below and copy it by hand.');
+      ta.focus();
+    }
+  });
+
+  const confirmRestore = (r) => {
+    const cs = cases.find(c => c.id === r.summary.caseId);
+    const when = r.summary.savedAt ? new Date(r.summary.savedAt).toLocaleDateString() : 'an unknown day';
+    const n = r.summary.words;
+    const card = h('div', 'bkconfirm',
+      h('p', 'story', `Backup from ${when}: ${n} Lexicon word${n === 1 ? '' : 's'}, ${r.summary.ink} ◆, case ${cs ? cs.title : 'none'}.`),
+      h('p', 'story', 'Replace current progress?'),
+      h('div', 'bkbtns',
+        btn('Restore', () => {
+          S = r.state;
+          if (!cases.some(c => c.id === S.case)) { S.case = cases[0].id; S.night = 0; S.page = 0; S.screen = 'new'; S.unlockAt = null; }
+          const c = curCase();
+          S.night = Math.max(0, Math.min(S.night, c.nights.length - 1));
+          S.page = Math.max(0, Math.min(S.page, c.nights[S.night].pages.length - 1));
+          save(); sel = null; applySettings(); go('title');
+        }, 'primary'),
+        btn('Cancel', clear)));
+    area.replaceChildren(card);
+    say('');
+  };
+  const tryRestore = (text) => {
+    const r = store.parseBackup(text);
+    if (r.ok) confirmRestore(r);
+    else { if (!area.querySelector('textarea')) area.replaceChildren(); say(r.reason + ' Your progress was not changed.'); }
+  };
+
+  const file = h('input');
+  file.type = 'file'; file.accept = '.json,application/json'; file.className = 'bkfile';
+  file.setAttribute('aria-label', 'Choose a backup file');
+  file.onchange = () => {
+    const f = file.files && file.files[0];
+    file.value = '';
+    if (!f) return;
+    if (f.size > 2 * 1024 * 1024) { area.replaceChildren(); say('That file is too large to be a backup. Your progress was not changed.'); return; }
+    f.text().then(tryRestore, () => say('That file could not be read. Your progress was not changed.'));
+  };
+  const chooseFile = btn('Restore from a file', () => file.click());
+
+  const pasteBtn = btn('Restore from a code', () => {
+    clear();
+    const ta = h('textarea', 'bkta');
+    ta.rows = 5; ta.placeholder = 'Paste your backup code here';
+    ta.setAttribute('aria-label', 'Backup code to restore');
+    area.replaceChildren(ta, h('div', 'bkbtns', btn('Check code', () => tryRestore(ta.value), 'primary'), btn('Cancel', clear)));
+    ta.focus();
+  });
+
+  return h('div', 'setrow col bkbox',
+    h('div', 'settext', h('span', 'otitle', 'Your progress'),
+      h('span', 'odesc', 'Keep a copy before reinstalling the app or changing phone. Nothing leaves this phone unless you share it.')),
+    h('div', 'bkbtns', saveFile, copy),
+    h('div', 'bkbtns', chooseFile, pasteBtn),
+    file, area, msg);
+}
+
 function settingsScreen() {
   const s = screen('listscreen');
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Settings')));
@@ -786,6 +905,8 @@ function settingsScreen() {
     choice('Text size', 'Larger text if you read in the dark.', 'size', [[0, 'Small'], [1, 'Medium'], [2, 'Large']]),
     choice('Dimming', 'How much each page dims as the night goes on.', 'dim', [[0, 'Off'], [0.5, 'Gentle'], [1, 'Normal']]),
     toggle('I am not sleeping, play next', 'Opens the next night before midnight.', 'override'));
+
+  box.append(backupSection());
 
   let armed = false, armTimer = 0;
   const reset = btn('Reset progress', () => {

@@ -1,0 +1,51 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import * as store from '../js/store.js';
+
+const sample = () => {
+  const S = store.defaults();
+  S.ink = 42; S.case = 'dev';
+  S.lexicon.ŻÓŁW = { case: 'dev', night: 0, self: true, t: 1, type: 'noun', def: 'x', ex: 'y', pl: 'żółw, ąęśćźż' };
+  return S;
+};
+
+test('JSON round-trip', () => {
+  const S = sample();
+  const r = store.parseBackup(store.makeBackup(S));
+  assert.equal(r.ok, true);
+  assert.deepEqual(r.state, S);
+  assert.equal(r.summary.words, 1);
+  assert.equal(r.summary.ink, 42);
+  assert.equal(r.summary.caseId, 'dev');
+});
+
+test('code round-trip keeps Polish letters', () => {
+  const S = sample();
+  const r = store.parseBackup(' ' + store.toCode(store.makeBackup(S)) + '\n');
+  assert.equal(r.ok, true);
+  assert.equal(r.state.lexicon['ŻÓŁW'].pl, 'żółw, ąęśćźż');
+});
+
+test('bad input is rejected', () => {
+  const good = JSON.parse(store.makeBackup(sample()));
+  const bad = [
+    '', '   ', 'hello world', '{not json', '[]', 'null', '12',
+    JSON.stringify({ ...good, app: 'other' }),
+    JSON.stringify({ ...good, kind: 'state' }),
+    JSON.stringify({ ...good, v: 2 }),
+    JSON.stringify({ ...good, state: null }),
+    JSON.stringify({ ...good, state: { v: 9 } }),
+    '{"a":"' + 'x'.repeat(3 * 1024 * 1024) + '"}',
+  ];
+  for (const t of bad) assert.equal(store.parseBackup(t).ok, false, t.slice(0, 40));
+  assert.equal(store.parseBackup(undefined).ok, false);
+});
+
+test('wrongly typed fields fall back to defaults', () => {
+  const good = JSON.parse(store.makeBackup(sample()));
+  good.state.ink = 'lots'; good.state.settings = 5;
+  const r = store.parseBackup(JSON.stringify(good));
+  assert.equal(r.ok, true);
+  assert.equal(r.state.ink, store.defaults().ink);
+  assert.deepEqual(r.state.settings, store.defaults().settings);
+});

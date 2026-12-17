@@ -27,21 +27,68 @@ export function defaults() {
 
 function kind(x) { return Array.isArray(x) ? 'array' : x === null ? 'null' : typeof x; }
 
-export function load() {
+// Shape normalisation shared by load() and parseBackup(). Returns a clean state or null.
+export function sanitise(d) {
+  if (!d || typeof d !== 'object' || Array.isArray(d) || d.v !== 1) return null; // future: migrate older versions here
   const base = defaults();
+  const s = { ...base };
+  for (const k of Object.keys(base)) {
+    if (k in d && (kind(d[k]) === kind(base[k]) || base[k] === null || d[k] === null)) s[k] = d[k];
+  }
+  s.settings = { ...base.settings, ...(d.settings && typeof d.settings === 'object' && !Array.isArray(d.settings) ? d.settings : {}) };
+  return s;
+}
+
+export function load() {
   try {
     const raw = localStorage.getItem(KEY);
-    if (!raw) return base;
-    const d = JSON.parse(raw);
-    if (!d || typeof d !== 'object' || d.v !== 1) return base; // future: migrate older versions here
-    const s = { ...base };
-    for (const k of Object.keys(base)) {
-      if (k in d && (kind(d[k]) === kind(base[k]) || base[k] === null || d[k] === null)) s[k] = d[k];
-    }
-    s.settings = { ...base.settings, ...(d.settings && typeof d.settings === 'object' ? d.settings : {}) };
-    return s;
+    if (!raw) return defaults();
+    return sanitise(JSON.parse(raw)) || defaults();
   } catch (e) {
-    return base;
+    return defaults();
+  }
+}
+
+// ---- backup / restore
+const MAX_BACKUP = 2 * 1024 * 1024;
+
+export function makeBackup(S, now = new Date()) {
+  return JSON.stringify({ app: 'gudnajtka', kind: 'backup', v: S.v, savedAt: now.toISOString(), state: S });
+}
+export function toCode(text) {
+  const bytes = new TextEncoder().encode(text);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+function fromCode(code) {
+  const bin = atob(code.replace(/\s+/g, ''));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+}
+
+// Accepts backup JSON text or a base64 backup code.
+export function parseBackup(text) {
+  try {
+    if (typeof text !== 'string') return { ok: false, reason: 'Nothing to read.' };
+    let t = text.trim();
+    if (!t) return { ok: false, reason: 'Nothing to read.' };
+    if (t.length > MAX_BACKUP * 1.4) return { ok: false, reason: 'That is too large to be a backup.' };
+    if (t[0] !== '{') {
+      try { t = fromCode(t); } catch (e) { return { ok: false, reason: 'That does not look like a backup.' }; }
+    }
+    if (t.length > MAX_BACKUP) return { ok: false, reason: 'That is too large to be a backup.' };
+    let b;
+    try { b = JSON.parse(t); } catch (e) { return { ok: false, reason: 'That does not look like a backup.' }; }
+    if (!b || typeof b !== 'object' || b.app !== 'gudnajtka' || b.kind !== 'backup') return { ok: false, reason: 'This is not a Gudnajtka backup.' };
+    if (b.v !== 1) return { ok: false, reason: 'This backup is from a different version of the app.' };
+    const state = sanitise(b.state);
+    if (!state) return { ok: false, reason: 'The progress inside this backup is damaged.' };
+    const savedAt = typeof b.savedAt === 'string' && !isNaN(Date.parse(b.savedAt)) ? b.savedAt : null;
+    return { ok: true, state, summary: { savedAt, words: Object.keys(state.lexicon).length, ink: state.ink, caseId: state.case } };
+  } catch (e) {
+    return { ok: false, reason: 'That could not be read.' };
   }
 }
 

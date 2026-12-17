@@ -125,7 +125,7 @@ A screen reached from the title screen, listing every word you have found:
 | Word card | As in section 4. |
 | Theory | Suspects, choice saved. |
 | Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
-| Settings | Show Polish translation by default (on/off), text size, dimming strength, reset progress. |
+| Settings | Show Polish translation by default (on/off), text size, dimming strength, backup / restore of progress, reset progress. |
 
 ### Next night
 
@@ -201,7 +201,7 @@ A new night unlocks **after midnight local time** following the finished night, 
   "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 } }
 ```
 
-The `v` field allows migrations. On Android, an installed PWA's storage is not cleared automatically. Optional later: Settings → "Copy backup code" / "Restore".
+The `v` field allows migrations. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works. Tests: `node --test tests/`.
 
 ### Offline and updates
 

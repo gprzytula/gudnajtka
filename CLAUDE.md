@@ -23,7 +23,7 @@ A calm bedtime word-puzzle mystery PWA for Android. Each night: solve letter whe
 
 - **Run locally:** `node tools/serve.mjs`, then http://127.0.0.1:8765/. With `?case=tests/dev-case.json`, progress is stored under `nightlog.dev`, so real progress isn't touched.
 - **Test in a browser:** mobile viewport (375×812). Service workers may not register in embedded preview browsers, so offline/install/update must be verified on a real Android device (Chrome, installed PWA).
-- **Content:** every case must pass `node tools/check-cases.mjs` (spellability from the wheel, blanks used once, `type/def/ex/pl` present, difficulty per night, extras valid). Use British spelling. Definitions in simple B1 English. Polish translations must be accurate, with diacritics. The story must be gentle and non-violent, with fair, deducible clues.
+- **Content:** every case must pass `node tools/check-cases.mjs` (spellability from the wheel, blanks used once, `type/def/ex/pl` present, difficulty per night, extras valid). Use British spelling. Definitions in simple B1 English. Polish translations must be accurate, with diacritics. The story must be gentle and non-violent, with fair, deducible clues. Full guide and prompt template: `docs/WRITING-CASES.md`.
 - **Release:** bump `APP_VERSION` in `sw.js` (also for content-only changes, since cases are cache-first), commit, push to `main`. GitHub Pages deploys in about 1 minute. An installed app switches to the new version on the title screen.
 - Before committing, check for secrets and personal data.
 - For visual work, use the `frontend-design:frontend-design` skill. The look is candle-lit logbook: near-black warm ground, amber/sepia ink, serif (Georgia stack).

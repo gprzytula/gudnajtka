@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Validates every case listed in cases/index.json. Plain Node, no packages.
-// Usage: node tools/check-cases.mjs
-import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+// Usage: node tools/check-cases.mjs [draft-case.json]  (a draft is also cross-checked against index cases)
+import { readFileSync, existsSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -110,42 +110,95 @@ function checkPage(c, ni, pi, page, seenWords) {
   return errs;
 }
 
+let warnings = 0;
+const warn = (where, msg) => { warnings++; console.log(`WARN ${where}: ${msg}`); };
+
+// Checks one case object. Returns { id, stats, words } where words lists core + bonus words with locations.
+function checkCase(c, entry) {
+  const id = c.id || entry.id;
+  const stats = { nights: 0, pages: 0, core: 0, coreLen: 0, bonus: 0, extras: 0 };
+  const words = [];
+  if (c.id !== entry.id) fail(id, `id "${c.id}" differs from index "${entry.id}"`);
+  if (!nonEmpty(c.title)) fail(id, "title missing");
+  const sus = c.suspects;
+  if (!Array.isArray(sus) || sus.length < 3) fail(id, "needs at least 3 suspects");
+  else {
+    for (const s of sus) for (const f of ["id", "name", "line"]) if (!nonEmpty(s[f])) fail(id, `suspect missing ${f}`);
+    if (!c.solution || !sus.some((s) => s.id === c.solution.suspect)) fail(id, "solution.suspect is not one of the suspects");
+    if (!c.solution || !nonEmpty(c.solution.text)) fail(id, "solution.text missing");
+  }
+  if (!Array.isArray(c.nights) || c.nights.length !== 5) { fail(id, "needs exactly 5 nights"); return { id, stats, words }; }
+  const seenWords = new Map();
+  c.nights.forEach((n, ni) => {
+    stats.nights++;
+    const nerrs = [];
+    if (!nonEmpty(n.intro)) nerrs.push("intro missing");
+    else { const wc = wordCount(n.intro); if (wc < 80 || wc > 120) nerrs.push(`intro has ${wc} words, expected 80-120`); }
+    if (!nonEmpty(n.cliffhanger)) nerrs.push("cliffhanger missing");
+    if (!Array.isArray(n.pages) || n.pages.length !== 3) nerrs.push("needs exactly 3 pages");
+    for (const e of nerrs) fail(`${id} night ${ni + 1}`, e);
+    (n.pages || []).forEach((p, pi) => {
+      const errs = checkPage(c, ni, pi, p, seenWords);
+      const label = `${id} night ${ni + 1} page ${pi + 1} [${p.wheel}]`;
+      if (errs.length) errs.forEach((e) => fail(label, e));
+      else console.log(`OK   ${label}  blanks: ${Object.keys(p.words).join(", ")}  bonus: ${p.bonus.word}  extras: ${Object.keys(p.extras).length}`);
+      stats.pages++;
+      const loc = `${id} night ${ni + 1} page ${pi + 1}`;
+      for (const w of Object.keys(p.words || {})) { stats.core++; stats.coreLen += w.length; words.push({ w, loc, kind: "core" }); }
+      if (p.bonus && p.bonus.word) { stats.bonus++; words.push({ w: p.bonus.word, loc, kind: "bonus" }); }
+      stats.extras += Object.keys(p.extras || {}).length;
+    });
+    if (!nerrs.length) console.log(`OK   ${id} night ${ni + 1} intro (${wordCount(n.intro)} words)`);
+  });
+  return { id, stats, words };
+}
+
+const FILE_RE = /^[\w\-.]+\.json$/;
 const index = readJson(join(casesDir, "index.json"));
+const draftArg = process.argv[2];
+const results = [];
 if (index) {
   if (!Array.isArray(index.cases) || !index.cases.length) fail("index.json", "no cases listed");
+  const ids = new Set();
   for (const entry of index.cases || []) {
     for (const f of ["id", "file", "title"]) if (!nonEmpty(entry[f])) fail("index.json", `case entry missing ${f}`);
-    const c = readJson(join(casesDir, entry.file || ""));
-    if (!c) continue;
-    const id = c.id || entry.id;
-    if (c.id !== entry.id) fail(id, `id "${c.id}" differs from index "${entry.id}"`);
-    if (!nonEmpty(c.title)) fail(id, "title missing");
-    const sus = c.suspects;
-    if (!Array.isArray(sus) || sus.length < 3) fail(id, "needs at least 3 suspects");
-    else {
-      for (const s of sus) for (const f of ["id", "name", "line"]) if (!nonEmpty(s[f])) fail(id, `suspect missing ${f}`);
-      if (!c.solution || !sus.some((s) => s.id === c.solution.suspect)) fail(id, "solution.suspect is not one of the suspects");
-      if (!c.solution || !nonEmpty(c.solution.text)) fail(id, "solution.text missing");
-    }
-    if (!Array.isArray(c.nights) || c.nights.length !== 5) { fail(id, "needs exactly 5 nights"); continue; }
-    const seenWords = new Map();
-    c.nights.forEach((n, ni) => {
-      const nerrs = [];
-      if (!nonEmpty(n.intro)) nerrs.push("intro missing");
-      else { const wc = wordCount(n.intro); if (wc < 80 || wc > 120) nerrs.push(`intro has ${wc} words, expected 80-120`); }
-      if (!nonEmpty(n.cliffhanger)) nerrs.push("cliffhanger missing");
-      if (!Array.isArray(n.pages) || n.pages.length !== 3) nerrs.push("needs exactly 3 pages");
-      for (const e of nerrs) fail(`${id} night ${ni + 1}`, e);
-      (n.pages || []).forEach((p, pi) => {
-        const errs = checkPage(c, ni, pi, p, seenWords);
-        const label = `${id} night ${ni + 1} page ${pi + 1} [${p.wheel}]`;
-        if (errs.length) errs.forEach((e) => fail(label, e));
-        else console.log(`OK   ${label}  blanks: ${Object.keys(p.words).join(", ")}  bonus: ${p.bonus.word}  extras: ${Object.keys(p.extras).length}`);
-      });
-      if (!nerrs.length) console.log(`OK   ${id} night ${ni + 1} intro (${wordCount(n.intro)} words)`);
-    });
+    if (ids.has(entry.id)) fail("index.json", `duplicate case id "${entry.id}"`);
+    ids.add(entry.id);
+    if (!FILE_RE.test(entry.file || "")) { fail("index.json", `file name "${entry.file}" must match ${FILE_RE}`); continue; }
+    const path = join(casesDir, entry.file);
+    if (!existsSync(path)) { fail("index.json", `case file ${entry.file} does not exist`); continue; }
+    const c = readJson(path);
+    if (c) results.push(checkCase(c, entry));
+  }
+}
+if (draftArg) {
+  const c = readJson(resolve(draftArg));
+  if (c) {
+    console.log(`\nChecking draft ${draftArg} against the cases in index.json`);
+    if ((index?.cases || []).some((e) => e.id === c.id)) fail(c.id, "draft id is already used in index.json");
+    results.push(checkCase(c, { id: c.id, title: c.title }));
   }
 }
 
+// Cross-case checks
+const seen = new Map();
+for (const r of results) {
+  for (const { w, loc, kind } of r.words) {
+    const prev = seen.get(w);
+    if (prev && prev.loc.split(" ")[0] !== loc.split(" ")[0]) fail("cross-case", `${kind} word ${w} at ${loc} already used as ${prev.kind} word at ${prev.loc}`);
+    else if (!prev) seen.set(w, { loc, kind });
+  }
+}
+let prevAvg = null, prevId = null;
+console.log("");
+for (const r of results) {
+  const s = r.stats;
+  const avg = s.core ? s.coreLen / s.core : 0;
+  console.log(`CASE ${r.id}: nights ${s.nights}, pages ${s.pages}, core words ${s.core}, bonus ${s.bonus}, extras ${s.extras}, avg core length ${avg.toFixed(2)}`);
+  if (prevAvg !== null && avg < prevAvg) warn("difficulty", `${r.id} (avg core length ${avg.toFixed(2)}) is easier than earlier case ${prevId} (${prevAvg.toFixed(2)})`);
+  prevAvg = avg; prevId = r.id;
+}
+
+if (warnings) console.log(`${warnings} warning(s).`);
 console.log(failures ? `\n${failures} problem(s) found.` : "\nAll checks passed.");
 process.exit(failures ? 1 : 0);
