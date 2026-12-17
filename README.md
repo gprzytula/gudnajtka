@@ -10,10 +10,10 @@ A calm bedtime word-puzzle mystery. Each night you solve letter wheels to fill t
 
 ## Run it locally
 
-Serve the folder with any static server and open it over `http://127.0.0.1` (the service worker needs http or https):
+Serve the folder over `http://127.0.0.1` (the service worker needs http or https). A dependency-free server is included:
 
 ```
-npx http-server .     # or: python -m http.server 8080
+node tools/serve.mjs      # http://127.0.0.1:8765/
 ```
 
 To try a test case without touching your real progress, open `/?case=tests/dev-case.json`.
@@ -33,7 +33,7 @@ New cases unlock after the previous case is finished.
 2. Bump `APP_VERSION` in `sw.js`.
 3. Push to `main`. The GitHub Actions workflow publishes the site to GitHub Pages.
 
-Phones pick up the new version the next time the app is fully closed and opened again. It never reloads in the middle of a page.
+The app checks for updates when it opens and when it comes back to the front. A downloaded version switches on with one short reload while the title screen shows, never in the middle of a page. Settings shows the installed version.
 
 ## Files
 
