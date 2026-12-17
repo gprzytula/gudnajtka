@@ -1,0 +1,40 @@
+// All costs and rewards live here, so they are easy to tune.
+export const ECONOMY = Object.freeze({
+  start: 15,
+  earn: Object.freeze({ word: 2, noHelp: 1, bonus: 5, extra: 1, page: 2, night: 5 }),
+  cost: Object.freeze({ translation: 2, letter: 3, word: 8 }),
+  safetyBelow: 3,   // below this balance, one letter per page is free
+  cardMs: 4000      // how long the word card stays
+});
+
+/** Add ink to the balance and remember where it came from (key = page or night). */
+export function earn(S, amount, key) {
+  if (!(amount > 0)) return 0;
+  S.ink += amount;
+  if (key) S.earned[key] = (S.earned[key] || 0) + amount;
+  return amount;
+}
+
+export function canAfford(S, cost) { return S.ink >= cost; }
+
+export function spend(S, cost) {
+  if (cost <= 0) return true;
+  if (S.ink < cost) return false;
+  S.ink -= cost;
+  return true;
+}
+
+/** Price of "Reveal a letter" for the current page, including the safety net. */
+export function letterOffer(S, pageKey) {
+  if (S.ink < ECONOMY.safetyBelow && !S.freeUsed[pageKey]) return { cost: 0, free: true };
+  return { cost: ECONOMY.cost.letter, free: false };
+}
+
+/** The Polish translation is free while "show Polish" is on in Settings. */
+export function translationCost(S) {
+  return S.settings.pl ? 0 : ECONOMY.cost.translation;
+}
+
+export function blankReward(helped) {
+  return ECONOMY.earn.word + (helped ? 0 : ECONOMY.earn.noHelp);
+}

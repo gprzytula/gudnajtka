@@ -1,0 +1,251 @@
+# Gudnajtka: design
+
+A calm bedtime word-puzzle mystery for Android, installed as a PWA. Each night you solve letter wheels to fill the torn pages of a detective case, learn the words you find, and end on a cliffhanger. It has no ads, no account, no server and no npm packages.
+
+> App and repo name: **Gudnajtka** (github.com/gprzytula/gudnajtka). The first prototype is `docs/prototype.html` (case "The Lighthouse Keeper", night 1).
+
+---
+
+## 1. Goals and rules
+
+| Goal | What it means in the app |
+|---|---|
+| Helps you fall asleep | No timers, scores against others, streaks, sounds or flashing. The screen gets dimmer as the night goes on. |
+| Feels productive | Every word comes with its meaning, an example and a Polish translation. Words you find go into your personal Lexicon. |
+| Not repetitive | Each case is a new story with its own words. Difficulty rises over the 5 nights of a case. |
+| Has an ending | One chapter per night. After the last page there's a good-night screen, and the app doesn't offer "one more". |
+| Low maintenance and secure | Plain HTML, CSS and JS with 0 dependencies. A static site on GitHub Pages. No network calls at runtime besides loading its own files. |
+| Fair for non-native speakers | Free meaning hints, letters you can buy, and a safety net so you are never stuck. |
+
+---
+
+## 2. One night
+
+```
+Intro scene ─► Page 1 ─► Page 2 ─► Page 3 ─► Theory ─► Good night (fade out)
+  ~1 min          (~3–4 min each)            ~1 min      ~10 s
+```
+
+1. **Intro**: a short scene (80–120 words) that recaps the previous night's cliffhanger.
+2. **Pages 1–3**: each torn logbook page has 4 blanks, 1 hidden bonus word and one 7-letter wheel.
+3. **Theory**: pick a suspect or "Not sure yet". Night 5 is the final accusation, followed by the solution.
+4. **Good night**: a one-line cliffhanger, the ink earned tonight, then the screen fades to black.
+
+Progress is saved after every word, so closing the app mid-page is fine.
+
+---
+
+## 3. Words and difficulty
+
+- English words; the meaning, example sentence and **Polish translation** are shown for each.
+- **Wheel**: 7 letters (6 on night 1).
+- **Blanks**: 4 per page, 4–7 letters each. At least one blank uses every wheel letter, except on night 2, where the longest blank is 6 letters.
+- **Bonus word**: 1 per page, 4+ letters. Finding it reveals an extra clue line.
+- **Extra words**: other common English words made from the wheel. They are accepted, earn a little ink, and go into the Lexicon. Each page lists its accepted extra words in the case file (`extras`, with short definitions), so no large word list has to be downloaded or bundled.
+
+Difficulty over a case:
+
+| Night | Wheel | Blank lengths | Word rarity |
+|---|---|---|---|
+| 1 | 6 | 4–6 | Everyday |
+| 2 | 7 | 4–6 | Everyday + 1 less common |
+| 3 | 7 | 5–7 | Mixed |
+| 4 | 7 | 5–7 | Mixed, 2 less common |
+| 5 | 7 | 5–7 | Hardest, the case vocabulary (e.g. *ledger*, *alibi*) |
+
+---
+
+## 4. Rewards and the ink currency
+
+The currency is **ink drops** (◆). It fits the logbook and works for any case.
+
+### Earning
+
+| Action | Ink |
+|---|---|
+| Find a blank word | +2 |
+| Find a blank word with no help (no hint, no bought letters) | +1 extra |
+| Find the bonus word | +5 |
+| Find an extra word (first time ever) | +1 |
+| Finish a page | +2 |
+| Finish the night | +5 |
+
+A typical night earns about 50 ◆. You start with **15 ◆**.
+
+### The small reward after each word
+
+Each reward is soft and short (under 1.5 s). There are no sounds or bright flashes, and with `prefers-reduced-motion` they become an instant change.
+
+1. The word **writes itself into the blank**, letter by letter in ink (about 60 ms per letter).
+2. A small **ink drop floats** from the blank to the ◆ counter, which ticks up with a gentle glow.
+3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. Tap or wait 4 s to dismiss.
+4. Bonus word: the extra clue line fades in under the page, and the logbook gets a "stamped" mark in the corner.
+5. Finished page: the page curls slightly and the summary line reads "Page complete · +9 ◆".
+
+There are no level-ups, chests or random loot. The rewards are the story moving forward, the Lexicon growing and ink to spend.
+
+### Spending (the Help sheet)
+
+Tap **Help** to open a bottom sheet. You choose a blank first, by tapping it in the text; with no blank chosen, the first open blank is used.
+
+| Help | Cost | What it does |
+|---|---|---|
+| Meaning | **Free** | Shows the word type, length and definition (the current hint). Free because learning is the point. |
+| Polish translation | 2 ◆ | Shows the Polish word. Often enough for non-native speakers. |
+| Reveal a letter | 3 ◆ | You tap one empty cell in the blank, and that letter is written in. |
+| Reveal the word | 8 ◆ | Fills the whole word and shows the card. Earns no ink for that word. |
+
+Rules:
+- Revealed letters stay after reloads. Bought letters show in a lighter ink, so you can see what you found yourself.
+- The bonus word cannot be bought. It stays a reward.
+- **Safety net:** if you have less than 3 ◆, "Reveal a letter" is free once per page. You are never stuck at night.
+- Costs and rewards live in one `ECONOMY` object, so they are easy to tune.
+
+---
+
+## 5. Lexicon
+
+A screen reached from the title screen, listing every word you have found:
+
+- Word, meaning, Polish translation, the case and night it came from.
+- Sort by newest or A–Z, with a search field.
+- Marks for "found yourself" or "helped".
+- Optional later: a 2-minute "review" of 5 words before the night starts.
+
+---
+
+## 6. Screens
+
+| Screen | Contents |
+|---|---|
+| Title / case list | Current case and night, "Continue", Lexicon, Settings, ◆ balance. New cases unlock after one is finished. |
+| Intro | Scene text, "Open the logbook". |
+| Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. |
+| Help sheet | The 4 options from section 4, with costs and the balance. |
+| Word card | As in section 4. |
+| Theory | Suspects, choice saved. |
+| Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
+| Settings | Show Polish translation by default (on/off), text size, dimming strength, reset progress. |
+
+### Next night
+
+A new night unlocks **after midnight local time** following the finished night, so you can't binge. An "I'm not sleeping, play next" override sits in Settings, off by default.
+
+---
+
+## 7. Visual design
+
+- Near-black background (`#0b0a08`), amber/sepia ink (`#e8c48a`), slightly lighter paper for pages, and a serif font stack (Georgia), as in the prototype.
+- Big tap targets (48 px or more), and the wheel fits a 360 px wide screen.
+- Each page dims about 8% more than the last. A setting controls this.
+- Keeps working when the phone's system font size is large.
+- Full screen when installed (`display: standalone`, dark `theme_color`), and the status bar matches the background.
+- App icon: a simple lighthouse beam / open book in amber on black.
+
+---
+
+## 8. Technology
+
+**Plain PWA, no framework, no build step, 0 npm packages.** It is hosted on GitHub Pages and deployed by GitHub Actions, with no packages to update and no security alerts.
+
+### Files
+
+```
+/index.html            app shell (all screens rendered by JS)
+/css/app.css
+/js/app.js             screens, navigation
+/js/wheel.js           letter wheel input (tap + drag, pointer events)
+/js/economy.js         ECONOMY constants, earn/spend logic
+/js/store.js           localStorage save/load with versioning
+/js/lexicon.js
+/sw.js                 service worker: offline cache
+/manifest.webmanifest
+/icons/                192, 512, maskable PNGs
+/cases/index.json      list of cases
+/cases/lighthouse.json one file per case (5 nights)
+
+/tools/check-cases.mjs dev-only validator (plain Node, no packages)
+/.github/workflows/pages.yml
+```
+
+### Case file format
+
+```json
+{
+  "id": "lighthouse",
+  "title": "The Lighthouse Keeper",
+  "suspects": [{ "id": "mara", "name": "Mara Venn", "line": "The supply boat captain." }],
+  "solution": { "suspect": "mara", "text": "..." },
+  "nights": [{
+    "intro": "...",
+    "cliffhanger": "...",
+    "pages": [{
+      "wheel": "TLEDGRE",
+      "text": "The {LEDGER} lay open ...",
+      "words": {
+        "LEDGER": { "type": "noun", "def": "A book of records or accounts.", "ex": "...", "pl": "księga rachunkowa" }
+      },
+      "bonus": { "word": "GREET", "line": "...", "type": "verb", "def": "...", "ex": "...", "pl": "..." },
+      "extras": { "TREE": { "def": "A tall plant with a trunk.", "pl": "drzewo" } }
+    }]
+  }]
+}
+```
+
+### Saved data (localStorage key `nightlog.v1`)
+
+```json
+{ "v": 1, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
+  "found": { "lighthouse/0/0": ["ALERT"] }, "bought": { "lighthouse/0/0": { "TALE": [0, 2] } },
+  "extras": ["RATE"], "lexicon": { "ALERT": { "case": "lighthouse", "night": 0, "self": true } },
+  "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 } }
+```
+
+The `v` field allows migrations. On Android, an installed PWA's storage is not cleared automatically. Optional later: Settings → "Copy backup code" / "Restore".
+
+### Offline and updates
+
+- The service worker caches all files on install (cache name includes `APP_VERSION`). It serves cache-first, and on a new version it updates in the background and applies on the next launch, so the app never reloads mid-page.
+- Releasing an update = bump `APP_VERSION` in `sw.js` and push.
+
+### Security
+
+- No backend, login, analytics or third-party scripts and fonts. Nothing leaves the phone.
+- Strict CSP in a `<meta>` tag: `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'`.
+- All text from case files goes in with `textContent`, never `innerHTML`.
+- **No AI API key in the app.** New cases are written ahead of time (by Claude) as JSON files and committed.
+- The GitHub Actions workflow only uploads files (`actions/upload-pages-artifact` + `actions/deploy-pages`, versions pinned) with minimal permissions (`pages: write`, `id-token: write`).
+
+### Content checks (`tools/check-cases.mjs`)
+
+Run before committing a case:
+- every blank and bonus word can be spelled from its wheel
+- every blank appears exactly once in the page text
+- every word has `type`, `def`, `ex`, `pl`
+- word lengths and wheel size match the difficulty table
+- every `extras` word can be spelled from its wheel and is not a blank or the bonus
+
+---
+
+## 9. Installing on Android
+
+1. Open `https://gprzytula.github.io/<repo>/` in Chrome.
+2. Tap **Install app** (or ⋮ → Add to Home screen).
+3. It opens full screen with its own icon and works offline.
+
+---
+
+## 10. Build order
+
+1. Move the prototype into the file layout, add the manifest, service worker, icons and deploy workflow.
+2. Ink economy, Help sheet, word card with Polish translation, reward animations.
+3. Extra words (per-page `extras`), and the Lexicon screen.
+4. Rewrite "The Lighthouse Keeper" as a full 5-night case with harder words, checked by `check-cases.mjs`.
+5. Night unlock after midnight, Settings.
+6. Test on an Android phone: install, offline, drag input, resume after closing.
+
+## Open questions
+
+- ~~App name~~ decided: Gudnajtka.
+- Repo name on GitHub.
+- Should Polish translations be shown automatically on the word card, or only when bought / turned on in Settings? (Proposed: always on the card after a word is found, and bought only while solving.)

@@ -1,0 +1,843 @@
+import { ECONOMY, earn, spend, canAfford, letterOffer, translationCost, blankReward } from './economy.js';
+import * as store from './store.js';
+import * as lex from './lexicon.js';
+import { createWheel } from './wheel.js';
+
+// ---------------------------------------------------------------- setup
+const params = new URLSearchParams(location.search);
+const devCase = /^(?!\/)(?!.*\.\.)[\w\-./]+\.json$/.test(params.get('case') || '') ? params.get('case') : null;
+if (devCase) store.setKey('nightlog.dev');   // dev case never touches real progress
+
+const $app = document.getElementById('app');
+const $layer = document.getElementById('layer');
+const $dimmer = document.getElementById('dimmer');
+const $veil = document.getElementById('veil');
+const $ = (id) => document.getElementById(id);
+
+const reduce = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let S = store.defaults();
+let cases = [];
+let view = 'title';
+let sel = null;            // chosen blank on the page screen
+let wheel = null;
+let shownInk = 0;
+let timers = [];
+let cardEl = null, cardTimer = 0;
+let sheetEl = null, scrimEl = null;
+let installEvent = null;
+let lexQ = '', lexSort = 'new';
+
+// ---------------------------------------------------------------- helpers
+function h(tag, cls, ...kids) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  for (const k of kids) if (k != null && k !== false) e.append(k);
+  return e;
+}
+function btn(label, onclick, cls) {
+  const b = h('button', cls || '', label);
+  b.type = 'button';
+  b.onclick = onclick;
+  return b;
+}
+function paras(text, cls) {
+  const box = document.createDocumentFragment();
+  String(text || '').split(/\n+/).filter(Boolean).forEach(t => box.append(h('p', cls || 'story', t)));
+  return box;
+}
+function later(fn, ms) { timers.push(setTimeout(fn, reduce() ? 0 : ms)); }
+function save() { store.save(S); }
+
+const curCase = () => cases.find(c => c.id === S.case) || cases[0];
+const curNight = () => curCase().nights[S.night];
+const curPage = () => curNight().pages[S.page];
+const pk = () => `${S.case}/${S.night}/${S.page}`;
+const nk = () => `${S.case}/${S.night}`;
+const isLastNight = () => S.night === curCase().nights.length - 1;
+const foundArr = () => S.found[pk()] || (S.found[pk()] = []);
+const foundSet = () => new Set(S.found[pk()] || []);
+const hintsFor = (w) => ((S.hints[pk()] || (S.hints[pk()] = {}))[w] || (S.hints[pk()][w] = {}));
+const blanksOf = (p) => [...p.text.matchAll(/\{(\w+)\}/g)].map(m => m[1].toUpperCase());
+const openBlanks = () => { const f = foundSet(); return blanksOf(curPage()).filter(w => !f.has(w)); };
+const meta = () => ({ case: S.case, night: S.night });
+
+function unlocked() { return S.settings.override || !S.unlockAt || Date.now() >= S.unlockAt; }
+function nextMidnight() { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1, 0, 0, 0).getTime(); }
+function nightInk() {
+  const k = nk();
+  return Object.entries(S.earned).reduce((s, [key, v]) => s + (key === k || key.startsWith(k + '/') ? v : 0), 0);
+}
+
+// ---------------------------------------------------------------- loading
+async function getJSON(path) {
+  const r = await fetch(path);
+  if (!r.ok) throw new Error(path + ' ' + r.status);
+  return r.json();
+}
+async function loadCases() {
+  if (devCase) return [await getJSON(devCase)];
+  const idx = await getJSON('cases/index.json');
+  const out = [];
+  for (const e of idx.cases) {
+    if (!/^[\w\-.]+\.json$/.test(e.file)) continue;
+    out.push(await getJSON('cases/' + e.file));
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------- rendering core
+const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, theory: theoryScreen,
+  solution: solutionScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen };
+
+function go(v) { view = v; render(); }
+
+function applySettings() {
+  const root = document.documentElement;
+  root.classList.remove('s0', 's1', 's2');
+  root.classList.add('s' + S.settings.size);
+}
+function dimLevel() {
+  if (view === 'page') return S.page + 1;
+  if (view === 'theory' || view === 'solution') return 4;
+  if (view === 'goodnight') return 5;
+  return 0;
+}
+
+function render() {
+  timers.forEach(clearTimeout); timers = [];
+  clearTimeout(cardTimer);
+  $layer.replaceChildren();
+  cardEl = sheetEl = scrimEl = null;
+  if (wheel) { wheel.destroy(); wheel = null; }
+  applySettings();
+  $dimmer.style.opacity = String(Math.min(0.6, dimLevel() * 0.08 * S.settings.dim));
+  $veil.className = '';
+  $veil.style.opacity = '';
+  $app.replaceChildren(SCREENS[view]());
+  if (view === 'goodnight') startVeil();
+}
+
+function screen(cls) { return h('main', 'screen ' + (cls || '')); }
+
+function inkEl() {
+  shownInk = S.ink;
+  const d = h('div', 'ink', h('span', 'halo'), h('span', 'gem', '◆'), h('span', 'num', String(S.ink)));
+  d.id = 'ink';
+  d.setAttribute('aria-label', 'Ink');
+  return d;
+}
+function setInkShown(glow) {
+  shownInk = S.ink;
+  const n = $('ink');
+  if (!n) return;
+  n.querySelector('.num').textContent = String(S.ink);
+  if (glow && !reduce()) { n.classList.remove('glow'); void n.offsetWidth; n.classList.add('glow'); }
+}
+
+function lampSvg() {
+  const NS = 'http://www.w3.org/2000/svg';
+  const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+  const svg = mk('svg', { viewBox: '0 0 120 120', width: '96', height: '96', 'aria-hidden': 'true', class: 'lamp' });
+  const defs = mk('defs', {});
+  const gl = mk('linearGradient', { id: 'beamL', x1: '1', y1: '0', x2: '0', y2: '0' });
+  gl.append(mk('stop', { offset: '0', 'stop-color': '#f3d9a6', 'stop-opacity': '0.5' }), mk('stop', { offset: '1', 'stop-color': '#f3d9a6', 'stop-opacity': '0' }));
+  const gr = mk('linearGradient', { id: 'beamR', x1: '0', y1: '0', x2: '1', y2: '0' });
+  gr.append(mk('stop', { offset: '0', 'stop-color': '#f3d9a6', 'stop-opacity': '0.5' }), mk('stop', { offset: '1', 'stop-color': '#f3d9a6', 'stop-opacity': '0' }));
+  defs.append(gl, gr);
+  svg.append(defs,
+    mk('polygon', { points: '60,42 4,24 4,60', fill: 'url(#beamL)' }),
+    mk('polygon', { points: '60,42 116,24 116,60', fill: 'url(#beamR)' }),
+    mk('polygon', { points: '49,112 71,112 66,54 54,54', fill: '#2a2118', stroke: '#a47a42', 'stroke-width': '1.2' }),
+    mk('rect', { x: '50', y: '49', width: '20', height: '5', fill: '#3a2c1b', stroke: '#a47a42', 'stroke-width': '1' }),
+    mk('rect', { x: '54', y: '37', width: '12', height: '12', fill: '#3a2c1b', stroke: '#a47a42', 'stroke-width': '1' }),
+    mk('circle', { cx: '60', cy: '43', r: '4', fill: '#f6dfb0' }),
+    mk('polygon', { points: '54,37 60,29 66,37', fill: '#a47a42' }));
+  return svg;
+}
+
+// ---------------------------------------------------------------- title
+function caseStatus() {
+  const c = curCase();
+  const total = c.nights.length;
+  if (S.done.includes(c.id)) return { note: 'Case closed', sub: 'Every page is read. The Lexicon keeps its words.' };
+  if (S.screen === 'new') return { note: `Night 1 of ${total}`, btn: 'Begin', act: () => { S.screen = 'intro'; save(); go('intro'); } };
+  if (S.screen === 'goodnight') {
+    if (unlocked()) {
+      return { note: `Night ${S.night + 2} of ${total}`, btn: 'Begin the next night', act: advanceNight };
+    }
+    return { note: `Night ${S.night + 1} of ${total} is closed`, sub: 'The next chapter opens after midnight.' };
+  }
+  return { note: `Night ${S.night + 1} of ${total}`, btn: 'Continue', act: () => go(S.screen) };
+}
+function advanceNight() {
+  S.night += 1; S.page = 0; S.screen = 'intro'; S.unlockAt = null; sel = null;
+  save(); go('intro');
+}
+
+function titleScreen() {
+  const s = screen('center title');
+  s.append(h('div', 'glow'));
+  const top = h('div', 'topright', inkEl());
+  s.append(top, lampSvg(), h('h1', '', 'Gudnajtka'), h('p', 'tagline', 'A quiet mystery for the end of the day.'));
+
+  const c = curCase();
+  const st = caseStatus();
+  const box = h('section', 'casebox', h('h2', '', c.title), h('p', 'kicker', st.note));
+  if (st.sub) box.append(h('p', 'sub', st.sub));
+  if (st.btn) box.append(btn(st.btn, st.act, 'primary'));
+  s.append(box);
+
+  // next case, once this one is closed
+  if (S.done.includes(c.id)) {
+    const nxt = cases.find(x => !S.done.includes(x.id));
+    if (nxt) {
+      s.append(btn(`Open a new case: ${nxt.title}`, () => {
+        S.case = nxt.id; S.night = 0; S.page = 0; S.screen = 'intro'; S.unlockAt = null; save(); go('intro');
+      }, 'primary'));
+    }
+  }
+
+  const row = h('div', 'rowlinks',
+    btn(`Lexicon (${lex.count(S)})`, () => go('lexicon')),
+    btn('Settings', () => go('settings')));
+  s.append(row);
+  if (installEvent) {
+    s.append(btn('Install app', async () => {
+      const ev = installEvent; installEvent = null;
+      try { await ev.prompt(); } catch (e) { /* user dismissed */ }
+      render();
+    }, 'link'));
+  }
+  return s;
+}
+
+// ---------------------------------------------------------------- intro
+function introScreen() {
+  const s = screen('center');
+  const n = curNight();
+  s.append(h('p', 'kicker', `${curCase().title}, night ${S.night + 1} of ${curCase().nights.length}`));
+  s.append(paras(n.intro));
+  s.append(btn('Open the logbook', () => { S.screen = 'page'; S.page = 0; sel = null; save(); go('page'); }, 'primary'));
+  s.append(btn('Menu', () => go('title'), 'link'));
+  return s;
+}
+
+// ---------------------------------------------------------------- page screen
+function pageScreen() {
+  const p = curPage();
+  const s = screen('pagescreen');
+  const head = h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), inkEl());
+  s.append(head);
+
+  const box = h('div', 'pagebox');
+  box.id = 'pagebox';
+  const no = h('div', 'pageno', `Logbook page ${S.page + 1} of ${curNight().pages.length}`);
+  const body = h('div', 'pagebody');
+  body.id = 'pagebody';
+  box.append(no, body);
+  s.append(box);
+
+  const c = h('div', 'controls');
+  const building = h('div', 'building');
+  building.id = 'building';
+  building.setAttribute('aria-live', 'polite');
+  const host = h('div', 'wheelwrap');
+  const rb = h('div', 'rowbtns',
+    btn('Clear', () => wheel && wheel.clear()),
+    btn('Shuffle', () => wheel && wheel.shuffle()),
+    btn('Enter', () => wheel && submitWord(wheel.word())),
+    btn('Help', openHelp));
+  rb.lastChild.id = 'helpbtn';
+  c.append(building, host, rb);
+  s.append(c);
+
+  // the wheel needs to be in the document before it measures anything
+  queueMicrotask(() => {
+    if (!host.isConnected) return;
+    wheel = createWheel(host, {
+      letters: p.wheel,
+      onChange: (w) => { building.textContent = w; },
+      onSubmit: submitWord
+    });
+    renderBody({});
+  });
+  return s;
+}
+
+function blankEl(w, fresh) {
+  const key = pk();
+  const isFound = foundSet().has(w);
+  const bought = new Set((S.bought[key] && S.bought[key][w]) || []);
+  const isFresh = fresh.word === w;
+  const sp = h('span', 'blank' + (isFound ? ' found' : '') + (isFresh ? ' fresh' : '') + (!isFound && sel === w ? ' sel' : ''));
+  if (isFound) {
+    sp.setAttribute('aria-label', w.toLowerCase());
+  } else {
+    sp.tabIndex = 0;
+    sp.setAttribute('role', 'button');
+    sp.setAttribute('aria-label', `Blank word, ${w.length} letters. Choose for help.`);
+    const pick = () => { sel = w; renderBody({}); };
+    sp.onclick = pick;
+    sp.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } };
+  }
+  for (let i = 0; i < w.length; i++) {
+    const c = h('i', 'c');
+    if (isFound || bought.has(i)) {
+      c.textContent = w[i].toLowerCase();
+      c.classList.add('got');
+      if (bought.has(i)) c.classList.add('bt');
+      const writeWord = isFresh && !bought.has(i);
+      const writeCell = fresh.cell && fresh.cell.w === w && fresh.cell.i === i;
+      if (writeWord || writeCell) {
+        c.classList.add('write');
+        c.style.animationDelay = (writeWord ? i * ECONOMY_LETTER_MS : 0) + 'ms';
+      }
+    } else {
+      c.textContent = ' ';
+    }
+    sp.append(c);
+  }
+  return sp;
+}
+const ECONOMY_LETTER_MS = 60;
+
+function renderBody(fresh) {
+  const body = $('pagebody');
+  const box = $('pagebox');
+  if (!body) return;
+  body.replaceChildren();
+  const p = curPage(), key = pk(), f = foundSet();
+  const hasOpen = openBlanks().length > 0;
+  if (!sel || f.has(sel) || !blanksOf(p).includes(sel)) sel = null;
+
+  const txt = h('p', 'pagetext');
+  p.text.split(/(\{\w+\})/).forEach(part => {
+    const m = /^\{(\w+)\}$/.exec(part);
+    if (m) txt.append(blankEl(m[1].toUpperCase(), fresh));
+    else if (part) txt.append(part);
+  });
+  body.append(txt);
+
+  // meaning / translation hints for open words
+  blanksOf(p).filter(w => !f.has(w)).forEach(w => {
+    const hh = (S.hints[key] && S.hints[key][w]) || {};
+    if (!hh.m && !hh.pl) return;
+    const info = p.words[w] || {};
+    const line = h('div', 'hintline' + (fresh.hint === w ? ' fresh' : ''));
+    if (hh.m) line.append(`${w.length} letters, ${info.type || 'word'}. ${info.def || ''}`);
+    if (hh.pl && info.pl) line.append(h('span', 'plhint', 'Polish: ' + info.pl));
+    body.append(line);
+  });
+
+  // bonus
+  const bonusFound = f.has(p.bonus.word);
+  if (bonusFound) body.append(h('div', 'bonusline' + (fresh.bonus ? ' fresh' : ''), p.bonus.line));
+  else body.append(h('div', 'bonushint', 'A hidden word lingers in the letters.'));
+  const oldStamp = box.querySelector('.stamp');
+  if (oldStamp) oldStamp.remove();
+  if (bonusFound) {
+    const st = h('div', 'stamp' + (fresh.bonus ? ' fresh' : ''), h('span', '', 'found'));
+    box.append(st);
+  }
+
+  // completion
+  box.classList.toggle('done', !!S.pageDone[key]);
+  if (S.pageDone[key]) {
+    const last = S.page >= curNight().pages.length - 1;
+    const done = h('div', 'complete' + (fresh.complete ? ' fresh' : ''),
+      h('p', 'sum', `Page complete · +${S.earned[key] || 0} ◆`),
+      btn(last ? 'Consider the suspects' : 'Turn the page', nextPage, 'primary'));
+    body.append(done);
+    if (fresh.complete) later(() => box.scrollTo({ top: box.scrollHeight, behavior: reduce() ? 'auto' : 'smooth' }), 600);
+  }
+  const hb = $('helpbtn');
+  if (hb) hb.disabled = !hasOpen;
+}
+
+function nextPage() {
+  sel = null;
+  if (S.page < curNight().pages.length - 1) { S.page += 1; S.screen = 'page'; save(); go('page'); }
+  else { S.screen = 'theory'; save(); go('theory'); }
+}
+
+// ---------------------------------------------------------------- word entry
+function miss() {
+  const b = $('building');
+  if (!b) return;
+  b.classList.remove('miss'); void b.offsetWidth; b.classList.add('miss');
+  later(() => { if (wheel) wheel.clear(); b.classList.remove('miss'); }, 600);
+}
+
+function submitWord(raw) {
+  const word = (raw || '').toUpperCase();
+  if (word.length < 3) { if (word.length) miss(); else if (wheel) wheel.clear(); return; }
+  const p = curPage(), f = foundSet();
+  if (blanksOf(p).includes(word)) {
+    if (f.has(word)) return miss();
+    if (wheel) wheel.clear();
+    return foundBlank(word, false);
+  }
+  if (word === p.bonus.word.toUpperCase()) {
+    if (f.has(word)) return miss();
+    if (wheel) wheel.clear();
+    return foundBonus();
+  }
+  const ex = p.extras && p.extras[word];
+  if (ex) {
+    if (wheel) wheel.clear();
+    return foundExtra(word, ex);
+  }
+  miss();
+}
+
+function wasHelped(w) {
+  const hh = (S.hints[pk()] && S.hints[pk()][w]) || {};
+  return !!(hh.pl || hh.l);
+}
+
+function foundBlank(word, revealed) {
+  const p = curPage(), key = pk();
+  foundArr().push(word);
+  const helped = revealed || wasHelped(word);
+  const gain = revealed ? 0 : blankReward(helped);
+  earn(S, gain, key);
+  const isNew = lex.add(S, word, p.words[word], meta(), !helped);
+  sel = null;
+  save();
+  renderBody({ word });
+  const from = document.querySelector('.blank.fresh');
+  if (gain) later(() => flyDrop(from), 420);
+  later(() => showCard(word, p.words[word] || {}, isNew), 760);
+  checkPageDone();
+}
+
+function foundBonus() {
+  const p = curPage(), key = pk(), b = p.bonus, w = b.word.toUpperCase();
+  foundArr().push(w);
+  earn(S, ECONOMY.earn.bonus, key);
+  const isNew = lex.add(S, w, b, meta(), true);
+  save();
+  renderBody({ bonus: true });
+  const from = document.querySelector('.bonusline');
+  later(() => flyDrop(from), 900);
+  later(() => showCard(w, b, isNew), 1300);
+  checkPageDone();
+}
+
+function foundExtra(word, ex) {
+  const key = pk();
+  let gained = false, isNew = false;
+  if (!S.extras.includes(word)) {
+    S.extras.push(word);
+    earn(S, ECONOMY.earn.extra, key);
+    gained = true;
+  }
+  isNew = lex.add(S, word, ex, meta(), true);
+  save();
+  const from = $('building');
+  if (gained) later(() => flyDrop(from), 150);
+  later(() => showCard(word, ex, isNew), 450);
+  renderBody({});
+}
+
+function checkPageDone() {
+  const key = pk();
+  if (S.pageDone[key] || openBlanks().length) return;
+  S.pageDone[key] = true;
+  earn(S, ECONOMY.earn.page, key);
+  save();
+  later(() => {
+    renderBody({ complete: true });
+    flyDrop(document.querySelector('.complete .sum'));
+  }, 1500);
+}
+
+// ---------------------------------------------------------------- reward visuals
+function flyDrop(from) {
+  const target = $('ink');
+  if (!from || !target || reduce()) { setInkShown(true); return; }
+  const a = from.getBoundingClientRect();
+  const b = target.querySelector('.gem').getBoundingClientRect();
+  const x0 = a.left + Math.min(a.width / 2, 60), y0 = a.top + a.height / 2;
+  const d = h('div', 'drop');
+  d.style.left = x0 + 'px';
+  d.style.top = y0 + 'px';
+  $layer.append(d);
+  void d.offsetWidth;
+  d.classList.add('go');
+  d.style.transform = `translateX(${b.left + b.width / 2 - x0}px)`;
+  d.style.translate = `0 ${b.top + b.height / 2 - y0}px`;
+  later(() => { d.remove(); setInkShown(true); }, 1150);
+}
+
+function showCard(word, info, isNew) {
+  dismissCard(true);
+  const c = h('div', 'card');
+  c.setAttribute('role', 'status');
+  c.append(h('div', 'cardhead', h('b', '', word), info.type ? h('span', 'pos', info.type) : null));
+  if (info.def) c.append(h('p', 'def', info.def));
+  if (info.ex) c.append(h('p', 'ex', '“' + info.ex + '”'));
+  if (info.pl) c.append(h('p', 'pl', h('span', 'tag', 'PL'), info.pl));
+  if (isNew) c.append(h('p', 'new', '★ new in your Lexicon'));
+  c.onclick = () => dismissCard();
+  $layer.append(c);
+  cardEl = c;
+  clearTimeout(cardTimer);
+  cardTimer = setTimeout(() => dismissCard(), ECONOMY.cardMs);
+}
+function dismissCard(instant) {
+  clearTimeout(cardTimer);
+  const c = cardEl;
+  if (!c) return;
+  cardEl = null;
+  if (instant || reduce()) { c.remove(); return; }
+  c.classList.add('out');
+  setTimeout(() => c.remove(), 520);
+}
+
+// ---------------------------------------------------------------- help sheet
+function helpTarget() {
+  const open = openBlanks();
+  return sel && open.includes(sel) ? sel : open[0];
+}
+
+function openHelp() {
+  if (!openBlanks().length) return;
+  closeSheet(true);
+  scrimEl = h('div', 'scrim');
+  scrimEl.onclick = () => closeSheet();
+  sheetEl = h('div', 'sheet');
+  sheetEl.setAttribute('role', 'dialog');
+  sheetEl.setAttribute('aria-modal', 'true');
+  sheetEl.setAttribute('aria-label', 'Help');
+  $layer.append(scrimEl, sheetEl);
+  fillHelp();
+  void sheetEl.offsetWidth;
+  scrimEl.classList.add('in');
+  sheetEl.classList.add('in');
+  const first = sheetEl.querySelector('button');
+  if (first) first.focus({ preventScroll: true });
+}
+function closeSheet(instant) {
+  const sh = sheetEl, sc = scrimEl;
+  sheetEl = scrimEl = null;
+  if (!sh) return;
+  if (instant || reduce()) { sh.remove(); if (sc) sc.remove(); return; }
+  sh.classList.remove('in'); if (sc) sc.classList.remove('in');
+  setTimeout(() => { sh.remove(); if (sc) sc.remove(); }, 520);
+}
+
+function miniCells(w) {
+  const key = pk();
+  const bought = new Set((S.bought[key] && S.bought[key][w]) || []);
+  const row = h('div', 'minicells');
+  for (let i = 0; i < w.length; i++) {
+    row.append(h('span', 'mc' + (bought.has(i) ? ' bt' : ''), bought.has(i) ? w[i].toLowerCase() : ' '));
+  }
+  return row;
+}
+
+function option(title, desc, price, enabled, onclick) {
+  const b = h('button', 'opt' + (enabled ? '' : ' off'),
+    h('span', 'otext', h('span', 'otitle', title), h('span', 'odesc', desc)),
+    h('span', 'oprice', price));
+  b.type = 'button';
+  if (enabled) b.onclick = onclick; else b.setAttribute('aria-disabled', 'true');
+  return b;
+}
+
+function fillHelp() {
+  const sh = sheetEl;
+  if (!sh) return;
+  const w = helpTarget();
+  if (!w) return closeSheet();
+  const key = pk(), p = curPage();
+  const hh = (S.hints[key] && S.hints[key][w]) || {};
+  const plCost = translationCost(S);
+  const lo = letterOffer(S, key);
+  const bought = (S.bought[key] && S.bought[key][w]) || [];
+  const hasEmpty = bought.length < w.length;
+  const hasPl = !!(p.words[w] && p.words[w].pl);
+
+  sh.replaceChildren(
+    h('div', 'shead', h('h3', '', 'Help'), h('span', 'sbal', `You have ${S.ink} ◆`)),
+    h('div', 'target', miniCells(w), h('span', 'tlen', `${w.length} letters`)),
+    openBlanks().length > 1 ? h('p', 'snote', 'Tap another blank in the page to help with a different word.') : null,
+    option('Meaning', 'Word type, length and definition', 'free', !hh.m, () => {
+      hintsFor(w).m = 1; save(); closeSheet(); sel = w; renderBody({ hint: w });
+    }),
+    option('Polish translation', hh.pl ? 'Already shown' : 'The word in Polish',
+      hh.pl ? 'shown' : (plCost ? `${plCost} ◆` : 'free'),
+      !hh.pl && hasPl && canAfford(S, plCost), () => {
+        if (!spend(S, plCost)) return;
+        hintsFor(w).pl = 1; save(); setInkShown(false); closeSheet(); sel = w; renderBody({ hint: w });
+      }),
+    option('Reveal a letter', 'You choose which cell to fill',
+      lo.free ? 'free now' : `${lo.cost} ◆`,
+      hasEmpty && (lo.free || canAfford(S, lo.cost)), () => fillChooser(w)),
+    option('Reveal the word', 'Fills it in. No ink for this word.', `${ECONOMY.cost.word} ◆`,
+      canAfford(S, ECONOMY.cost.word), () => {
+        if (!spend(S, ECONOMY.cost.word)) return;
+        S.bought[key] = S.bought[key] || {};
+        S.bought[key][w] = [...w].map((_, i) => i);
+        hintsFor(w).l = 1;
+        setInkShown(false);
+        closeSheet();
+        foundBlank(w, true);
+      }),
+    h('p', 'snote', 'The hidden word cannot be bought.'),
+    btn('Close', () => closeSheet(), 'link'));
+}
+
+function fillChooser(w) {
+  const sh = sheetEl;
+  if (!sh) return;
+  const key = pk();
+  const bought = new Set((S.bought[key] && S.bought[key][w]) || []);
+  const lo = letterOffer(S, key);
+  const row = h('div', 'pickcells');
+  for (let i = 0; i < w.length; i++) {
+    if (bought.has(i)) {
+      row.append(h('span', 'pc taken', w[i].toLowerCase()));
+    } else {
+      const b = h('button', 'pc', ' ');
+      b.type = 'button';
+      b.setAttribute('aria-label', `Cell ${i + 1} of ${w.length}`);
+      b.onclick = () => buyLetter(w, i);
+      row.append(b);
+    }
+  }
+  sh.replaceChildren(
+    h('div', 'shead', h('h3', '', 'Which cell?'), h('span', 'sbal', lo.free ? 'free now' : `${lo.cost} ◆`)),
+    h('p', 'snote', 'Tap an empty cell. That letter is written in.'),
+    row,
+    btn('Back', () => fillHelp(), 'link'));
+}
+
+function buyLetter(w, i) {
+  const key = pk();
+  const lo = letterOffer(S, key);
+  if (lo.free) S.freeUsed[key] = true;
+  else if (!spend(S, lo.cost)) return;
+  S.bought[key] = S.bought[key] || {};
+  const arr = S.bought[key][w] = S.bought[key][w] || [];
+  if (!arr.includes(i)) arr.push(i);
+  hintsFor(w).l = 1;
+  setInkShown(false);
+  closeSheet();
+  if (arr.length >= w.length) { save(); return foundBlank(w, true); }
+  sel = w;
+  save();
+  renderBody({ cell: { w, i } });
+}
+
+// ---------------------------------------------------------------- theory + solution
+function theoryScreen() {
+  const s = screen('center');
+  const c = curCase();
+  const last = isLastNight();
+  const key = nk();
+  s.append(h('p', 'kicker', last ? 'The final accusation' : 'The case so far'));
+  s.append(h('h2', '', last ? 'Who did it?' : 'Who do you suspect?'));
+  s.append(h('p', 'story small', last
+    ? 'Name the person you believe is responsible. You cannot change it afterwards.'
+    : 'Trust your instinct. There is no wrong answer yet.'));
+  const list = h('div', 'suspects');
+  const opts = c.suspects.map(x => ({ id: x.id, name: x.name, line: x.line }));
+  if (!last) opts.push({ id: 'unsure', name: 'Not sure yet', line: '' });
+  const go2 = btn(last ? 'Accuse' : 'Close the logbook', () => {
+    if (last) { S.screen = 'solution'; save(); go('solution'); } else finishNight();
+  }, 'primary reveal');
+  go2.classList.toggle('shown', !!S.suspects[key]);
+  opts.forEach(o => {
+    const b = h('button', 'suspect' + (S.suspects[key] === o.id ? ' sel' : ''), h('span', 'sname', o.name), o.line ? h('span', 'sline', o.line) : null);
+    b.type = 'button';
+    b.onclick = () => {
+      S.suspects[key] = o.id; save();
+      list.querySelectorAll('.suspect').forEach(x => x.classList.remove('sel'));
+      b.classList.add('sel');
+      go2.classList.add('shown');
+    };
+    list.append(b);
+  });
+  s.append(list, go2);
+  return s;
+}
+
+function solutionScreen() {
+  const s = screen('center');
+  const c = curCase();
+  const guess = S.suspects[nk()];
+  const right = guess === c.solution.suspect;
+  const who = c.suspects.find(x => x.id === c.solution.suspect);
+  s.append(h('p', 'kicker', right ? 'You were right' : 'Not this time'));
+  s.append(h('h2', '', who ? `It was ${who.name}` : 'The truth'));
+  if (who && who.line) s.append(h('p', 'sub', who.line));
+  s.append(paras(c.solution.text));
+  s.append(btn('Close the logbook', finishNight, 'primary'));
+  return s;
+}
+
+function finishNight() {
+  const key = nk();
+  if (!S.nightClosed[key]) {
+    S.nightClosed[key] = true;
+    earn(S, ECONOMY.earn.night, key);
+    if (isLastNight()) { if (!S.done.includes(S.case)) S.done.push(S.case); S.unlockAt = null; }
+    else S.unlockAt = nextMidnight();
+  }
+  S.screen = 'goodnight';
+  save();
+  go('goodnight');
+}
+
+// ---------------------------------------------------------------- good night
+function goodnightScreen() {
+  const s = screen('center goodnight');
+  const n = curNight();
+  s.append(paras(n.cliffhanger, 'story cliff'));
+  s.append(h('h2', '', 'Good night.'));
+  s.append(h('p', 'ink-tonight', `Ink earned tonight: +${nightInk()} ◆`));
+  s.append(h('p', 'kicker', S.done.includes(S.case) ? 'The case is closed.' : 'Next chapter tomorrow.'));
+  s.append(btn('Menu', () => go('title'), 'link'));
+  s.addEventListener('pointerdown', () => { if (view === 'goodnight') startVeil(true); });
+  return s;
+}
+function startVeil(restart) {
+  if (reduce()) { $veil.className = ''; $dimmer.style.opacity = '0.6'; return; }
+  if (restart) { $veil.classList.remove('go'); $veil.style.opacity = '0'; }
+  void $veil.offsetWidth;
+  $veil.style.opacity = '';
+  $veil.classList.add('go');
+}
+
+// ---------------------------------------------------------------- lexicon
+function lexiconScreen() {
+  const s = screen('listscreen');
+  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', `Lexicon (${lex.count(S)})`)));
+  const q = h('input', 'search');
+  q.type = 'search'; q.placeholder = 'Search words, meanings, Polish'; q.value = lexQ;
+  q.setAttribute('aria-label', 'Search the Lexicon');
+  q.autocomplete = 'off';
+  const sorts = h('div', 'sorts');
+  const list = h('div', 'lexlist');
+  const draw = () => {
+    sorts.replaceChildren(
+      ...[['new', 'Newest'], ['az', 'A to Z']].map(([id, label]) => {
+        const b = btn(label, () => { lexSort = id; draw(); }, 'chip' + (lexSort === id ? ' on' : ''));
+        b.setAttribute('aria-pressed', String(lexSort === id));
+        return b;
+      }));
+    const rows = lex.list(S, { q: lexQ, sort: lexSort });
+    list.replaceChildren();
+    if (!rows.length) {
+      list.append(h('p', 'empty', lex.count(S) ? 'No word matches that search.' : 'No words yet. Solve a wheel and your words collect here.'));
+      return;
+    }
+    rows.forEach(r => {
+      const cs = cases.find(c => c.id === r.case);
+      const item = h('article', 'lexitem',
+        h('div', 'lhead', h('b', '', r.word), r.type ? h('span', 'pos', r.type) : null),
+        r.def ? h('p', 'def', r.def) : null,
+        r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
+        h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.self ? 'Found yourself' : 'Helped'}.`));
+      list.append(item);
+    });
+  };
+  q.oninput = () => { lexQ = q.value; draw(); };
+  s.append(q, sorts, list);
+  draw();
+  return s;
+}
+
+// ---------------------------------------------------------------- settings
+function settingsScreen() {
+  const s = screen('listscreen');
+  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Settings')));
+  const box = h('div', 'setbox');
+
+  const toggle = (label, desc, key) => {
+    const b = h('button', 'switch' + (S.settings[key] ? ' on' : ''), h('span', 'knob'));
+    b.type = 'button';
+    b.setAttribute('role', 'switch');
+    b.setAttribute('aria-checked', String(!!S.settings[key]));
+    b.setAttribute('aria-label', label);
+    b.onclick = () => { S.settings[key] = !S.settings[key]; save(); b.classList.toggle('on', S.settings[key]); b.setAttribute('aria-checked', String(!!S.settings[key])); };
+    return h('div', 'setrow', h('div', 'settext', h('span', 'otitle', label), h('span', 'odesc', desc)), b);
+  };
+  const choice = (label, desc, key, opts) => {
+    const row = h('div', 'setrow col', h('div', 'settext', h('span', 'otitle', label), h('span', 'odesc', desc)));
+    const chips = h('div', 'sorts');
+    const draw = () => {
+      chips.replaceChildren(...opts.map(([val, text]) => {
+        const b = btn(text, () => { S.settings[key] = val; save(); applySettings(); draw(); }, 'chip' + (S.settings[key] === val ? ' on' : ''));
+        b.setAttribute('aria-pressed', String(S.settings[key] === val));
+        return b;
+      }));
+    };
+    draw();
+    row.append(chips);
+    return row;
+  };
+
+  box.append(
+    toggle('Show Polish while solving', 'The Polish translation is free in the Help sheet.', 'pl'),
+    choice('Text size', 'Larger text if you read in the dark.', 'size', [[0, 'Small'], [1, 'Medium'], [2, 'Large']]),
+    choice('Dimming', 'How much each page dims as the night goes on.', 'dim', [[0, 'Off'], [0.5, 'Gentle'], [1, 'Normal']]),
+    toggle('I am not sleeping, play next', 'Opens the next night before midnight.', 'override'));
+
+  let armed = false, armTimer = 0;
+  const reset = btn('Reset progress', () => {
+    if (!armed) {
+      armed = true; reset.textContent = 'Tap again to erase everything';
+      reset.classList.add('danger');
+      armTimer = setTimeout(() => { armed = false; reset.textContent = 'Reset progress'; reset.classList.remove('danger'); }, 4000);
+      return;
+    }
+    clearTimeout(armTimer);
+    S = store.reset(); S.case = cases[0].id; save();
+    sel = null; go('title');
+  });
+  box.append(h('div', 'setrow col', h('div', 'settext', h('span', 'otitle', 'Reset'), h('span', 'odesc', 'Erases ink, words and the saved night on this phone.')), reset));
+  s.append(box);
+  return s;
+}
+
+// ---------------------------------------------------------------- start
+function showError() {
+  const s = screen('center');
+  s.append(h('h2', '', 'The logbook could not open'),
+    h('p', 'story', 'The case files did not load. Check your connection and try again.'),
+    btn('Try again', () => location.reload(), 'primary'));
+  $app.replaceChildren(s);
+}
+
+async function init() {
+  S = store.load();
+  try { cases = await loadCases(); } catch (e) { showError(); return; }
+  if (!cases.length) { showError(); return; }
+  if (!cases.some(c => c.id === S.case)) {
+    S.case = cases[0].id; S.night = 0; S.page = 0; S.screen = 'new'; S.unlockAt = null;
+  }
+  const c = curCase();
+  S.night = Math.max(0, Math.min(S.night, c.nights.length - 1));
+  S.page = Math.max(0, Math.min(S.page, c.nights[S.night].pages.length - 1));
+  save();
+  view = ['intro', 'page', 'theory', 'solution'].includes(S.screen) ? S.screen : 'title';
+  render();
+}
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  installEvent = e;
+  if (view === 'title' && cases.length) render();
+});
+// any touch dismisses the word card and still reaches what is underneath
+document.addEventListener('pointerdown', () => dismissCard(), true);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSheet(); dismissCard(); } });
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
+init();

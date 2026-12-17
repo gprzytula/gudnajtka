@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b0a08">
+<title>The Lighthouse Keeper</title>
+<meta name="claude:search" content="A calm bedtime word-puzzle mystery game. You spell words on a letter wheel to fill in torn pages of a lighthouse keeper's logbook, learn each word's meaning, then pick a suspect. Dark, warm, sepia style with no timers or scores, similar to letter-wheel word games mixed with a detective story.">
+<style>
+  :root { --bg:#0b0a08; --amber:#d9a35c; --amber-dim:#a47a42; --paper:#2a2118; --paper2:#231b13; --ink:#e8c690; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--amber); font-family:Georgia,'Times New Roman',serif; overflow:hidden; }
+  #app { position:fixed; inset:0; display:flex; flex-direction:column;
+         padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+         transition:filter 1.5s ease; }
+  .screen { flex:1; display:flex; flex-direction:column; min-height:0; animation:fadein .9s ease; }
+  @keyframes fadein { from{opacity:0} to{opacity:1} }
+  .center { align-items:center; justify-content:center; text-align:center; padding:24px 26px; overflow-y:auto; }
+  h1 { font-weight:normal; font-size:2rem; letter-spacing:.06em; margin:.2em 0; color:var(--ink); }
+  h2 { font-weight:normal; font-size:1.5rem; color:var(--ink); margin:.2em 0 .6em; }
+  .kicker { font-size:.85rem; letter-spacing:.3em; text-transform:uppercase; color:var(--amber-dim); }
+  .story { max-width:30em; line-height:1.65; font-size:1.05rem; color:var(--amber); margin:1em 0 1.4em; }
+  button { font-family:inherit; color:var(--ink); background:transparent; border:1px solid var(--amber-dim); border-radius:999px;
+           padding:14px 28px; font-size:1.05rem; min-height:48px; cursor:pointer; }
+  button:active { background:rgba(217,163,92,.15); }
+  .link { border:none; padding:12px; font-size:.8rem; color:var(--amber-dim); text-decoration:underline; min-height:44px; }
+
+  /* page */
+  .pagebox { flex:1; min-height:0; overflow-y:auto; margin:12px 14px 6px; padding:20px 20px 16px;
+    background:
+      radial-gradient(ellipse at 20% 10%, rgba(255,220,160,.05), transparent 60%),
+      radial-gradient(ellipse at 80% 90%, rgba(0,0,0,.25), transparent 60%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.012) 0 2px, transparent 2px 5px),
+      linear-gradient(var(--paper), var(--paper2));
+    border-radius:4px 10px 6px 12px; box-shadow:0 0 0 1px rgba(217,163,92,.12), 0 6px 24px rgba(0,0,0,.6);
+    clip-path:polygon(0 1%,4% 0,9% 1.2%,15% 0,22% 1%,30% 0,38% 1.2%,47% 0,55% 1%,64% 0,72% 1.3%,81% 0,90% 1%,100% 0,100% 100%,0 100%); }
+  .pageno { font-size:.75rem; letter-spacing:.25em; text-transform:uppercase; color:var(--amber-dim); margin-bottom:10px; }
+  .pagetext { font-size:1.12rem; line-height:1.9; color:var(--ink); }
+  .blank { display:inline-flex; gap:2px; vertical-align:baseline; margin:0 2px; }
+  .blank i { display:inline-block; width:.8em; height:1.2em; border-bottom:2px solid var(--amber-dim); font-style:normal; text-align:center; line-height:1.1em; color:var(--amber-dim); }
+  .blank.found { border-bottom:2px solid transparent; color:#f3d9a6; letter-spacing:.04em; font-weight:bold; }
+  .blank.fresh { animation:fadein 1.4s ease; }
+  .hintline { margin-top:10px; font-size:.9rem; font-style:italic; color:var(--amber-dim); animation:fadein 1.2s ease; }
+  .blank.hinted i { border-bottom-color:var(--amber); }
+  .bonusline { margin-top:12px; font-style:italic; color:var(--amber); animation:fadein 1.4s ease; }
+  .bonushint { margin-top:10px; font-size:.78rem; color:var(--amber-dim); letter-spacing:.08em; }
+
+  .controls { padding:6px 12px 14px; display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .building { height:2.2rem; font-size:1.6rem; letter-spacing:.3em; color:#f3d9a6; text-transform:uppercase; display:flex; align-items:center; padding-left:.3em; }
+  .building.shake { animation:shake .4s; }
+  @keyframes shake { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-7px)} 40%{transform:translateX(6px)} 60%{transform:translateX(-4px)} 80%{transform:translateX(2px)} }
+  .rowbtns { display:flex; gap:10px; align-items:center; justify-content:center; flex-wrap:wrap; }
+  .rowbtns button { padding:10px 18px; font-size:.95rem; min-height:46px; }
+  .wheelwrap { display:flex; align-items:center; gap:10px; }
+  .wheel { position:relative; width:min(66vw, 30dvh, 260px); height:min(66vw, 30dvh, 260px); touch-action:none; user-select:none; -webkit-user-select:none;
+    border-radius:50%; background:radial-gradient(circle, #1a1510 0%, #14100c 70%, #0f0c09 100%); border:1px solid rgba(217,163,92,.25); }
+  .wheel svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .wheel .letter { position:absolute; width:22%; height:22%; margin:-11% 0 0 -11%; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-size:min(7vw, 4dvh, 1.7rem); text-transform:uppercase; color:var(--ink); background:#241c13; border:1px solid rgba(217,163,92,.35);
+    transition:background .2s, transform .2s; cursor:pointer; }
+  .wheel .letter.on { background:#6b4a22; color:#fff1d2; transform:scale(1.1); }
+  .nextwrap { text-align:center; padding:6px 0; animation:fadein 1s ease; }
+
+  /* card */
+  .card { position:fixed; left:50%; top:calc(14px + env(safe-area-inset-top)); transform:translateX(-50%); width:min(92vw,420px); z-index:5;
+    background:#17110b; border:1px solid var(--amber-dim); border-radius:12px; padding:14px 18px; box-shadow:0 8px 30px rgba(0,0,0,.8); animation:fadein .5s ease; }
+  .card b { color:#f3d9a6; font-size:1.15rem; letter-spacing:.08em; text-transform:uppercase; }
+  .card .pos { color:var(--amber-dim); font-style:italic; font-size:.85rem; margin-left:6px; }
+  .card p { margin:.4em 0 0; font-size:.95rem; line-height:1.45; }
+  .card p.ex { color:var(--amber-dim); font-style:italic; }
+
+  .suspects { display:flex; flex-direction:column; gap:10px; width:100%; max-width:30em; margin:8px 0 12px; }
+  .suspects button { border-radius:12px; text-align:left; padding:12px 16px; line-height:1.4; font-size:.98rem; }
+  .suspects button.sel { background:rgba(217,163,92,.2); border-color:var(--ink); }
+  .suspects button span { display:block; color:var(--amber-dim); font-size:.88rem; }
+
+  #nightveil { position:fixed; inset:0; background:#000; opacity:0; pointer-events:none; z-index:10; transition:opacity 10s linear; }
+  #nightveil.go { opacity:.96; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="nightveil"></div>
+
+<script>
+// ======================= STORY + PUZZLE DATA =======================
+// DATA-START
+const NIGHTS = [
+  {
+    title: "The Lighthouse Keeper",
+    night: 1, of: 5,
+    intro: "The storm had been shouting at Gull Rock for three days when the lamp went dark. By morning the keeper, Elias Marlow, was gone. His kettle was still warm. His logbook lay open on the table, but most of its pages had been torn out. Only three remain. You pick up the book with cold fingers. Somebody wanted these pages kept. Somebody else did not.",
+    pages: [
+      {
+        wheel: "AELNRT",
+        text: "I stayed {ALERT} beside the lamp all night, for the glass is cracked and the wind is cruel. At dusk a stranger came and asked to {RENT} the spare room, though nobody ever visits Gull Rock. He would not give his name, only a {TALE} of a ship lost long ago. I hope to {LEARN} more by morning.",
+        bonus: { word: "LATER", line: "Later, I noticed his boots were perfectly dry. He had not walked from the beach." },
+        words: {
+          ALERT: ["adjective", "Watchful and ready.", "The guard stayed alert all night."],
+          RENT:  ["verb", "To pay money to use something for a while.", "They rent a small flat by the sea."],
+          TALE:  ["noun", "A story, often a long or strange one.", "He told a tale of pirates and storms."],
+          LEARN: ["verb", "To gain knowledge or skill.", "Children learn quickly when they are curious."],
+          LATER: ["adverb", "At a time after now.", "I will finish the letter later."]
+        }
+      },
+      {
+        wheel: "SHADOW",
+        text: "A long {SHADOW} crossed the cliff path as I wrote this. Tobias the fisherman, who guards his nets like gold, left in a {DASH} when I called out. Mrs. Hale the postmistress offered to {WASH} the kitchen floor, which she never does, and she would not {SHOW} me the letter she carried.",
+        bonus: { word: "SAW", line: "Someone saw a second light out on the rocks that night, long after mine went out." },
+        words: {
+          SHADOW: ["noun", "A dark shape made when light is blocked.", "Her shadow stretched across the wall."],
+          DASH:   ["noun", "A sudden quick run.", "He made a dash for the door."],
+          WASH:   ["verb", "To clean with water.", "Please wash your hands before dinner."],
+          SHOW:   ["verb", "To let someone see something.", "Can you show me the way home?"],
+          SAW:    ["verb", "Past tense of see: noticed with the eyes.", "I saw a fox in the garden."]
+        }
+      },
+      {
+        wheel: "BEACON",
+        text: "At dawn the {BEACON} was dark and the keeper's bed was untouched. Dr. Voss, the surveyor from the mainland, had come ashore in a {CANOE} that no one had seen before. Only the {OCEAN} knows what it carried away. Caught in the rocks lay a single {BONE} button, torn from the keeper's coat.",
+        bonus: { word: "BACON", line: "The kitchen still smelled of bacon. Breakfast was cooked, then left, as if he meant to return." },
+        words: {
+          BEACON: ["noun", "A bright light that guides or warns ships.", "The beacon shone over the rough water."],
+          CANOE:  ["noun", "A light, narrow boat moved with paddles.", "They paddled the canoe across the lake."],
+          OCEAN:  ["noun", "The great body of salt water covering the earth.", "The ocean was calm and silver at dawn."],
+          BONE:   ["noun", "A hard part of the skeleton; also a material made from it.", "The coat had a small button made of bone."],
+          BACON:  ["noun", "Salted, smoked meat from a pig.", "The smell of bacon filled the kitchen."]
+        }
+      }
+    ],
+    theoryIntro: "Three people were near Gull Rock that night. Trust your instinct. There is no wrong answer yet.",
+    suspects: [
+      { id: "tobias", name: "Tobias the fisherman", desc: "Guards his nets and his secrets. Ran when called." },
+      { id: "hale",   name: "Mrs. Hale the postmistress", desc: "Carried a letter she would not show." },
+      { id: "voss",   name: "Dr. Voss the surveyor", desc: "Arrived by a boat nobody knew." }
+    ],
+    cliffhanger: "Inside the keeper's coat pocket, the next page of the logbook was not torn out. It was never written."
+  }
+];
+// DATA-END
+
+// ======================= STATE =======================
+const KEY = "lighthouse_v1";
+const night = NIGHTS[0];
+let S = load() || fresh();
+function fresh() { return { screen: "title", page: 0, found: {}, hints: {}, suspect: null }; }
+function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+const app = document.getElementById("app");
+let path = [];          // indices of wheel letters currently chosen
+let order = [];         // wheel letter order (shuffleable)
+let dragging = false, dragAdded = 0;
+let cardTimer = null;
+
+function el(tag, cls, html) { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+function go(screen, page) { S.screen = screen; if (page != null) S.page = page; save(); render(); }
+
+// ======================= RENDER =======================
+function render() {
+  // progressive dimming: later pages are dimmer and warmer
+  const lvl = S.screen === "page" ? S.page + 1 : S.screen === "theory" ? 4 : S.screen === "goodnight" ? 5 : 0;
+  app.style.filter = `brightness(${1 - lvl * 0.09}) sepia(${lvl * 0.07})`;
+  app.innerHTML = "";
+  dismissCard();
+  if (S.screen === "title") return renderTitle();
+  if (S.screen === "page") return renderPage(null, true);
+  if (S.screen === "theory") return renderTheory();
+  if (S.screen === "goodnight") return renderGoodnight();
+}
+
+function renderTitle() {
+  const s = el("div", "screen center");
+  s.innerHTML = `<div class="kicker">Night ${night.night} of ${night.of}</div><h1>${night.title}</h1><p class="story">${night.intro}</p>`;
+  const b = el("button", "", "Open the logbook");
+  b.onclick = () => go("page", 0);
+  s.appendChild(b);
+  const r = el("button", "link", "restart night");
+  r.onclick = () => { S = fresh(); save(); render(); };
+  s.appendChild(r);
+  app.appendChild(s);
+}
+
+function pageData() { return night.pages[S.page]; }
+function foundList() { return S.found[S.page] || (S.found[S.page] = []); }
+function targets(p) { return Object.keys(p.words).filter(w => w !== p.bonus.word); }
+
+function renderPage(freshWord, animate) {
+  const p = pageData();
+  app.innerHTML = "";
+  const s = el("div", "screen"); if (!animate) s.style.animation = "none";
+  const box = el("div", "pagebox");
+  box.appendChild(el("div", "pageno", `Logbook page ${S.page + 1} of ${night.pages.length}`));
+  const txt = el("div", "pagetext");
+  const found = foundList();
+  const hints = S.hints[S.page] || {};
+  txt.innerHTML = p.text.replace(/\{(\w+)\}/g, (m, w) => {
+    if (found.includes(w)) return `<span class="blank found${w === freshWord ? " fresh" : ""}">${w.toLowerCase()}</span>`;
+    let cells = "";
+    for (let i = 0; i < w.length; i++) cells += `<i>&nbsp;</i>`;
+    return `<span class="blank${hints[w] ? " hinted" : ""}">${cells}</span>`;
+  });
+  box.appendChild(txt);
+  targets(p).filter(w => hints[w] && !found.includes(w)).forEach(w => {
+    const d = p.words[w];
+    box.appendChild(el("div", "hintline", `${w.length} letters, ${d[0]}: ${d[1]}`));
+  });
+  if (found.includes(p.bonus.word)) {
+    box.appendChild(el("div", `bonusline`, p.bonus.line));
+  } else {
+    box.appendChild(el("div", "bonushint", "A hidden word lingers in the letters."));
+  }
+  s.appendChild(box);
+
+  const done = targets(p).every(w => found.includes(w));
+  const c = el("div", "controls");
+  if (done) {
+    const nw = el("div", "nextwrap");
+    const nb = el("button", "", S.page < night.pages.length - 1 ? "Next page" : "Turn to the last page");
+    nb.onclick = () => S.page < night.pages.length - 1 ? go("page", S.page + 1) : go("theory");
+    nw.appendChild(nb); box.appendChild(nw);
+  }
+  const building = el("div", "building"); building.id = "building";
+  c.appendChild(building);
+
+  const wrap = el("div", "wheelwrap");
+  const wheel = el("div", "wheel"); wheel.id = "wheel";
+  if (order.length !== p.wheel.length || order.join("") === "" || S._orderPage !== S.page) {
+    order = p.wheel.split("").map((_, i) => i); S._orderPage = S.page;
+  }
+  order.forEach((idx, slot) => {
+    const a = (slot / order.length) * Math.PI * 2 - Math.PI / 2;
+    const b = el("div", "letter", p.wheel[idx]);
+    b.style.left = (50 + 36 * Math.cos(a)) + "%";
+    b.style.top = (50 + 36 * Math.sin(a)) + "%";
+    b.dataset.i = idx;
+    wheel.appendChild(b);
+  });
+  wrap.appendChild(wheel);
+  c.appendChild(wrap);
+
+  const rb = el("div", "rowbtns");
+  [["Clear", clearPath], ["Shuffle", shuffle], ["Enter", submit], ["Hint", hint]].forEach(([t, f]) => {
+    const b = el("button", "", t); b.onclick = f; rb.appendChild(b);
+  });
+  c.appendChild(rb);
+  s.appendChild(c);
+  app.appendChild(s);
+  path = [];
+  bindWheel(wheel);
+  updateBuilding();
+}
+
+// ======================= INPUT =======================
+function bindWheel(wheel) {
+  const hit = (e) => {
+    const t = document.elementFromPoint(e.clientX, e.clientY);
+    return t && t.classList && t.classList.contains("letter") && wheel.contains(t) ? t : null;
+  };
+  wheel.addEventListener("pointerdown", (e) => {
+    const t = hit(e); if (!t) return;
+    e.preventDefault();
+    dragging = true; dragAdded = 0;
+    addLetter(+t.dataset.i);
+  });
+  wheel.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    const t = hit(e); if (!t) return;
+    const i = +t.dataset.i;
+    if (path.includes(i)) {
+      // sliding back onto the previous letter undoes the last one
+      if (path.length > 1 && path[path.length - 2] === i) { path.pop(); updateBuilding(); }
+      return;
+    }
+    addLetter(i); dragAdded++;
+  });
+  const end = () => {
+    if (!dragging) return;
+    dragging = false;
+    if (dragAdded > 0) submit();
+  };
+  wheel.addEventListener("pointerup", end);
+  wheel.addEventListener("pointercancel", () => { dragging = false; });
+}
+function addLetter(i) { if (path.includes(i)) return; path.push(i); updateBuilding(); }
+function currentWord() { const p = pageData(); return path.map(i => p.wheel[i]).join(""); }
+function updateBuilding() {
+  const b = document.getElementById("building"); if (b) b.textContent = currentWord();
+  document.querySelectorAll("#wheel .letter").forEach(l => l.classList.toggle("on", path.includes(+l.dataset.i)));
+}
+function clearPath() { path = []; updateBuilding(); }
+function shuffle() {
+  for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+  renderPage();
+}
+function shakeBuilding() {
+  const b = document.getElementById("building");
+  b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake");
+  setTimeout(clearPath, 420);
+}
+function hint() {
+  const p = pageData(), found = foundList();
+  const open = targets(p).filter(w => !found.includes(w));
+  if (!open.length) return;
+  const hs = S.hints[S.page] || (S.hints[S.page] = {});
+  const cand = open.filter(w => !hs[w]);
+  const pick = (cand.length ? cand : open)[Math.floor(Math.random() * (cand.length || open.length))];
+  hs[pick] = true; save(); renderPage();
+}
+function submit() {
+  const p = pageData(), w = currentWord().toUpperCase();
+  if (w.length < 3) { if (w.length) shakeBuilding(); return; }
+  const found = foundList();
+  if (!p.words[w] || found.includes(w)) return shakeBuilding();
+  found.push(w); save();
+  path = [];
+  renderPage(w);
+  showCard(w, p.words[w]);
+}
+
+// ======================= CARD =======================
+function showCard(w, d) {
+  dismissCard();
+  const c = el("div", "card");
+  c.id = "card";
+  c.innerHTML = `<b>${w}</b><span class="pos">${d[0]}</span><p>${d[1]}</p><p class="ex">"${d[2]}"</p>`;
+  c.onclick = dismissCard;
+  document.body.appendChild(c);
+  cardTimer = setTimeout(dismissCard, 7000);
+}
+function dismissCard() {
+  clearTimeout(cardTimer);
+  const c = document.getElementById("card"); if (c) c.remove();
+}
+
+// ======================= THEORY + GOOD NIGHT =======================
+function renderTheory() {
+  const s = el("div", "screen center");
+  s.innerHTML = `<div class="kicker">The case so far</div><h2>Who do you suspect?</h2><p class="story" style="margin-top:0">${night.theoryIntro}</p>`;
+  const list = el("div", "suspects");
+  const opts = night.suspects.concat([{ id: "unsure", name: "Not sure yet", desc: "" }]);
+  opts.forEach(o => {
+    const b = el("button", S.suspect === o.id ? "sel" : "", `${o.name}${o.desc ? `<span>${o.desc}</span>` : ""}`);
+    b.onclick = () => { S.suspect = o.id; save(); renderTheory2(); };
+    list.appendChild(b);
+  });
+  s.appendChild(list);
+  const n = el("button", "", "Close the logbook");
+  n.style.visibility = S.suspect ? "visible" : "hidden"; n.id = "closebtn";
+  n.onclick = () => go("goodnight");
+  s.appendChild(n);
+  app.appendChild(s);
+}
+function renderTheory2() { app.innerHTML = ""; renderTheory(); }
+
+function renderGoodnight() {
+  const s = el("div", "screen center");
+  s.innerHTML = `<p class="story">${night.cliffhanger}</p><h2>Good night.</h2><p class="kicker">Next chapter tomorrow</p>`;
+  const r = el("button", "link", "restart night");
+  r.onclick = () => { S = fresh(); save(); document.getElementById("nightveil").classList.remove("go"); render(); };
+  s.appendChild(r);
+  app.appendChild(s);
+  const v = document.getElementById("nightveil");
+  v.classList.remove("go"); void v.offsetWidth; v.classList.add("go");
+}
+
+render();
+</script>
+</body>
+</html>

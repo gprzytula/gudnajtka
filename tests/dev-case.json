@@ -1,0 +1,102 @@
+{
+  "id": "dev",
+  "title": "Dev Case: The Lighthouse Keeper",
+  "suspects": [
+    { "id": "tobias", "name": "Tobias the fisherman", "line": "Guards his nets and his secrets. Ran when called." },
+    { "id": "hale", "name": "Mrs. Hale the postmistress", "line": "Carried a letter she would not show." },
+    { "id": "voss", "name": "Dr. Voss the surveyor", "line": "Arrived by a boat nobody knew." }
+  ],
+  "solution": { "suspect": "hale", "text": "The letter Mrs. Hale carried was a warning meant for the keeper.\nShe had burned the missing pages to protect a friend." },
+  "nights": [
+    {
+      "intro": "The storm had been shouting at Gull Rock for three days when the lamp went dark. By morning the keeper, Elias Marlow, was gone. His kettle was still warm. His logbook lay open on the table, but most of its pages had been torn out. Only three remain.",
+      "cliffhanger": "Inside the keeper's coat pocket, the next page of the logbook was not torn out. It was never written.",
+      "pages": [
+        {
+          "wheel": "AELNRT",
+          "text": "I stayed {ALERT} beside the lamp all night, for the glass is cracked and the wind is cruel. At dusk a stranger came and asked to {RENT} the spare room, though nobody ever visits Gull Rock. He would not give his name, only a {TALE} of a ship lost long ago. I hope to {LEARN} more by morning.",
+          "words": {
+            "ALERT": { "type": "adjective", "def": "Watchful and ready.", "ex": "The guard stayed alert all night.", "pl": "czujny" },
+            "RENT": { "type": "verb", "def": "To pay money to use something for a while.", "ex": "They rent a small flat by the sea.", "pl": "wynajmować" },
+            "TALE": { "type": "noun", "def": "A story, often a long or strange one.", "ex": "He told a tale of pirates and storms.", "pl": "opowieść" },
+            "LEARN": { "type": "verb", "def": "To gain knowledge or skill.", "ex": "Children learn quickly when they are curious.", "pl": "uczyć się" }
+          },
+          "bonus": { "word": "LATER", "line": "Later, I noticed his boots were perfectly dry. He had not walked from the beach.", "type": "adverb", "def": "At a time after now.", "ex": "I will finish the letter later.", "pl": "później" },
+          "extras": {
+            "EARN": { "def": "To get money for work.", "pl": "zarabiać" },
+            "NEAR": { "def": "Not far away.", "pl": "blisko" },
+            "LANE": { "def": "A narrow road.", "pl": "uliczka" }
+          }
+        },
+        {
+          "wheel": "SHADOW",
+          "text": "A long {SHADOW} crossed the cliff path as I wrote this. Tobias the fisherman, who guards his nets like gold, left in a {DASH} when I called out. Mrs. Hale the postmistress offered to {WASH} the kitchen floor, which she never does, and she would not {SHOW} me the letter she carried.",
+          "words": {
+            "SHADOW": { "type": "noun", "def": "A dark shape made when light is blocked.", "ex": "Her shadow stretched across the wall.", "pl": "cień" },
+            "DASH": { "type": "noun", "def": "A sudden quick run.", "ex": "He made a dash for the door.", "pl": "nagły bieg" },
+            "WASH": { "type": "verb", "def": "To clean with water.", "ex": "Please wash your hands before dinner.", "pl": "myć" },
+            "SHOW": { "type": "verb", "def": "To let someone see something.", "ex": "Can you show me the way home?", "pl": "pokazać" }
+          },
+          "bonus": { "word": "SAW", "line": "Someone saw a second light out on the rocks that night, long after mine went out.", "type": "verb", "def": "Past tense of see: noticed with the eyes.", "ex": "I saw a fox in the garden.", "pl": "widział" },
+          "extras": {
+            "HOW": { "def": "In what way.", "pl": "jak" },
+            "ASH": { "def": "The grey powder left after burning.", "pl": "popiół" }
+          }
+        },
+        {
+          "wheel": "BEACON",
+          "text": "At dawn the {BEACON} was dark and the keeper's bed was untouched. Dr. Voss, the surveyor from the mainland, had come ashore in a {CANOE} that no one had seen before. Only the {OCEAN} knows what it carried away. Caught in the rocks lay a single {BONE} button, torn from the keeper's coat.",
+          "words": {
+            "BEACON": { "type": "noun", "def": "A bright light that guides or warns ships.", "ex": "The beacon shone over the rough water.", "pl": "latarnia, światło ostrzegawcze" },
+            "CANOE": { "type": "noun", "def": "A light, narrow boat moved with paddles.", "ex": "They paddled the canoe across the lake.", "pl": "kajak" },
+            "OCEAN": { "type": "noun", "def": "The great body of salt water covering the earth.", "ex": "The ocean was calm and silver at dawn.", "pl": "ocean" },
+            "BONE": { "type": "noun", "def": "A hard part of the skeleton.", "ex": "The coat had a small button made of bone.", "pl": "kość" }
+          },
+          "bonus": { "word": "BACON", "line": "The kitchen still smelled of bacon. Breakfast was cooked, then left, as if he meant to return.", "type": "noun", "def": "Salted, smoked meat from a pig.", "ex": "The smell of bacon filled the kitchen.", "pl": "boczek" },
+          "extras": {
+            "BEAN": { "def": "A small seed eaten as a vegetable.", "pl": "fasola" },
+            "CONE": { "def": "A shape that narrows to a point.", "pl": "stożek" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "The second night was quiet, which was worse. The sea lay flat as slate. On the table the logbook waited, and two more pages had been found behind the stove.",
+      "cliffhanger": "The last line of the page was written in a hand that was not the keeper's.",
+      "pages": [
+        {
+          "wheel": "LANTERN",
+          "text": "I lit the {LANTERN} and climbed down to the rocks. I could not {ALTER} what had happened, but I wanted to {LEARN} why. A stranger would {RENT} a boat at dawn, they said.",
+          "words": {
+            "LANTERN": { "type": "noun", "def": "A lamp with a protective case, carried by hand.", "ex": "She carried a lantern down the path.", "pl": "latarnia, lampion" },
+            "ALTER": { "type": "verb", "def": "To change something.", "ex": "Nothing could alter the result.", "pl": "zmienić" },
+            "LEARN": { "type": "verb", "def": "To gain knowledge or skill.", "ex": "Children learn quickly when they are curious.", "pl": "uczyć się" },
+            "RENT": { "type": "verb", "def": "To pay money to use something for a while.", "ex": "They rent a small flat by the sea.", "pl": "wynajmować" }
+          },
+          "bonus": { "word": "ANTLER", "line": "An antler lay on the rocks, though there are no deer on Gull Rock.", "type": "noun", "def": "A branched horn on the head of a deer.", "ex": "The stag shook its antlers.", "pl": "róg (jelenia)" },
+          "extras": {
+            "TEAR": { "def": "To pull apart.", "pl": "rwać" },
+            "LATE": { "def": "After the expected time.", "pl": "późno" },
+            "NEAR": { "def": "Not far away.", "pl": "blisko" }
+          }
+        },
+        {
+          "wheel": "WEATHER",
+          "text": "The {WEATHER} turned cold by evening. Someone had left a {WREATH} of dry grass on the step. I fetched {WATER} from the well and counted {THREE} sets of footprints.",
+          "words": {
+            "WEATHER": { "type": "noun", "def": "The state of the air: rain, wind, sun or cold.", "ex": "The weather was bright and calm.", "pl": "pogoda" },
+            "WREATH": { "type": "noun", "def": "A ring of leaves or flowers.", "ex": "A wreath hung on the door.", "pl": "wieniec" },
+            "WATER": { "type": "noun", "def": "The clear liquid in rain, rivers and seas.", "ex": "Please drink some water.", "pl": "woda" },
+            "THREE": { "type": "number", "def": "The number after two.", "ex": "She has three brothers.", "pl": "trzy" }
+          },
+          "bonus": { "word": "HEART", "line": "At the heart of the grass ring lay a key, cold as the sea.", "type": "noun", "def": "The centre of something; also the organ that pumps blood.", "ex": "The heart of the city is its old square.", "pl": "serce, środek" },
+          "extras": {
+            "EARTH": { "def": "The planet we live on; also soil.", "pl": "ziemia" },
+            "HEAT": { "def": "Warmth.", "pl": "ciepło" },
+            "WEAR": { "def": "To have clothes on your body.", "pl": "nosić (ubranie)" }
+          }
+        }
+      ]
+    }
+  ]
+}
