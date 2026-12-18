@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" role="img" aria-label="Gudnajtka, a quiet mystery for the end of the day">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0a08"/><stop offset="1" stop-color="#1a130c"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#d9a35c" stop-opacity="0.35"/><stop offset="1" stop-color="#d9a35c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="260" rx="22" fill="url(#bg)"/>
+  <circle cx="60" cy="50" r="2" fill="#e8c48a" opacity="0.7"/><circle cx="130" cy="170" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="210" cy="40" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="300" cy="200" r="1.2" fill="#e8c48a" opacity="0.7"/><circle cx="640" cy="60" r="2" fill="#e8c48a" opacity="0.7"/><circle cx="720" cy="150" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="560" cy="210" r="1.2" fill="#e8c48a" opacity="0.7"/><circle cx="470" cy="40" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="760" cy="40" r="1.2" fill="#e8c48a" opacity="0.7"/><circle cx="40" cy="200" r="1.2" fill="#e8c48a" opacity="0.7"/>
+  <circle cx="190" cy="130" r="120" fill="url(#glow)"/>
+  <g transform="translate(90 30) scale(0.4)">
+    
+    <!-- star -->
+    <path d="M92 118 L98 136 L116 142 L98 148 L92 166 L86 148 L68 142 L86 136 Z" fill="#e8c48a"/>
+    <!-- ear tufts -->
+    <path d="M122 205 L108 150 L168 178 Z" fill="#b07a3c"/>
+    <path d="M390 205 L404 150 L344 178 Z" fill="#b07a3c"/>
+    <!-- body -->
+    <ellipse cx="256" cy="300" rx="152" ry="150" fill="#d9a35c"/>
+    <ellipse cx="256" cy="345" rx="100" ry="85" fill="#e8c48a"/>
+    <!-- face discs -->
+    <circle cx="203" cy="265" r="47" fill="#e8c48a"/>
+    <circle cx="309" cy="265" r="47" fill="#e8c48a"/>
+    <!-- sleepy eyes -->
+    <path d="M172 262 Q203 292 234 262" fill="none" stroke="#3a2a1a" stroke-width="11" stroke-linecap="round"/>
+    <path d="M278 262 Q309 292 340 262" fill="none" stroke="#3a2a1a" stroke-width="11" stroke-linecap="round"/>
+    <!-- beak -->
+    <path d="M243 290 Q256 286 269 290 Q265 312 256 318 Q247 312 243 290 Z" fill="#b07a3c"/>
+    <!-- nightcap -->
+    <path d="M112 214 C120 120 200 80 285 92 C352 102 398 140 424 214 C370 178 320 184 256 192 C196 200 150 206 112 214 Z" fill="#b07a3c"/>
+    <path d="M285 92 C352 102 398 140 424 214 C400 170 350 135 285 92 Z" fill="#3a2a1a" opacity="0.18"/>
+    <path d="M108 218 Q256 180 428 218" fill="none" stroke="#e8c48a" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="438" cy="236" r="27" fill="#f5e6c8"/>
+    <!-- book -->
+    <path d="M140 384 Q198 366 256 388 L256 456 Q198 436 140 452 Z" fill="#f5e6c8"/>
+    <path d="M372 384 Q314 366 256 388 L256 456 Q314 436 372 452 Z" fill="#f5e6c8"/>
+    <path d="M256 388 L256 456" stroke="#b07a3c" stroke-width="5"/>
+    <g stroke="#b07a3c" stroke-width="5" stroke-linecap="round" opacity="0.7">
+      <path d="M166 402 Q198 394 230 406"/><path d="M166 422 Q198 414 230 426"/>
+      <path d="M282 406 Q314 394 346 402"/><path d="M282 426 Q314 414 346 422"/>
+    </g>
+    <!-- wings -->
+    <ellipse cx="128" cy="395" rx="30" ry="58" fill="#b07a3c" transform="rotate(14 128 395)"/>
+    <ellipse cx="384" cy="395" rx="30" ry="58" fill="#b07a3c" transform="rotate(-14 384 395)"/>
+  </g>
+  <text x="330" y="125" font-family="Georgia, 'Times New Roman', serif" font-size="68" fill="#e8c48a" letter-spacing="2">Gudnajtka</text>
+  <text x="332" y="165" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" fill="#b07a3c">A quiet mystery for the end of the day.</text>
+  <text x="332" y="205" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#8a6a40">✦ one chapter a night ✦ words that stay ✦ zzz</text>
+</svg>

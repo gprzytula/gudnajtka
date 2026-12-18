@@ -5,7 +5,7 @@ description: Write one or more new Gudnajtka mystery cases (cases/<id>.json) qui
 
 # Writing Gudnajtka cases fast
 
-Rules live in `docs/WRITING-CASES.md` (story, language, schema, wheels, difficulty, review checklist). Read it first. This skill is the cheap **workflow**: the main agent plans and reviews, Sonnet agents write.
+Rules live in `docs/WRITING-CASES.md` (story, language, wheels, difficulty, review checklist; the JSON schema is in `DESIGN.md`). Read it first. This skill is the cheap **workflow**: the main agent coordinates and applies fixes, Sonnet agents plan and review, Haiku agents write the nights.
 
 **Cost notes:** the main agent never reads full case JSON files or word lists. Use `wordkit story`, `wordkit rare`, `wordkit plan` and the checker output. Drafts live in `drafts/<id>/` (git-ignored).
 
@@ -32,9 +32,9 @@ Tools (plain Node, no packages):
 
 **Batch:** one Sonnet agent per case does Step 1 (brief: setting idea, the `plan --json` output, WRITING-CASES.md, the plan.md structure above; it writes `case.json`, `plan.md`, `wheels.json`). Main agent first makes the wheel plans **one after another**: `node tools/wordkit.mjs plan --json --id <id> > drafts/<id>/wheels.json` for each case in turn. `plan` skips every word already in other `drafts/*/` dirs, so the plans cannot clash. Then the planning agents run in parallel. After any manual swap, run `node tools/wordkit.mjs clash drafts/a drafts/b ...`. Main agent reviews each `plan.md` quickly.
 
-## Step 2: write the 5 nights in parallel (Sonnet subagents)
+## Step 2: write the 5 nights in parallel (Haiku subagents)
 
-One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1-2 cases per session; ~55 parallel Sonnet agents used the whole 5-hour limit in 20 minutes). Reusable agent briefs: `.claude/skills/write-case/_brief-plan.md`, `_brief-night.md`, `_brief-review.md` (point each agent at one, with the id and night). Each brief contains:
+One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1-2 cases per session). Reusable agent briefs: `_brief-plan.md`, `_brief-night.md`, `_brief-review.md` in this skill's folder (point each agent at one, with the id and night). Each brief contains:
 - Read `docs/WRITING-CASES.md`, `drafts/<id>/case.json` and `drafts/<id>/plan.md`; **follow the story bible exactly** (voice, tense, names, places, timeline).
 - "Write ONLY `drafts/<id>/night-N.json`: `{ intro, cliffhanger, pages: [3 x { wheel, text, words, bonus, extras: {} }] }`. Use exactly the planned wheels, blanks and bonus, and state every clue fact the plan gives for this night. Leave `extras` empty."
 - Language: plain modern B1 English, short sentences, no idioms; cliffhanger one short gentle sentence; page text 2-5 sentences with the 4 `{BLANK}`s. British spelling.
@@ -56,9 +56,9 @@ One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1
 2. Quick browser check: `node tools/serve.mjs`, set the previous case as done in localStorage, open Cases, "Open this case", enter one blank and one 3-letter extra.
 3. Bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit. Push only when the user says so.
 
-## Lessons from the 12-case batch (1.7.0-1.10.0)
+## Practical notes
 
-Measured workflow that worked: per case, 5 Haiku night agents (prompt = "Follow drafts/_brief-night.md exactly. Case id: X. Night: N."), then 1 Haiku review agent (`_brief-review.md`), then fixes, assemble, extras, check. About 8-10 agents at once was fine for Haiku; each night agent costs ~80k tokens, so cases cost roughly 500k Haiku tokens.
+Workflow that works: per case, 5 Haiku night agents (prompt = "Follow .claude/skills/write-case/_brief-night.md exactly. Case id: X. Night: N."), then 1 Haiku review agent (`_brief-review.md`), then fixes, assemble, extras, check. About 8-10 agents at once is fine for Haiku; each night agent costs ~80k tokens, so a case costs roughly 500k Haiku tokens. Do not run dozens of Sonnet agents at once: ~55 of them used a whole 5-hour usage limit.
 
 - **Apply review fixes with a small Node script** of `[file, old, new]` triples (exact match once, also try the curly apostrophe `’`), printing ok/MISS. Re-read any MISS; after a replace, grep the sentence (an edit once left a doubled "and and" / duplicated clause).
 - **Skip review fixes that drop a blank word** (the wheel plan needs it). Reword around it instead.
@@ -67,4 +67,4 @@ Measured workflow that worked: per case, 5 Haiku night agents (prompt = "Follow 
 - **Order of finishing a case:** `assemble` -> `extras --write` -> `check-cases` -> add plain B1 words to `tools/known-words.txt` or glossary -> collect missing extras words (output of `extras`) into one file -> ONE Haiku agent adds them to `tools/dict.json` for all cases -> `extras --write` again. Pages with fewer than 3 extras fail until the dict is filled.
 - **Names:** `node tools/wordkit.mjs plan` now prints the suspect names already used by cases and other drafts (give that list to the planning agent). After the planner writes `case.json`, run `node tools/wordkit.mjs names drafts/<id>`: it reports repeated first names or surnames (exit code 1). Narrator and helper names are not in `case.json`; grep `plan.md` for them.
 - **Index order:** keep average core length non-decreasing (the checker WARNs otherwise, harmless). Finish the highest-average cases last.
-- **Do before pushing:** `git show HEAD | grep` for the user's name/email/local paths.
+- **Do before pushing:** check the diff (`git show HEAD`) for personal data, secrets and local paths.

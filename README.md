@@ -1,40 +1,128 @@
-# Gudnajtka
+<p align="center">
+  <img src="docs/banner.svg" alt="Gudnajtka, a quiet mystery for the end of the day" width="800">
+</p>
 
-A calm bedtime word-puzzle mystery. Each night you solve letter wheels to fill torn logbook pages, learn the words you find (with Polish translations), and end on a cliffhanger. Plain HTML, CSS and JavaScript. No npm, no build, no server, no tracking. See `DESIGN.md` for the full design.
+<p align="center">
+  <b>A sleepy little word-puzzle mystery for the end of your day.</b><br>
+  One chapter a night. New English words to keep. Then lights out. 🌙<br>
+  No account, no ads, no tracking, and it works offline once saved.
+</p>
 
-## Install on Android
+<p align="center">
+  <a href="https://gprzytula.github.io/gudnajtka/"><b>🦉 Open the app</b></a>
+  &nbsp;·&nbsp;
+  <a href="#-install-it-on-your-phone">📱 Install it</a>
+  &nbsp;·&nbsp;
+  <a href="docs/WRITING-CASES.md">🕯️ Write a case</a>
+</p>
 
-1. Open `https://gprzytula.github.io/gudnajtka/` in Chrome.
-2. Tap **Install app** on the title screen (or the menu, then **Add to Home screen**).
-3. It opens full screen and works offline.
+---
 
-## Run it locally
+## 🧸 A peek inside
 
-Serve the folder over `http://127.0.0.1` (the service worker needs http or https). A dependency-free server is included:
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/title.png" alt="Title screen with a sleepy owl, the current case and the menu" width="200"></td>
+    <td align="center"><img src="docs/screenshots/page.png" alt="A torn logbook page with blanks and a letter wheel" width="200"></td>
+    <td align="center"><img src="docs/screenshots/card.png" alt="A word card with the meaning, an example and the Polish translation" width="200"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Hello, owl</b><br>your case, your ink</td>
+    <td align="center"><b>The logbook</b><br>spin the wheel, fill the blanks</td>
+    <td align="center"><b>Word card</b><br>meaning, example, Polish</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/help.png" alt="The Help sheet with meaning, Polish, reveal a letter and reveal the word" width="200"></td>
+    <td align="center"><img src="docs/screenshots/page-complete.png" alt="A finished page with the page complete message" width="200"></td>
+    <td align="center"><img src="docs/screenshots/theory.png" alt="Choose which suspect you think did it" width="200"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>A little help</b><br>the meaning is always free</td>
+    <td align="center"><b>Page complete</b><br>ink, and a hidden clue</td>
+    <td align="center"><b>Who did it?</b><br>pick a suspect</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/goodnight.png" alt="The good night screen with a cliffhanger, fading to black" width="200"></td>
+    <td align="center"><img src="docs/screenshots/lexicon.png" alt="The Lexicon, a list of every word you found" width="200"></td>
+    <td align="center"><img src="docs/screenshots/settings.png" alt="Settings with text size, dimming and backup" width="200"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Good night</b><br>a tiny cliffhanger, then dark</td>
+    <td align="center"><b>Lexicon</b><br>every word you found</td>
+    <td align="center"><b>Settings</b><br>text size, dimming, backup</td>
+  </tr>
+</table>
+
+## 🌙 How a night goes
 
 ```
-node tools/serve.mjs      # http://127.0.0.1:8765/
+ intro  ──►  page 1  ──►  page 2  ──►  page 3  ──►  suspects  ──►  good night
+ a scene     a wheel      a wheel      a wheel      who did it?      the screen fades
 ```
 
-To try a test case without touching your real progress, open `/?case=tests/dev-case.json`.
+1. **Read the scene.** A short recap of last night's cliffhanger.
+2. **Open the logbook.** Each torn page has 4 blanks and a wheel of letters. Slide your finger across the letters (or tap them) to spell the missing words.
+3. **Learn as you go.** Every word you find slides up as a card: what it means, an example sentence and the Polish translation.
+4. **Name a suspect.** After the last page, pick who you think did it. On the fifth night you make the final accusation.
+5. **Sleep tight.** A one-line cliffhanger, and the screen slowly goes dark. The next chapter opens after midnight.
 
-## Add a case
+## 🍯 What's inside
 
-1. Write `cases/<name>.json` using the format in `DESIGN.md` section 8.
-2. Add it to `cases/index.json`: `{ "id": "<name>", "file": "<name>.json", "title": "Its title" }`.
-3. Validate it with `node tools/check-cases.mjs`.
-4. Bump `APP_VERSION` in `sw.js` (see below).
+| | |
+|---|---|
+| 🔤 **Letter wheel** | Tap or drag across 6 to 7 letters. It works with a keyboard too. |
+| 🕵️ **12 cosy mysteries** | A lighthouse, a bookshop, a night train, a greenhouse, an orchard and more. Five nights each, four suspects, fair clues, and nobody gets hurt. |
+| 🔍 **Hidden bonus word** | Every page hides one extra word. Find it and a new clue line appears. |
+| ✨ **Extra words** | Other real words from the wheel, even 3-letter ones, are accepted for a little ink. |
+| 📖 **Word cards** | Meaning in simple English, an example, and an accurate Polish translation. |
+| 🔖 **Tap-to-define story** | Hard words in the story have a dotted underline. Tap one to see what it means. |
+| ◆ **Ink** | A soft currency for helping yourself. The meaning is always free. Polish, a letter or a whole word costs a little ink, and a safety net means you are never stuck at night. |
+| 📚 **Lexicon** | Every word you meet, with search, sorting and a "learned" mark. |
+| 🔁 **Review words** | An optional little warm-up of up to 5 words. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |
+| 🕯️ **Dimming pages** | Every page is a bit darker than the last, with slow, gentle animations. They switch off if your phone asks for reduced motion. |
+| 🌌 **One chapter a night** | The next night unlocks after local midnight, so there is no "one more". |
+| 💾 **Backup and restore** | Save a backup file or copy a code, and move your progress to a new phone. |
+| ⚙️ **Settings** | Text size, dimming strength, Polish on by default, and an "I'm not sleeping, play next" switch. |
+| 📴 **Works offline** | A real installable app (PWA). It updates quietly and never reloads in the middle of a page. |
 
-New cases unlock after the previous case is finished.
+## 📱 Install it on your phone
 
-## Release an update
+**Android (Chrome)**
 
-1. Change files.
-2. Bump `APP_VERSION` in `sw.js`.
-3. Push to `main`. The GitHub Actions workflow publishes the site to GitHub Pages.
+1. Open **https://gprzytula.github.io/gudnajtka/** while you have internet.
+2. Tap **Install app** on the title screen (or the **⋮** menu, then **Add to Home screen**).
+3. Open Gudnajtka from your home screen. It runs full screen and works in flight mode. 🛫
 
-The app checks for updates when it opens and when it comes back to the front. A downloaded version switches on with one short reload while the title screen shows, never in the middle of a page. Settings shows the installed version.
+**Updates** arrive by themselves: open the app and the new version switches on at the title screen. Settings shows which version you have.
 
-## Files
+## 🧁 Run it on your computer
 
-`index.html` shell, `css/app.css`, `js/` (app, wheel, economy, store, lexicon), `sw.js` offline cache, `manifest.webmanifest`, `icons/`, `cases/`, `tests/dev-case.json` (small case for testing).
+You only need [Node.js](https://nodejs.org). There is nothing to install.
+
+```
+node tools/serve.mjs
+```
+
+Then open http://127.0.0.1:8765/. To try the small test case without touching real progress, open `/?case=tests/dev-case.json`.
+
+```
+node --test tests/*.test.mjs     # unit tests
+node tools/check-cases.mjs       # check every case
+```
+
+## 🕯️ Add a case
+
+Cases are plain JSON files that are written ahead of time, so the app itself never needs a server or an API key. The rules (gentle story, fair clues, simple B1 English, accurate Polish) are in [docs/WRITING-CASES.md](docs/WRITING-CASES.md), and the schema is in [DESIGN.md](DESIGN.md). A checker (`tools/check-cases.mjs`) catches broken puzzles before they go live, and a Claude Code skill in [`.claude/skills/write-case`](.claude/skills/write-case/SKILL.md) speeds up writing a whole case.
+
+## 🫖 Behind the scenes
+
+Plain HTML, CSS and JavaScript. No framework, no build step and no npm packages, so there is almost nothing to maintain. It is a static site on GitHub Pages, with a strict content security policy, and nothing ever leaves your phone.
+
+| Read | For |
+|---|---|
+| [DESIGN.md](DESIGN.md) | How it works: flow, ink economy, screens, saved data, security |
+| [docs/WRITING-CASES.md](docs/WRITING-CASES.md) | How to write a case |
+| [docs/ROADMAP.md](docs/ROADMAP.md) | What is next |
+| [CLAUDE.md](CLAUDE.md) | Guide for working on this repo with Claude Code |
+
+<p align="center"><sub>잘 자요 · Good night · Dobranoc ♡</sub></p>

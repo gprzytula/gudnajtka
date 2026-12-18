@@ -1,8 +1,8 @@
 # Gudnajtka: design
 
-A calm bedtime word-puzzle mystery for Android, installed as a PWA. Each night you solve letter wheels to fill the torn pages of a detective case, learn the words you find, and end on a cliffhanger. It has no ads, no account, no server and no npm packages.
+The spec for the app: flow, economy, screens, data and security. A calm bedtime word-puzzle mystery for Android, installed as a PWA. Each night you solve letter wheels to fill the torn pages of a detective case, learn the words you find, and end on a cliffhanger. It has no ads, no account, no server and no npm packages.
 
-> App and repo name: **Gudnajtka** (github.com/gprzytula/gudnajtka).
+Other docs: [README](README.md) (overview, install), [docs/WRITING-CASES.md](docs/WRITING-CASES.md) (story and language rules), [docs/ROADMAP.md](docs/ROADMAP.md) (what is next).
 
 ---
 
@@ -41,7 +41,7 @@ Progress is saved after every word, so closing the app mid-page is fine.
 - **Wheel**: 7 letters (6 on night 1).
 - **Blanks**: 4 per page, 4–7 letters each. At least one blank uses every wheel letter, except on night 2, where the longest blank is 6 letters.
 - **Bonus word**: 1 per page, 4+ letters. Finding it reveals an extra clue line.
-- **Extra words**: other common English words made from the wheel. They are accepted, earn a little ink, and go into the Lexicon. Each page lists its accepted extra words in the case file (`extras`, with short definitions), so no large word list has to be downloaded or bundled.
+- **Extra words**: other common English words made from the wheel, 3 letters and up. They are accepted, earn a little ink, and go into the Lexicon. Each page lists its accepted extras in the case file (`extras`, 3 to 20 per page, with short definitions and Polish), so no large word list has to be downloaded or bundled.
 
 Difficulty over a case:
 
@@ -124,14 +124,17 @@ A screen reached from the title screen, listing every word you have found:
 
 | Screen | Contents |
 |---|---|
-| Title / case list | Current case and night, "Continue", Lexicon, Settings, ◆ balance. New cases unlock after one is finished. |
+| Title | Owl, current case and night, "Begin" / "Continue", Lexicon, Review words (when due), Cases, Settings, ◆ balance. |
+| Case shelf | All cases with their state. A new case can be opened only after the current one is finished (one saved position). |
 | Intro | Scene text, "Open the logbook". |
 | Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. |
 | Help sheet | The 4 options from section 4, with costs and the balance. |
 | Word card | As in section 4. |
-| Theory | Suspects, choice saved. |
+| Theory | Suspects, choice saved. Night 5 is the final accusation (no "Not sure yet"). |
+| Solution | After the accusation: who it was and why. |
 | Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
-| Settings | Show Polish translation by default (on/off), text size, dimming strength, backup / restore of progress, reset progress. |
+| Lexicon / Review | See section 5. |
+| Settings | Show Polish while solving (on/off), text size, dimming strength, "I am not sleeping, play next", backup / restore of progress, reset progress (two taps), installed version. |
 
 ### Next night
 
@@ -157,21 +160,30 @@ A new night unlocks **after midnight local time** following the finished night, 
 ### Files
 
 ```
-/index.html            app shell (all screens rendered by JS)
-/css/app.css
-/js/app.js             screens, navigation
-/js/wheel.js           letter wheel input (tap + drag, pointer events)
-/js/economy.js         ECONOMY constants, earn/spend logic
-/js/store.js           localStorage save/load with versioning
-/js/lexicon.js
-/sw.js                 service worker: offline cache
-/manifest.webmanifest
-/icons/                192, 512, maskable PNGs
-/cases/index.json      list of cases
-/cases/lighthouse.json one file per case (5 nights)
+index.html            app shell and CSP (all screens are rendered by JS)
+css/app.css
+js/app.js             screens, navigation, rewards, Help sheet, backup UI, SW registration
+js/wheel.js           letter wheel input (tap + drag, pointer events, keyboard)
+js/economy.js         ECONOMY constants, earn/spend logic
+js/store.js           localStorage save/load, migrations, backup parsing
+js/lexicon.js         Lexicon list and spaced-repetition review
+js/gloss.js           story glossary matching
+sw.js                 service worker: precache, cache-first, APP_VERSION
+manifest.webmanifest
+icons/                icon.svg (source), 192, 512 and maskable PNGs
+cases/index.json      list of cases, in play order
+cases/<id>.json       one file per case (5 nights)
 
-/tools/check-cases.mjs dev-only validator (plain Node, no packages)
-/.github/workflows/pages.yml
+tools/                dev only, plain Node, no packages
+  check-cases.mjs     content validator (also run in CI)
+  wordkit.mjs         case-writing helper (plan, spell, extras, assemble, story, clash, names, rare)
+  rare.mjs            rare-story-word finder shared by the checker and wordkit
+  serve.mjs           static dev server
+  words.txt           word list (about 5,800 words)
+  dict.json           shared definitions and Polish for extras
+  known-words.txt     plain B1 words allowed in story text
+tests/                node:test unit tests, dev-case.json (small test case, not deployed)
+.github/workflows/pages.yml
 ```
 
 ### Case file format
@@ -199,9 +211,13 @@ A new night unlocks **after midnight local time** following the finished night, 
 }
 ```
 
+A case has 4 suspects and 5 nights of 3 pages, each page with 4 blanks, 1 bonus word and 3 to 20 extras. Extras may also carry optional `type` and `ex`; the Lexicon shows them when present.
+
 `glossary` is optional. Keys are lowercase letters with single spaces or hyphens (multi-word allowed); `def` and `pl` are required, `type` and `ex` optional. A key must occur in the story text and must not be a core or bonus word.
 
 ### Saved data (localStorage key `nightlog.v1`)
+
+Abridged example; the full shape and defaults are in `defaults()` in `js/store.js`.
 
 ```json
 { "v": 1, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
@@ -210,12 +226,12 @@ A new night unlocks **after midnight local time** following the finished night, 
   "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 } }
 ```
 
-The `v` field allows migrations. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works. Tests: `node --test tests/`.
+The `v` field allows migrations. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
 
 ### Offline and updates
 
 - The service worker caches all files on install (cache name includes `APP_VERSION`). It serves cache-first, and on a new version it updates in the background and applies on the next launch, so the app never reloads mid-page.
-- Releasing an update = bump `APP_VERSION` in `sw.js` and push.
+- Releasing an update = bump `APP_VERSION` in `sw.js` and push (also for content-only changes, since cases are cache-first). Settings shows the installed version.
 
 ### Security
 
@@ -227,7 +243,7 @@ The `v` field allows migrations. On Android, an installed PWA's storage is not c
 
 ### Content checks (`tools/check-cases.mjs`)
 
-Run before committing a case:
+Run before committing a case (`node tools/check-cases.mjs`, CI runs it too):
 - every blank and bonus word can be spelled from its wheel
 - every blank appears exactly once in the page text
 - every word has `type`, `def`, `ex`, `pl`
@@ -235,28 +251,5 @@ Run before committing a case:
 - every `extras` word can be spelled from its wheel and is not a blank or the bonus
 - `glossary` entries are well formed, occur in the story text and are not core or bonus words
 - **rare story words**: every word in the story text must be common (`tools/known-words.txt`, plus inflections), a glossary word, a wheel word of the case, a suspect name or a proper noun. Anything else fails, so each hard word is either simplified or glossed. `node tools/wordkit.mjs rare <case.json>` lists them
+- **across cases**: a core or bonus word may come back only 10 or more cases later; a later case whose average core word length is below an earlier one's gets a harmless WARN
 
----
-
-## 9. Installing on Android
-
-1. Open `https://gprzytula.github.io/<repo>/` in Chrome.
-2. Tap **Install app** (or ⋮ → Add to Home screen).
-3. It opens full screen with its own icon and works offline.
-
----
-
-## 10. Build order
-
-1. Move the prototype into the file layout, add the manifest, service worker, icons and deploy workflow.
-2. Ink economy, Help sheet, word card with Polish translation, reward animations.
-3. Extra words (per-page `extras`), and the Lexicon screen.
-4. Rewrite "The Lighthouse Keeper" as a full 5-night case with harder words, checked by `check-cases.mjs`.
-5. Night unlock after midnight, Settings.
-6. Test on an Android phone: install, offline, drag input, resume after closing.
-
-## Open questions
-
-- ~~App name~~ decided: Gudnajtka.
-- Repo name on GitHub.
-- Should Polish translations be shown automatically on the word card, or only when bought / turned on in Settings? (Proposed: always on the card after a word is found, and bought only while solving.)
