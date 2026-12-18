@@ -5,7 +5,7 @@ export function setKey(k) { KEY = k; }
 
 export function defaults() {
   return {
-    v: 2,
+    v: 3,
     ink: ECONOMY.start,
     case: null, night: 0, page: 0,
     screen: 'new',            // new | intro | page | theory | solution | goodnight
@@ -21,19 +21,21 @@ export function defaults() {
     done: [],                 // finished case ids
     nightClosed: {},          // "case/night": true
     unlockAt: null,           // ms timestamp, next night opens after this
-    settings: { pl: false, dim: 1, size: 1, override: false },
+    settings: { pl: false, dim: 1, size: 1, override: false, haiku: false },
     closed: {},               // caseId: summary written when the case is closed (see cosmetics.js)
-    cosmetics: { owned: [], ink: 'sepia', stamp: 'plain' }   // bought looks (added in v2)
+    cosmetics: { owned: [], ink: 'sepia', stamp: 'plain' },   // bought looks (added in v2)
+    plates: {},               // caseId: how many picture pieces have already been shown (added in v3)
+    haiku: { owned: [], lastShown: [] }   // unsealed haiku ids, and recent good-night haiku (added in v3)
   };
 }
 
 function kind(x) { return Array.isArray(x) ? 'array' : x === null ? 'null' : typeof x; }
 
 // Shape normalisation shared by load() and parseBackup(). Returns a clean state or null.
-export const VERSION = 2;
+export const VERSION = 3;
 export function sanitise(d) {
   // v1 -> v2 adds `closed` and `cosmetics`; keys missing from an old save take their defaults.
-  if (!d || typeof d !== 'object' || Array.isArray(d) || (d.v !== 1 && d.v !== 2)) return null;
+  if (!d || typeof d !== 'object' || Array.isArray(d) || ![1, 2, 3].includes(d.v)) return null;
   const base = defaults();
   const s = { ...base };
   for (const k of Object.keys(base)) {
@@ -47,6 +49,12 @@ export function sanitise(d) {
     ink: typeof cz.ink === 'string' ? cz.ink : base.cosmetics.ink,
     stamp: typeof cz.stamp === 'string' ? cz.stamp : base.cosmetics.stamp
   };
+  const pl = d.plates && typeof d.plates === 'object' && !Array.isArray(d.plates) ? d.plates : {};
+  s.plates = {};
+  for (const [k, v] of Object.entries(pl)) if (Number.isInteger(v) && v >= 0 && v <= 99) s.plates[k] = v;
+  const hk = d.haiku && typeof d.haiku === 'object' && !Array.isArray(d.haiku) ? d.haiku : {};
+  const ids = (a) => Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && x.length < 40))].slice(0, 500) : [];
+  s.haiku = { owned: ids(hk.owned), lastShown: ids(hk.lastShown).slice(-7) };
   return s;
 }
 
@@ -93,7 +101,7 @@ export function parseBackup(text) {
     let b;
     try { b = JSON.parse(t); } catch (e) { return { ok: false, reason: 'That does not look like a backup.' }; }
     if (!b || typeof b !== 'object' || b.app !== 'gudnajtka' || b.kind !== 'backup') return { ok: false, reason: 'This is not a Gudnajtka backup.' };
-    if (b.v !== 1 && b.v !== 2) return { ok: false, reason: 'This backup is from a different version of the app.' };
+    if (![1, 2, 3].includes(b.v)) return { ok: false, reason: 'This backup is from a different version of the app.' };
     const state = sanitise(b.state);
     if (!state) return { ok: false, reason: 'The progress inside this backup is damaged.' };
     const savedAt = typeof b.savedAt === 'string' && !isNaN(Date.parse(b.savedAt)) ? b.savedAt : null;

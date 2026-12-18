@@ -330,3 +330,39 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .shopinfo { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; padding: 0 16px 6px; }
 .shopinfo:empty { display: none; }
 .stampprev { align-self: stretch; padding: 8px 0 14px 14px; background: var(--paper2); border-radius: 8px; }
+
+/* case picture (Plate): drawn from a shape list, one layer per finished page */
+.platescreen { overflow-y: auto; }
+.platebox { width: 100%; max-width: 24em; margin: 14px auto 8px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(var(--paper2), #17110b); }
+.platebox.small { margin: 6px auto 10px; }
+.platebox.thumb { max-width: 11em; margin: 10px 0 4px; padding: 6px; }
+.plate { display: block; width: 100%; height: auto; }
+.plate .ink { fill: none; stroke: var(--hi); stroke-linecap: round; stroke-linejoin: round; }
+.plate .ink2 { fill: var(--dim); stroke: none; }
+.plate .wash { fill: var(--amber); fill-opacity: .2; stroke: none; }
+.plate .glow { fill: var(--hi); stroke: none; }
+.plate .layer { opacity: 1; }
+.plate .layer.fresh { opacity: 0; transition: opacity 900ms ease-out; }
+.plate .layer.fresh.in { opacity: 1; }
+.platecap { max-width: 26em; margin-bottom: 8px; }
+.platecap h2 { margin: .6em 0 0; }
+
+/* haiku shelf and slips */
+.haikubox { gap: 10px; align-items: stretch; }
+.slips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 6px 0; }
+.slip { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 96px; padding: 10px 6px; border-radius: 10px; background: linear-gradient(var(--paper), var(--paper2)); }
+.slip.on { border-color: var(--hi); background: rgba(217, 163, 92, .14); }
+.slipseal { font-size: 1.5rem; color: #c9694a; border: 2px solid #c9694a; border-radius: 4px; padding: 0 6px; line-height: 1.4; }
+.slipseason { font-size: .85rem; letter-spacing: .08em; color: var(--dim); font-style: italic; }
+.mine { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 2px; width: 100%; padding: 10px 16px; border-radius: 12px; background: linear-gradient(var(--paper), var(--paper2)); }
+.minejp { font-size: 1.05rem; color: var(--ink); }
+.mineen { font-size: .9rem; color: var(--dim); font-style: italic; }
+.slipscreen { overflow-y: auto; }
+.slipja { font-size: 1.5rem; line-height: 1.7; color: var(--hi); margin: .8em 0 .2em; }
+.sliprom { font-style: italic; color: var(--dim); line-height: 1.6; margin-bottom: 1em; }
+.slipen { font-size: 1.1rem; line-height: 1.7; color: var(--ink); margin-bottom: .6em; }
+.slippl { font-size: .98rem; line-height: 1.6; color: var(--dim); }
+.slipscreen .lexgroup { margin-top: 1.6em; }
+.gnhaiku { margin: 1.4em 0 .4em; animation: fade 1200ms 1500ms ease-out both; }
+.gnhaiku .slipja { font-size: 1.15rem; margin: 0; }
+.gnhaiku .slipen { font-size: .98rem; margin: .3em 0 0; }

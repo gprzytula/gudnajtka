@@ -1,11 +1,11 @@
 // Release an update by bumping APP_VERSION. The app applies a new version
 // the next time it shows the title screen (never in the middle of a page).
-const APP_VERSION = '1.11.0';
+const APP_VERSION = '1.12.0';
 const CACHE = 'nightlog-' + APP_VERSION;
 
 const CORE = [
   './', 'index.html', 'css/app.css',
-  'js/app.js', 'js/wheel.js', 'js/economy.js', 'js/store.js', 'js/lexicon.js', 'js/gloss.js', 'js/cosmetics.js',
+  'js/app.js', 'js/wheel.js', 'js/economy.js', 'js/store.js', 'js/lexicon.js', 'js/gloss.js', 'js/cosmetics.js', 'js/plate.js', 'js/haiku.js', 'data/haiku.json',
   'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'
 ];
@@ -23,6 +23,7 @@ self.addEventListener('install', (e) => {
       const idx = await (await cache.match('cases/index.json')).json();
       for (const c of idx.cases) {
         if (/^[\w\-.]+\.json$/.test(c.file)) await cache.add(fresh('cases/' + c.file));
+        if (c.plate && /^[\w\-.]+\.json$/.test(c.plate)) await cache.add(fresh('cases/' + c.plate));
       }
     } catch (err) { /* cases are cached on first use instead */ }
   })());

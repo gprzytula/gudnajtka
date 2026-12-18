@@ -50,6 +50,14 @@ One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1
 4. `node tools/wordkit.mjs rare cases/<id>.json`: simplify each rare word in the text, or add it to the case `glossary` (night glossaries are merged by `assemble`). Then `node tools/check-cases.mjs cases/<id>.json` until no errors and no difficulty warning.
 5. Collect the uncertain Polish into one short list for the user.
 
+## Step 3b: the picture (optional but wanted)
+
+Each case may have a picture that grows by one layer per page (DESIGN.md section 9). Look at `cases/lighthouse.plate.json` as the quality bar.
+
+1. Plan 15 layers as a story of what appears: ground and water first, then the main building, then the details that matter to the solution last. Keep every shape inside `viewBox` `0 0 300 200`; use `ink` for outlines, `ink2` for dark solid shapes, `wash` for faint areas, `glow` for light. Layers 13 to 15 should hold the detail that matches the solution.
+2. Write `cases/<id>.plate.json` and five night captions (`"plate": { "title", "text" }` in each night of the case file, 40 to 70 words, plain B1, only what the player already knows by that night).
+3. Add `"plate": "<id>.plate.json"` to the entry in `cases/index.json`, run `node tools/check-cases.mjs`, and look at the Plate screen in the browser at 375x812 for night 1 and night 5. Draw it with the main agent or a Sonnet agent; Haiku drawings usually need a retry.
+
 ## Step 4: release
 
 1. Add `{ "id", "file", "title" }` to `cases/index.json` (order = play order).

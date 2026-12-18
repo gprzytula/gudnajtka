@@ -6,6 +6,8 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { glossKeysIn, KEY_RE } from "../js/gloss.js";
 import { rareWords, storyFields } from "./rare.mjs";
+import { validatePlate, layerCount, MAX_BYTES } from "../js/plate.js";
+import { SEASONS } from "../js/haiku.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
@@ -177,6 +179,50 @@ function checkGlossary(c, id, words) {
 
 const FILE_RE = /^[\w\-.]+\.json$/;
 const index = readJson(join(casesDir, "index.json"));
+// ---- case pictures (cases/<id>.plate.json) and the haiku book (data/haiku.json)
+function checkPlateFile(c, entry) {
+  if (!FILE_RE.test(entry.plate) || !/\.plate\.json$/.test(entry.plate)) { fail(entry.id, `plate file name "${entry.plate}" must look like <id>.plate.json`); return; }
+  const path = join(casesDir, entry.plate);
+  if (!existsSync(path)) { fail(entry.id, `plate file ${entry.plate} does not exist`); return; }
+  if (readFileSync(path).length > MAX_BYTES) fail(entry.id, `plate file is larger than ${MAX_BYTES} bytes`);
+  const p = readJson(path);
+  if (p) for (const e of validatePlate(p, layerCount(c))) fail(entry.id + " plate", e);
+  c.nights.forEach((n, ni) => {
+    if (!n.plate) return;
+    if (!nonEmpty(n.plate.title) || !nonEmpty(n.plate.text)) { fail(entry.id, `night ${ni + 1} plate needs a title and text`); return; }
+    const words = n.plate.text.trim().split(/\s+/).length;
+    if (words < 25 || words > 80) warn(entry.id, `night ${ni + 1} plate caption has ${words} words (aim for 40-70)`);
+  });
+}
+
+function checkHaiku() {
+  const path = join(root, "data", "haiku.json");
+  if (!existsSync(path)) return;
+  const book = readJson(path);
+  if (!book) return;
+  if (!Array.isArray(book.haiku) || !book.haiku.length) { fail("haiku.json", "no haiku listed"); return; }
+  const ids = new Set();
+  const lines3 = (a) => Array.isArray(a) && a.length === 3 && a.every(nonEmpty);
+  for (const h of book.haiku) {
+    const at = `haiku ${h && h.id}`;
+    if (!h || !/^h\d{2,3}$/.test(h.id || "")) { fail(at, "id must look like h01"); continue; }
+    if (ids.has(h.id)) fail(at, "duplicate id");
+    ids.add(h.id);
+    for (const f of ["ja", "romaji", "en", "pl"]) if (!lines3(h[f])) fail(at, `${f} must be 3 non-empty lines`);
+    if (!SEASONS.includes(h.season)) fail(at, `season must be one of ${SEASONS.join(", ")}`);
+    for (const f of ["poet", "life", "meaning"]) if (!nonEmpty(h[f])) fail(at, `missing ${f}`);
+    if (nonEmpty(h.meaning)) {
+      const n = h.meaning.trim().split(/\s+/).length;
+      if (n > 60) fail(at, `meaning has ${n} words (max 60)`);
+      const text = [...(h.en || []), h.meaning].join(" ");
+      const names = new Set((h.poet + " " + (h.romaji || []).join(" ") + " haiku").toLowerCase().split(/[^\p{L}]+/u));
+      const rare = rareWords({ nights: [{ intro: text }], glossary: h.glossary || {} }).filter(r => !names.has(r.word));
+      if (rare.length) warn(at, `rare English words: ${[...new Set(rare.map(r => r.word))].join(", ")}`);
+    }
+  }
+  console.log(`HAIKU: ${book.haiku.length} slips`);
+}
+
 const draftArg = process.argv[2];
 const results = [];
 if (index) {
@@ -191,8 +237,10 @@ if (index) {
     if (!existsSync(path)) { fail("index.json", `case file ${entry.file} does not exist`); continue; }
     const c = readJson(path);
     if (c) results.push(checkCase(c, entry));
+    if (c && entry.plate) checkPlateFile(c, entry);
   }
 }
+checkHaiku();
 if (draftArg) {
   const c = readJson(resolve(draftArg));
   if (c) {

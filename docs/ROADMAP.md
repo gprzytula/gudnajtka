@@ -23,6 +23,28 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 2. **Plan the next batch of cases (13+).** Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
 3. **A real bedtime playthrough on the phone**, of a case other than the lighthouse (The Snowbound Bookshop has only been played in a desktop browser). Note word difficulty, ink balance, story length, and whether it makes you sleepy.
 
+## Planned features (specs in DESIGN.md sections 9 and 10)
+
+Two features, built in this order. Each phase ends with tests, checker, `APP_VERSION` bump and a push.
+
+**A. Case picture and Plate page (shipped in 1.12.0)**
+1. [x] **State v3 + plumbing.** `plates` in `js/store.js` (migration, test), `js/plate.js` with tests, `validatePlate` in the checker, `sw.js` precaches `c.plate`, `pages.yml` unchanged (`cases/` already copied).
+2. [x] **Plate screen.** Render shapes with `createElementNS`, fade the new pieces, caption under it, "Turn the page" to Theory. Test on `tests/dev-case.json` with a small test picture.
+3. [x] **Lighthouse picture (quality bar).** The main agent draws 15 layers and 5 captions. Look at it on a phone-size screen; decide who draws the rest.
+4. [x] **Shelf thumbnail and case-closed picture.**
+5. [ ] **`write-case` skill step "picture"**, and backfill cases 2 to 12 (a few at a time).
+
+**B. Haiku shelf (shipped in 1.12.0)**
+1. [x] **Engine.** `js/haiku.js` + tests, `ECONOMY.haiku`, `haiku` in state v3 (done with A1), checker for `data/haiku.json`.
+2. [x] **Shelf and slip screens** with 6 sample haiku; title link; ink and unseal animation.
+3. [ ] **Content: 35 haiku written, about 25 more wanted** (Haiku/Sonnet agents in batches of 10, then a review pass). Then the checks below.
+4. [x] **Good-night haiku** setting.
+5. [ ] **Checks before release:** Japanese and romaji against a reliable source, Polish by a native speaker, interpretations kept plain B1. The Japanese text, romaji, and Polish readings of all 35 haiku need a native-speaker check before they are called verified.
+
+**Open questions:** the haiku price (15 ◆) and the number of pieces (15) may change after a real-phone playthrough; a second ink tier (tiered cosmetics) is held back until we see if ink still piles up.
+
+Releases A and B shipped together as 1.12.0.
+
 ## To verify on a real Android device
 
 - [ ] The good-night fade (about 10 s), page curl and ink-drop animations feel calm.
@@ -31,6 +53,8 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 - [ ] Backup: file download, "Copy backup code" and the restore file picker.
 - [ ] With reduced motion on (Android: Settings, Accessibility, Remove animations), everything is instant.
 - [ ] Case-closed page (1.11.0): the stamp animation feels calm, the stamp and ledger fit small screens, and the Ink shop previews are readable in the dark. Only checked in a desktop browser at 375x812 so far.
+- [ ] Plate screen (1.12.0): the new pieces fade in slowly and the picture reads well on a phone at bedtime.
+- [ ] Haiku shelf (1.12.0) on a phone at bedtime: the sealed slips, the ink unseal, and the Japanese, romaji, English and Polish text all fit small screens.
 
 ## Content
 

@@ -4,6 +4,8 @@ import * as lex from './lexicon.js';
 import { createWheel } from './wheel.js';
 import { glossSplit, glossEntry } from './gloss.js';
 import * as cos from './cosmetics.js';
+import * as plate from './plate.js';
+import * as hk from './haiku.js';
 
 // ---------------------------------------------------------------- setup
 const params = new URLSearchParams(location.search);
@@ -30,6 +32,8 @@ let sheetEl = null, scrimEl = null;
 let installEvent = null;
 let lexQ = '', lexSort = 'new';
 let rev = { words: [], i: 0, shown: false };
+let haikuData = [];          // data/haiku.json (empty if it failed to load)
+let slipId = null, glossOverride = null, tonight = null;
 
 // ---------------------------------------------------------------- helpers
 function h(tag, cls, ...kids) {
@@ -55,7 +59,7 @@ function paras(text, cls, seen) {
 }
 
 // ---- story glossary: hard words in story text open a small definition card when tapped.
-const glossary = () => (curCase() && curCase().glossary) || {};
+const glossary = () => glossOverride || (curCase() && curCase().glossary) || {};
 
 /** Appends text to parent; the first occurrence of each glossary word (per `seen`) becomes tappable.
  *  inButton: the text sits inside a <button>, so the word is a plain span (no nested button role). */
@@ -81,7 +85,7 @@ function openGloss(key) {
   const info = glossEntry(glossary(), key);
   if (!info) return;
   const word = key.toUpperCase();
-  const isNew = lex.add(S, word, info, meta(), false, true);
+  const isNew = glossOverride ? false : lex.add(S, word, info, meta(), false, true);   // haiku words stay out of the Lexicon
   if (isNew) save();
   showCard(word, info, isNew);
 }
@@ -120,15 +124,22 @@ async function loadCases() {
   const out = [];
   for (const e of idx.cases) {
     if (!/^[\w\-.]+\.json$/.test(e.file)) continue;
-    out.push(await getJSON('cases/' + e.file));
+    const c = await getJSON('cases/' + e.file);
+    if (e.plate && /^[\w\-.]+\.json$/.test(e.plate)) {
+      try {
+        const p = await getJSON('cases/' + e.plate);
+        if (!plate.validatePlate(p, plate.layerCount(c)).length) c.plateData = p;   // a bad picture is simply left out
+      } catch (err) { /* no picture: the case plays without the Plate page */ }
+    }
+    out.push(c);
   }
   return out;
 }
 
 // ---------------------------------------------------------------- rendering core
-const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, theory: theoryScreen,
+const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, plate: plateScreen, theory: theoryScreen,
   solution: solutionScreen, closed: closedScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen,
-  shelf: shelfScreen, review: reviewScreen };
+  shelf: shelfScreen, review: reviewScreen, haiku: haikuScreen, slip: slipScreen };
 
 function go(v) { view = v; render(); if (v === 'title') applyUpdate(); }
 
@@ -141,6 +152,7 @@ function applySettings() {
 }
 function dimLevel() {
   if (view === 'page') return S.page + 1;
+  if (view === 'plate') return 3;
   if (view === 'theory' || view === 'solution' || view === 'closed') return 4;
   if (view === 'goodnight') return 5;
   return 0;
@@ -149,6 +161,7 @@ function dimLevel() {
 function render() {
   timers.forEach(clearTimeout); timers = [];
   clearTimeout(cardTimer);
+  glossOverride = null;
   $layer.replaceChildren();
   cardEl = sheetEl = scrimEl = null;
   if (wheel) { wheel.destroy(); wheel = null; }
@@ -261,6 +274,7 @@ function titleScreen() {
     btn(`Lexicon (${lex.count(S)})`, () => go('lexicon')),
     lex.dueCount(S) > 0 && btn('Review words', startReview),
     cases.length > 1 && btn('Cases', () => go('shelf')),
+    haikuData.length > 0 && btn('Haiku', () => go('haiku')),
     btn('Settings', () => go('settings')));
   s.append(row);
   if (installEvent) {
@@ -461,6 +475,7 @@ function renderClue(fresh) {
 function nextPage() {
   sel = null;
   if (S.page < curNight().pages.length - 1) { S.page += 1; S.screen = 'page'; save(); turning = true; go('page'); }
+  else if (curCase().plateData) { S.screen = 'plate'; save(); go('plate'); }
   else { S.screen = 'theory'; save(); go('theory'); }
 }
 
@@ -756,6 +771,126 @@ function buyLetter(w, i) {
   renderBody({ cell: { w, i } });
 }
 
+// ---------------------------------------------------------------- plate (the case picture)
+const SVG_NS = 'http://www.w3.org/2000/svg';
+const SHAPE_ATTRS = { circle: ['cx', 'cy', 'r'], ellipse: ['cx', 'cy', 'rx', 'ry'], rect: ['x', 'y', 'w', 'h'],
+  line: ['x1', 'y1', 'x2', 'y2'], path: ['d'], polyline: ['points'], polygon: ['points'] };
+/** Draws layers [0, count) of a plate. Layers from `from` on start hidden (class "fresh") so they can fade in. */
+function plateSvg(p, count, from, cls) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', p.viewBox);
+  svg.setAttribute('class', 'plate ' + (cls || ''));
+  svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', 'The picture of the case');
+  const fresh = [];
+  p.layers.slice(0, count).forEach((layer, i) => {
+    const g = document.createElementNS(SVG_NS, 'g');
+    g.setAttribute('class', 'layer' + (i >= from ? ' fresh' : ''));
+    for (const sh of layer) {
+      const el = document.createElementNS(SVG_NS, sh.t);
+      const attr = (k) => (sh.t === 'rect' ? { w: 'width', h: 'height' }[k] || k : k);
+      for (const k of SHAPE_ATTRS[sh.t]) el.setAttribute(attr(k), String(sh[k]));
+      el.setAttribute('class', sh.c);
+      if (sh.c === 'ink') el.setAttribute('stroke-width', String(sh.sw || 1.8));
+      g.append(el);
+    }
+    svg.append(g);
+    if (i >= from) fresh.push(g);
+  });
+  return { svg, fresh };
+}
+
+function plateScreen() {
+  const c = curCase();
+  if (!c.plateData) { S.screen = 'theory'; view = 'theory'; save(); return theoryScreen(); }
+  const s = screen('center platescreen');
+  const night = curNight();
+  const pr = plate.newPieces(S, c.id, c);
+  const { svg, fresh } = plateSvg(c.plateData, pr.to, pr.from);
+  s.append(h('p', 'kicker', `${c.title}, night ${S.night + 1}`), h('div', 'platebox', svg));
+  const cap = h('div', 'platecap reveal');
+  if (night.plate) cap.append(h('h2', '', night.plate.title), paras(night.plate.text, 'story small', new Set()));
+  else cap.append(h('p', 'sub', 'Tonight the picture grew a little.'));
+  s.append(cap);
+  fresh.forEach((g, i) => later(() => g.classList.add('in'), 500 + i * 1100));
+  later(() => cap.classList.add('shown'), 500 + fresh.length * 1100);
+  s.append(btn('Turn the page', () => {
+    plate.markShown(S, c.id, pr.to);
+    S.screen = 'theory'; save(); go('theory');
+  }, 'primary'));
+  return s;
+}
+
+// ---------------------------------------------------------------- haiku shelf
+const SEASON_NAME = { spring: 'Spring', summer: 'Summer', autumn: 'Autumn', winter: 'Winter' };
+let picked = null;
+function haikuScreen() {
+  const s = screen('listscreen');
+  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Haiku shelf')));
+  const box = h('div', 'setbox haikubox');
+  const bal = h('p', 'shopbal', `You have ${S.ink} ◆`);
+  box.append(bal, h('p', 'odesc', 'Haiku are very short poems from Japan. Each slip costs ' + ECONOMY.haiku.price + ' ◆ to unseal. There is no hurry, and the puzzles never need them.'));
+  const slips = h('div', 'slips');
+  const info = h('div', 'shopinfo');
+  const draw = () => {
+    const sealed = hk.table(S, new Date(), haikuData);
+    if (picked && !sealed.some(x => x.id === picked)) picked = null;
+    bal.textContent = `You have ${S.ink} ◆`;
+    slips.replaceChildren(...sealed.map(x => {
+      const b = h('button', 'slip' + (picked === x.id ? ' on' : ''), h('span', 'slipseal', '封'), h('span', 'slipseason', SEASON_NAME[x.season]));
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(picked === x.id));
+      b.setAttribute('aria-label', 'Sealed haiku, ' + SEASON_NAME[x.season]);
+      b.onclick = () => { picked = x.id; draw(); };
+      return b;
+    }));
+    info.replaceChildren();
+    if (!sealed.length) info.append(h('p', 'odesc', haikuData.length ? 'Every slip is unsealed. More will come.' : ''));
+    if (picked) {
+      const price = ECONOMY.haiku.price;
+      if (S.ink >= price) {
+        info.append(btn(`Unseal this slip for ${price} ◆`, () => {
+          if (hk.buy(S, haikuData, picked).ok) { slipId = picked; picked = null; save(); go('slip'); }
+        }, 'primary'));
+      } else info.append(h('p', 'odesc', `You need ${price - S.ink} more ◆. Ink comes with every word you find.`));
+    }
+  };
+  draw();
+  box.append(slips, info);
+  const mine = S.haiku.owned.map(id => hk.byId(haikuData, id)).filter(Boolean);
+  if (mine.length) {
+    box.append(h('h3', 'lexgroup', `Your haiku (${mine.length})`));
+    mine.slice().reverse().forEach(x => {
+      const b = h('button', 'mine', h('span', 'minejp', x.ja[0]), h('span', 'mineen', x.en[0]));
+      b.type = 'button';
+      b.onclick = () => { slipId = x.id; go('slip'); };
+      box.append(b);
+    });
+  }
+  s.append(box);
+  return s;
+}
+
+function slipScreen() {
+  const x = hk.owns(S, slipId) ? hk.byId(haikuData, slipId) : null;
+  if (!x) { view = 'haiku'; return haikuScreen(); }
+  glossOverride = x.glossary || {};
+  const s = screen('center slipscreen');
+  const lines = (arr, cls, lang) => { const d = h('div', cls); if (lang) d.lang = lang; arr.forEach(t => d.append(h('p', '', t))); return d; };
+  const meaning = h('p', 'story small');
+  glossText(meaning, x.meaning, new Set());
+  const en = h('div', 'slipen');
+  const seen = new Set();
+  x.en.forEach(t => { const p = h('p', ''); glossText(p, t, seen); en.append(p); });
+  s.append(h('p', 'kicker', x.kigo ? x.kigo[0].toUpperCase() + x.kigo.slice(1) : SEASON_NAME[x.season]),
+    lines(x.ja, 'slipja', 'ja'), lines(x.romaji, 'sliprom'), en,
+    lines(x.pl, 'slippl', 'pl'),
+    h('h3', 'lexgroup', 'What it may mean'), meaning,
+    h('p', 'sub', `${x.poet}, ${x.life}`),
+    btn('Back to the shelf', () => go('haiku'), 'primary'));
+  return s;
+}
+
 // ---------------------------------------------------------------- theory + solution
 function theoryScreen() {
   const s = screen('center');
@@ -842,7 +977,8 @@ function closedScreen() {
     info.ink > 0 && h('p', '', `Ink earned on this case: ${info.ink} ◆`),
     info.named && h('p', '', `You named ${info.named}. ${info.right ? 'You were right.' : 'Not this time.'}`));
   const page = h('section', 'casepage',
-    h('p', 'kicker', 'Case file'), h('h2', '', c.title), ledger, stampEl('', 'Case closed', date),
+    h('p', 'kicker', 'Case file'), h('h2', '', c.title),
+    c.plateData && h('div', 'platebox small', plateSvg(c.plateData, plate.piecesEarned(S, c.id, c), 99).svg), ledger, stampEl('', 'Case closed', date),
     h('p', 'sub closedline', info.right ? 'Well read, detective.' : 'The clues pointed the other way this time. The whole truth is in the logbook.'));
   s.append(page, btn('Put it on the shelf', () => { S.screen = 'goodnight'; save(); go('goodnight'); }, 'primary'));
   return s;
@@ -859,6 +995,15 @@ function goodnightScreen() {
   s.append(h('p', 'kicker', closed ? 'The case is closed.' : 'Next chapter tomorrow.'));
   if (closed) {
     s.append(h('p', 'sub', nextCase() ? 'Another case is waiting on the shelf, whenever you are ready.' : 'That was the last case for now. More are being written.'));
+  }
+  if (S.settings.haiku) {
+    if (!tonight || tonight.key !== nk()) {
+      const pick = hk.goodnightPick(S, haikuData);
+      tonight = { key: nk(), id: pick ? pick.id : null };
+      if (pick) { hk.recordShown(S, pick.id); save(); }
+    }
+    const x = hk.byId(haikuData, tonight.id);
+    if (x) s.append(h('div', 'gnhaiku', h('div', 'slipja', ...x.ja.map(t => h('p', '', t))), h('div', 'slipen', ...x.en.map(t => h('p', '', t))), h('p', 'sub', x.poet)));
   }
   s.append(btn('Menu', () => go('title'), 'link'));
   s.addEventListener('pointerdown', () => { if (view === 'goodnight') startVeil(true); });
@@ -885,6 +1030,10 @@ function shelfScreen() {
     const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : 'Waiting';
     const row = h('section', 'shelfcase' + (done ? ' closed' : '') + (cur ? ' current' : ''),
       h('h3', '', c.title), h('p', 'kicker', `${c.nights.length} nights · ${note}`));
+    if (c.plateData && (done || cur)) {
+      const n = plate.piecesEarned(S, c.id, c);
+      if (n > 0) row.append(h('div', 'platebox thumb', plateSvg(c.plateData, n, 99).svg));
+    }
     if (done) row.append(stampEl('mini shelfstamp', 'Case closed'));
     if (!done && !cur) row.append(canOpen(c) ? btn('Open this case', () => openCase(c), 'primary') : h('p', 'sub', 'Opens once the current case is closed.'));
     list.append(row);
@@ -1147,6 +1296,7 @@ function settingsScreen() {
     toggle('Show Polish while solving', 'The Polish translation is free in the Help sheet.', 'pl'),
     choice('Text size', 'Larger text if you read in the dark.', 'size', [[0, 'Small'], [1, 'Medium'], [2, 'Large']]),
     choice('Dimming', 'How much each page dims as the night goes on.', 'dim', [[0, 'Off'], [0.5, 'Gentle'], [1, 'Normal']]),
+    haikuData.length > 0 && toggle('Haiku at good night', 'Shows one of your unsealed haiku on the last screen of the night.', 'haiku'),
     toggle('I am not sleeping, play next', 'Opens the next night before midnight.', 'override'));
 
   box.append(inkShop());
@@ -1193,8 +1343,9 @@ async function init() {
   const c = curCase();
   S.night = Math.max(0, Math.min(S.night, c.nights.length - 1));
   S.page = Math.max(0, Math.min(S.page, c.nights[S.night].pages.length - 1));
+  try { const hj = await getJSON('data/haiku.json'); if (Array.isArray(hj.haiku)) haikuData = hj.haiku; } catch (e) { /* the haiku shelf stays hidden */ }
   save();
-  view = ['intro', 'page', 'theory', 'solution', 'closed'].includes(S.screen) ? S.screen : 'title';
+  view = ['intro', 'page', 'plate', 'theory', 'solution', 'closed'].includes(S.screen) ? S.screen : 'title';
   render();
 }
 

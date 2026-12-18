@@ -33,6 +33,8 @@ Intro scene ─► Page 1 ─► Page 2 ─► Page 3 ─► Theory ─► Good 
 
 After the final night's solution there is one extra step, the **case-closed page**, before Good night (see section 4).
 
+*Built in 1.12.0 (section 9):* a quiet read-only **Plate** screen between page 3 and Theory, where the case's picture grows by three pieces each night.
+
 Progress is saved after every word, so closing the app mid-page is fine.
 
 ---
@@ -105,6 +107,8 @@ Tapping a look you own equips it. Tapping one you do not own shows a preview (sa
 
 There are no level-ups, chests or random loot. The rewards are the story moving forward, the Lexicon growing, a stamped case file and ink to spend.
 
+*Built in 1.12.0 (section 10):* a second, bigger sink: unsealing **haiku slips** (15 ◆ each) that show a classic Japanese haiku with an English and Polish reading and a short interpretation.
+
 ### Spending (the Help sheet)
 
 Tap **Help** to open a bottom sheet. You choose a blank first, by tapping it in the text; with no blank chosen, the first open blank is used. The chosen blank is highlighted.
@@ -149,10 +153,12 @@ A screen reached from the title screen, listing every word you have found:
 | Word card | As in section 4. |
 | Theory | Suspects, choice saved. Night 5 is the final accusation (no "Not sure yet"). |
 | Solution | After the accusation: who it was and why. |
+| Plate | After page 3, when the case has a picture: the picture, the 3 new pieces fading in, a short caption, "Turn the page" (section 9). Saved as screen `plate`. |
+| Haiku shelf / Slip | Section 10. Reached from the title screen. |
 | Case closed | Final night only, after the solution: case file ledger and the CASE CLOSED stamp (section 4). |
 | Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
 | Lexicon / Review | See section 5. |
-| Settings | Show Polish while solving (on/off), text size, dimming strength, "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
+| Settings | Show Polish while solving (on/off), text size, dimming strength, "Haiku at good night" (default off), "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
 
 ### Next night
 
@@ -184,6 +190,8 @@ js/app.js             screens, navigation, rewards, Help sheet, backup UI, SW re
 js/wheel.js           letter wheel input (tap + drag, pointer events, keyboard)
 js/economy.js         ECONOMY constants, earn/spend logic
 js/cosmetics.js       Ink shop catalogue, buy/equip rules, case-closed summary
+js/plate.js           case picture: validation, pieces earned (pure)
+js/haiku.js           haiku shelf: table, buy, good-night pick (pure)
 js/store.js           localStorage save/load, migrations, backup parsing
 js/lexicon.js         Lexicon list and spaced-repetition review
 js/gloss.js           story glossary matching
@@ -192,6 +200,8 @@ manifest.webmanifest
 icons/                icon.svg (source), 192, 512 and maskable PNGs
 cases/index.json      list of cases, in play order
 cases/<id>.json       one file per case (5 nights)
+cases/<id>.plate.json optional picture for a case (section 9)
+data/haiku.json       the haiku book (section 10)
 
 tools/                dev only, plain Node, no packages
   check-cases.mjs     content validator (also run in CI)
@@ -239,15 +249,16 @@ A case has 4 suspects and 5 nights of 3 pages, each page with 4 blanks, 1 bonus 
 Abridged example; the full shape and defaults are in `defaults()` in `js/store.js`.
 
 ```json
-{ "v": 2, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
+{ "v": 3, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
   "found": { "lighthouse/0/0": ["ALERT"] }, "bought": { "lighthouse/0/0": { "TALE": [0, 2] } },
   "extras": ["RATE"], "lexicon": { "ALERT": { "case": "lighthouse", "night": 0, "self": true } },
   "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 },
   "closed": { "lighthouse": { "nights": 5, "words": 38, "ink": 240, "right": true, "named": "Mara", "at": 1797596205506 } },
-  "cosmetics": { "owned": ["stamp:round"], "ink": "sepia", "stamp": "round" } }
+  "cosmetics": { "owned": ["stamp:round"], "ink": "sepia", "stamp": "round" },
+  "plates": { "lighthouse": 6 }, "haiku": { "owned": ["h01"], "lastShown": [] } }
 ```
 
-The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
+The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. **v3** (1.12.0) added `plates` and `haiku` (and `settings.haiku`); v1 and v2 saves and backups upgrade the same way. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
 
 ### Offline and updates
 
@@ -273,4 +284,137 @@ Run before committing a case (`node tools/check-cases.mjs`, CI runs it too):
 - `glossary` entries are well formed, occur in the story text and are not core or bonus words
 - **rare story words**: every word in the story text must be common (`tools/known-words.txt`, plus inflections), a glossary word, a wheel word of the case, a suspect name or a proper noun. Anything else fails, so each hard word is either simplified or glossed. `node tools/wordkit.mjs rare <case.json>` lists them
 - **across cases**: a core or bonus word may come back only 10 or more cases later; a later case whose average core word length is below an earlier one's gets a harmless WARN
+
+---
+
+## 9. The case picture (Plates)
+
+**Status: built in 1.12.0** (only the lighthouse case has a picture so far; others follow, see the roadmap). Gives each case a calm read-only moment and a visible sense of progress, and breaks the "same wheel, 15 times" feel without adding a new puzzle.
+
+### What the player sees
+
+Each case has one small line-art picture (a jetty, a bakery window, a night train), drawn in the logbook's amber ink on dark paper. It starts blank. Finishing a puzzle page earns one **piece** of it (15 pieces per case, 3 per night).
+
+**The Plate screen** is a new read-only step after page 3 of every night, before Theory:
+
+1. The picture appears with the pieces from earlier nights already drawn.
+2. The 3 new pieces fade in one after another (about 900 ms each, opacity only, instant under `prefers-reduced-motion`).
+3. A title and a short caption (40 to 70 words, plain B1) sit below, tied to tonight's story. Glossary words in it work as in the story. Nothing to solve, no ink, no timer. One button: "Turn the page".
+
+The picture also appears: on the case shelf (a small thumbnail of the pieces so far), and under the stamp on the case-closed page (complete).
+
+A case with no `plate` file skips the Plate step, so old cases keep working until they get a picture.
+
+### Case files
+
+`cases/index.json` entries gain an optional `"plate": "<id>.plate.json"`. The picture lives in its own file so the case file stays small:
+
+```json
+{
+  "viewBox": "0 0 300 200",
+  "layers": [
+    [ { "t": "path", "d": "M0 150 L300 150", "c": "ink" } ],
+    [ { "t": "circle", "cx": 240, "cy": 40, "r": 14, "c": "wash" } ]
+  ]
+}
+```
+
+- Exactly **15 layers**, in reveal order (layer 1 = night 1 page 1). Each layer is a list of shapes.
+- Shapes are only `path`, `circle`, `ellipse`, `rect`, `line`, `polyline`, `polygon`, with numeric attributes. `c` names a class: `ink` (bright stroke, no fill), `ink2` (dim solid fill), `wash` (faint fill), `glow` (bright warm fill). An optional `"sw"` sets the stroke width of an `ink` shape (default 1.8, up to 20). A `rect` uses `x`, `y`, `w`, `h` (width and height). The classes are in `css/app.css`, so the files hold no colours, no `style=""`, no scripts and no text.
+- The app builds the picture with `document.createElementNS` from this list. It never parses or inserts markup, so the CSP and the `textContent`/DOM rule hold.
+- Size limit: 8 KB per picture.
+
+Each night in the case file gains an optional `"plate": { "title": "...", "text": "..." }` (the caption). Night captions are checked like story text (rare-word check, glossary).
+
+### Code
+
+| File | Job |
+|---|---|
+| `js/plate.js` (new, pure) | `piecesEarned(S, caseId, caseData)` counts finished pages (a page is finished when all 4 blanks are found); `validatePlate(obj)`; no DOM. |
+| `js/app.js` | Plate screen, thumbnails, shelf and case-closed placement, the DOM builder for shapes. |
+| `css/app.css` | `.plate`, `.ink`, `.ink2`, `.wash`, `.glow`, fade classes. |
+| `tools/check-cases.mjs` | Validates plate file and captions (layer count, whitelist, size, caption length and rare words). |
+| `sw.js` | The plate file is precached with its case (the existing case loop also adds `c.plate`). |
+
+### Saved data
+
+State version **3** adds `plates: { "<caseId>": <number of pieces already shown> }`. It is only for the fade-in: which pieces are new tonight. The pieces themselves are derived from `found`, so nothing can get out of sync. `sanitise()` fills `plates: {}` for v1 and v2 saves and backups (migration and test required).
+
+### Authoring
+
+Pictures are drawn once per case by a model and checked by eye. The `write-case` skill gets a "picture" step after assembly; plan the 15 layers as a story of what appears (ground, building, light, door, boat...), so the last pieces are the detail that matches the solution. The first picture (lighthouse) is made by the main agent as a quality bar before any cheaper agent is asked to draw (SVG shapes from Haiku may need a retry). Backfill of cases 2 to 12 follows.
+
+---
+
+## 10. The Haiku shelf
+
+**Status: built in 1.12.0** with 35 haiku (about 25 more wanted; the Japanese and Polish still need a native check). A long-term ink sink that is also learning: a collection of classic Japanese haiku, each with its meaning, so spare ink turns into something to read at bedtime.
+
+### What it is
+
+About 60 haiku slips. Each is a small sealed strip of paper. Spend **15 ◆** to unseal one (`ECONOMY.haiku.price`; tune after real play). A slip, once unsealed, shows:
+
+1. The haiku in Japanese (`lang="ja"`, system font), and its romaji.
+2. A natural **English** reading in 3 lines.
+3. A **Polish** reading in 3 lines.
+4. **What it may mean**: a short interpretation (2 to 4 sentences, plain B1) and the season word (kigo) if there is one.
+5. The poet and a one-line note about them (for example "Matsuo Bashō, 1644 to 1694").
+
+Hard words in the English reading and interpretation work as tap-to-define, the same as the story glossary (`js/gloss.js`, a `glossary` per haiku or a shared one).
+
+### Rules
+
+- **Never required.** Haiku have no effect on puzzles, hints, difficulty or the story. They are only for spending and reading.
+- **No randomness, no pressure.** Six sealed slips are on the table at a time, taken in the file's order, with the slips of the current season (from the phone's date, no network) first. Buying one brings the next onto the table. No timers, no "daily slip", no limited offers.
+- **Sealed slips show only the season** ("a spring slip"), so the player chooses by mood, not by looking up a poem.
+- **Bought once.** Owning a slip means it can be read again at any time.
+- **Not enough ink:** the button reads "You need N more ◆" (same pattern as the Ink shop).
+- **Optional good-night haiku (setting "Haiku at good night", default off):** the Good night screen shows one owned haiku, English only, under the cliffhanger. It rotates and never repeats within 7 nights; with fewer than 8 owned, the one shown longest ago comes back (so the line is never empty once a haiku is owned). It does not restart the fade.
+
+### Screens
+
+| Screen | Contents |
+|---|---|
+| Haiku shelf (new `haiku`) | Reached from the title screen (quiet link, shown from the start) and from the Ink shop. Top: the ◆ balance. Middle: up to 6 sealed slips. Below: "Your haiku" list of unsealed ones, newest first. |
+| Slip view | The unsealed slip as in "What it is". A soft unseal animation (the seal fades, about 900 ms, opacity only; instant under `prefers-reduced-motion`). |
+
+### Data
+
+`data/haiku.json`, deployed and precached:
+
+```json
+{ "haiku": [{
+  "id": "h01", "season": "spring",
+  "ja": ["古池や", "蛙飛びこむ", "水の音"],
+  "romaji": ["furuike ya", "kawazu tobikomu", "mizu no oto"],
+  "en": ["An old pond.", "A frog jumps in.", "The sound of water."],
+  "pl": ["Stary staw.", "Żaba wskakuje.", "Plusk wody."],
+  "poet": "Matsuo Bashō", "life": "1644 to 1694",
+  "kigo": "frog (spring)",
+  "meaning": "The pond is still and silent. One small sound makes the silence feel deeper. ...",
+  "glossary": { "pond": { "def": "A small area of still water.", "pl": "staw" } }
+}] }
+```
+
+- Only haiku by poets who died long ago (Bashō, Buson, Issa, Shiki and similar) are used, so the Japanese originals are in the public domain. **The English and Polish readings and the interpretations are written for this app**, never copied from a published translation.
+- Japanese text and romaji must be checked against a reliable source before release (listed in the roadmap as a native-speaker check).
+
+### Code
+
+| File | Job |
+|---|---|
+| `js/haiku.js` (new, pure) | Load and validate the list; `table(S, today)` returns the 6 slips on the table; `canBuy`/`buy` (price from `ECONOMY.haiku`); good-night pick. |
+| `js/economy.js` | `ECONOMY.haiku = { price: 15, table: 6 }`. |
+| `js/app.js` | Shelf, slip view, title link, good-night line. |
+| `js/store.js` | v3 state (below). |
+| `tools/check-cases.mjs` | Also validates `data/haiku.json`: unique ids, 3 lines in each of `ja`, `romaji`, `en`, `pl`, a valid season, `meaning` at most 60 words, rare-word check on `en` and `meaning` against `known-words.txt` and the haiku glossary. |
+| `sw.js`, `pages.yml` | `data/haiku.json` in `CORE`; add `data` to the `cp` line. |
+
+### Saved data
+
+State version **3** (the same bump as Plates) adds `haiku: { owned: ["h01", ...], lastShown: [ids] }`; `lastShown` is for the good-night rotation and keeps at most 7. `sanitise()` drops unknown ids and fills defaults for v1 and v2 saves and backups.
+
+### Budget check
+
+A typical night earns about 50 ◆ and 60 haiku cost 900 ◆, so a player who buys only haiku would need about 18 full nights to see them all. That is about 3.5 cases: the sink lasts well past the first cases without forcing a purchase. If real play shows ink still piling up, add a second tier (see the roadmap).
 

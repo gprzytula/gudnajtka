@@ -32,7 +32,7 @@ test('bad input is rejected', () => {
     '', '   ', 'hello world', '{not json', '[]', 'null', '12',
     JSON.stringify({ ...good, app: 'other' }),
     JSON.stringify({ ...good, kind: 'state' }),
-    JSON.stringify({ ...good, v: 3 }),
+    JSON.stringify({ ...good, v: 4 }),
     JSON.stringify({ ...good, state: null }),
     JSON.stringify({ ...good, state: { v: 9 } }),
     '{"a":"' + 'x'.repeat(3 * 1024 * 1024) + '"}',
@@ -59,7 +59,9 @@ test('sanitise keeps the story flag on Lexicon entries', () => {
 test('a v1 save migrates to v2 and keeps its progress', () => {
   const old = { v: 1, ink: 33, case: 'a', night: 2, done: ['a'], settings: { pl: true } };
   const s = store.sanitise(old);
-  assert.equal(s.v, 2);
+  assert.equal(s.v, 3);
+  assert.deepEqual(s.plates, {});
+  assert.deepEqual(s.haiku, { owned: [], lastShown: [] });
   assert.equal(s.ink, 33);
   assert.deepEqual(s.done, ['a']);
   assert.equal(s.settings.pl, true);
@@ -71,7 +73,7 @@ test('a v1 backup is accepted', () => {
   const b = JSON.stringify({ app: 'gudnajtka', kind: 'backup', v: 1, savedAt: new Date().toISOString(), state: { v: 1, ink: 7 } });
   const r = store.parseBackup(b);
   assert.equal(r.ok, true);
-  assert.equal(r.state.v, 2);
+  assert.equal(r.state.v, 3);
   assert.equal(r.state.ink, 7);
 });
 
@@ -79,4 +81,28 @@ test('damaged cosmetics fall back to safe values', () => {
   const s = store.sanitise({ v: 2, cosmetics: { owned: ['ink:moon', 5, null], ink: 9, stamp: 'round' } });
   assert.deepEqual(s.cosmetics, { owned: ['ink:moon'], ink: 'sepia', stamp: 'round' });
   assert.deepEqual(store.sanitise({ v: 2, cosmetics: [] }).cosmetics, store.defaults().cosmetics);
+});
+
+test('a v2 save migrates to v3 and keeps cosmetics', () => {
+  const s = store.sanitise({ v: 2, ink: 50, cosmetics: { owned: ['ink:moon'], ink: 'moon', stamp: 'plain' } });
+  assert.equal(s.v, 3);
+  assert.equal(s.ink, 50);
+  assert.equal(s.cosmetics.ink, 'moon');
+  assert.deepEqual(s.plates, {});
+  assert.deepEqual(s.haiku, { owned: [], lastShown: [] });
+});
+
+test('damaged plates and haiku fall back to safe values', () => {
+  const s = store.sanitise({ v: 3, plates: { a: 6, b: -1, c: 'x', d: 1.5, e: 500 }, haiku: { owned: ['h01', 5, 'h01', null], lastShown: 'no' } });
+  assert.deepEqual(s.plates, { a: 6 });
+  assert.deepEqual(s.haiku, { owned: ['h01'], lastShown: [] });
+  assert.deepEqual(store.sanitise({ v: 3, plates: [], haiku: 7 }).haiku, { owned: [], lastShown: [] });
+});
+
+test('a v3 backup round-trips plates and haiku', () => {
+  const S = store.defaults();
+  S.plates.lighthouse = 9; S.haiku.owned = ['h01', 'h02'];
+  const r = store.parseBackup(store.makeBackup(S));
+  assert.equal(r.ok, true);
+  assert.deepEqual(r.state, S);
 });
