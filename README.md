@@ -89,7 +89,7 @@
 | ◆ **Ink** | A soft currency for helping yourself. The meaning is always free. Polish, a letter or a whole word costs a little ink, and a safety net means you are never stuck at night. |
 | 📚 **Lexicon** | Every word you meet, with search, sorting and a "learned" mark. |
 | 🖼️ **Case picture** | Some cases grow a small picture as you go, three pieces a night, and you see the whole picture when the case is closed. |
-| 🌸 **Haiku shelf** | Six sealed haiku slips to unseal with ink. Each shows the Japanese, romaji, English and Polish, with a short note on what it may mean. |
+| 🌸 **Haiku shelf** | Six sealed haiku slips to unseal with ink, from a book of 58 classics. Each shows the Japanese, romaji, English and Polish, with a short note on what it may mean. |
 | 🔁 **Review words** | An optional little warm-up of up to 5 words. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |
 | 🕯️ **Dimming pages** | Every page is a bit darker than the last, with slow, gentle animations. They switch off if your phone asks for reduced motion. |
 | 🌌 **One chapter a night** | The next night unlocks after local midnight, so there is no "one more". |

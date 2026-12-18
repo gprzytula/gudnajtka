@@ -1,282 +1,1922 @@
-{ "haiku": [
-{ "id": "h01", "season": "spring",
-  "ja": ["古池や", "蛙飛びこむ", "水の音"],
-  "romaji": ["furuike ya", "kawazu tobikomu", "mizu no oto"],
-  "en": ["An old pond.", "A frog jumps in.", "The sound of water."],
-  "pl": ["Stary staw.", "Żaba wskakuje.", "Plusk wody."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "frog (spring)",
-  "meaning": "The pond is still and silent. One small sound makes the silence feel deeper. Bashō does not say how he feels. He lets you listen, and the quiet after the splash is the real poem.",
-  "glossary": { "pond": { "def": "A small area of still water.", "pl": "staw" } } },
-{ "id": "h02", "season": "summer",
-  "ja": ["閑さや", "岩にしみ入る", "蝉の声"],
-  "romaji": ["shizukasa ya", "iwa ni shimiiru", "semi no koe"],
-  "en": ["How still it is.", "The cicada's song", "sinks into the rocks."],
-  "pl": ["Jak cicho.", "Śpiew cykady", "wsiąka w skały."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "cicada (summer)",
-  "meaning": "The song is loud, yet the poet feels a deep calm. The sound goes into the stone and disappears. Sometimes one small, loud sound is what makes you notice how quiet a place really is.",
-  "glossary": { "cicada": { "def": "An insect that sings loudly on summer days.", "pl": "cykada" } } },
-{ "id": "h03", "season": "autumn",
-  "ja": ["この道や", "行く人なしに", "秋の暮"],
-  "romaji": ["kono michi ya", "yuku hito nashi ni", "aki no kure"],
-  "en": ["This road:", "no one is walking on it", "in the autumn dusk."],
-  "pl": ["Ta droga —", "nikt nią nie idzie", "w jesienny zmierzch."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "autumn dusk (autumn)",
-  "meaning": "The road is empty and the day is ending. The poem can feel lonely, but it can also feel peaceful. Bashō chose a road that few people walk. In the quiet he is alone with his thoughts.",
-  "glossary": { "dusk": { "def": "The time of evening when the light is almost gone.", "pl": "zmierzch" } } },
-{ "id": "h04", "season": "winter",
-  "ja": ["旅に病んで", "夢は枯野を", "かけ廻る"],
-  "romaji": ["tabi ni yande", "yume wa kareno o", "kakemeguru"],
-  "en": ["Sick on a journey,", "my dreams still run", "over a withered field."],
-  "pl": ["Chory w podróży,", "moje sny wciąż biegną", "po zeschłym polu."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "withered field (winter)",
-  "meaning": "Bashō wrote this near the end of his life. His body is tired, but his mind still wants to travel. The field is dry and brown, and still the dream runs across it. It is a poem about a heart that never stops walking.",
-  "glossary": { "withered": { "def": "Dry and dead, like a plant in winter.", "pl": "zeschły" } } },
-{ "id": "h05", "season": "spring",
-  "ja": ["菜の花や", "月は東に", "日は西に"],
-  "romaji": ["nanohana ya", "tsuki wa higashi ni", "hi wa nishi ni"],
-  "en": ["Fields of rapeseed flowers.", "The moon in the east,", "the sun in the west."],
-  "pl": ["Pola rzepaku.", "Księżyc na wschodzie,", "słońce na zachodzie."],
-  "poet": "Yosa Buson", "life": "1716 to 1784", "kigo": "rapeseed flowers (spring)",
-  "meaning": "It is evening. Yellow flowers cover the fields, and the moon rises as the sun goes down. The poet stands in the middle and sees both. The picture is wide and quiet, like a painting. Buson was also a painter.",
-  "glossary": { "rapeseed": { "def": "A plant with bright yellow flowers.", "pl": "rzepak" } } },
-{ "id": "h06", "season": "summer",
-  "ja": ["夏草や", "兵どもが", "夢の跡"],
-  "romaji": ["natsukusa ya", "tsuwamonodomo ga", "yume no ato"],
-  "en": ["Summer grass.", "All that is left", "of the soldiers' dreams."],
-  "pl": ["Letnie trawy.", "Tylko tyle zostało", "ze snów wojowników."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "summer grass (summer)",
-  "meaning": "Bashō stands in a place where men fought long ago. They dreamed of glory, and now there is only tall grass moving in the wind. The poem is gentle. It asks you to think about how time quietly covers everything.",
-  "glossary": { "glory": { "def": "Great honour and fame.", "pl": "chwała" } } },
-{ "id": "h07", "season": "autumn",
-  "ja": ["名月や", "池をめぐりて", "夜もすがら"],
-  "romaji": ["meigetsu ya", "ike o megurite", "yomosugara"],
-  "en": ["The bright autumn moon.", "I walk around the pond", "all night long."],
-  "pl": ["Jasny jesienny księżyc.", "Krążę wokół stawu", "całą noc."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "bright moon (autumn)",
-  "meaning": "The moon is so beautiful that he cannot go to bed. He walks slowly around the pond while its light moves on the water. This is a poem about a night that you do not want to end.",
-  "glossary": { "pond": { "def": "A small area of still water.", "pl": "staw" } } },
-{ "id": "h08", "season": "winter",
-  "ja": ["初しぐれ", "猿も小蓑を", "ほしげなり"],
-  "romaji": ["hatsushigure", "saru mo komino o", "hoshige nari"],
-  "en": ["The first winter rain.", "Even the monkey seems", "to want a small straw coat."],
-  "pl": ["Pierwszy zimowy deszcz.", "Nawet małpa chyba", "chciałaby słomiany płaszczyk."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "first winter rain (winter)",
-  "meaning": "A traveller walks in the cold rain and sees a wet monkey in the trees. He imagines it wearing a tiny straw coat. The poem is funny and kind at the same time. Even a cold day can make you smile.",
-  "glossary": { "straw": { "def": "The dry stems of grain plants. People once made coats and sandals from it.", "pl": "słoma" } } },
-{ "id": "h09", "season": "spring",
-  "ja": ["春の海", "終日のたり", "のたりかな"],
-  "romaji": ["haru no umi", "hinemosu notari", "notari kana"],
-  "en": ["The spring sea.", "All day long it rises and falls,", "rises and falls, slowly."],
-  "pl": ["Wiosenne morze.", "Cały dzień powoli faluje,", "faluje, faluje."],
-  "poet": "Yosa Buson", "life": "1716 to 1784", "kigo": "spring sea (spring)",
-  "meaning": "The word “notari” sounds like slow waves. Nothing is in a hurry. The sea moves up and down all day in the warm air, and the poet seems to move with it. Read this poem at the speed of your breathing."
-},
-{ "id": "h10", "season": "summer",
-  "ja": ["大蛍", "ゆらりゆらりと", "通りけり"],
-  "romaji": ["ōbotaru", "yurari yurari to", "tōri keri"],
-  "en": ["A big firefly", "drifts past, swaying, swaying,", "and is gone."],
-  "pl": ["Wielki świetlik", "kołysząc się, kołysząc,", "przeleciał obok."],
-  "poet": "Kobayashi Issa", "life": "1763 to 1828", "kigo": "firefly (summer)",
-  "meaning": "One big firefly passes slowly, and the poem moves with it. The repeated word “yurari” sounds like the soft swing of its light. Nothing happens, and that is the pleasure. You only have to watch.",
-  "glossary": { "firefly": { "def": "A small flying insect that makes its own light at night.", "pl": "świetlik" } } },
-{ "id": "h11", "season": "autumn",
-  "ja": ["荒海や", "佐渡によこたふ", "天河"],
-  "romaji": ["araumi ya", "Sado ni yokotau", "amanogawa"],
-  "en": ["A rough sea.", "Stretched out towards Sado Island:", "the River of Heaven."],
-  "pl": ["Wzburzone morze.", "Nad wyspą Sado rozciąga się", "Droga Mleczna."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "Milky Way (autumn)",
-  "meaning": "Below him the sea is wild and dark. Above, the Milky Way lies calm and wide across the sky. In Japanese its name means “River of Heaven”. The poem joins the loud earth with the quiet stars.",
-  "glossary": { "Sado": { "def": "An island in the Sea of Japan.", "pl": "wyspa Sado" }, "Milky Way": { "def": "The pale band of stars you can see across the night sky.", "pl": "Droga Mleczna" } } },
-{ "id": "h12", "season": "winter",
-  "ja": ["いくたびも", "雪の深さを", "尋ねけり"],
-  "romaji": ["ikutabi mo", "yuki no fukasa o", "tazune keri"],
-  "en": ["Again and again", "I ask how deep", "the snow is."],
-  "pl": ["Raz po raz", "pytam, jak głęboki", "jest śnieg."],
-  "poet": "Masaoka Shiki", "life": "1867 to 1902", "kigo": "snow (winter)",
-  "meaning": "Shiki was ill in bed and could not go outside. He could only ask the people in his house about the snow. The question is simple, but you can feel how much he longs for the winter world outside."
-},
-{ "id": "h13", "season": "spring",
-  "ja": ["釣鐘に", "とまりて眠る", "胡蝶かな"],
-  "romaji": ["tsurigane ni", "tomarite nemuru", "kochō kana"],
-  "en": ["On the temple bell", "a butterfly has settled", "and fallen asleep."],
-  "pl": ["Na świątynnym dzwonie", "usiadł motyl", "i zasnął."],
-  "poet": "Yosa Buson", "life": "1716 to 1784", "kigo": "butterfly (spring)",
-  "meaning": "A big, heavy bell and a small, light butterfly. The bell is silent, so the butterfly can sleep. The poem shows peace as something very soft resting on something very heavy.",
-  "glossary": { "temple": { "def": "A building where people go to pray.", "pl": "świątynia" } } },
-{ "id": "h14", "season": "summer",
-  "ja": ["蟻の道", "雲の峰より", "続きけり"],
-  "romaji": ["ari no michi", "kumo no mine yori", "tsuzuki keri"],
-  "en": ["A line of ants", "seems to begin", "at the tall white cloud."],
-  "pl": ["Mrówczy szlak", "zdaje się zaczynać", "w wysokiej białej chmurze."],
-  "poet": "Kobayashi Issa", "life": "1763 to 1828", "kigo": "towering cloud (summer)",
-  "meaning": "Look low, then look high. The ants walk in a long line across the ground, and the line seems to climb up to a huge summer cloud. Issa puts tiny life and the big sky in one picture.",
-  "glossary": { "ant": { "def": "A very small insect that lives in a large group.", "pl": "mrówka" } } },
-{ "id": "h15", "season": "autumn",
-  "ja": ["柿くへば", "鐘が鳴るなり", "法隆寺"],
-  "romaji": ["kaki kueba", "kane ga naru nari", "Hōryūji"],
-  "en": ["I eat a persimmon,", "and a bell begins to ring:", "Hōryū Temple."],
-  "pl": ["Jem kaki,", "a dzwon zaczyna bić:", "świątynia Hōryūji."],
-  "poet": "Masaoka Shiki", "life": "1867 to 1902", "kigo": "persimmon (autumn)",
-  "meaning": "A simple moment: sweet fruit, an autumn afternoon, and a temple bell in the distance. The two things happen together, and that is all. Shiki wanted haiku to show real life in plain words.",
-  "glossary": { "Hōryū": { "def": "A very old temple in Japan.", "pl": "świątynia Hōryū" }, "persimmon": { "def": "A soft orange fruit that is very sweet in autumn.", "pl": "kaki" } } },
-{ "id": "h16", "season": "winter",
-  "ja": ["年暮れぬ", "笠きて草鞋", "はきながら"],
-  "romaji": ["toshi kurenu", "kasa kite waraji", "hakinagara"],
-  "en": ["The year is ending,", "and I still wear my hat", "and my straw sandals."],
-  "pl": ["Rok się kończy,", "a ja wciąż w kapeluszu", "i słomianych sandałach."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "end of the year (winter)",
-  "meaning": "At the end of the year most people stay at home. Bashō is still a traveller, with his hat on and his sandals on his feet. He seems happy this way. The poem is about the end of a year and about choosing your own road.",
-  "glossary": { "sandal": { "def": "A light open shoe.", "pl": "sandał" } } },
-{ "id": "h17", "season": "spring",
-  "ja": ["痩蛙", "まけるな一茶", "是にあり"],
-  "romaji": ["yase gaeru", "makeru na Issa", "kore ni ari"],
-  "en": ["Thin little frog,", "do not give up. Issa", "is here, beside you."],
-  "pl": ["Chuda żabko,", "nie poddawaj się. Issa", "jest tu, przy tobie."],
-  "poet": "Kobayashi Issa", "life": "1763 to 1828", "kigo": "frog (spring)",
-  "meaning": "Frogs are fighting, and one thin little frog is losing. Issa cheers him on and says he is on his side. The joke is gentle. The poet knows what it feels like to be small."
-},
-{ "id": "h18", "season": "summer",
-  "ja": ["夏川を", "越すうれしさよ", "手に草履"],
-  "romaji": ["natsukawa o", "kosu ureshisa yo", "te ni zōri"],
-  "en": ["Crossing a summer stream.", "What joy!", "My sandals in my hand."],
-  "pl": ["Przez letni strumień.", "Cóż za radość!", "Sandały w dłoni."],
-  "poet": "Yosa Buson", "life": "1716 to 1784", "kigo": "summer stream (summer)",
-  "meaning": "This is a simple pleasure: cool water on warm feet. The poet carries his sandals to keep them dry, and he feels like a child. Buson reminds us that small joys are easy to miss.",
-  "glossary": { "stream": { "def": "A small, narrow river.", "pl": "strumień" }, "sandal": { "def": "A light open shoe.", "pl": "sandał" } } },
-{ "id": "h19", "season": "autumn",
-  "ja": ["月天心", "貧しき町を", "通りけり"],
-  "romaji": ["tsuki tenshin", "mazushiki machi o", "tōri keri"],
-  "en": ["The moon at its height.", "I walk through", "a poor little town."],
-  "pl": ["Księżyc w zenicie.", "Idę przez", "ubogie miasteczko."],
-  "poet": "Yosa Buson", "life": "1716 to 1784", "kigo": "moon (autumn)",
-  "meaning": "The moon is high and bright over simple houses. Its light falls the same way on every roof, rich or poor. Buson finds beauty in a place where many people would not look for it."
-},
-{ "id": "h20", "season": "winter",
-  "ja": ["海暮れて", "鴨の声", "ほのかに白し"],
-  "romaji": ["umi kurete", "kamo no koe", "honoka ni shiroshi"],
-  "en": ["The sea grows dark.", "The voices of the wild ducks", "are faintly white."],
-  "pl": ["Morze ciemnieje.", "Głosy dzikich kaczek", "są lekko białe."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "wild ducks (winter)",
-  "meaning": "Bashō mixes two senses. We cannot see the voices of ducks, but in the dark he feels them as pale and white. The poem shows how night changes what we hear and see. It is a good poem to read slowly."
-},
-{ "id": "h21", "season": "spring",
-  "ja": ["雪とけて", "村一ぱいの", "子どもかな"],
-  "romaji": ["yuki tokete", "mura ippai no", "kodomo kana"],
-  "en": ["The snow melts,", "and the village is full", "of children."],
-  "pl": ["Śnieg topnieje,", "a wieś pełna", "dzieci."],
-  "poet": "Kobayashi Issa", "life": "1763 to 1828", "kigo": "melting snow (spring)",
-  "meaning": "After a long winter, the first warm days send the children outside. Issa does not describe the sun or the water. He only shows the village filling with small voices. Spring is a feeling of space and joy."
-},
-{ "id": "h22", "season": "summer",
-  "ja": ["五月雨を", "集めて早し", "最上川"],
-  "romaji": ["samidare o", "atsumete hayashi", "Mogami-gawa"],
-  "en": ["The summer rains", "gather and make it fast:", "the Mogami River."],
-  "pl": ["Letnie deszcze", "zebrane w jednym nurcie:", "rzeka Mogami."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "summer rains (summer)",
-  "meaning": "After many days of rain, the river is full and quick. Bashō does not describe the rain itself. He shows all of it running together in one strong river. Small things can join and become a great force.",
-  "glossary": { "Mogami": { "def": "A large river in the north of Japan.", "pl": "rzeka Mogami" } } },
-{ "id": "h23", "season": "autumn",
-  "ja": ["朝顔に", "釣瓶とられて", "もらひ水"],
-  "romaji": ["asagao ni", "tsurube torarete", "morai mizu"],
-  "en": ["A morning glory has taken", "my well bucket.", "I borrow water."],
-  "pl": ["Powój zajął", "moje wiadro od studni.", "Pożyczam wodę."],
-  "poet": "Fukuda Chiyo-ni", "life": "1703 to 1775", "kigo": "morning glory (autumn)",
-  "meaning": "In the morning, a flower is wound round the rope of the well bucket. Chiyo-ni does not want to hurt the flower, so she goes to a neighbour for water. A kind heart can turn a small problem into something beautiful.",
-  "glossary": { "morning glory": { "def": "A climbing plant with flowers that open in the morning.", "pl": "powój" }, "well": { "def": "A deep hole in the ground that gives water.", "pl": "studnia" } } },
-{ "id": "h24", "season": "spring",
-  "ja": ["雀の子", "そこのけそこのけ", "お馬が通る"],
-  "romaji": ["suzume no ko", "soko noke soko noke", "o-uma ga tōru"],
-  "en": ["Little sparrow,", "out of the way, out of the way:", "the horse is coming!"],
-  "pl": ["Wróbelku,", "z drogi, z drogi:", "koń nadchodzi!"],
-  "poet": "Kobayashi Issa", "life": "1763 to 1828", "kigo": "young sparrow (spring)",
-  "meaning": "Issa speaks to a baby bird as if it were a friend. The big horse is coming down the road, so the small bird must hurry. The poem is playful and warm. Issa wrote many poems about small animals.",
-  "glossary": { "sparrow": { "def": "A small brown bird.", "pl": "wróbel" } } },
-{ "id": "h25", "season": "summer",
-  "ja": ["起きて見つ", "寝て見つ蚊帳の", "広さかな"],
-  "romaji": ["okite mitsu", "nete mitsu kaya no", "hirosa kana"],
-  "en": ["I get up and look.", "I lie down and look.", "How wide the net is!"],
-  "pl": ["Wstaję i patrzę.", "Kładę się i patrzę.", "Jaka szeroka moskitiera!"],
-  "poet": "Fukuda Chiyo-ni", "life": "1703 to 1775", "kigo": "mosquito net (summer)",
-  "meaning": "A thin net hangs over the bed to keep the insects away, and it feels very big. Some people think the poet is alone and a little sad. Others see a woman who enjoys her space. The poem does not decide. You can choose.",
-  "glossary": { "net": { "def": "A thin cloth with small holes. A net over a bed keeps insects away.", "pl": "moskitiera" } } },
-{ "id": "h26", "season": "autumn",
-  "ja": ["行水の", "捨てどころなき", "虫の声"],
-  "romaji": ["gyōzui no", "sutedokoro naki", "mushi no koe"],
-  "en": ["Where can I throw", "my bath water?", "The insects are singing."],
-  "pl": ["Gdzie wylać", "wodę po kąpieli?", "Śpiewają owady."],
-  "poet": "Uejima Onitsura", "life": "1661 to 1738", "kigo": "singing insects (autumn)",
-  "meaning": "The poet wants to empty his bath water outside, but the grass is full of singing insects. He does not want to disturb them. One small, kind choice makes the whole evening gentle."
-},
-{ "id": "h27", "season": "spring",
-  "ja": ["春雨や", "小磯の小貝", "ぬるるほど"],
-  "romaji": ["harusame ya", "koiso no kogai", "nururu hodo"],
-  "en": ["Spring rain.", "The tiny shells on the beach", "are only just wet."],
-  "pl": ["Wiosenny deszcz.", "Maleńkie muszelki na brzegu", "ledwie zwilżone."],
-  "poet": "Yosa Buson", "life": "1716 to 1784", "kigo": "spring rain (spring)",
-  "meaning": "The rain is so light that it only makes the tiny shells shine. Nothing is washed away and nothing floods. Buson shows how soft the rain is by looking at something very small."
-},
-{ "id": "h28", "season": "summer",
-  "ja": ["蛸壺や", "はかなき夢を", "夏の月"],
-  "romaji": ["takotsubo ya", "hakanaki yume o", "natsu no tsuki"],
-  "en": ["In the octopus pots,", "a short, passing dream", "under the summer moon."],
-  "pl": ["W garncach na ośmiornice", "krótki, ulotny sen", "pod letnim księżycem."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "summer moon (summer)",
-  "meaning": "Fishermen leave clay pots on the sea floor, and octopuses climb inside to sleep. Bashō imagines their dreams, which are as short as a summer night. It is a gentle poem, and a little funny, about small lives.",
-  "glossary": { "octopus": { "def": "A soft sea animal with eight arms.", "pl": "ośmiornica" } } },
-{ "id": "h29", "season": "autumn",
-  "ja": ["菊の香や", "奈良には古き", "仏たち"],
-  "romaji": ["kiku no ka ya", "Nara ni wa furuki", "hotoke-tachi"],
-  "en": ["The scent of chrysanthemums.", "In Nara, the old", "statues of the Buddha."],
-  "pl": ["Zapach chryzantem.", "W Nara stare", "posągi Buddy."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "chrysanthemum (autumn)",
-  "meaning": "Autumn flowers smell sweet and cool. In the old city of Nara, the ancient statues have waited quietly for hundreds of years. Bashō puts a fresh scent next to very old wood and stone. Two kinds of time meet in one breath.",
-  "glossary": { "chrysanthemum": { "def": "A round autumn flower with a strong, fresh smell.", "pl": "chryzantema" }, "Nara": { "def": "An old city in Japan with many ancient temples.", "pl": "miasto Nara" }, "statue": { "def": "A figure made of stone, wood or metal.", "pl": "posąg" } } },
-{ "id": "h30", "season": "spring",
-  "ja": ["山路来て", "何やらゆかし", "すみれ草"],
-  "romaji": ["yamaji kite", "nani yara yukashi", "sumire-sō"],
-  "en": ["Walking a mountain path,", "for some reason I am moved", "by a violet."],
-  "pl": ["Idę górską ścieżką,", "nie wiem czemu, wzrusza mnie", "fiołek."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "violet (spring)",
-  "meaning": "He does not know why the little flower touches him, and that is the beauty of the poem. A tiny violet by the path asks for nothing, and the tired traveller stops. We cannot always explain what we love.",
-  "glossary": { "violet": { "def": "A small purple spring flower.", "pl": "fiołek" } } },
-{ "id": "h31", "season": "autumn",
-  "ja": ["名月を", "とつてくれろと", "泣く子かな"],
-  "romaji": ["meigetsu o", "totte kurero to", "naku ko kana"],
-  "en": ["“Get me the moon!”", "A child is crying", "for the bright moon."],
-  "pl": ["„Weź mi księżyc!”", "Dziecko płacze", "za jasnym księżycem."],
-  "poet": "Kobayashi Issa", "life": "1763 to 1828", "kigo": "bright moon (autumn)",
-  "meaning": "A small child wants the moon, and nobody can give it. Issa smiles at the child, and at himself, because all of us ask for things we cannot have. The moon is just too beautiful."
-},
-{ "id": "h32", "season": "spring",
-  "ja": ["梅一輪", "一輪ほどの", "暖かさ"],
-  "romaji": ["ume ichirin", "ichirin hodo no", "atatakasa"],
-  "en": ["One plum flower,", "and then one more flower:", "the warmth grows by that much."],
-  "pl": ["Jeden kwiat śliwy,", "potem jeszcze jeden:", "tyle przybywa ciepła."],
-  "poet": "Hattori Ransetsu", "life": "1654 to 1707", "kigo": "plum blossom (spring)",
-  "meaning": "The plum tree opens one flower at a time, and with every flower the air feels a little warmer. Ransetsu counts the warmth in blossoms, not in degrees. Spring does not arrive in one day. It comes slowly.",
-  "glossary": { "plum": { "def": "A tree with sweet fruit. Its white and pink flowers open early in the year.", "pl": "śliwa" }, "blossom": { "def": "The flowers of a tree.", "pl": "kwiaty drzewa" } } },
-{ "id": "h33", "season": "autumn",
-  "ja": ["秋深き", "隣は何を", "する人ぞ"],
-  "romaji": ["aki fukaki", "tonari wa nani o", "suru hito zo"],
-  "en": ["Deep autumn.", "What does he do,", "my neighbour?"],
-  "pl": ["Głęboka jesień.", "Czym też zajmuje się", "mój sąsiad?"],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "deep autumn (autumn)",
-  "meaning": "Bashō wrote this near the end of his life. In the cool evening he hears his neighbour through the wall and wonders about a life he cannot see. Quiet autumn nights can make us curious about other people, and a little lonely.",
-  "glossary": { "neighbour": { "def": "A person who lives next to you.", "pl": "sąsiad" } } },
-{ "id": "h34", "season": "autumn",
-  "ja": ["物言へば", "唇寒し", "秋の風"],
-  "romaji": ["mono ieba", "kuchibiru samushi", "aki no kaze"],
-  "en": ["When I speak,", "my lips feel cold:", "the autumn wind."],
-  "pl": ["Gdy coś powiem,", "zimno mi w usta:", "jesienny wiatr."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694", "kigo": "autumn wind (autumn)",
-  "meaning": "Bashō says that careless words leave you feeling empty, like a cold wind on your lips. It is a quiet lesson. Sometimes saying nothing is kinder, and better."
-},
-{ "id": "h35", "season": "autumn",
-  "ja": ["露の世は", "露の世ながら", "さりながら"],
-  "romaji": ["tsuyu no yo wa", "tsuyu no yo nagara", "sari nagara"],
-  "en": ["This world of dew", "is a world of dew.", "And yet, and yet."],
-  "pl": ["Ten świat rosy", "jest światem rosy.", "A jednak, a jednak."],
-  "poet": "Kobayashi Issa", "life": "1763 to 1828", "kigo": "dew (autumn)",
-  "meaning": "Dew disappears in the morning sun, so life is short. Issa knows this. Even so, he cannot stop feeling sad. The poem says that you can know a truth and still feel the pain of it.",
-  "glossary": { "dew": { "def": "Tiny drops of water on grass in the early morning.", "pl": "rosa" } } }
-] }
+{
+  "haiku": [
+    {
+      "id": "h01",
+      "season": "spring",
+      "ja": [
+        "古池や",
+        "蛙飛びこむ",
+        "水の音"
+      ],
+      "romaji": [
+        "furuike ya",
+        "kawazu tobikomu",
+        "mizu no oto"
+      ],
+      "en": [
+        "An old pond.",
+        "A frog jumps in.",
+        "The sound of water."
+      ],
+      "pl": [
+        "Stary staw.",
+        "Żaba wskakuje.",
+        "Plusk wody."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "frog (spring)",
+      "meaning": "The pond is still and silent. One small sound makes the silence feel deeper. Bashō does not say how he feels. He lets you listen, and the quiet after the splash is the real poem.",
+      "glossary": {
+        "pond": {
+          "def": "A small area of still water.",
+          "pl": "staw"
+        }
+      }
+    },
+    {
+      "id": "h02",
+      "season": "summer",
+      "ja": [
+        "閑さや",
+        "岩にしみ入る",
+        "蝉の声"
+      ],
+      "romaji": [
+        "shizukasa ya",
+        "iwa ni shimiiru",
+        "semi no koe"
+      ],
+      "en": [
+        "How still it is.",
+        "The cicada's song",
+        "sinks into the rocks."
+      ],
+      "pl": [
+        "Jak cicho.",
+        "Śpiew cykady",
+        "wsiąka w skały."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "cicada (summer)",
+      "meaning": "The song is loud, yet the poet feels a deep calm. The sound goes into the stone and disappears. Sometimes one small, loud sound is what makes you notice how quiet a place really is.",
+      "glossary": {
+        "cicada": {
+          "def": "An insect that sings loudly on summer days.",
+          "pl": "cykada"
+        }
+      }
+    },
+    {
+      "id": "h03",
+      "season": "autumn",
+      "ja": [
+        "この道や",
+        "行く人なしに",
+        "秋の暮"
+      ],
+      "romaji": [
+        "kono michi ya",
+        "yuku hito nashi ni",
+        "aki no kure"
+      ],
+      "en": [
+        "This road:",
+        "no one is walking on it",
+        "in the autumn dusk."
+      ],
+      "pl": [
+        "Ta droga —",
+        "nikt nią nie idzie",
+        "w jesienny zmierzch."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "autumn dusk (autumn)",
+      "meaning": "The road is empty and the day is ending. The poem can feel lonely, but it can also feel peaceful. Bashō chose a road that few people walk. In the quiet he is alone with his thoughts.",
+      "glossary": {
+        "dusk": {
+          "def": "The time of evening when the light is almost gone.",
+          "pl": "zmierzch"
+        }
+      }
+    },
+    {
+      "id": "h04",
+      "season": "winter",
+      "ja": [
+        "旅に病んで",
+        "夢は枯野を",
+        "かけ廻る"
+      ],
+      "romaji": [
+        "tabi ni yande",
+        "yume wa kareno o",
+        "kakemeguru"
+      ],
+      "en": [
+        "Sick on a journey,",
+        "my dreams still run",
+        "over a withered field."
+      ],
+      "pl": [
+        "Chory w podróży,",
+        "moje sny wciąż biegną",
+        "po zeschłym polu."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "withered field (winter)",
+      "meaning": "Bashō wrote this near the end of his life. His body is tired, but his mind still wants to travel. The field is dry and brown, and still the dream runs across it. It is a poem about a heart that never stops walking.",
+      "glossary": {
+        "withered": {
+          "def": "Dry and dead, like a plant in winter.",
+          "pl": "zeschły"
+        }
+      }
+    },
+    {
+      "id": "h05",
+      "season": "spring",
+      "ja": [
+        "菜の花や",
+        "月は東に",
+        "日は西に"
+      ],
+      "romaji": [
+        "nanohana ya",
+        "tsuki wa higashi ni",
+        "hi wa nishi ni"
+      ],
+      "en": [
+        "Fields of rapeseed flowers.",
+        "The moon in the east,",
+        "the sun in the west."
+      ],
+      "pl": [
+        "Pola rzepaku.",
+        "Księżyc na wschodzie,",
+        "słońce na zachodzie."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "rapeseed flowers (spring)",
+      "meaning": "It is evening. Yellow flowers cover the fields, and the moon rises as the sun goes down. The poet stands in the middle and sees both. The picture is wide and quiet, like a painting. Buson was also a painter.",
+      "glossary": {
+        "rapeseed": {
+          "def": "A plant with bright yellow flowers.",
+          "pl": "rzepak"
+        }
+      }
+    },
+    {
+      "id": "h06",
+      "season": "summer",
+      "ja": [
+        "夏草や",
+        "兵どもが",
+        "夢の跡"
+      ],
+      "romaji": [
+        "natsukusa ya",
+        "tsuwamonodomo ga",
+        "yume no ato"
+      ],
+      "en": [
+        "Summer grass.",
+        "All that is left",
+        "of the soldiers' dreams."
+      ],
+      "pl": [
+        "Letnie trawy.",
+        "Tylko tyle zostało",
+        "ze snów wojowników."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "summer grass (summer)",
+      "meaning": "Bashō stands in a place where men fought long ago. They dreamed of glory, and now there is only tall grass moving in the wind. The poem is gentle. It asks you to think about how time quietly covers everything.",
+      "glossary": {
+        "glory": {
+          "def": "Great honour and fame.",
+          "pl": "chwała"
+        }
+      }
+    },
+    {
+      "id": "h07",
+      "season": "autumn",
+      "ja": [
+        "名月や",
+        "池をめぐりて",
+        "夜もすがら"
+      ],
+      "romaji": [
+        "meigetsu ya",
+        "ike o megurite",
+        "yomosugara"
+      ],
+      "en": [
+        "The bright autumn moon.",
+        "I walk around the pond",
+        "all night long."
+      ],
+      "pl": [
+        "Jasny jesienny księżyc.",
+        "Krążę wokół stawu",
+        "całą noc."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "bright moon (autumn)",
+      "meaning": "The moon is so beautiful that he cannot go to bed. He walks slowly around the pond while its light moves on the water. This is a poem about a night that you do not want to end.",
+      "glossary": {
+        "pond": {
+          "def": "A small area of still water.",
+          "pl": "staw"
+        }
+      }
+    },
+    {
+      "id": "h08",
+      "season": "winter",
+      "ja": [
+        "初しぐれ",
+        "猿も小蓑を",
+        "ほしげなり"
+      ],
+      "romaji": [
+        "hatsushigure",
+        "saru mo komino o",
+        "hoshige nari"
+      ],
+      "en": [
+        "The first winter rain.",
+        "Even the monkey seems",
+        "to want a small straw coat."
+      ],
+      "pl": [
+        "Pierwszy zimowy deszcz.",
+        "Nawet małpa chyba",
+        "chciałaby słomiany płaszczyk."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "first winter rain (winter)",
+      "meaning": "A traveller walks in the cold rain and sees a wet monkey in the trees. He imagines it wearing a tiny straw coat. The poem is funny and kind at the same time. Even a cold day can make you smile.",
+      "glossary": {
+        "straw": {
+          "def": "The dry stems of grain plants. People once made coats and sandals from it.",
+          "pl": "słoma"
+        }
+      }
+    },
+    {
+      "id": "h09",
+      "season": "spring",
+      "ja": [
+        "春の海",
+        "終日のたり",
+        "のたりかな"
+      ],
+      "romaji": [
+        "haru no umi",
+        "hinemosu notari",
+        "notari kana"
+      ],
+      "en": [
+        "The spring sea.",
+        "All day long it rises and falls,",
+        "rises and falls, slowly."
+      ],
+      "pl": [
+        "Wiosenne morze.",
+        "Cały dzień powoli faluje,",
+        "faluje, faluje."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "spring sea (spring)",
+      "meaning": "The word “notari” sounds like slow waves. Nothing is in a hurry. The sea moves up and down all day in the warm air, and the poet seems to move with it. Read this poem at the speed of your breathing."
+    },
+    {
+      "id": "h10",
+      "season": "summer",
+      "ja": [
+        "大蛍",
+        "ゆらりゆらりと",
+        "通りけり"
+      ],
+      "romaji": [
+        "ōbotaru",
+        "yurari yurari to",
+        "tōri keri"
+      ],
+      "en": [
+        "A big firefly",
+        "drifts past, swaying, swaying,",
+        "and is gone."
+      ],
+      "pl": [
+        "Wielki świetlik",
+        "kołysząc się, kołysząc,",
+        "przeleciał obok."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "firefly (summer)",
+      "meaning": "One big firefly passes slowly, and the poem moves with it. The repeated word “yurari” sounds like the soft swing of its light. Nothing happens, and that is the pleasure. You only have to watch.",
+      "glossary": {
+        "firefly": {
+          "def": "A small flying insect that makes its own light at night.",
+          "pl": "świetlik"
+        }
+      }
+    },
+    {
+      "id": "h11",
+      "season": "autumn",
+      "ja": [
+        "荒海や",
+        "佐渡によこたふ",
+        "天河"
+      ],
+      "romaji": [
+        "araumi ya",
+        "Sado ni yokotau",
+        "amanogawa"
+      ],
+      "en": [
+        "A rough sea.",
+        "Stretched out towards Sado Island:",
+        "the River of Heaven."
+      ],
+      "pl": [
+        "Wzburzone morze.",
+        "Nad wyspą Sado rozciąga się",
+        "Droga Mleczna."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "Milky Way (autumn)",
+      "meaning": "Below him the sea is wild and dark. Above, the Milky Way lies calm and wide across the sky. In Japanese its name means “River of Heaven”. The poem joins the loud earth with the quiet stars.",
+      "glossary": {
+        "Sado": {
+          "def": "An island in the Sea of Japan.",
+          "pl": "wyspa Sado"
+        },
+        "Milky Way": {
+          "def": "The pale band of stars you can see across the night sky.",
+          "pl": "Droga Mleczna"
+        }
+      }
+    },
+    {
+      "id": "h12",
+      "season": "winter",
+      "ja": [
+        "いくたびも",
+        "雪の深さを",
+        "尋ねけり"
+      ],
+      "romaji": [
+        "ikutabi mo",
+        "yuki no fukasa o",
+        "tazune keri"
+      ],
+      "en": [
+        "Again and again",
+        "I ask how deep",
+        "the snow is."
+      ],
+      "pl": [
+        "Raz po raz",
+        "pytam, jak głęboki",
+        "jest śnieg."
+      ],
+      "poet": "Masaoka Shiki",
+      "life": "1867 to 1902",
+      "kigo": "snow (winter)",
+      "meaning": "Shiki was ill in bed and could not go outside. He could only ask the people in his house about the snow. The question is simple, but you can feel how much he longs for the winter world outside."
+    },
+    {
+      "id": "h13",
+      "season": "spring",
+      "ja": [
+        "釣鐘に",
+        "とまりて眠る",
+        "胡蝶かな"
+      ],
+      "romaji": [
+        "tsurigane ni",
+        "tomarite nemuru",
+        "kochō kana"
+      ],
+      "en": [
+        "On the temple bell",
+        "a butterfly has settled",
+        "and fallen asleep."
+      ],
+      "pl": [
+        "Na świątynnym dzwonie",
+        "usiadł motyl",
+        "i zasnął."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "butterfly (spring)",
+      "meaning": "A big, heavy bell and a small, light butterfly. The bell is silent, so the butterfly can sleep. The poem shows peace as something very soft resting on something very heavy.",
+      "glossary": {
+        "temple": {
+          "def": "A building where people go to pray.",
+          "pl": "świątynia"
+        }
+      }
+    },
+    {
+      "id": "h14",
+      "season": "summer",
+      "ja": [
+        "蟻の道",
+        "雲の峰より",
+        "続きけり"
+      ],
+      "romaji": [
+        "ari no michi",
+        "kumo no mine yori",
+        "tsuzuki keri"
+      ],
+      "en": [
+        "A line of ants",
+        "seems to begin",
+        "at the tall white cloud."
+      ],
+      "pl": [
+        "Mrówczy szlak",
+        "zdaje się zaczynać",
+        "w wysokiej białej chmurze."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "towering cloud (summer)",
+      "meaning": "Look low, then look high. The ants walk in a long line across the ground, and the line seems to climb up to a huge summer cloud. Issa puts tiny life and the big sky in one picture.",
+      "glossary": {
+        "ant": {
+          "def": "A very small insect that lives in a large group.",
+          "pl": "mrówka"
+        }
+      }
+    },
+    {
+      "id": "h15",
+      "season": "autumn",
+      "ja": [
+        "柿くへば",
+        "鐘が鳴るなり",
+        "法隆寺"
+      ],
+      "romaji": [
+        "kaki kueba",
+        "kane ga naru nari",
+        "Hōryūji"
+      ],
+      "en": [
+        "I eat a persimmon,",
+        "and a bell begins to ring:",
+        "Hōryū Temple."
+      ],
+      "pl": [
+        "Jem kaki,",
+        "a dzwon zaczyna bić:",
+        "świątynia Hōryūji."
+      ],
+      "poet": "Masaoka Shiki",
+      "life": "1867 to 1902",
+      "kigo": "persimmon (autumn)",
+      "meaning": "A simple moment: sweet fruit, an autumn afternoon, and a temple bell in the distance. The two things happen together, and that is all. Shiki wanted haiku to show real life in plain words.",
+      "glossary": {
+        "Hōryū": {
+          "def": "A very old temple in Japan.",
+          "pl": "świątynia Hōryū"
+        },
+        "persimmon": {
+          "def": "A soft orange fruit that is very sweet in autumn.",
+          "pl": "kaki"
+        }
+      }
+    },
+    {
+      "id": "h16",
+      "season": "winter",
+      "ja": [
+        "年暮れぬ",
+        "笠きて草鞋",
+        "はきながら"
+      ],
+      "romaji": [
+        "toshi kurenu",
+        "kasa kite waraji",
+        "hakinagara"
+      ],
+      "en": [
+        "The year is ending,",
+        "and I still wear my hat",
+        "and my straw sandals."
+      ],
+      "pl": [
+        "Rok się kończy,",
+        "a ja wciąż w kapeluszu",
+        "i słomianych sandałach."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "end of the year (winter)",
+      "meaning": "At the end of the year most people stay at home. Bashō is still a traveller, with his hat on and his sandals on his feet. He seems happy this way. The poem is about the end of a year and about choosing your own road.",
+      "glossary": {
+        "sandal": {
+          "def": "A light open shoe.",
+          "pl": "sandał"
+        }
+      }
+    },
+    {
+      "id": "h17",
+      "season": "spring",
+      "ja": [
+        "痩蛙",
+        "まけるな一茶",
+        "是にあり"
+      ],
+      "romaji": [
+        "yase gaeru",
+        "makeru na Issa",
+        "kore ni ari"
+      ],
+      "en": [
+        "Thin little frog,",
+        "do not give up. Issa",
+        "is here, beside you."
+      ],
+      "pl": [
+        "Chuda żabko,",
+        "nie poddawaj się. Issa",
+        "jest tu, przy tobie."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "frog (spring)",
+      "meaning": "Frogs are fighting, and one thin little frog is losing. Issa cheers him on and says he is on his side. The joke is gentle. The poet knows what it feels like to be small."
+    },
+    {
+      "id": "h18",
+      "season": "summer",
+      "ja": [
+        "夏川を",
+        "越すうれしさよ",
+        "手に草履"
+      ],
+      "romaji": [
+        "natsukawa o",
+        "kosu ureshisa yo",
+        "te ni zōri"
+      ],
+      "en": [
+        "Crossing a summer stream.",
+        "What joy!",
+        "My sandals in my hand."
+      ],
+      "pl": [
+        "Przez letni strumień.",
+        "Cóż za radość!",
+        "Sandały w dłoni."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "summer stream (summer)",
+      "meaning": "This is a simple pleasure: cool water on warm feet. The poet carries his sandals to keep them dry, and he feels like a child. Buson reminds us that small joys are easy to miss.",
+      "glossary": {
+        "stream": {
+          "def": "A small, narrow river.",
+          "pl": "strumień"
+        },
+        "sandal": {
+          "def": "A light open shoe.",
+          "pl": "sandał"
+        }
+      }
+    },
+    {
+      "id": "h19",
+      "season": "autumn",
+      "ja": [
+        "月天心",
+        "貧しき町を",
+        "通りけり"
+      ],
+      "romaji": [
+        "tsuki tenshin",
+        "mazushiki machi o",
+        "tōri keri"
+      ],
+      "en": [
+        "The moon at its height.",
+        "I walk through",
+        "a poor little town."
+      ],
+      "pl": [
+        "Księżyc w zenicie.",
+        "Idę przez",
+        "ubogie miasteczko."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "moon (autumn)",
+      "meaning": "The moon is high and bright over simple houses. Its light falls the same way on every roof, rich or poor. Buson finds beauty in a place where many people would not look for it."
+    },
+    {
+      "id": "h20",
+      "season": "winter",
+      "ja": [
+        "海暮れて",
+        "鴨の声",
+        "ほのかに白し"
+      ],
+      "romaji": [
+        "umi kurete",
+        "kamo no koe",
+        "honoka ni shiroshi"
+      ],
+      "en": [
+        "The sea grows dark.",
+        "The voices of the wild ducks",
+        "are faintly white."
+      ],
+      "pl": [
+        "Morze ciemnieje.",
+        "Głosy dzikich kaczek",
+        "są lekko białe."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "wild ducks (winter)",
+      "meaning": "Bashō mixes two senses. We cannot see the voices of ducks, but in the dark he feels them as pale and white. The poem shows how night changes what we hear and see. It is a good poem to read slowly."
+    },
+    {
+      "id": "h21",
+      "season": "spring",
+      "ja": [
+        "雪とけて",
+        "村一ぱいの",
+        "子どもかな"
+      ],
+      "romaji": [
+        "yuki tokete",
+        "mura ippai no",
+        "kodomo kana"
+      ],
+      "en": [
+        "The snow melts,",
+        "and the village is full",
+        "of children."
+      ],
+      "pl": [
+        "Śnieg topnieje,",
+        "a wieś pełna",
+        "dzieci."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "melting snow (spring)",
+      "meaning": "After a long winter, the first warm days send the children outside. Issa does not describe the sun or the water. He only shows the village filling with small voices. Spring is a feeling of space and joy."
+    },
+    {
+      "id": "h22",
+      "season": "summer",
+      "ja": [
+        "五月雨を",
+        "集めて早し",
+        "最上川"
+      ],
+      "romaji": [
+        "samidare o",
+        "atsumete hayashi",
+        "Mogami-gawa"
+      ],
+      "en": [
+        "The summer rains",
+        "gather and make it fast:",
+        "the Mogami River."
+      ],
+      "pl": [
+        "Letnie deszcze",
+        "zebrane w jednym nurcie:",
+        "rzeka Mogami."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "summer rains (summer)",
+      "meaning": "After many days of rain, the river is full and quick. Bashō does not describe the rain itself. He shows all of it running together in one strong river. Small things can join and become a great force.",
+      "glossary": {
+        "Mogami": {
+          "def": "A large river in the north of Japan.",
+          "pl": "rzeka Mogami"
+        }
+      }
+    },
+    {
+      "id": "h23",
+      "season": "autumn",
+      "ja": [
+        "朝顔に",
+        "釣瓶とられて",
+        "もらひ水"
+      ],
+      "romaji": [
+        "asagao ni",
+        "tsurube torarete",
+        "morai mizu"
+      ],
+      "en": [
+        "A morning glory has taken",
+        "my well bucket.",
+        "I borrow water."
+      ],
+      "pl": [
+        "Powój zajął",
+        "moje wiadro od studni.",
+        "Pożyczam wodę."
+      ],
+      "poet": "Fukuda Chiyo-ni",
+      "life": "1703 to 1775",
+      "kigo": "morning glory (autumn)",
+      "meaning": "In the morning, a flower is wound round the rope of the well bucket. Chiyo-ni does not want to hurt the flower, so she goes to a neighbour for water. A kind heart can turn a small problem into something beautiful.",
+      "glossary": {
+        "morning glory": {
+          "def": "A climbing plant with flowers that open in the morning.",
+          "pl": "powój"
+        },
+        "well": {
+          "def": "A deep hole in the ground that gives water.",
+          "pl": "studnia"
+        }
+      }
+    },
+    {
+      "id": "h24",
+      "season": "spring",
+      "ja": [
+        "雀の子",
+        "そこのけそこのけ",
+        "お馬が通る"
+      ],
+      "romaji": [
+        "suzume no ko",
+        "soko noke soko noke",
+        "o-uma ga tōru"
+      ],
+      "en": [
+        "Little sparrow,",
+        "out of the way, out of the way:",
+        "the horse is coming!"
+      ],
+      "pl": [
+        "Wróbelku,",
+        "z drogi, z drogi:",
+        "koń nadchodzi!"
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "young sparrow (spring)",
+      "meaning": "Issa speaks to a baby bird as if it were a friend. The big horse is coming down the road, so the small bird must hurry. The poem is playful and warm. Issa wrote many poems about small animals.",
+      "glossary": {
+        "sparrow": {
+          "def": "A small brown bird.",
+          "pl": "wróbel"
+        }
+      }
+    },
+    {
+      "id": "h25",
+      "season": "summer",
+      "ja": [
+        "起きて見つ",
+        "寝て見つ蚊帳の",
+        "広さかな"
+      ],
+      "romaji": [
+        "okite mitsu",
+        "nete mitsu kaya no",
+        "hirosa kana"
+      ],
+      "en": [
+        "I get up and look.",
+        "I lie down and look.",
+        "How wide the net is!"
+      ],
+      "pl": [
+        "Wstaję i patrzę.",
+        "Kładę się i patrzę.",
+        "Jaka szeroka moskitiera!"
+      ],
+      "poet": "Fukuda Chiyo-ni",
+      "life": "1703 to 1775",
+      "kigo": "mosquito net (summer)",
+      "meaning": "A thin net hangs over the bed to keep the insects away, and it feels very big. Some people think the poet is alone and a little sad. Others see a woman who enjoys her space. The poem does not decide. You can choose.",
+      "glossary": {
+        "net": {
+          "def": "A thin cloth with small holes. A net over a bed keeps insects away.",
+          "pl": "moskitiera"
+        }
+      }
+    },
+    {
+      "id": "h26",
+      "season": "autumn",
+      "ja": [
+        "行水の",
+        "捨てどころなき",
+        "虫の声"
+      ],
+      "romaji": [
+        "gyōzui no",
+        "sutedokoro naki",
+        "mushi no koe"
+      ],
+      "en": [
+        "Where can I throw",
+        "my bath water?",
+        "The insects are singing."
+      ],
+      "pl": [
+        "Gdzie wylać",
+        "wodę po kąpieli?",
+        "Śpiewają owady."
+      ],
+      "poet": "Uejima Onitsura",
+      "life": "1661 to 1738",
+      "kigo": "singing insects (autumn)",
+      "meaning": "The poet wants to empty his bath water outside, but the grass is full of singing insects. He does not want to disturb them. One small, kind choice makes the whole evening gentle."
+    },
+    {
+      "id": "h27",
+      "season": "spring",
+      "ja": [
+        "春雨や",
+        "小磯の小貝",
+        "ぬるるほど"
+      ],
+      "romaji": [
+        "harusame ya",
+        "koiso no kogai",
+        "nururu hodo"
+      ],
+      "en": [
+        "Spring rain.",
+        "The tiny shells on the beach",
+        "are only just wet."
+      ],
+      "pl": [
+        "Wiosenny deszcz.",
+        "Maleńkie muszelki na brzegu",
+        "ledwie zwilżone."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "spring rain (spring)",
+      "meaning": "The rain is so light that it only makes the tiny shells shine. Nothing is washed away and nothing floods. Buson shows how soft the rain is by looking at something very small."
+    },
+    {
+      "id": "h28",
+      "season": "summer",
+      "ja": [
+        "蛸壺や",
+        "はかなき夢を",
+        "夏の月"
+      ],
+      "romaji": [
+        "takotsubo ya",
+        "hakanaki yume o",
+        "natsu no tsuki"
+      ],
+      "en": [
+        "In the octopus pots,",
+        "a short, passing dream",
+        "under the summer moon."
+      ],
+      "pl": [
+        "W garncach na ośmiornice",
+        "krótki, ulotny sen",
+        "pod letnim księżycem."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "summer moon (summer)",
+      "meaning": "Fishermen leave clay pots on the sea floor, and octopuses climb inside to sleep. Bashō imagines their dreams, which are as short as a summer night. It is a gentle poem, and a little funny, about small lives.",
+      "glossary": {
+        "octopus": {
+          "def": "A soft sea animal with eight arms.",
+          "pl": "ośmiornica"
+        }
+      }
+    },
+    {
+      "id": "h29",
+      "season": "autumn",
+      "ja": [
+        "菊の香や",
+        "奈良には古き",
+        "仏たち"
+      ],
+      "romaji": [
+        "kiku no ka ya",
+        "Nara ni wa furuki",
+        "hotoke-tachi"
+      ],
+      "en": [
+        "The scent of chrysanthemums.",
+        "In Nara, the old",
+        "statues of the Buddha."
+      ],
+      "pl": [
+        "Zapach chryzantem.",
+        "W Nara stare",
+        "posągi Buddy."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "chrysanthemum (autumn)",
+      "meaning": "Autumn flowers smell sweet and cool. In the old city of Nara, the ancient statues have waited quietly for hundreds of years. Bashō puts a fresh scent next to very old wood and stone. Two kinds of time meet in one breath.",
+      "glossary": {
+        "chrysanthemum": {
+          "def": "A round autumn flower with a strong, fresh smell.",
+          "pl": "chryzantema"
+        },
+        "Nara": {
+          "def": "An old city in Japan with many ancient temples.",
+          "pl": "miasto Nara"
+        },
+        "statue": {
+          "def": "A figure made of stone, wood or metal.",
+          "pl": "posąg"
+        }
+      }
+    },
+    {
+      "id": "h30",
+      "season": "spring",
+      "ja": [
+        "山路来て",
+        "何やらゆかし",
+        "すみれ草"
+      ],
+      "romaji": [
+        "yamaji kite",
+        "nani yara yukashi",
+        "sumire-sō"
+      ],
+      "en": [
+        "Walking a mountain path,",
+        "for some reason I am moved",
+        "by a violet."
+      ],
+      "pl": [
+        "Idę górską ścieżką,",
+        "nie wiem czemu, wzrusza mnie",
+        "fiołek."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "violet (spring)",
+      "meaning": "He does not know why the little flower touches him, and that is the beauty of the poem. A tiny violet by the path asks for nothing, and the tired traveller stops. We cannot always explain what we love.",
+      "glossary": {
+        "violet": {
+          "def": "A small purple spring flower.",
+          "pl": "fiołek"
+        }
+      }
+    },
+    {
+      "id": "h31",
+      "season": "autumn",
+      "ja": [
+        "名月を",
+        "とつてくれろと",
+        "泣く子かな"
+      ],
+      "romaji": [
+        "meigetsu o",
+        "totte kurero to",
+        "naku ko kana"
+      ],
+      "en": [
+        "“Get me the moon!”",
+        "A child is crying",
+        "for the bright moon."
+      ],
+      "pl": [
+        "„Weź mi księżyc!”",
+        "Dziecko płacze",
+        "za jasnym księżycem."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "bright moon (autumn)",
+      "meaning": "A small child wants the moon, and nobody can give it. Issa smiles at the child, and at himself, because all of us ask for things we cannot have. The moon is just too beautiful."
+    },
+    {
+      "id": "h32",
+      "season": "spring",
+      "ja": [
+        "梅一輪",
+        "一輪ほどの",
+        "暖かさ"
+      ],
+      "romaji": [
+        "ume ichirin",
+        "ichirin hodo no",
+        "atatakasa"
+      ],
+      "en": [
+        "One plum flower,",
+        "and then one more flower:",
+        "the warmth grows by that much."
+      ],
+      "pl": [
+        "Jeden kwiat śliwy,",
+        "potem jeszcze jeden:",
+        "tyle przybywa ciepła."
+      ],
+      "poet": "Hattori Ransetsu",
+      "life": "1654 to 1707",
+      "kigo": "plum blossom (spring)",
+      "meaning": "The plum tree opens one flower at a time, and with every flower the air feels a little warmer. Ransetsu counts the warmth in blossoms, not in degrees. Spring does not arrive in one day. It comes slowly.",
+      "glossary": {
+        "plum": {
+          "def": "A tree with sweet fruit. Its white and pink flowers open early in the year.",
+          "pl": "śliwa"
+        },
+        "blossom": {
+          "def": "The flowers of a tree.",
+          "pl": "kwiaty drzewa"
+        }
+      }
+    },
+    {
+      "id": "h33",
+      "season": "autumn",
+      "ja": [
+        "秋深き",
+        "隣は何を",
+        "する人ぞ"
+      ],
+      "romaji": [
+        "aki fukaki",
+        "tonari wa nani o",
+        "suru hito zo"
+      ],
+      "en": [
+        "Deep autumn.",
+        "What does he do,",
+        "my neighbour?"
+      ],
+      "pl": [
+        "Głęboka jesień.",
+        "Czym też zajmuje się",
+        "mój sąsiad?"
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "deep autumn (autumn)",
+      "meaning": "Bashō wrote this near the end of his life. In the cool evening he hears his neighbour through the wall and wonders about a life he cannot see. Quiet autumn nights can make us curious about other people, and a little lonely.",
+      "glossary": {
+        "neighbour": {
+          "def": "A person who lives next to you.",
+          "pl": "sąsiad"
+        }
+      }
+    },
+    {
+      "id": "h34",
+      "season": "autumn",
+      "ja": [
+        "物言へば",
+        "唇寒し",
+        "秋の風"
+      ],
+      "romaji": [
+        "mono ieba",
+        "kuchibiru samushi",
+        "aki no kaze"
+      ],
+      "en": [
+        "When I speak,",
+        "my lips feel cold:",
+        "the autumn wind."
+      ],
+      "pl": [
+        "Gdy coś powiem,",
+        "zimno mi w usta:",
+        "jesienny wiatr."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "autumn wind (autumn)",
+      "meaning": "Bashō says that careless words leave you feeling empty, like a cold wind on your lips. It is a quiet lesson. Sometimes saying nothing is kinder, and better."
+    },
+    {
+      "id": "h35",
+      "season": "autumn",
+      "ja": [
+        "露の世は",
+        "露の世ながら",
+        "さりながら"
+      ],
+      "romaji": [
+        "tsuyu no yo wa",
+        "tsuyu no yo nagara",
+        "sari nagara"
+      ],
+      "en": [
+        "This world of dew",
+        "is a world of dew.",
+        "And yet, and yet."
+      ],
+      "pl": [
+        "Ten świat rosy",
+        "jest światem rosy.",
+        "A jednak, a jednak."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "dew (autumn)",
+      "meaning": "Dew disappears in the morning sun, so life is short. Issa knows this. Even so, he cannot stop feeling sad. The poem says that you can know a truth and still feel the pain of it.",
+      "glossary": {
+        "dew": {
+          "def": "Tiny drops of water on grass in the early morning.",
+          "pl": "rosa"
+        }
+      }
+    },
+    {
+      "id": "h36",
+      "season": "winter",
+      "ja": [
+        "初雪や",
+        "水仙の葉の",
+        "たわむまで"
+      ],
+      "romaji": [
+        "hatsuyuki ya",
+        "suisen no ha no",
+        "tawamu made"
+      ],
+      "en": [
+        "The first snow,",
+        "just enough to bend",
+        "the daffodil leaves."
+      ],
+      "pl": [
+        "Pierwszy śnieg,",
+        "tyle, by ugiąć",
+        "liście narcyzów."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "first snow (winter)",
+      "meaning": "The first snow of the year is very light. It lies on the long leaves of the daffodils and bends them a little, but no more. Bashō shows us how small and gentle a first snowfall can be.",
+      "glossary": {
+        "daffodil": {
+          "def": "A yellow spring flower with long green leaves.",
+          "pl": "żonkil, narcyz"
+        },
+        "snowfall": {
+          "def": "Snow that falls from the sky.",
+          "pl": "opad śniegu"
+        }
+      }
+    },
+    {
+      "id": "h37",
+      "season": "winter",
+      "ja": [
+        "馬をさへ",
+        "ながむる雪の",
+        "朝かな"
+      ],
+      "romaji": [
+        "uma o sae",
+        "nagamuru yuki no",
+        "ashita kana"
+      ],
+      "en": [
+        "Even a horse",
+        "is something to watch",
+        "this snowy morning."
+      ],
+      "pl": [
+        "Nawet koń",
+        "jest czymś do oglądania",
+        "tego śnieżnego poranka."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "snow (winter)",
+      "meaning": "On an ordinary day nobody looks twice at a horse. But on a morning of fresh snow, everything looks new, even a horse. The poet stands and simply watches. Snow makes the plain world special."
+    },
+    {
+      "id": "h38",
+      "season": "winter",
+      "ja": [
+        "是がまあ",
+        "つひの栖か",
+        "雪五尺"
+      ],
+      "romaji": [
+        "kore ga maa",
+        "tsui no sumika ka",
+        "yuki go shaku"
+      ],
+      "en": [
+        "So this is it,",
+        "my last home?",
+        "Five feet of snow."
+      ],
+      "pl": [
+        "Więc to tutaj,",
+        "mój ostatni dom?",
+        "Półtora metra śniegu."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "snow (winter)",
+      "meaning": "Issa wrote this when he came back to his snowy home village as a tired man. The house is small and the snow is deep. He asks himself, half sadly and half with a smile, if this is where he will stay for ever."
+    },
+    {
+      "id": "h39",
+      "season": "winter",
+      "ja": [
+        "斧入れて",
+        "香におどろくや",
+        "冬木立"
+      ],
+      "romaji": [
+        "ono irete",
+        "ka ni odoroku ya",
+        "fuyu kodachi"
+      ],
+      "en": [
+        "I swing my axe,",
+        "and the scent surprises me:",
+        "winter trees."
+      ],
+      "pl": [
+        "Zamachnąłem się siekierą",
+        "i zapach mnie zaskoczył:",
+        "zimowe drzewa."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "bare winter trees",
+      "meaning": "The woods look dead in winter. But when the axe cuts into a tree, a fresh smell comes out. The poet is surprised. The trees are still alive, and they keep their sweet scent inside.",
+      "glossary": {
+        "axe": {
+          "def": "A tool with a sharp blade for cutting wood.",
+          "pl": "siekiera"
+        }
+      }
+    },
+    {
+      "id": "h40",
+      "season": "winter",
+      "ja": [
+        "旅人と",
+        "我が名呼ばれん",
+        "初しぐれ"
+      ],
+      "romaji": [
+        "tabibito to",
+        "waga na yobaren",
+        "hatsu shigure"
+      ],
+      "en": [
+        "\"Traveller\"",
+        "will be my name,",
+        "the first winter rain."
+      ],
+      "pl": [
+        "„Wędrowiec”",
+        "będzie moim imieniem,",
+        "pierwszy zimowy deszcz."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "first winter rain (winter)",
+      "meaning": "Bashō was leaving home for a long journey in cold weather. The first cold rain begins to fall, and he decides his new name will be simply \"Traveller\". He gives up his old life and goes forward with a light heart."
+    },
+    {
+      "id": "h41",
+      "season": "winter",
+      "ja": [
+        "易水に",
+        "ねぶか流るる",
+        "寒さかな"
+      ],
+      "romaji": [
+        "ekisui ni",
+        "nebuka nagaruru",
+        "samusa kana"
+      ],
+      "en": [
+        "A leek floats by",
+        "on the Eki river:",
+        "how cold it is."
+      ],
+      "pl": [
+        "Por płynie",
+        "w rzece Eki:",
+        "jak zimno!"
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "cold (winter)",
+      "meaning": "Only a leek, floating down a cold river, and the poem makes us feel the cold. The poet does not say how he feels. The small green thing on the grey water says it all.",
+      "glossary": {
+        "leek": {
+          "def": "A long white and green vegetable, like a big onion.",
+          "pl": "por"
+        }
+      }
+    },
+    {
+      "id": "h42",
+      "season": "winter",
+      "ja": [
+        "大根引き",
+        "大根で道を",
+        "教へけり"
+      ],
+      "romaji": [
+        "daikon hiki",
+        "daikon de michi o",
+        "oshie keri"
+      ],
+      "en": [
+        "The man pulling radishes",
+        "shows me the way",
+        "with a radish."
+      ],
+      "pl": [
+        "Człowiek wyrywający rzodkiewki",
+        "wskazuje mi drogę",
+        "rzodkwią."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "radish pulling (winter)",
+      "meaning": "A farmer is busy in his field. A traveller asks him the way, and he does not even put the radish down. He just points with it. Issa smiles at the kind farmer with his hands full.",
+      "glossary": {
+        "radish": {
+          "def": "A white or red root vegetable that you eat raw or cooked.",
+          "pl": "rzodkiew"
+        }
+      }
+    },
+    {
+      "id": "h43",
+      "season": "spring",
+      "ja": [
+        "春なれや",
+        "名もなき山の",
+        "薄霞"
+      ],
+      "romaji": [
+        "haru nare ya",
+        "na mo naki yama no",
+        "usugasumi"
+      ],
+      "en": [
+        "It is spring!",
+        "A hill with no name",
+        "in a thin mist."
+      ],
+      "pl": [
+        "Jest wiosna!",
+        "Wzgórze bez nazwy",
+        "w cienkiej mgiełce."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "spring mist (spring)",
+      "meaning": "Even a small hill with no name looks beautiful in the soft spring mist. Bashō does not need a famous place. The new season makes every place special, and he is glad."
+    },
+    {
+      "id": "h44",
+      "season": "spring",
+      "ja": [
+        "行く春や",
+        "鳥啼き魚の",
+        "目は泪"
+      ],
+      "romaji": [
+        "yuku haru ya",
+        "tori naki uo no",
+        "me wa namida"
+      ],
+      "en": [
+        "Spring is leaving.",
+        "The birds cry, and the fishes'",
+        "eyes are full of tears."
+      ],
+      "pl": [
+        "Wiosna odchodzi.",
+        "Ptaki płaczą, a rybom",
+        "oczy pełne łez."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "end of spring (spring)",
+      "meaning": "Bashō wrote this as he left his friends to begin a long journey. Spring is ending, and he is going away. In his sadness the birds and the fish seem to cry too. Saying goodbye can feel like that."
+    },
+    {
+      "id": "h45",
+      "season": "spring",
+      "ja": [
+        "草の戸も",
+        "住み替はる代ぞ",
+        "雛の家"
+      ],
+      "romaji": [
+        "kusa no to mo",
+        "sumikawaru yo zo",
+        "hina no ie"
+      ],
+      "en": [
+        "Even my grass hut",
+        "will have new people living in it:",
+        "a house of dolls."
+      ],
+      "pl": [
+        "Nawet moja chata z trawy",
+        "będzie mieć nowych mieszkańców:",
+        "dom lalek."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "doll festival (spring)",
+      "meaning": "Bashō sold his small house before he set out on his great journey. He imagines a new family moving in, with a girl and her festival dolls. His old home will be happy again, and he can leave without worry.",
+      "glossary": {
+        "hut": {
+          "def": "A very small, simple house.",
+          "pl": "chata, szałas"
+        },
+        "dolls": {
+          "def": "Small toy figures that look like people.",
+          "pl": "lalki"
+        }
+      }
+    },
+    {
+      "id": "h46",
+      "season": "spring",
+      "ja": [
+        "遅き日の",
+        "つもりて遠き",
+        "むかしかな"
+      ],
+      "romaji": [
+        "osoki hi no",
+        "tsumorite tooki",
+        "mukashi kana"
+      ],
+      "en": [
+        "The slow spring days",
+        "pile up, and become",
+        "a far-off past."
+      ],
+      "pl": [
+        "Powolne wiosenne dni",
+        "układają się w stos i stają się",
+        "dalekią przeszłością."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "long spring days (spring)",
+      "meaning": "In spring the days feel long and slow. Buson looks back and sees that all those quiet days have added up to a long time ago. A pleasant, sleepy afternoon is also a small piece of the past."
+    },
+    {
+      "id": "h47",
+      "season": "spring",
+      "ja": [
+        "梅が香に",
+        "のっと日の出る",
+        "山路かな"
+      ],
+      "romaji": [
+        "ume ga ka ni",
+        "notto hi no deru",
+        "yamaji kana"
+      ],
+      "en": [
+        "In the scent of plum,",
+        "the sun suddenly comes up",
+        "on the mountain path."
+      ],
+      "pl": [
+        "W zapachu śliwy",
+        "nagle wschodzi słońce",
+        "na górskiej ścieżce."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "plum scent (spring)",
+      "meaning": "The poet walks on a mountain path early in the morning, and the sweet smell of plum flowers is all around him. Then the sun rises, quickly and softly. The smell and the light arrive together.",
+      "glossary": {
+        "plum": {
+          "def": "A soft round fruit with a stone inside. Its tree has pretty white or pink flowers in early spring.",
+          "pl": "śliwa, śliwka"
+        }
+      }
+    },
+    {
+      "id": "h48",
+      "season": "summer",
+      "ja": [
+        "夏の月",
+        "御油より出でて",
+        "赤坂や"
+      ],
+      "romaji": [
+        "natsu no tsuki",
+        "goyu yori idete",
+        "akasaka ya"
+      ],
+      "en": [
+        "The summer moon:",
+        "it rises at Goyu",
+        "and is already at Akasaka."
+      ],
+      "pl": [
+        "Letni księżyc:",
+        "wschodzi w Goyu",
+        "a już jest w Akasace."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "summer moon (summer)",
+      "meaning": "Goyu and Akasaka are two towns very close to each other. In summer the nights are so short that the moon seems to cross from one town to the next in no time. Bashō enjoys the short, warm night."
+    },
+    {
+      "id": "h49",
+      "season": "summer",
+      "ja": [
+        "涼しさを",
+        "我が宿にして",
+        "ねまるなり"
+      ],
+      "romaji": [
+        "suzushisa o",
+        "waga yado ni shite",
+        "nemaru nari"
+      ],
+      "en": [
+        "I make the cool air",
+        "my own home,",
+        "and lie down."
+      ],
+      "pl": [
+        "Czynię z chłodu",
+        "swój dom",
+        "i kładę się."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "coolness (summer)",
+      "meaning": "It is a hot day, and Bashō is a guest in someone else's house. He finds a cool place, lies down, and says he is at home. When you are comfortable and calm, any place can be your home."
+    },
+    {
+      "id": "h50",
+      "season": "summer",
+      "ja": [
+        "やれ打つな",
+        "蠅が手をすり",
+        "足をする"
+      ],
+      "romaji": [
+        "yare utsu na",
+        "hae ga te o suri",
+        "ashi o suru"
+      ],
+      "en": [
+        "Please do not hit it!",
+        "The fly rubs its hands,",
+        "rubs its feet."
+      ],
+      "pl": [
+        "Nie bij go!",
+        "Mucha pociera rączki,",
+        "pociera nóżki."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "fly (summer)",
+      "meaning": "Someone lifts a hand to kill a fly. Issa stops them, because the fly is rubbing its front legs together like a person asking for mercy. Issa loved small animals and saw them as equals.",
+      "glossary": {
+        "fly": {
+          "def": "A small insect with two wings.",
+          "pl": "mucha"
+        },
+        "mercy": {
+          "def": "Kindness to someone who is in your power.",
+          "pl": "litość"
+        },
+        "equals": {
+          "def": "People who are the same as you, not above or below you.",
+          "pl": "równi sobie"
+        }
+      }
+    },
+    {
+      "id": "h51",
+      "season": "summer",
+      "ja": [
+        "牡丹散りて",
+        "打ち重なりぬ",
+        "二三片"
+      ],
+      "romaji": [
+        "botan chirite",
+        "uchikasanarinu",
+        "nisanpen"
+      ],
+      "en": [
+        "The peony falls apart,",
+        "and two or three petals",
+        "lie on top of each other."
+      ],
+      "pl": [
+        "Piwonia się rozsypuje,",
+        "a dwa lub trzy płatki",
+        "leżą jeden na drugim."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "peony (summer)",
+      "meaning": "A big, rich flower has just fallen. Only two or three petals lie on top of each other on the ground. Buson sees beauty even in the quiet end of a flower, and he paints it with very few words.",
+      "glossary": {
+        "peony": {
+          "def": "A large round flower with many soft petals, often pink or white.",
+          "pl": "piwonia"
+        },
+        "petal": {
+          "def": "One of the soft coloured parts of a flower.",
+          "pl": "płatek"
+        }
+      }
+    },
+    {
+      "id": "h52",
+      "season": "summer",
+      "ja": [
+        "五月雨や",
+        "大河を前に",
+        "家二軒"
+      ],
+      "romaji": [
+        "samidare ya",
+        "taiga o mae ni",
+        "ie niken"
+      ],
+      "en": [
+        "The summer rains.",
+        "Facing the great river,",
+        "two small houses."
+      ],
+      "pl": [
+        "Letnie deszcze.",
+        "Naprzeciw wielkiej rzeki",
+        "dwa małe domy."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "early summer rain (summer)",
+      "meaning": "The river is high and wild after many days of rain. Two small houses stand right in front of it. The poet does not say what will happen. He lets us feel how small and brave the houses are."
+    },
+    {
+      "id": "h53",
+      "season": "summer",
+      "ja": [
+        "草の葉を",
+        "落つるより飛ぶ",
+        "蛍かな"
+      ],
+      "romaji": [
+        "kusa no ha o",
+        "otsuru yori tobu",
+        "hotaru kana"
+      ],
+      "en": [
+        "It drops off the grass leaf,",
+        "and then it flies:",
+        "a firefly."
+      ],
+      "pl": [
+        "Spada z trawy",
+        "i zaraz leci:",
+        "świetlik."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "firefly (summer)",
+      "meaning": "A firefly sits on a blade of grass and then lets go. For a moment it falls, and then it opens its wings and glows in the air. Bashō catches that tiny moment between falling and flying.",
+      "glossary": {
+        "firefly": {
+          "def": "A small flying insect that makes light in the dark.",
+          "pl": "świetlik"
+        },
+        "blade": {
+          "def": "A single thin leaf of grass.",
+          "pl": "źdźbło"
+        }
+      }
+    },
+    {
+      "id": "h54",
+      "season": "autumn",
+      "ja": [
+        "松茸や",
+        "知らぬ木の葉の",
+        "へばり付く"
+      ],
+      "romaji": [
+        "matsutake ya",
+        "shiranu ki no ha no",
+        "hebaritsuku"
+      ],
+      "en": [
+        "A matsutake mushroom,",
+        "and a leaf from some unknown tree",
+        "stuck to it."
+      ],
+      "pl": [
+        "Grzyb matsutake",
+        "i liść nieznanego drzewa",
+        "przyklejony do niego."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "matsutake mushroom (autumn)",
+      "meaning": "The matsutake is a rare and prized autumn mushroom. Bashō finds one in the woods, and a wet leaf is stuck to it. The poem is quiet and funny, like a small gift from the forest.",
+      "glossary": {
+        "matsutake": {
+          "def": "A rare mushroom that people in Japan love to eat in autumn.",
+          "pl": "matsutake (japoński grzyb jesienny)"
+        },
+        "mushroom": {
+          "def": "A soft plant-like food that grows in the woods.",
+          "pl": "grzyb"
+        }
+      }
+    },
+    {
+      "id": "h55",
+      "season": "autumn",
+      "ja": [
+        "鶏頭の",
+        "十四五本も",
+        "ありぬべし"
+      ],
+      "romaji": [
+        "keitō no",
+        "jūshigo hon mo",
+        "arinubeshi"
+      ],
+      "en": [
+        "The cockscomb flowers:",
+        "there must be",
+        "fourteen or fifteen of them."
+      ],
+      "pl": [
+        "Kogucie grzebienie:",
+        "musi ich być",
+        "czternaście, piętnaście."
+      ],
+      "poet": "Masaoka Shiki",
+      "life": "1867 to 1902",
+      "kigo": "cockscomb flower (autumn)",
+      "meaning": "Shiki lay ill in bed and looked out at the garden. He counted the red flowers: \"there must be fourteen or fifteen\". The poem is only a count, but it shows how closely a sick man looks at small things.",
+      "glossary": {
+        "cockscomb": {
+          "def": "A garden flower with a bright red top like a rooster's comb.",
+          "pl": "celozja (grzebieniasta)"
+        }
+      }
+    },
+    {
+      "id": "h56",
+      "season": "autumn",
+      "ja": [
+        "秋の夜や",
+        "旅の男の",
+        "針仕事"
+      ],
+      "romaji": [
+        "aki no yo ya",
+        "tabi no otoko no",
+        "hari shigoto"
+      ],
+      "en": [
+        "An autumn night.",
+        "A travelling man",
+        "is sewing."
+      ],
+      "pl": [
+        "Jesienna noc.",
+        "Wędrowiec",
+        "coś szyje."
+      ],
+      "poet": "Kobayashi Issa",
+      "life": "1763 to 1828",
+      "kigo": "autumn night (autumn)",
+      "meaning": "On the road, nobody mends your clothes for you. So a man on a long trip sits alone in the autumn night and sews his own coat. The poem is quiet and a little lonely, and we feel very close to him.",
+      "glossary": {
+        "sew": {
+          "def": "To join pieces of cloth with a needle and thread.",
+          "pl": "szyć"
+        }
+      }
+    },
+    {
+      "id": "h57",
+      "season": "autumn",
+      "ja": [
+        "山は暮れて",
+        "野は黄昏の",
+        "薄かな"
+      ],
+      "romaji": [
+        "yama wa kurete",
+        "no wa tasogare no",
+        "susuki kana"
+      ],
+      "en": [
+        "The hills are dark,",
+        "the field is in twilight:",
+        "silver grass."
+      ],
+      "pl": [
+        "Góry już ciemne,",
+        "pole w zmierzchu:",
+        "srebrna trawa."
+      ],
+      "poet": "Yosa Buson",
+      "life": "1716 to 1784",
+      "kigo": "silver grass (autumn)",
+      "meaning": "Night comes first to the hills, and the fields still hold a little light. In that last light, the tall silver grass moves softly. The poem is a small picture of the calm hour before the dark.",
+      "glossary": {
+        "twilight": {
+          "def": "The soft light just after the sun goes down.",
+          "pl": "zmierzch"
+        }
+      }
+    },
+    {
+      "id": "h58",
+      "season": "autumn",
+      "ja": [
+        "蕎麦はまだ",
+        "花でもてなす",
+        "山路かな"
+      ],
+      "romaji": [
+        "soba wa mada",
+        "hana de motenasu",
+        "yamaji kana"
+      ],
+      "en": [
+        "The buckwheat is not ready yet,",
+        "but its flowers welcome me",
+        "on the mountain path."
+      ],
+      "pl": [
+        "Gryka jeszcze niedojrzała,",
+        "ale jej kwiaty mnie witają",
+        "na górskiej ścieżce."
+      ],
+      "poet": "Matsuo Bashō",
+      "life": "1644 to 1694",
+      "kigo": "buckwheat flowers (autumn)",
+      "meaning": "Buckwheat is used to make soba noodles. Bashō is hungry on his walk, but the grain is not ready, so the white flowers must be his meal. He smiles: the path still welcomes him.",
+      "glossary": {
+        "buckwheat": {
+          "def": "A plant with small white flowers. Its seeds are used for flour and noodles.",
+          "pl": "gryka"
+        },
+        "noodles": {
+          "def": "Long thin pieces of food made from flour, eaten in soup.",
+          "pl": "makaron, kluski"
+        }
+      }
+    }
+  ]
+}

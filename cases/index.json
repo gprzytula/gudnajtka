@@ -1,6 +1,12 @@
 {
   "cases": [
     {
+      "id": "demo",
+      "file": "demo.json",
+      "title": "The Garden Cup",
+      "plate": "demo.plate.json"
+    },
+    {
       "id": "lighthouse",
       "file": "lighthouse.json",
       "plate": "lighthouse.plate.json",
@@ -9,57 +15,68 @@
     {
       "id": "bookshop",
       "file": "bookshop.json",
-      "title": "The Snowbound Bookshop"
+      "title": "The Snowbound Bookshop",
+      "plate": "bookshop.plate.json"
     },
     {
       "id": "theatre",
       "file": "theatre.json",
-      "title": "The Paper Crown"
+      "title": "The Paper Crown",
+      "plate": "theatre.plate.json"
     },
     {
       "id": "canalboat",
       "file": "canalboat.json",
-      "title": "The Name Board of the Dolly Gray"
+      "title": "The Name Board of the Dolly Gray",
+      "plate": "canalboat.plate.json"
     },
     {
       "id": "nighttrain",
       "file": "nighttrain.json",
-      "title": "The Music Box on the Snowline Sleeper"
+      "title": "The Music Box on the Snowline Sleeper",
+      "plate": "nighttrain.plate.json"
     },
     {
       "id": "greenhouse",
       "file": "greenhouse.json",
-      "title": "The Moon Orchid"
+      "title": "The Moon Orchid",
+      "plate": "greenhouse.plate.json"
     },
     {
       "id": "museum",
       "file": "museum.json",
-      "title": "The Empty Case at the Harbour Museum"
+      "title": "The Empty Case at the Harbour Museum",
+      "plate": "museum.plate.json"
     },
     {
       "id": "ferry",
       "file": "ferry.json",
-      "title": "The Evening Ferry"
+      "title": "The Evening Ferry",
+      "plate": "ferry.plate.json"
     },
     {
       "id": "mountainhut",
       "file": "mountainhut.json",
-      "title": "The Hut Guest Book"
+      "title": "The Hut Guest Book",
+      "plate": "mountainhut.plate.json"
     },
     {
       "id": "bakery",
       "file": "bakery.json",
-      "title": "The Harvest Loaf Card"
+      "title": "The Harvest Loaf Card",
+      "plate": "bakery.plate.json"
     },
     {
       "id": "observatory",
       "file": "observatory.json",
-      "title": "The Brass Eyepiece"
+      "title": "The Brass Eyepiece",
+      "plate": "observatory.plate.json"
     },
     {
       "id": "orchard",
       "file": "orchard.json",
-      "title": "The Apples of Old Bess"
+      "title": "The Apples of Old Bess",
+      "plate": "orchard.plate.json"
     }
   ]
 }

@@ -199,7 +199,7 @@ sw.js                 service worker: precache, cache-first, APP_VERSION
 manifest.webmanifest
 icons/                icon.svg (source), 192, 512 and maskable PNGs
 cases/index.json      list of cases, in play order
-cases/<id>.json       one file per case (5 nights)
+cases/<id>.json       one file per case (5 nights; the demo case has 1)
 cases/<id>.plate.json optional picture for a case (section 9)
 data/haiku.json       the haiku book (section 10)
 
@@ -240,7 +240,7 @@ tests/                node:test unit tests, dev-case.json (small test case, not 
 }
 ```
 
-A case has 4 suspects and 5 nights of 3 pages, each page with 4 blanks, 1 bonus word and 3 to 20 extras. Extras may also carry optional `type` and `ex`; the Lexicon shows them when present.
+A case has 4 suspects and 5 nights of 3 pages (the first case, `demo` "The Garden Cup", is a short one-night case of 3 pages so a new player can reach the end in one sitting; the checker accepts 1 to 5 nights, the Plate has 3 layers, and it is exempt from the rising-difficulty warning), each page with 4 blanks, 1 bonus word and 3 to 20 extras. Extras may also carry optional `type` and `ex`; the Lexicon shows them when present.
 
 `glossary` is optional. Keys are lowercase letters with single spaces or hyphens (multi-word allowed); `def` and `pl` are required, `type` and `ex` optional. A key must occur in the story text and must not be a core or bonus word.
 
@@ -289,7 +289,7 @@ Run before committing a case (`node tools/check-cases.mjs`, CI runs it too):
 
 ## 9. The case picture (Plates)
 
-**Status: built in 1.12.0** (only the lighthouse case has a picture so far; others follow, see the roadmap). Gives each case a calm read-only moment and a visible sense of progress, and breaks the "same wheel, 15 times" feel without adding a new puzzle.
+**Status: built in 1.12.0**, all 13 cases have a picture since 1.13.0. Gives each case a calm read-only moment and a visible sense of progress, and breaks the "same wheel, 15 times" feel without adding a new puzzle.
 
 ### What the player sees
 
@@ -348,7 +348,7 @@ Pictures are drawn once per case by a model and checked by eye. The `write-case`
 
 ## 10. The Haiku shelf
 
-**Status: built in 1.12.0** with 35 haiku (about 25 more wanted; the Japanese and Polish still need a native check). A long-term ink sink that is also learning: a collection of classic Japanese haiku, each with its meaning, so spare ink turns into something to read at bedtime.
+**Status: built in 1.12.0** with 35 haiku, 58 since 1.13.0 (the Japanese and Polish still need a native check). A long-term ink sink that is also learning: a collection of classic Japanese haiku, each with its meaning, so spare ink turns into something to read at bedtime.
 
 ### What it is
 
@@ -416,5 +416,5 @@ State version **3** (the same bump as Plates) adds `haiku: { owned: ["h01", ...]
 
 ### Budget check
 
-A typical night earns about 50 ◆ and 60 haiku cost 900 ◆, so a player who buys only haiku would need about 18 full nights to see them all. That is about 3.5 cases: the sink lasts well past the first cases without forcing a purchase. If real play shows ink still piling up, add a second tier (see the roadmap).
+A typical night earns about 50 ◆ and 60 haiku (58 written so far) cost about 900 ◆, so a player who buys only haiku would need about 18 full nights to see them all. That is about 3.5 cases: the sink lasts well past the first cases without forcing a purchase. If real play shows ink still piling up, add a second tier (see the roadmap).
 

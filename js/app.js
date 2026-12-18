@@ -242,7 +242,13 @@ function caseStatus() {
   }
   return { note: `Night ${S.night + 1} of ${total}`, btn: 'Continue', act: () => go(S.screen) };
 }
-const nextCase = () => cases.find(x => !S.done.includes(x.id));
+// The next case to open: the first unfinished one after the current case, then any earlier one
+// (so a short demo placed first does not block a player who is already further on).
+function nextCase() {
+  const at = Math.max(0, cases.findIndex(x => x.id === S.case));
+  const order = cases.slice(at + 1).concat(cases.slice(0, at + 1));
+  return order.find(x => !S.done.includes(x.id));
+}
 function openCase(c) {
   S.case = c.id; S.night = 0; S.page = 0; S.screen = 'intro'; S.unlockAt = null; sel = null; save(); go('intro');
 }
@@ -972,7 +978,7 @@ function closedScreen() {
   const info = S.closed[c.id] || (S.closed[c.id] = cos.caseSummary(S, c, S.suspects[nk()]));
   const date = new Date(info.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
   const ledger = h('div', 'ledger',
-    h('p', '', `${info.nights} nights in the logbook`),
+    h('p', '', `${info.nights} ${info.nights === 1 ? 'night' : 'nights'} in the logbook`),
     info.words > 0 && h('p', '', `${info.words} new ${info.words === 1 ? 'word' : 'words'} in your Lexicon`),
     info.ink > 0 && h('p', '', `Ink earned on this case: ${info.ink} ◆`),
     info.named && h('p', '', `You named ${info.named}. ${info.right ? 'You were right.' : 'Not this time.'}`));
@@ -1029,7 +1035,7 @@ function shelfScreen() {
     const cur = c.id === S.case && !done;
     const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : 'Waiting';
     const row = h('section', 'shelfcase' + (done ? ' closed' : '') + (cur ? ' current' : ''),
-      h('h3', '', c.title), h('p', 'kicker', `${c.nights.length} nights · ${note}`));
+      h('h3', '', c.title), h('p', 'kicker', `${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'} · ${note}`));
     if (c.plateData && (done || cur)) {
       const n = plate.piecesEarned(S, c.id, c);
       if (n > 0) row.append(h('div', 'platebox thumb', plateSvg(c.plateData, n, 99).svg));

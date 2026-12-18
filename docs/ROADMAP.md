@@ -1,7 +1,8 @@
 # Roadmap
 
-Status as of 2026-12-18: **v1.10.0**, twelve cases live (5 nights each, plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-18: **v1.13.0**, thirteen cases live: a one-night demo, then twelve cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
+0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
 2. The Snowbound Bookshop
 3. The Paper Crown (theatre)
@@ -32,14 +33,14 @@ Two features, built in this order. Each phase ends with tests, checker, `APP_VER
 2. [x] **Plate screen.** Render shapes with `createElementNS`, fade the new pieces, caption under it, "Turn the page" to Theory. Test on `tests/dev-case.json` with a small test picture.
 3. [x] **Lighthouse picture (quality bar).** The main agent draws 15 layers and 5 captions. Look at it on a phone-size screen; decide who draws the rest.
 4. [x] **Shelf thumbnail and case-closed picture.**
-5. [ ] **`write-case` skill step "picture"**, and backfill cases 2 to 12 (a few at a time).
+5. [x] **`write-case` skill step "picture"** (`_brief-plate.md`), and pictures for all 13 cases (cases 2 to 12 and the demo drawn in 1.13.0). Still to do: a look at each picture on a phone, and a check that no picture shows the culprit's secret too early.
 
 **B. Haiku shelf (shipped in 1.12.0)**
 1. [x] **Engine.** `js/haiku.js` + tests, `ECONOMY.haiku`, `haiku` in state v3 (done with A1), checker for `data/haiku.json`.
 2. [x] **Shelf and slip screens** with 6 sample haiku; title link; ink and unseal animation.
-3. [ ] **Content: 35 haiku written, about 25 more wanted** (Haiku/Sonnet agents in batches of 10, then a review pass). Then the checks below.
+3. [x] **Content: 58 haiku written** (23 added in 1.13.0, winter now has 12). A few more are welcome but not needed.
 4. [x] **Good-night haiku** setting.
-5. [ ] **Checks before release:** Japanese and romaji against a reliable source, Polish by a native speaker, interpretations kept plain B1. The Japanese text, romaji, and Polish readings of all 35 haiku need a native-speaker check before they are called verified.
+5. [ ] **Checks before release:** Japanese and romaji against a reliable source, Polish by a native speaker, interpretations kept plain B1. The Japanese text, romaji, and Polish readings of all 58 haiku need a native-speaker check before they are called verified.
 
 **Open questions:** the haiku price (15 ◆) and the number of pieces (15) may change after a real-phone playthrough; a second ink tier (tiered cosmetics) is held back until we see if ink still piles up.
 

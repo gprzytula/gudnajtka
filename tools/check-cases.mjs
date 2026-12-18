@@ -131,7 +131,7 @@ function checkCase(c, entry) {
     if (!c.solution || !sus.some((s) => s.id === c.solution.suspect)) fail(id, "solution.suspect is not one of the suspects");
     if (!c.solution || !nonEmpty(c.solution.text)) fail(id, "solution.text missing");
   }
-  if (!Array.isArray(c.nights) || c.nights.length !== 5) { fail(id, "needs exactly 5 nights"); return { id, stats, words }; }
+  if (!Array.isArray(c.nights) || c.nights.length < 1 || c.nights.length > 5) { fail(id, "needs 1 to 5 nights (only the demo case may have fewer than 5)"); return { id, stats, words }; }
   const seenWords = new Map();
   c.nights.forEach((n, ni) => {
     stats.nights++;
@@ -269,7 +269,7 @@ for (const r of results) {
   const s = r.stats;
   const avg = s.core ? s.coreLen / s.core : 0;
   console.log(`CASE ${r.id}: nights ${s.nights}, pages ${s.pages}, core words ${s.core}, bonus ${s.bonus}, extras ${s.extras}, avg core length ${avg.toFixed(2)}`);
-  if (prevAvg !== null && avg < prevAvg) warn("difficulty", `${r.id} (avg core length ${avg.toFixed(2)}) is easier than earlier case ${prevId} (${prevAvg.toFixed(2)})`);
+  if (prevAvg !== null && avg < prevAvg && s.nights >= 5) warn("difficulty", `${r.id} (avg core length ${avg.toFixed(2)}) is easier than earlier case ${prevId} (${prevAvg.toFixed(2)})`);
   prevAvg = avg; prevId = r.id;
 }
 
