@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { glossKeysIn, KEY_RE } from "../js/gloss.js";
 import { rareWords, storyFields } from "./rare.mjs";
 import { validatePlate, layerCount, MAX_BYTES } from "../js/plate.js";
-import { SEASONS } from "../js/haiku.js";
+import { SEASONS, THEME_IDS } from "../js/haiku.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
@@ -210,6 +210,7 @@ function checkHaiku() {
     ids.add(h.id);
     for (const f of ["ja", "romaji", "en", "pl"]) if (!lines3(h[f])) fail(at, `${f} must be 3 non-empty lines`);
     if (!SEASONS.includes(h.season)) fail(at, `season must be one of ${SEASONS.join(", ")}`);
+    if (!THEME_IDS.includes(h.theme)) fail(at, `theme must be one of ${THEME_IDS.join(", ")}`);
     for (const f of ["poet", "life", "meaning"]) if (!nonEmpty(h[f])) fail(at, `missing ${f}`);
     if (nonEmpty(h.meaning)) {
       const n = h.meaning.trim().split(/\s+/).length;

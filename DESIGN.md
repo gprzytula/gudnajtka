@@ -367,8 +367,8 @@ Hard words in the English reading and interpretation work as tap-to-define, the 
 ### Rules
 
 - **Never required.** Haiku have no effect on puzzles, hints, difficulty or the story. They are only for spending and reading.
-- **No randomness, no pressure.** Six sealed slips are on the table at a time, taken in the file's order, with the slips of the current season (from the phone's date, no network) first. Buying one brings the next onto the table. No timers, no "daily slip", no limited offers.
-- **Sealed slips show only the season** ("a spring slip"), so the player chooses by mood, not by looking up a poem.
+- **No randomness, no pressure.** Six sealed slips are on the table at a time: the next unowned slip of each of the six themes, in the file's order. Buying one brings the next slip of the same theme into its place. A theme with nothing left is skipped and its place goes to a second slip of another theme. The season and the phone's date play no part. No timers, no "daily slip", no limited offers.
+- **Sealed slips show only the theme** ("Stillness"), so the player chooses by mood, not by looking up a poem. The six themes (`THEMES` in `js/haiku.js`): Roads and journeys, Stillness, Small creatures, Kind and funny, Moon, rain and sky, Last things (gentle endings only).
 - **Bought once.** Owning a slip means it can be read again at any time.
 - **Not enough ink:** the button reads "You need N more ◆" (same pattern as the Ink shop).
 - **Optional good-night haiku (setting "Haiku at good night", default off):** the Good night screen shows one owned haiku, English only, under the cliffhanger. It rotates and never repeats within 7 nights; with fewer than 8 owned, the one shown longest ago comes back (so the line is never empty once a haiku is owned). It does not restart the fade.
@@ -386,7 +386,7 @@ Hard words in the English reading and interpretation work as tap-to-define, the 
 
 ```json
 { "haiku": [{
-  "id": "h01", "season": "spring",
+  "id": "h01", "season": "spring", "theme": "still",
   "ja": ["古池や", "蛙飛びこむ", "水の音"],
   "romaji": ["furuike ya", "kawazu tobikomu", "mizu no oto"],
   "en": ["An old pond.", "A frog jumps in.", "The sound of water."],
@@ -405,11 +405,11 @@ Hard words in the English reading and interpretation work as tap-to-define, the 
 
 | File | Job |
 |---|---|
-| `js/haiku.js` (new, pure) | Load and validate the list; `table(S, today)` returns the 6 slips on the table; `canBuy`/`buy` (price from `ECONOMY.haiku`); good-night pick. |
+| `js/haiku.js` (new, pure) | Load and validate the list; `table(S, data)` returns the 6 slips on the table (one per theme); `canBuy`/`buy` (price from `ECONOMY.haiku`); good-night pick. |
 | `js/economy.js` | `ECONOMY.haiku = { price: 15, table: 6 }`. |
 | `js/app.js` | Shelf, slip view, title link, good-night line. |
 | `js/store.js` | v3 state (below). |
-| `tools/check-cases.mjs` | Also validates `data/haiku.json`: unique ids, 3 lines in each of `ja`, `romaji`, `en`, `pl`, a valid season, `meaning` at most 60 words, rare-word check on `en` and `meaning` against `known-words.txt` and the haiku glossary. |
+| `tools/check-cases.mjs` | Also validates `data/haiku.json`: unique ids, 3 lines in each of `ja`, `romaji`, `en`, `pl`, a valid season and theme, `meaning` at most 60 words, rare-word check on `en` and `meaning` against `known-words.txt` and the haiku glossary. |
 | `sw.js`, `pages.yml` | `data/haiku.json` in `CORE`; add `data` to the `cp` line. |
 
 ### Saved data

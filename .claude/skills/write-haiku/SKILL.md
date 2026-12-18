@@ -10,6 +10,7 @@ The haiku shelf (DESIGN.md section 10) draws from `data/haiku.json`. The book is
 ## Rules
 
 - **Only real, well-known haiku by named poets** (Bashō, Buson, Issa, Shiki, Chiyo-ni, Onitsura, Ransetsu and similar), poets who died long ago so the poems are public domain. Never invent a poem and never attribute one you are not sure of. If unsure of the Japanese or the poet, leave it out and say so.
+- Give every poem one **theme** (the mood shown on the sealed slip): roads (journeys), still (quiet single image), creatures, kind (people, children, gentle jokes), sky (moon, rain, snow, sea), last (endings, gentle only). Keep the six themes roughly balanced.
 - Keep the **season balance** (spring, summer, autumn, winter). Winter and spring are the thinnest; prefer poems that are calm, small and bedtime-friendly. Avoid grief, war and anything harsh.
 - **No duplicates.** Check the existing `en` first lines: `node -e "require('./data/haiku.json').haiku.forEach(h=>console.log(h.id,h.season,h.poet,'|',h.en.join(' / ')))"`.
 - Do the work with the main agent or one careful agent. Haiku (the model) agents are fine for drafting English and Polish, but the Japanese, romaji and poet attribution must be checked by the main agent.
@@ -18,7 +19,7 @@ The haiku shelf (DESIGN.md section 10) draws from `data/haiku.json`. The book is
 
 ```json
 {
-  "id": "h59", "season": "spring|summer|autumn|winter",
+  "id": "h59", "season": "spring|summer|autumn|winter", "theme": "roads|still|creatures|kind|sky|last",
   "ja": ["5 mora line", "7 mora line", "5 mora line"],
   "romaji": ["...", "...", "..."],
   "en": ["...", "...", "..."], "pl": ["...", "...", "..."],

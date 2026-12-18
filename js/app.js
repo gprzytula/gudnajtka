@@ -848,14 +848,14 @@ function haikuScreen() {
   const slips = h('div', 'slips');
   const info = h('div', 'shopinfo');
   const draw = () => {
-    const sealed = hk.table(S, new Date(), haikuData);
+    const sealed = hk.table(S, haikuData);
     if (picked && !sealed.some(x => x.id === picked)) picked = null;
     bal.textContent = `You have ${S.ink} ◆`;
     slips.replaceChildren(...sealed.map(x => {
-      const b = h('button', 'slip' + (picked === x.id ? ' on' : ''), h('span', 'slipseal', '封'), h('span', 'slipseason', SEASON_NAME[x.season]));
+      const b = h('button', 'slip' + (picked === x.id ? ' on' : ''), h('span', 'slipseal', '封'), h('span', 'slipseason', hk.themeName(x.theme)));
       b.type = 'button';
       b.setAttribute('aria-pressed', String(picked === x.id));
-      b.setAttribute('aria-label', 'Sealed haiku, ' + SEASON_NAME[x.season]);
+      b.setAttribute('aria-label', 'Sealed haiku, ' + hk.themeName(x.theme));
       b.onclick = () => { picked = x.id; draw(); };
       return b;
     }));

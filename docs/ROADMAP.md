@@ -42,6 +42,7 @@ Two features, built in this order. Each phase ends with tests, checker, `APP_VER
 **B. Haiku shelf (shipped in 1.12.0)**
 1. [x] **Engine.** `js/haiku.js` + tests, `ECONOMY.haiku`, `haiku` in state v3 (done with A1), checker for `data/haiku.json`.
 2. [x] **Shelf and slip screens** with 6 sample haiku; title link; ink and unseal animation.
+3. [x] **Themes (1.16.0):** each slip has a mood theme (6 themes); the shelf shows one slip per theme instead of the current season. Check on a phone that the theme names fit the slips.
 3. [x] **Content: 58 haiku written** (23 added in 1.13.0, winter now has 12). A few more are welcome but not needed.
 4. [x] **Good-night haiku** setting.
 5. [ ] **Checks before release:** Japanese and romaji against a reliable source, Polish by a native speaker, interpretations kept plain B1. The Japanese text, romaji, and Polish readings of all 58 haiku need a native-speaker check before they are called verified.
