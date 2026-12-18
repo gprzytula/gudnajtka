@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-18: **v1.20.0**, nineteen cases live: a one-night demo, then eighteen cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-18: **v1.21.0**, twenty-one cases live: a one-night demo, then twenty cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -21,6 +21,8 @@ Status as of 2026-12-18: **v1.20.0**, nineteen cases live: a one-night demo, the
 16. The Otter of Saltwick Pier (seaside pier)
 17. The Treble Rope of Larkwell Tower (village bell tower)
 18. The Hall Cupboard at Thistleby School (village school)
+19. The Silver Mouthpiece of Pennywell Band (village brass band)
+20. The Bell of Tram Nine at Pennerby Depot (heritage tram depot)
 
 Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-plate.mjs` (joins captions). Skills: `write-case` (with `_brief-plate.md`) and `write-haiku`.
 
@@ -29,7 +31,7 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 ## Next up
 
 1. **Native-speaker Polish check** (list in "Polish to check" below). One short pass by a native speaker.
-2. **Next cases (14+).** Case 15, The Quilt Square at Meadowby Hall, shipped in 1.17.0 (Polish to check: SLAVE "harować", AGED, PLOVER, POLAR). Case 16, The Otter of Saltwick Pier, shipped in 1.18.0. Case 17, The Treble Rope of Larkwell Tower, shipped in 1.19.0 (Polish to check: TREBLE, SCORES, RIOTS, SENATE, TUFT, BLIND, PLEASE). Case 18, The Hall Cupboard at Thistleby School, shipped in 1.20.0 (word pool is thin: avg core length 5.53, so the difficulty WARN is expected; longer-word plans may need a lower --avg or fewer reuse gaps). Plan case 19 next. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
+2. **Next cases (14+).** Case 15, The Quilt Square at Meadowby Hall, shipped in 1.17.0 (Polish to check: SLAVE "harować", AGED, PLOVER, POLAR). Case 16, The Otter of Saltwick Pier, shipped in 1.18.0. Case 17, The Treble Rope of Larkwell Tower, shipped in 1.19.0 (Polish to check: TREBLE, SCORES, RIOTS, SENATE, TUFT, BLIND, PLEASE). Case 18, The Hall Cupboard at Thistleby School, shipped in 1.20.0 (word pool is thin: avg core length 5.53, so the difficulty WARN is expected; longer-word plans may need a lower --avg or fewer reuse gaps). Cases 19 and 20 shipped in 1.21.0. **The wheel planner is now out of words** (it finds no plan even at a very low --avg, because words from the last 9 cases and other drafts are excluded). Before case 21, either lower REUSE_GAP in tools/wordkit.mjs and tools/check-cases.mjs, or add words to tools/words.txt. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
 3. **A real bedtime playthrough on the phone**, of a case other than the lighthouse (The Snowbound Bookshop has only been played in a desktop browser). Note word difficulty, ink balance, story length, and whether it makes you sleepy.
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
@@ -81,6 +83,8 @@ Words whose Polish translation should get a native-speaker look.
 - **Pier (case 16):** SMASH "rozbijać się", MARSHES "mokradła", SAINT, TEASING, FINDER, FORMAL, SLOTH, SIEGE, SURLY; glossary canvas, chestnut, gadget, mechanic, trolley.
 - **Chimes (case 17):** TREBLE "najwyższy dzwon", SCORES "mnóstwo", RIOTS "feeria barw", BEER (ginger beer in the text), PLEASE, PALED, CRANE, RIDGE, BLIND "roleta", STERN, TUFT, sally.
 - **School (case 18):** WILDER, WIRED, ROOST, MOST, SODA "chleb sodowy", BEARD, DIET, MORALLY, STAID, SENT, ROLL, MATCH, STOMACH, RAID, PLANE, MEANT, ROARED, HEATER, BORDER, boarder "wychowanek internatu".
+- **Brassband (case 19):** TRAMPS, SPAR, SPRITE, LUNAR, FLING, JACKS (the game), SKATE, PUTTER, TEMPT, RAVING, FEVER, BELLOWS "miech", harmonium.
+- **Tramdepot (case 20):** ITCHES, CLOTHE, BRAY, TREATY, TERM, TRIM, ROBE, PATCHED, COSTUME, CUSTOM, TOKEN, FINED, WHILST, WHITES, DIVERS, SLIPPER, PERIL, FEASTS, bowler, curator.
 - **Cases 3-12, core and bonus words:** PIERCE, SPORE, SLIDE "szkiełko", WHINE, vicar, sachet, reels, taped, planted, HAVE, DENT, URGES, SLAB, BAT, LIVEN, TEENS, SHINGLE, RAVE "impreza", GOWN, STOLE, SPITE "przekora", PLAID, flask, DISPLAY, HEIST, TASTE, LINED, LADEN, SHARP, SPEAR, VENTS, STEED "rumak, wierzchowiec", TRUDGE "wlec się, brnąć", LODGE, SNARED "zaczepił się", RALLY, RETAIL "detaliczny", stagehand "pracownik techniczny sceny", lockside "brzeg przy śluzie".
 - **Shared extras in `tools/dict.json`:** ACE, GLEN, TUNER, CAPE, SLUMP, TUCKS, RIOT, FONDEST, rouge, ACRE, LEASE, STUB "ogryzek", CRAFT "łódź".
 

@@ -1,0 +1,510 @@
+{
+  "id": "tramdepot",
+  "title": "The Bell of Tram Nine at Pennerby Depot",
+  "suspects": [
+    { "id": "ivor", "name": "Mr Ivor Banks", "line": "The tram driver, who wears a grey bowler hat." },
+    { "id": "rosalind", "name": "Mrs Rosalind Haldane", "line": "The costume maker, who keeps her room locked." },
+    { "id": "juno", "name": "Ms Juno Castell", "line": "The dance teacher, whose class meets in the depot hall." },
+    { "id": "quentin", "name": "Mr Quentin Alder", "line": "The engineer, who looks after the old tram batteries." }
+  ],
+  "solution": {
+    "suspect": "rosalind",
+    "text": "Rosalind Haldane took the bell, and she did it for Mr Kettle. It was his last Open Day after forty years, and she wanted to give him a bright bell with a brass plate that says thank you. She had a key to the side door, and only she had a key to the costume room. At quarter past nine on Thursday, the night porter saw a lamp at the side door and a woman with a round blue hat box. She hid the bell in the locked costume room and polished it there. Ivor was on his bus to his sister's at quarter past seven. Juno left in the minibus at quarter past eight and has no key. Quentin signed the hotel key book at ten to nine."
+  },
+  "nights": [
+    {
+      "intro": "You walk into Pennerby Tram Depot on a bright, cold Friday morning. The old brick shed smells of oil and tea, and three tram tracks shine in the light from the open doors. Mr Kettle, the curator, waits for you by the hall. Tomorrow is Open Day, and it is his last one after forty years. He asks if you can help him, because something is missing and he is worried. You can hear the clock chime in the hall, but the trams are quiet today. You take a deep breath, sit down with a cup of tea, and listen to his story. The morning is calm, and you feel ready to help.",
+      "cliffhanger": "Outside, the side door by the costume room is shut, and its lock shows no mark.",
+      "plate": {"title":"The depot at morning","text":"A long brick shed stands beside the tram tracks. Its pitched roof sits low over the yard, and the cold morning light falls across the stones. Nothing has gone wrong yet. The depot waits quietly for its Open Day, and the air smells of oil and tea."},
+      "pages": [
+        {
+          "wheel": "PERITM",
+          "text": "I came in early and saw the Open Day {PERMIT} pinned to the wall by the door. A kitchen {TIMER} ticked on the tea table while Mr Kettle sat with his cup. He told me the bell of Tram 9 was gone, the only {ITEM} missing from the depot. Open Day was set for Saturday at ten, and it was going to be his last after a long {TERM} of forty years.",
+          "words": {
+            "PERMIT": { "type": "noun", "def": "an official paper that allows you to do something", "ex": "You need a permit to park in this street.", "pl": "pozwolenie, zezwolenie" },
+            "TIMER": { "type": "noun", "def": "a clock that counts down time for you", "ex": "The timer rang when the eggs were ready.", "pl": "minutnik, timer" },
+            "ITEM": { "type": "noun", "def": "one thing from a set or a list", "ex": "Each item on the list was checked twice.", "pl": "przedmiot, rzecz" },
+            "TERM": { "type": "noun", "def": "a fixed period of time spent doing a job", "ex": "She had a three-year term as mayor.", "pl": "kadencja, okres" }
+          },
+          "bonus": { "word": "TRIM", "line": "The green paint trim on the empty bell frame still looked bright.", "type": "noun", "def": "a decorative edge or border", "ex": "The dress had a trim of gold lace.", "pl": "wykończenie, lamówka, obramowanie" },
+          "extras": {
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIT": { "def": "a deep hole in the ground", "pl": "dół, jama" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TIP": { "def": "a helpful hint, or the pointed end of something", "pl": "wskazówka, koniuszek" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
+            "TIME": { "def": "What clocks show; hours and minutes.", "pl": "czas" },
+            "TIRE": { "def": "To become sleepy or without energy.", "pl": "męczyć się, zmęczyć" },
+            "TRIP": { "def": "A journey to a place and back again.", "pl": "wycieczka, wyjazd" },
+            "MERIT": { "def": "A good quality that deserves praise.", "pl": "zaleta, zasługa" },
+            "PRIME": { "def": "Most important; first in importance.", "pl": "główny, najważniejszy" }
+          }
+        },
+        {
+          "wheel": "WOELBR",
+          "text": "Mr Ivor Banks, who drives Tram 9, lifted his grey {BOWLER} to say good morning. He rested his {ELBOW} on the tram door and said the bell had hung on the tram for years. A cold wind began to {BLOW} through the hall, so I shut the big doors. A long red {ROBE} hung by the costume room door, and that room was locked.",
+          "words": {
+            "BOWLER": { "type": "noun", "def": "a round hard hat with a low top", "ex": "The old man wore a black bowler to church.", "pl": "melonik, kapelusz melonik" },
+            "ELBOW": { "type": "noun", "def": "the joint in the middle of your arm", "ex": "He hurt his elbow when he fell off his bike.", "pl": "łokieć" },
+            "BLOW": { "type": "verb", "def": "to move air in a strong, steady way", "ex": "The wind began to blow across the field.", "pl": "dmuchać, wiać" },
+            "ROBE": { "type": "noun", "def": "a long, loose piece of clothing", "ex": "She put on a long robe after her bath.", "pl": "szata, długi strój" }
+          },
+          "bonus": { "word": "BREW", "line": "Mr Kettle made a brew of strong tea, and he said the bell was the oldest part of Tram 9.", "type": "noun", "def": "a drink made by soaking leaves in hot water", "ex": "The herbal brew smelled sweet and warm.", "pl": "napar, zaparzona herbata" },
+          "extras": {
+            "LOW": { "def": "not high; near the ground", "pl": "niski" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "OWL": { "def": "a night bird with large eyes that hoots", "pl": "sowa" },
+            "ROB": { "def": "to steal from a person or place", "pl": "okraść, obrabować" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "WEB": { "def": "a net of threads made by a spider; the internet", "pl": "pajęczyna; sieć" },
+            "BOWL": { "def": "A deep round dish for food or water.", "pl": "miska" },
+            "ROLE": { "def": "the job or part that a person has", "pl": "rola, funkcja" },
+            "WORE": { "def": "Past tense of wear.", "pl": "nosił, miał na sobie" },
+            "BELOW": { "def": "in a lower place than something", "pl": "poniżej, pod" },
+            "LOWER": { "def": "Less high or less bright.", "pl": "niżej, słabiej" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        },
+        {
+          "wheel": "ETLLAB",
+          "text": "A poster on the wall advertised the {BALLET} class of Ms Juno Castell, which met in the hall on Thursdays. On the display {TABLE} lay some old photos, and a small paper {LABEL} gave the name of Tram 9. The {BELL} itself was missing, and only its empty frame hung on the tram.",
+          "words": {
+            "BALLET": { "type": "noun", "def": "a style of dance with graceful, careful movements", "ex": "She went to ballet class every Thursday.", "pl": "balet" },
+            "TABLE": { "type": "noun", "def": "a piece of furniture with a flat top and legs", "ex": "We ate dinner at the kitchen table.", "pl": "stół, stolik" },
+            "LABEL": { "type": "noun", "def": "a small piece of paper or card with words on it", "ex": "The jar had a label that said honey.", "pl": "etykieta, metka" },
+            "BELL": { "type": "noun", "def": "a metal object that rings when it is hit", "ex": "The church bell rang at noon.", "pl": "dzwon, dzwonek" }
+          },
+          "bonus": { "word": "ABLE", "line": "Mr Kettle was able to find only two small metal screws on the floor.", "type": "adjective", "def": "having the skill, time or power to do something", "ex": "I am able to swim across the lake.", "pl": "zdolny, w stanie" },
+          "extras": {
+            "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
+            "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LAB": { "def": "a room for scientific work or tests", "pl": "laboratorium" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "BALL": { "def": "A round object used in games.", "pl": "piłka" },
+            "BEAT": { "def": "To do better than someone else in a game or a contest.", "pl": "pokonać, wygrać z" },
+            "BELT": { "def": "a strip of cloth or leather worn around the waist", "pl": "pas" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
+            "TALE": { "def": "A story, often a short one.", "pl": "opowieść, historia" },
+            "TALL": { "def": "Higher than usual.", "pl": "wysoki" },
+            "TELL": { "def": "To say something to someone.", "pl": "mówić, powiedzieć" },
+            "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "The mist is lifting from the yard of Pennerby Tram Depot, and the Friday afternoon is grey and quiet. You are here to help, and now you have four people to ask about the missing bell. Mr Kettle has gone to sit in his small office, tired after the morning's searching. Outside, the tram lines shine in the thin light. You take out your notebook and start with the simplest question: who saw the bell last? The answer is not as simple as it sounds, but you have time. Nobody is hurrying you. The old clock on the wall ticks slowly above the hall, and each answer you find brings a little more calm.",
+      "cliffhanger": "Behind the costume room door, you hear a soft tap, tap, tap, and then it stops.",
+      "plate": {"title":"The arched doorway","text":"A wide arched doorway opens in the side of the shed. The brick lines run along the wall, neat and even. Across the road, a small hotel stands with its windows dark. Nobody is at its desk yet. Everything is calm, except the bell that is still missing."},
+      "pages": [
+        {
+          "wheel": "ECISMHT",
+          "text": "Tess, a ballet pupil of about eight, told me the bell was on the tram that Thursday. She rang it once, just after the clock's {CHIMES} struck eight. 'This wool {ITCHES} my neck,' she said, pulling at her collar. Then the class packed up, and the depot went quiet. Her coat lay folded in a small {CHEST} by the tram step, and the last of the {MIST} was lifting over the tracks.",
+          "words": {
+            "CHIMES": { "type": "noun", "def": "the ringing sound that a clock or bell makes", "ex": "The chimes of the church clock could be heard across the village.", "pl": "dźwięk dzwonów, bicie zegara" },
+            "ITCHES": { "type": "verb", "def": "makes your skin feel rough and annoying, so you want to scratch it", "ex": "The label inside my shirt itches when I get hot.", "pl": "swędzi, swędzić" },
+            "CHEST": { "type": "noun", "def": "a large box with a lid, used to store things", "ex": "The spare blankets are kept in a wooden chest at the end of the bed.", "pl": "skrzynia, kufer" },
+            "MIST": { "type": "noun", "def": "a thin cloud of tiny drops of water, close to the ground", "ex": "A thin mist covered the fields at dawn.", "pl": "mgiełka, lekka mgła" }
+          },
+          "bonus": { "word": "THEM", "line": "Tess left with them at quarter past eight, and the bell was still on the tram.", "type": "pronoun", "def": "the people or things we have already talked about", "ex": "I gave them the tickets at the gate.", "pl": "ich, im" },
+          "extras": {
+            "HIM": { "def": "Used for a man or boy after a verb.", "pl": "jego, jemu, go" },
+            "HIS": { "def": "Belonging to him.", "pl": "jego" },
+            "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "ITCH": { "def": "an uncomfortable feeling that makes you scratch", "pl": "swędzenie" },
+            "ITEM": { "def": "one thing from a set or a list", "pl": "przedmiot, rzecz" },
+            "MICE": { "def": "small animals with long tails (more than one mouse)", "pl": "myszy" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "STEM": { "def": "The long part of a plant that holds the flowers.", "pl": "łodyga" },
+            "THIS": { "def": "the one here", "pl": "ten, ta, to" },
+            "TIME": { "def": "What clocks show; hours and minutes.", "pl": "czas" },
+            "HEIST": { "def": "A bold plan to steal something valuable.", "pl": "skok, napad" },
+            "CHEMIST": { "def": "A shop or person that sells medicine.", "pl": "aptekarz, apteka" },
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" }
+          }
+        },
+        {
+          "wheel": "ECOSTLH",
+          "text": "Mr Quentin Alder, a visiting engineer, stayed at the Crown Hotel, because all the town's {HOTELS} were full. He called across the depot hall, and an {ECHO} came back from the walls. He said the bell was loose and should be taken off the tram. Mrs Haldane had planned to {CLOTHE} the volunteers in old uniforms. He was sorry about the {LOST} bell.",
+          "words": {
+            "HOTELS": { "type": "noun", "def": "buildings where you pay to sleep for a night or more", "ex": "The hotels near the station were all booked for the weekend.", "pl": "hotele" },
+            "ECHO": { "type": "noun", "def": "a sound that comes back to you after it hits a wall or a hill", "ex": "Her voice made an echo in the empty church.", "pl": "echo" },
+            "CLOTHE": { "type": "verb", "def": "to put clothes on someone; to dress someone", "ex": "The school will clothe the children for the cold winter.", "pl": "ubierać, ubrać (kogoś)" },
+            "LOST": { "type": "adjective", "def": "not in the place where it should be; you cannot find it", "ex": "She found her lost gloves under the bench.", "pl": "zagubiony, zgubiony" }
+          },
+          "bonus": { "word": "COST", "line": "A new bell would cost a lot, and Mr Kettle wanted the old one.", "type": "verb", "def": "to need a certain amount of money to buy or make something", "ex": "A ticket to the city centre costs two pounds.", "pl": "kosztować" },
+          "extras": {
+            "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
+            "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "HOLE": { "def": "An empty space in something.", "pl": "dziura" },
+            "HOSE": { "def": "A long soft pipe that carries water.", "pl": "wąż ogrodowy, szlauch" },
+            "HOST": { "def": "A person who has guests at their home.", "pl": "gospodarz" },
+            "LEST": { "def": "so that something bad does not happen", "pl": "aby nie" },
+            "LOSE": { "def": "To not be able to find something; or to not win.", "pl": "zgubić; przegrać" },
+            "SHOE": { "def": "A covering you wear on your foot, usually with a hard sole.", "pl": "but, pantofel" },
+            "SHOT": { "def": "A try at something, or one photograph.", "pl": "próba; ujęcie" },
+            "SLOT": { "def": "a narrow opening for putting something in", "pl": "szczelina, otwór" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "TOES": { "def": "More than one toe.", "pl": "palce u nóg" },
+            "CHEST": { "def": "The front part of the body between your neck and your stomach.", "pl": "klatka piersiowa" },
+            "CLOSE": { "def": "To shut something; or near.", "pl": "zamykać; blisko" }
+          }
+        },
+        {
+          "wheel": "BTETYRA",
+          "text": "Mr Kettle and Mr Alder locked the main doors at half past eight that Thursday. The history panel in the hall described the old {TREATY} of 1893 between the town and the tram company. Mr Banks said he would never {BETRAY} the depot to anyone. A donkey in the next field began to {BRAY}, and rain {BEAT} on the tin roof.",
+          "words": {
+            "TREATY": { "type": "noun", "def": "a formal written agreement between two groups", "ex": "The two clubs signed a treaty to share the sports field.", "pl": "traktat, układ" },
+            "BETRAY": { "type": "verb", "def": "to harm someone who trusts you, by being disloyal or secret", "ex": "A good friend would never betray your secrets.", "pl": "zdradzić, zdradzać" },
+            "BRAY": { "type": "verb", "def": "to make the loud, harsh cry of a donkey", "ex": "The donkey began to bray when it saw the carrots.", "pl": "ryczeć (o osiołku)" },
+            "BEAT": { "type": "verb", "def": "to hit something again and again", "ex": "Waves beat against the rocks all night.", "pl": "bić, uderzać" }
+          },
+          "bonus": { "word": "BATTERY", "line": "Mr Alder said his battery trolley ran flat, so he stayed late until half past eight.", "type": "noun", "def": "a box that stores electricity to power a machine or vehicle", "ex": "The electric bike needs a new battery.", "pl": "bateria, akumulator" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "BAR": { "def": "a long piece of wood or metal; a place to buy drinks", "pl": "drąg, bar" },
+            "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
+            "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TRY": { "def": "To make an effort to do something.", "pl": "próbować" },
+            "BARE": { "def": "Empty, with nothing covering it.", "pl": "goły, nagi" },
+            "BEAR": { "def": "A large, furry animal; also a soft toy shaped like one.", "pl": "niedźwiedź, miś" },
+            "RATE": { "def": "How fast or how often something happens; a price.", "pl": "tempo; stawka" },
+            "TEAR": { "def": "A drop of water that falls from your eye; to pull apart.", "pl": "łza; rozrywać" },
+            "TRAY": { "def": "A flat board for carrying cups and plates.", "pl": "taca, tacka" },
+            "YEAR": { "def": "Twelve months.", "pl": "rok" },
+            "TREAT": { "def": "Something nice that you get or give, often a sweet food.", "pl": "smakołyk, poczęstunek" },
+            "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "The tram yard is quiet in the gold light of late afternoon. You stand by the old brick wall and let your thoughts settle, one at a time. Somewhere a clock chimes, slow and round, and the sound fills the shed. You do not need to hurry tonight. Each person you met today had a reason to be here, and each has told you a small part of the story. You look at the green and cream tram, and at the empty frame where its bell should be. The pieces are starting to fit together. Your shoulders drop, and your breathing slows. It is a good time to sit still and let the day go quiet.",
+      "cliffhanger": "Across the road, the night porter of the Crown Hotel switches on his desk lamp and waits for you.",
+      "plate": {"title":"Tram Nine waits","text":"Tram Nine stands on the rails in front of the arched doorway. It is green and cream, with a row of windows along its side. Behind it, the clock tower rises over the High Street, its round face quiet in the grey light. The tram is ready to go, but it is not going anywhere today."},
+      "pages": [
+        {
+          "wheel": "HPCTADE",
+          "text": "Mr Banks's coat was {PATCHED} at the elbow, and his grey bowler hat sat on his knee. He had taken the 7:15 bus to his sister's on Thursday, and he came back at eight on Friday. The ticket stub was still in his coat pocket. His brown hat box was {CHEAP} and light, with a dented lid. Mr Kettle {PACED} beside the tram pit and measured its {DEPTH} with a long stick.",
+          "words": {
+            "PATCHED": { "type": "adjective", "def": "mended with a piece of cloth", "ex": "The old towel was patched in three places.", "pl": "załatany, połatany" },
+            "CHEAP": { "type": "adjective", "def": "low in price, not expensive", "ex": "She bought a cheap pair of shoes.", "pl": "tani, tania" },
+            "PACED": { "type": "verb", "def": "walked up and down many times, often when worried", "ex": "She paced the room while she waited for the call.", "pl": "chodził tam i z powrotem, krążył" },
+            "DEPTH": { "type": "noun", "def": "how deep something is, from the top to the bottom", "ex": "The depth of the lake is ten metres.", "pl": "głębokość" }
+          },
+          "bonus": { "word": "HEAD", "line": "At quarter past seven, he stood at the head of the bus queue.", "type": "noun", "def": "the front part of a line of people", "ex": "He stood at the head of the queue.", "pl": "czoło, przód (kolejki)" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "ACHE": { "def": "a continuous pain in part of the body", "pl": "ból" },
+            "CAPE": { "def": "A loose coat with no sleeves, worn over the shoulders.", "pl": "peleryna" },
+            "CHAT": { "def": "to talk in a friendly, informal way", "pl": "gawędzić, pogadać" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "EACH": { "def": "every one of a group, taken one by one", "pl": "każdy" },
+            "HATE": { "def": "To dislike something very much.", "pl": "nienawidzić" },
+            "HEAP": { "def": "a pile of things", "pl": "stos, kupa" }
+          }
+        },
+        {
+          "wheel": "MUTCEOS",
+          "text": "Mrs Haldane unlocked the room, and she showed me a dress from an old {COSTUME} parade. The children had painted {COMETS} across the ceiling, bright as stars. It was the {CUSTOM} for everyone to dress up on Open Day, she said. She kept her hats in round blue boxes, and only her key opened the room. Three keys opened the side door, and a paper {MOUSE} sat on the shelf.",
+          "words": {
+            "COSTUME": { "type": "noun", "def": "clothes that someone wears to look like a character", "ex": "She wore a pirate costume to the party.", "pl": "strój, kostium" },
+            "COMETS": { "type": "noun", "def": "bright objects in space with a long tail of light", "ex": "We watched a comet cross the night sky.", "pl": "komety" },
+            "CUSTOM": { "type": "noun", "def": "something that people in a place have always done", "ex": "It is the custom to bring flowers to a wedding.", "pl": "zwyczaj" },
+            "MOUSE": { "type": "noun", "def": "a small animal with a long tail, or a toy like one", "ex": "A mouse ran under the kitchen table.", "pl": "mysz" }
+          },
+          "bonus": { "word": "CUTE", "line": "Mrs Haldane smiled at a cute little toy and said that she and Mr Alder each had a key too.", "type": "adjective", "def": "pretty or sweet in a charming way", "ex": "The kitten was so cute.", "pl": "słodki, uroczy" },
+          "extras": {
+            "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
+            "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "COME": { "def": "To move towards a person or place.", "pl": "przychodzić" },
+            "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
+            "MOST": { "def": "the largest part of a group; more than half", "pl": "większość, najwięcej" },
+            "MUST": { "def": "Used when something is needed or very important.", "pl": "musieć" },
+            "MUTE": { "def": "a small device that makes a musical instrument quieter", "pl": "tłumik" },
+            "SOME": { "def": "A number or amount of something.", "pl": "trochę, kilka" },
+            "STEM": { "def": "The long part of a plant that holds the flowers.", "pl": "łodyga" },
+            "TOES": { "def": "More than one toe.", "pl": "palce u nóg" },
+            "SCOUT": { "def": "a young member of a group that learns outdoor skills and helps others", "pl": "harcerz, harcerka" }
+          }
+        },
+        {
+          "wheel": "TRWEKON",
+          "text": "Ms Castell showed me an old {NETWORK} map of the tram lines on the hall wall. A brass {TOKEN} from the tram company sat in the glass case below it. Mr Kettle had been {WOKEN} very early on Friday, and he looked tired. From the yard, I could see the clock {TOWER} over the High Street. Ms Castell had no key to the side door, and her minibus left at quarter past eight with all the children.",
+          "words": {
+            "NETWORK": { "type": "noun", "def": "a system of lines or routes that connect many places", "ex": "The bus network reaches every village.", "pl": "sieć (np. linii)" },
+            "TOKEN": { "type": "noun", "def": "a small metal coin or piece used instead of money", "ex": "He put a token in the machine to ride the bus.", "pl": "żeton" },
+            "WOKEN": { "type": "verb", "def": "made to wake up from sleep", "ex": "The baby was woken by the thunder.", "pl": "obudzony" },
+            "TOWER": { "type": "noun", "def": "a tall, narrow building, often part of a church or castle", "ex": "The castle tower has a view of the sea.", "pl": "wieża" }
+          },
+          "bonus": { "word": "TOWN", "line": "The minibus took the class back to town at quarter past eight.", "type": "noun", "def": "a place with houses, shops and a centre, smaller than a city", "ex": "We walked into town to buy bread.", "pl": "miasto, miasteczko" },
+          "extras": {
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NEW": { "def": "Not old.", "pl": "nowy" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "NOW": { "def": "At this time.", "pl": "teraz" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "OWN": { "def": "To have something that belongs to you.", "pl": "posiadać; własny" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "TWO": { "def": "the number 2", "pl": "dwa, dwie" },
+            "WET": { "def": "Covered with water.", "pl": "mokry" },
+            "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
+            "KNOW": { "def": "To have something in your mind as a fact.", "pl": "wiedzieć, znać" },
+            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
+            "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
+            "TONE": { "def": "The quality of a sound, for example warm or sharp.", "pl": "barwa, ton" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "The evening settles over Pennerby. Lamps come on along the High Street, and the air smells of rain and wet leaves. You walk beside the clerk across the road to the Crown Hotel, where the desk lamp is warm and the clock ticks softly on the wall. A quiet man with kind eyes sits behind the desk, and he has watched the depot for many years. You take a slow breath and let your shoulders drop. Nothing here is rushed. The worries of the day grow smaller in the warm light, and you feel ready to listen.",
+      "cliffhanger": "Back in the hall, a faint smell of brass polish drifts from the costume room.",
+      "plate": {"title":"The empty bell frame","text":"Tram Nine has a bell frame at its front end, and the frame is empty. Two posts and a bar stand where the bell should hang. A small door waits in the side of the tram, and the wheels rest on the rails. A lamp post stands near the depot, unlit for now."},
+      "pages": [
+        {
+          "wheel": "ROACLSL",
+          "text": "I crossed the road to the Crown Hotel and spoke to Mr Pomfrey at the desk. A pile of clean {COLLARS} lay on the counter beside him. A small {SOLAR} lamp on the sill had soaked up the sun all day. A gift basket tied with a {CORAL} pink ribbon sat near the door. He was reading the {LOCAL} paper, and he looked up at every passing car.",
+          "words": {
+            "COLLARS": { "type": "noun", "def": "the part of a shirt that goes round the neck", "ex": "He buttoned the collars of the clean shirts.", "pl": "kołnierze, kołnierzyki" },
+            "SOLAR": { "type": "adjective", "def": "using the light and heat of the sun", "ex": "The garden path has solar lights that glow at night.", "pl": "słoneczny, solarny" },
+            "CORAL": { "type": "adjective", "def": "a pinkish orange colour", "ex": "She wore a coral necklace to the party.", "pl": "koralowy, koralowo-różowy" },
+            "LOCAL": { "type": "adjective", "def": "from or about the town or area where you live", "ex": "The local shop sells fresh bread every morning.", "pl": "lokalny, miejscowy" }
+          },
+          "bonus": { "word": "COAL", "line": "The old coal store hid the lane, but not the side door.", "type": "noun", "def": "a black rock that burns and gives heat", "ex": "We filled the bucket with coal for the winter fire.", "pl": "węgiel" },
+          "extras": {
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "ALSO": { "def": "As well; too.", "pl": "także, też" },
+            "CALL": { "def": "A talk on the telephone.", "pl": "telefon, rozmowa telefoniczna" },
+            "ORAL": { "def": "Spoken, not written.", "pl": "ustny" },
+            "ROLL": { "def": "something rolled up into the shape of a tube", "pl": "rolka, zwój" },
+            "SCAR": { "def": "a mark left on the skin after a cut has healed", "pl": "blizna" },
+            "SOAR": { "def": "To rise high into the sky, or to grow very quickly.", "pl": "szybować, wzbijać się" },
+            "CAROL": { "def": "a Christmas song", "pl": "kolęda" },
+            "CAROLS": { "def": "Religious songs, often sung by a group, at church or a festival.", "pl": "kolędy" },
+            "COLLAR": { "def": "The part of a coat or shirt that goes round the neck.", "pl": "kołnierz" },
+            "LOCALS": { "def": "People who live in a particular place.", "pl": "miejscowi" },
+            "SCROLL": { "def": "A long roll of paper with writing on it.", "pl": "zwój" },
+            "OARS": { "def": "Long flat poles used to row a boat.", "pl": "wiosła" }
+          }
+        },
+        {
+          "wheel": "ENFDEID",
+          "text": "I read the key book, which lay open on the desk. The rules were clearly {DEFINED} on its first page. Mr Alder had signed the book at ten to nine on Thursday, and the time was {INDEED} written neatly. Late guests were {FINED} if they came back after the gate was shut. Mr Alder had no reason to {DEFEND} himself, because his name was written there.",
+          "words": {
+            "DEFINED": { "type": "adjective", "def": "stated clearly and exactly", "ex": "The job has clearly defined rules for every shift.", "pl": "określone, jasno zdefiniowane" },
+            "INDEED": { "type": "adverb", "def": "really or in fact; used to add emphasis", "ex": "It was indeed a long and tiring day.", "pl": "rzeczywiście, istotnie" },
+            "DEFEND": { "type": "verb", "def": "to protect someone or something from attack or blame", "ex": "The lawyer tried to defend her client in court.", "pl": "bronić, bronić się" },
+            "FINED": { "type": "verb", "def": "made to pay money as a punishment", "ex": "He was fined for parking on the yellow line.", "pl": "ukarany grzywną, ukarana grzywną" }
+          },
+          "bonus": { "word": "FIND", "line": "Mr Pomfrey could find the right page in a moment.", "type": "verb", "def": "to see or get something you were looking for", "ex": "I cannot find my keys anywhere.", "pl": "znaleźć, odnaleźć" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
+            "FEE": { "def": "Money you pay for a service.", "pl": "opłata" },
+            "DEED": { "def": "Something a person does; an act.", "pl": "czyn" },
+            "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
+            "FEED": { "def": "To give food to a person or animal.", "pl": "karmić" },
+            "FINE": { "def": "Very good; or thin; or well.", "pl": "dobry, świetny; cienki" },
+            "NEED": { "def": "to have to have something in order to do a task", "pl": "potrzeba; potrzebować" },
+            "ENDED": { "def": "Came to a finish.", "pl": "skończył się" },
+            "DENIED": { "def": "Said that something was not true.", "pl": "zaprzeczył" }
+          }
+        },
+        {
+          "wheel": "LWTHSEI",
+          "text": "Mr Pomfrey told me what he saw at quarter past nine. He had been sorting the coloured shirts from the {WHITES} when the kettle began to {WHISTLE}. He turned back to the window, and a lamp was shining at the depot side door. A woman with a round blue hat box stood in the light, but he could not make out her face. He watched her {WHILST} she stood there, and after a {WHILE} she walked away.",
+          "words": {
+            "WHISTLE": { "type": "verb", "def": "to make a high sound by blowing air through the lips or a small opening", "ex": "The kettle began to whistle when the water boiled.", "pl": "gwizdać, gwizdnąć" },
+            "WHILST": { "type": "conjunction", "def": "during the time that something else happens", "ex": "She sang softly whilst she cooked the soup.", "pl": "podczas gdy, podczas kiedy" },
+            "WHITES": { "type": "noun", "def": "white clothes or sheets that are washed together", "ex": "Wash the whites on a hot setting.", "pl": "białe pranie, białe rzeczy" },
+            "WHILE": { "type": "noun", "def": "a period of time", "ex": "Please wait a while before you open the box.", "pl": "chwila, jakiś czas" }
+          },
+          "bonus": { "word": "TILE", "line": "She stepped on a loose tile by the side step, and the lamp swung.", "type": "noun", "def": "a flat square piece of clay or stone used to cover floors or roofs", "ex": "The kitchen floor has blue and white tiles.", "pl": "płytka, dachówka" },
+          "extras": {
+            "HIS": { "def": "Belonging to him.", "pl": "jego" },
+            "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "WET": { "def": "Covered with water.", "pl": "mokry" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "LEST": { "def": "so that something bad does not happen", "pl": "aby nie" },
+            "LIST": { "def": "A series of names or things written one under another.", "pl": "lista, spis" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "STEW": { "def": "food cooked slowly in liquid with meat and vegetables", "pl": "gulasz" },
+            "THIS": { "def": "the one here", "pl": "ten, ta, to" },
+            "WEST": { "def": "The direction where the sun goes down.", "pl": "zachód" },
+            "WISE": { "def": "having good judgement from knowledge and experience", "pl": "mądry" },
+            "WISH": { "def": "a strong wanting for something; to want", "pl": "życzenie, życzyć" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Saturday morning, and Open Day has finally come. You sit at the clerk's table in the depot hall, with a warm cup of tea beside the logbook. The smell of cake drifts across the room. Drivers in old uniforms walk past you, talking quietly. Mr Kettle moves slowly between the tables, shaking hands with everyone. Today is his last Open Day after forty years. The bell of Tram 9 is still missing, but the morning feels gentle and calm. You take a slow breath and write the date at the top of the page. Nothing needs to be rushed. Everything is in its place, and you feel ready for whatever the day will bring.",
+      "cliffhanger": "At ten to ten, someone knocks softly on the costume room door.",
+      "plate": {"title":"Lamp by the side door","text":"At the far end of the shed is a small side door. A little lamp glows above it, warm and low. Across the road, one hotel window is now lit. The costume room is out of sight, and the hall is quiet on Open Day morning. The night is calm, and every light is steady."},
+      "pages": [
+        {
+          "wheel": "RRSIDVE",
+          "text": "Mr Kettle had checked every room in the depot, except the locked costume room. The {DRIVERS} arrived early, dressed in old tram uniforms. The {RIDERS} queued outside in the cold, waiting for the first tram. A map on the wall showed the {RIVERS} that the trams once crossed. One poster showed a pool full of {DIVERS} jumping from the board.",
+          "words": {
+            "DRIVERS": { "type": "noun", "def": "people who drive a vehicle, such as a tram or a bus", "ex": "The drivers checked the brakes before the first trip.", "pl": "motorniczowie, kierowcy" },
+            "RIDERS": { "type": "noun", "def": "people who travel on a bus, train or tram", "ex": "The riders sat by the window and watched the town go past.", "pl": "pasażerowie, podróżni" },
+            "RIVERS": { "type": "noun", "def": "large streams of fresh water that flow into a lake or the sea", "ex": "The rivers in the north are wide and slow.", "pl": "rzeki" },
+            "DIVERS": { "type": "noun", "def": "people who swim under water, often with special equipment", "ex": "The divers went down into the clear blue water.", "pl": "nurkowie, płetwonurkowie" }
+          },
+          "bonus": { "word": "SIDE", "line": "The costume room was at the SIDE of the hall, behind its own lock.", "type": "noun", "def": "a part of something that is not the front or the back", "ex": "They parked the car at the side of the road.", "pl": "bok, strona" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "DIVE": { "def": "To jump into water head first.", "pl": "nurkować, skakać do wody" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "DIVER": { "def": "A person who swims deep under water.", "pl": "nurek" },
+            "DRIER": { "def": "More dry; with less water on it.", "pl": "suchszy" },
+            "DRIVE": { "def": "To control a car, van or other vehicle and move it along.", "pl": "prowadzić (pojazd)" },
+            "RIDER": { "def": "A person who rides a horse or bike.", "pl": "jeździec, rowerzysta" },
+            "RIVER": { "def": "A large natural stream of water that flows to the sea.", "pl": "rzeka" },
+            "DRIVER": { "def": "A person who drives a car, bus or van.", "pl": "kierowca" },
+            "DRIES": { "def": "Takes the water off something.", "pl": "suszy, wyciera" },
+            "RIDES": { "def": "Travels on a bus, a bike or a horse.", "pl": "jeździ (autobusem, rowerem)" }
+          }
+        },
+        {
+          "wheel": "RSPLPEI",
+          "text": "Tess had dropped one pink ballet {SLIPPER} by Tram 9. Her giggle sent a {RIPPLE} of laughter across the hall. Quentin had left his small {PLIERS} on the battery trolley. Mr Kettle said the bell was not in {PERIL}, but he still looked worried.",
+          "words": {
+            "SLIPPER": { "type": "noun", "def": "a soft, light shoe worn for dancing or indoors", "ex": "She put on a soft ballet slipper before the class started.", "pl": "pantofelek, but baletowy" },
+            "RIPPLE": { "type": "noun", "def": "a small wave on the surface of water, or a small movement that spreads out", "ex": "A small ripple moved across the pond when the duck landed.", "pl": "fala, zmarszczka" },
+            "PLIERS": { "type": "noun", "def": "a hand tool with two handles, used for holding or bending small things", "ex": "He used a pair of pliers to fix the loose wire.", "pl": "szczypce, kombinerki" },
+            "PERIL": { "type": "noun", "def": "great danger", "ex": "The climbers were in great peril when the fog came down.", "pl": "niebezpieczeństwo, zagrożenie" }
+          },
+          "bonus": { "word": "SLIP", "line": "The slip from Dunne's, the jeweller, was signed R. H., for a brass plate.", "type": "noun", "def": "a small piece of paper with writing on it", "ex": "She signed the slip and gave it back to the clerk.", "pl": "kwitek, karteczka" },
+          "extras": {
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "LIP": { "def": "one of the two soft parts around your mouth", "pl": "warga" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "LIPS": { "def": "plural of lip", "pl": "wargi" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "PILE": { "def": "a number of things put one on top of another", "pl": "stos, kupa" },
+            "PIPE": { "def": "a tube for smoking tobacco, with a small bowl at one end", "pl": "fajka" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "SPIRE": { "def": "The tall pointed top of a church tower.", "pl": "iglica, strzelista wieża" },
+            "LIES": { "def": "Things that are not true.", "pl": "kłamstwa" },
+            "PIERS": { "def": "Long structures built out over the water where boats can stop.", "pl": "mola, pomosty" }
+          }
+        },
+        {
+          "wheel": "ESATTSF",
+          "text": "Tess was the {FASTEST} runner in the yard, and she won a sticker. Mr Kettle said the lemon cake {TASTES} sweet, and he took a slice. Every year the town held big {FEASTS} in the hall. The clerk counted the visitors and wrote the {STATS} in the logbook. A faint smell of brass polish still drifted from the costume room.",
+          "words": {
+            "FASTEST": { "type": "adjective", "def": "quickest, moving in the least time", "ex": "She is the fastest swimmer in our class.", "pl": "najszybszy" },
+            "TASTES": { "type": "verb", "def": "has a certain flavour when you eat or drink it", "ex": "This soup tastes better with a little salt.", "pl": "smakuje" },
+            "FEASTS": { "type": "noun", "def": "big meals with a lot of food, often for a special day", "ex": "The king held great feasts in the hall.", "pl": "uczty" },
+            "STATS": { "type": "noun", "def": "short for statistics: numbers that show facts, such as how many people came", "ex": "The stats show that more visitors came this year.", "pl": "statystyki" }
+          },
+          "bonus": { "word": "SAFE", "line": "Mrs Haldane said the costume room was a SAFE place for her hat boxes.", "type": "adjective", "def": "not in danger, and free from harm", "ex": "Keep the spare keys in a safe place.", "pl": "bezpieczny" },
+          "extras": {
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "FAT": { "def": "oily substance in food; not thin", "pl": "tłuszcz, gruby" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "FAST": { "def": "At a high speed; quickly.", "pl": "szybko" },
+            "FATE": { "def": "The things that will happen to you in life.", "pl": "los" },
+            "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" },
+            "SETS": { "def": "A group of things that are used together.", "pl": "zestawy, komplety" },
+            "TEST": { "def": "A set of questions or a check to see what someone knows or how something works.", "pl": "test, sprawdzian" },
+            "FEAST": { "def": "A large meal, often for a special day.", "pl": "uczta" },
+            "FEATS": { "def": "Brave or skilful things that people do.", "pl": "wyczyny, osiągnięcia" },
+            "STATE": { "def": "The way that something is, for example good or bad.", "pl": "stan" },
+            "TASTE": { "def": "What a person likes or enjoys.", "pl": "gust, upodobanie" },
+            "SAFEST": { "def": "The most protected from danger.", "pl": "najbezpieczniejszy" },
+            "STATES": { "def": "Says clearly; also countries or parts of a country.", "pl": "stwierdza; stany" },
+            "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "curator": { "type": "noun", "def": "a person who looks after the things in a museum", "pl": "kustosz" },
+    "depot": { "type": "noun", "def": "a building where vehicles like trams are kept", "pl": "zajezdnia" },
+    "tram": { "type": "noun", "def": "a train that runs on rails in a street", "pl": "tramwaj" },
+    "engineer": { "type": "noun", "def": "a person who designs, builds or repairs machines", "pl": "inżynier" },
+    "minibus": { "type": "noun", "def": "a small bus for a few people", "pl": "minibus, mikrobus" },
+    "trolley": { "type": "noun", "def": "a small cart on wheels, for carrying things", "pl": "wózek" },
+    "uniform": { "type": "noun", "def": "special clothes that people in a group all wear", "pl": "mundur, uniform" },
+    "porter": { "type": "noun", "def": "a person who works at the front desk of a hotel", "pl": "portier, recepcjonista" },
+    "brass": { "type": "noun", "def": "a yellow metal made from copper and zinc", "pl": "mosiądz" }
+  }
+}
