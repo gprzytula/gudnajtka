@@ -69,12 +69,12 @@ The currency is **ink drops** (◆). It fits the logbook and works for any case.
 |---|---|
 | Find a blank word | +2 |
 | Find a blank word with no help (no hint, no bought letters) | +1 extra |
-| Find the bonus word | +5 |
+| Find the bonus word | +4 |
 | Find an extra word (first time ever) | +1 |
-| Finish a page | +2 |
-| Finish the night | +5 |
+| Finish a page | +1 |
+| Finish the night | +4 |
 
-A typical night earns about 50 ◆. You start with **15 ◆**.
+A typical night earns about 44 ◆. You start with **15 ◆**.
 
 ### The small reward after each word
 
@@ -107,7 +107,7 @@ Tapping a look you own equips it. Tapping one you do not own shows a preview (sa
 
 There are no level-ups, chests or random loot. The rewards are the story moving forward, the Lexicon growing, a stamped case file and ink to spend.
 
-*Built in 1.12.0 (section 10):* a second, bigger sink: unsealing **haiku slips** (15 ◆ each) that show a classic Japanese haiku with an English and Polish reading and a short interpretation.
+*Built in 1.12.0 (section 10):* a second, bigger sink: unsealing **haiku slips** (20 ◆ each) that show a classic Japanese haiku with an English and Polish reading and a short interpretation.
 
 ### Spending (the Help sheet)
 
@@ -354,7 +354,7 @@ Pictures are drawn once per case by a model and checked by eye. The `write-case`
 
 ### What it is
 
-About 60 haiku slips. Each is a small sealed strip of paper. Spend **15 ◆** to unseal one (`ECONOMY.haiku.price`; tune after real play). A slip, once unsealed, shows:
+About 60 haiku slips. Each is a small sealed strip of paper. Spend **20 ◆** to unseal one (`ECONOMY.haiku.price`; tune after real play). A slip, once unsealed, shows:
 
 1. The haiku in Japanese (`lang="ja"`, system font), and its romaji.
 2. A natural **English** reading in 3 lines.
@@ -406,7 +406,7 @@ Hard words in the English reading and interpretation work as tap-to-define, the 
 | File | Job |
 |---|---|
 | `js/haiku.js` (new, pure) | Load and validate the list; `table(S, data)` returns the 6 slips on the table (one per theme); `canBuy`/`buy` (price from `ECONOMY.haiku`); good-night pick. |
-| `js/economy.js` | `ECONOMY.haiku = { price: 15, table: 6 }`. |
+| `js/economy.js` | `ECONOMY.haiku = { price: 20, table: 6 }`. |
 | `js/app.js` | Shelf, slip view, title link, good-night line. |
 | `js/store.js` | v3 state (below). |
 | `tools/check-cases.mjs` | Also validates `data/haiku.json`: unique ids, 3 lines in each of `ja`, `romaji`, `en`, `pl`, a valid season and theme, `meaning` at most 60 words, rare-word check on `en` and `meaning` against `known-words.txt` and the haiku glossary. |
@@ -418,5 +418,5 @@ State version **3** (the same bump as Plates) adds `haiku: { owned: ["h01", ...]
 
 ### Budget check
 
-A typical night earns about 50 ◆ and 60 haiku (58 written so far) cost about 900 ◆, so a player who buys only haiku would need about 18 full nights to see them all. That is about 3.5 cases: the sink lasts well past the first cases without forcing a purchase. If real play shows ink still piling up, add a second tier (see the roadmap).
+A typical night earns about 44 ◆ and 60 haiku (58 written so far) cost about 1200 ◆, so a player who buys only haiku would need about 27 full nights to see them all. That is about 5.5 cases: the sink lasts well past the first cases without forcing a purchase. If real play shows ink still piling up, add a second tier (see the roadmap).
 

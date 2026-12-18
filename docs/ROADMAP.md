@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-18: **v1.23.0**, thirty cases live: a one-night demo, then twenty-nine cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-18: **v1.23.1**, thirty cases live: a one-night demo, then twenty-nine cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -62,7 +62,7 @@ Two features, built in this order. Each phase ends with tests, checker, `APP_VER
 4. [x] **Good-night haiku** setting.
 5. [ ] **Checks before release:** Japanese and romaji against a reliable source, Polish by a native speaker, interpretations kept plain B1. The Japanese text, romaji, and Polish readings of all 58 haiku need a native-speaker check before they are called verified.
 
-**Open questions:** the haiku price (15 ◆) and the number of pieces (15) may change after a real-phone playthrough; a second ink tier (tiered cosmetics) is held back until we see if ink still piles up.
+**Open questions:** the haiku price (20 ◆, raised from 15 in 1.23.1 along with about 12% lower ink rewards) and the number of pieces (15) may change after a real-phone playthrough; a second ink tier (tiered cosmetics) is held back until we see if ink still piles up.
 
 Releases A and B shipped together as 1.12.0.
 
