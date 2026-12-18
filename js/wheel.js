@@ -12,6 +12,8 @@ export function createWheel(host, { letters, onChange, onSubmit }) {
 
   const el = document.createElement('div');
   el.className = 'wheel';
+  el.setAttribute('role', 'group');
+  el.setAttribute('aria-label', 'Letter wheel. Select letters to build a word, then use the Enter button.');
   const svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', '0 0 100 100');
   const line = document.createElementNS(NS, 'polyline');
@@ -27,6 +29,10 @@ export function createWheel(host, { letters, onChange, onSubmit }) {
     b.style.animationDelay = (120 + i * 70) + 'ms';
     b.setAttribute('role', 'button');
     b.setAttribute('aria-label', 'Letter ' + ch);
+    b.tabIndex = 0;
+    b.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); add(i); }
+    });
     el.appendChild(b);
     return b;
   });

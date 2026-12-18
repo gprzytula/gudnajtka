@@ -108,9 +108,9 @@ Rules:
 A screen reached from the title screen, listing every word you have found:
 
 - Word, meaning, Polish translation, the case and night it came from.
-- Sort by newest or A–Z, with a search field.
-- Marks for "found yourself" or "helped".
-- Optional later: a 2-minute "review" of 5 words before the night starts.
+- Sort by newest, A–Z or "By night" (grouped by case and night), with a search field.
+- Marks for "found yourself" or "helped", and a "learned" mark (manual, or automatic after 5 correct reviews in a row).
+- **Review words** (title screen, only when words are due): an optional warm-up of up to 5 words. Show the meaning, then "I remembered" or "Not yet". Remembered words return after 1, 3, 7, 14, 30 days; a missed word returns after 6 hours. No scores or streaks. Review data (`rev`, `due`, `learned`) lives on each Lexicon entry.
 
 ---
 

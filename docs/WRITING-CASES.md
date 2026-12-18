@@ -39,6 +39,8 @@ A case is one mystery: 5 nights, 3 pages per night, 4 core words per page. Targe
 }
 ```
 
+Extras may also carry optional `type` and `ex` (example); the Lexicon shows them if present.
+
 `words` needs all 4 blanks (the example shows one). `solution` and `suspects` are required, and `nights` must be 5 long with 3 pages each. Copy `cases/lighthouse.json` for a complete example. Then add `{ "id", "file", "title" }` to `cases/index.json` (file name must match `^[\w\-.]+\.json$`).
 
 ## Wheels and words

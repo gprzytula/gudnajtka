@@ -1,6 +1,6 @@
 # Gudnajtka roadmap
 
-Status as of 2026-12-17: **v1.0.2 is live** and verified installed on an Android phone. Updates work, and Settings shows the version. There is one complete case, "The Lighthouse Keeper" (5 nights). The icon is a sleepy owl.
+Status as of 2026-12-18: **v1.3.0** (committed; check on the phone). One complete case, "The Lighthouse Keeper" (5 nights). The icon is a sleepy owl.
 
 Tick items off here as they are done, and add new findings.
 
@@ -10,10 +10,10 @@ Goal: improve the app before writing more stories. The target is a few months of
 
 1. ✅ (1.1.0, check on the phone) **Animations, calmer and richer.** Replace the plain fades with a small, shared motion language: ink that soaks into the paper when a word is written, a slow page turn between pages, the wheel letters settling gently, a candle flicker that slowly dims through the night, and the owl on the title blinking slowly. Keep opacity/transform only, 400–1200 ms, and instant under reduced motion.
 2. ✅ (1.1.0, check file save and clipboard on the phone) **Protect progress:** backup/restore (export a file or code, import it). Do this before anything that might need a reinstall.
-3. **Many cases:** a case shelf (finished, current and coming cases), a calm "next case" start after a solution, and an end-of-all-cases screen.
-4. **Lexicon at scale:** group by case and night, a "learned" mark, and a short optional review before a night, with spaced repetition (words you missed return sooner). No streaks or scores.
+3. ✅ (1.2.0, tested with a temporary second case) **Many cases:** a case shelf (Cases on the title screen once there are 2+ cases), a calm "next case" note on the good-night screen, and an end-of-all-cases message. Switching between unfinished cases is deliberately not allowed (one position is saved).
+4. ✅ (1.3.0) **Lexicon at scale:** "By night" grouping, a "learned" mark (manual, or after 5 correct reviews in a row), and an optional "Review words" warm-up on the title screen (5 due words; remembered words wait 1/3/7/14/30 days, missed words return after 6 hours). No streaks or scores.
 5. ✅ (1.1.0) **Content pipeline:** run the checker in CI, a cross-case check (no core word repeated across cases, difficulty rising from case to case), and `docs/WRITING-CASES.md` so a case can be drafted, checked and reviewed quickly.
-6. **Known UI issues** (section 3). The title screen now shows the owl (1.1.0).
+6. ✅ (1.3.0) **Known UI issues** (section 3): fixed, check on the phone.
 
 ## 1. Verify on a real Android device
 
@@ -33,27 +33,27 @@ Goal: improve the app before writing more stories. The target is a few months of
 
 ## 3. Known UI issues
 
-- [ ] Long pages scroll inside the paper box once the bonus line or the completion block appears. Try a tighter layout or a smaller font before scrolling.
-- [ ] The bonus stamp (top-right of the page box) can overlap the first line of text.
-- [ ] Buy-a-letter cells are about 40–50 px wide on 7-letter words at 360 px, under the 48 px target.
+- [x] (1.3.0, check on phone) Long pages: tighter spacing and line height. They can still scroll on small phones with the large text size.
+- [x] (1.3.0) Bonus stamp is smaller and sits in the page-number row; no overlap.
+- [x] (1.3.0, check on phone) Buy-a-letter cells: gaps removed so each tap target is about 48 px (7 letters at 360 px); 8+ letters are still a little narrower.
 - [x] (owl since 1.1.0) The title screen still shows the lighthouse drawing (`lampSvg()` in `js/app.js`). Decide: the owl on the title (app identity), or keep a per-case picture.
 
 ## 4. Missing parts (from DESIGN.md or found since)
 
 - [ ] **A second case** (and a third). Different setting, same schema, passes the checker. Only one case exists, so what happens after the final night is untested in practice.
-- [ ] **End of all cases:** a calm "more cases coming" screen and/or replay with Lexicon review.
+- [x] (1.2.0) **End of all cases:** a calm "more cases coming" screen and/or replay with Lexicon review.
 - [x] **Backup / restore** (built; file download, clipboard and file picker still to verify on Android) of progress (Settings → copy backup code / paste to restore). Progress lives only in the browser storage on the device, and reinstalling the app erases it.
-- [ ] **Lexicon review** (optional): 2-minute warm-up of 5 found words before a night.
-- [ ] Lexicon entries for extra words have no type or example. Add `type`/`ex` to extras in the schema, or accept it.
-- [ ] Decide: should the "no help" +1 ◆ bonus also be lost when viewing the free Meaning? (Currently not.)
-- [ ] Decide: should the final night offer "Not sure yet"? (Currently not.)
+- [x] (1.3.0) **Lexicon review**.
+- [x] Extras may optionally have `type` and `ex`; the Lexicon shows them when present. Not required (see docs/WRITING-CASES.md).
+- [x] Decided: viewing the free Meaning does NOT cost the "no help" +1 ◆ bonus (only Polish or letters do).
+- [x] Decided: the final night has no "Not sure yet"; the accusation must name someone.
 
 ## 5. Engineering hygiene
 
 - [x] Run `node tools/check-cases.mjs` in the deploy workflow before uploading, so a broken case can't go live.
 - [x] Add `.gitattributes` (`* text=auto eol=lf`) to stop the LF/CRLF warnings on Windows.
-- [ ] Small `node --test` tests for `js/economy.js` and `js/store.js` (no packages, built-in test runner).
-- [ ] Accessibility pass: labels on the wheel letters and the blanks for screen readers, focus order in the Help sheet.
+- [x] (1.3.0) `node --test tests/*.test.mjs` covers economy, store and lexicon; also run in CI.
+- [x] (1.3.0, partly) Wheel letters are keyboard-focusable and the wheel has a group label; the Help sheet traps focus and returns it to the Help button. Still to try with TalkBack on the phone.
 - [ ] Watch the GitHub Actions versions once a year (updated to checkout v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5 in Dec 2026).
 
 ## 6. Ideas for later (not planned)

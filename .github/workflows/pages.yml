@@ -24,6 +24,8 @@ jobs:
       - uses: actions/checkout@v7
       - name: Check the cases
         run: node tools/check-cases.mjs
+      - name: Run the unit tests
+        run: node --test tests/*.test.mjs
       - uses: actions/configure-pages@v6
       - name: Collect the app files
         run: |

@@ -27,6 +27,7 @@ let cardEl = null, cardTimer = 0;
 let sheetEl = null, scrimEl = null;
 let installEvent = null;
 let lexQ = '', lexSort = 'new';
+let rev = { words: [], i: 0, shown: false };
 
 // ---------------------------------------------------------------- helpers
 function h(tag, cls, ...kids) {
@@ -88,7 +89,8 @@ async function loadCases() {
 
 // ---------------------------------------------------------------- rendering core
 const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, theory: theoryScreen,
-  solution: solutionScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen };
+  solution: solutionScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen,
+  shelf: shelfScreen, review: reviewScreen };
 
 function go(v) { view = v; render(); if (v === 'title') applyUpdate(); }
 
@@ -174,7 +176,10 @@ function owlSvg() {
 function caseStatus() {
   const c = curCase();
   const total = c.nights.length;
-  if (S.done.includes(c.id)) return { note: 'Case closed', sub: 'Every page is read. The Lexicon keeps its words.' };
+  if (S.done.includes(c.id)) {
+    if (!nextCase()) return { note: 'Every case is closed', sub: 'More cases are being written. Until then, the Lexicon keeps your words.' };
+    return { note: 'Case closed', sub: 'Every page is read. The Lexicon keeps its words.' };
+  }
   if (S.screen === 'new') return { note: `Night 1 of ${total}`, btn: 'Begin', act: () => { S.screen = 'intro'; save(); go('intro'); } };
   if (S.screen === 'goodnight') {
     if (unlocked()) {
@@ -183,6 +188,10 @@ function caseStatus() {
     return { note: `Night ${S.night + 1} of ${total} is closed`, sub: 'The next chapter opens after midnight.' };
   }
   return { note: `Night ${S.night + 1} of ${total}`, btn: 'Continue', act: () => go(S.screen) };
+}
+const nextCase = () => cases.find(x => !S.done.includes(x.id));
+function openCase(c) {
+  S.case = c.id; S.night = 0; S.page = 0; S.screen = 'intro'; S.unlockAt = null; sel = null; save(); go('intro');
 }
 function advanceNight() {
   S.night += 1; S.page = 0; S.screen = 'intro'; S.unlockAt = null; sel = null;
@@ -204,16 +213,14 @@ function titleScreen() {
 
   // next case, once this one is closed
   if (S.done.includes(c.id)) {
-    const nxt = cases.find(x => !S.done.includes(x.id));
-    if (nxt) {
-      s.append(btn(`Open a new case: ${nxt.title}`, () => {
-        S.case = nxt.id; S.night = 0; S.page = 0; S.screen = 'intro'; S.unlockAt = null; save(); go('intro');
-      }, 'primary'));
-    }
+    const nxt = nextCase();
+    if (nxt) s.append(btn(`Open a new case: ${nxt.title}`, () => openCase(nxt), 'primary'));
   }
 
   const row = h('div', 'rowlinks',
     btn(`Lexicon (${lex.count(S)})`, () => go('lexicon')),
+    lex.dueCount(S) > 0 && btn('Review words', startReview),
+    cases.length > 1 && btn('Cases', () => go('shelf')),
     btn('Settings', () => go('settings')));
   s.append(row);
   if (installEvent) {
@@ -537,6 +544,7 @@ function openHelp() {
   sheetEl.setAttribute('role', 'dialog');
   sheetEl.setAttribute('aria-modal', 'true');
   sheetEl.setAttribute('aria-label', 'Help');
+  sheetEl.addEventListener('keydown', trapTab);
   $layer.append(scrimEl, sheetEl);
   fillHelp();
   void sheetEl.offsetWidth;
@@ -545,10 +553,21 @@ function openHelp() {
   const first = sheetEl.querySelector('button');
   if (first) first.focus({ preventScroll: true });
 }
+// keep keyboard focus inside the open Help sheet
+function trapTab(e) {
+  if (e.key !== 'Tab' || !sheetEl) return;
+  const f = [...sheetEl.querySelectorAll('button:not([aria-disabled])')];
+  if (!f.length) return;
+  const first = f[0], last = f[f.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+}
 function closeSheet(instant) {
   const sh = sheetEl, sc = scrimEl;
   sheetEl = scrimEl = null;
   if (!sh) return;
+  const hb = $('helpbtn');
+  if (hb && !hb.disabled && sh.contains(document.activeElement)) hb.focus({ preventScroll: true });
   if (instant || reduce()) { sh.remove(); if (sc) sc.remove(); return; }
   sh.classList.remove('in'); if (sc) sc.classList.remove('in');
   setTimeout(() => { sh.remove(); if (sc) sc.remove(); }, 520);
@@ -725,7 +744,11 @@ function goodnightScreen() {
   s.append(paras(n.cliffhanger, 'story cliff'));
   s.append(h('h2', '', 'Good night.'));
   s.append(h('p', 'ink-tonight', `Ink earned tonight: +${nightInk()} ◆`));
-  s.append(h('p', 'kicker', S.done.includes(S.case) ? 'The case is closed.' : 'Next chapter tomorrow.'));
+  const closed = S.done.includes(S.case);
+  s.append(h('p', 'kicker', closed ? 'The case is closed.' : 'Next chapter tomorrow.'));
+  if (closed) {
+    s.append(h('p', 'sub', nextCase() ? 'Another case is waiting on the shelf, whenever you are ready.' : 'That was the last case for now. More are being written.'));
+  }
   s.append(btn('Menu', () => go('title'), 'link'));
   s.addEventListener('pointerdown', () => { if (view === 'goodnight') startVeil(true); });
   return s;
@@ -738,7 +761,42 @@ function startVeil(restart) {
   $veil.classList.add('go');
 }
 
+// ---------------------------------------------------------------- case shelf
+function shelfScreen() {
+  const s = screen('listscreen');
+  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Cases')));
+  const list = h('div', 'shelf');
+  const nxt = nextCase();
+  const canOpen = (c) => c === nxt && S.done.includes(S.case);
+  for (const c of cases) {
+    const done = S.done.includes(c.id);
+    const cur = c.id === S.case && !done;
+    const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : 'Waiting';
+    const row = h('section', 'shelfcase' + (done ? ' closed' : '') + (cur ? ' current' : ''),
+      h('h3', '', c.title), h('p', 'kicker', `${c.nights.length} nights · ${note}`));
+    if (!done && !cur) row.append(canOpen(c) ? btn('Open this case', () => openCase(c), 'primary') : h('p', 'sub', 'Opens once the current case is closed.'));
+    list.append(row);
+  }
+  list.append(h('p', 'sub', 'More cases are being written.'));
+  s.append(list);
+  return s;
+}
+
 // ---------------------------------------------------------------- lexicon
+function lexItem(r, redraw) {
+  const cs = cases.find(c => c.id === r.case);
+  const learned = !!r.learned;
+  const mark = btn(learned ? '✓ Learned' : 'Mark as learned', () => { lex.setLearned(S, r.word, !learned); save(); redraw(); }, 'link lmark');
+  mark.setAttribute('aria-pressed', String(learned));
+  return h('article', 'lexitem' + (learned ? ' learned' : ''),
+    h('div', 'lhead', h('b', '', r.word), r.type ? h('span', 'pos', r.type) : null),
+    r.def ? h('p', 'def', r.def) : null,
+    r.ex ? h('p', 'ex', '“' + r.ex + '”') : null,
+    r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
+    h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.self ? 'Found yourself' : 'Helped'}.`),
+    mark);
+}
+
 function lexiconScreen() {
   const s = screen('listscreen');
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', `Lexicon (${lex.count(S)})`)));
@@ -750,30 +808,60 @@ function lexiconScreen() {
   const list = h('div', 'lexlist');
   const draw = () => {
     sorts.replaceChildren(
-      ...[['new', 'Newest'], ['az', 'A to Z']].map(([id, label]) => {
+      ...[['new', 'Newest'], ['az', 'A to Z'], ['case', 'By night']].map(([id, label]) => {
         const b = btn(label, () => { lexSort = id; draw(); }, 'chip' + (lexSort === id ? ' on' : ''));
         b.setAttribute('aria-pressed', String(lexSort === id));
         return b;
       }));
-    const rows = lex.list(S, { q: lexQ, sort: lexSort });
+    const rows = lex.list(S, { q: lexQ, sort: lexSort === 'case' ? 'new' : lexSort });
     list.replaceChildren();
     if (!rows.length) {
       list.append(h('p', 'empty', lex.count(S) ? 'No word matches that search.' : 'No words yet. Solve a wheel and your words collect here.'));
       return;
     }
-    rows.forEach(r => {
-      const cs = cases.find(c => c.id === r.case);
-      const item = h('article', 'lexitem',
-        h('div', 'lhead', h('b', '', r.word), r.type ? h('span', 'pos', r.type) : null),
-        r.def ? h('p', 'def', r.def) : null,
-        r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
-        h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.self ? 'Found yourself' : 'Helped'}.`));
-      list.append(item);
-    });
+    if (lexSort === 'case') {
+      lex.groups(rows, cases.map(c => c.id)).forEach(g => {
+        const cs = cases.find(c => c.id === g.caseId);
+        list.append(h('h3', 'lexgroup', `${cs ? cs.title : g.caseId}, night ${g.night + 1}`));
+        g.rows.sort((x, y) => x.word.localeCompare(y.word)).forEach(r => list.append(lexItem(r, draw)));
+      });
+    } else rows.forEach(r => list.append(lexItem(r, draw)));
   };
   q.oninput = () => { lexQ = q.value; draw(); };
   s.append(q, sorts, list);
   draw();
+  return s;
+}
+
+// ---------------------------------------------------------------- review
+// A short, optional warm-up. No score, no streak: a word you miss simply returns sooner.
+function startReview() {
+  rev = { words: lex.due(S).map(r => r.word), i: 0, shown: false };
+  go('review');
+}
+function reviewScreen() {
+  const s = screen('center review');
+  const w = rev.words[rev.i];
+  const e = w && S.lexicon[w];
+  if (!e) {
+    s.append(h('h2', '', 'That is enough for now.'),
+      h('p', 'sub', 'Your words will come back when it is time.'),
+      btn('Menu', () => go('title'), 'primary'));
+    return s;
+  }
+  s.append(h('p', 'kicker', 'A quiet look back'), h('h2', 'revword', w));
+  if (!rev.shown) {
+    s.append(h('p', 'sub', 'Think of what it means.'), btn('Show the meaning', () => { rev.shown = true; render(); }, 'primary'));
+  } else {
+    const card = h('div', 'revcard',
+      e.type ? h('p', 'pos', e.type) : null,
+      e.def ? h('p', 'def', e.def) : null,
+      e.pl ? h('p', 'pl', h('span', 'tag', 'PL'), e.pl) : null,
+      e.ex ? h('p', 'ex', '“' + e.ex + '”') : null);
+    const next = (knew) => { lex.review(S, w, knew); save(); rev.i += 1; rev.shown = false; render(); };
+    s.append(card, h('div', 'bkbtns', btn('I remembered', () => next(true), 'primary'), btn('Not yet', () => next(false))));
+  }
+  s.append(btn('Stop', () => go('title'), 'link'));
   return s;
 }
 
