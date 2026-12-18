@@ -1040,7 +1040,8 @@ function shelfScreen() {
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Cases')));
   const list = h('div', 'shelf');
   const nxt = nextCase();
-  const canOpen = (c) => (c === nxt || c.season) && S.done.includes(S.case);
+  const closedNow = S.done.includes(S.case);
+  const canOpen = (c) => c.season || (c === nxt && closedNow);
   for (const c of cases) {
     const done = S.done.includes(c.id);
     const cur = c.id === S.case && !done;
@@ -1052,7 +1053,18 @@ function shelfScreen() {
       if (n > 0) row.append(h('div', 'platebox thumb', plateSvg(c.plateData, n, 99).svg));
     }
     if (done) row.append(stampEl('mini shelfstamp', 'Case closed'));
-    if (!done && !cur) row.append(canOpen(c) ? btn('Open this case', () => openCase(c), 'primary') : h('p', 'sub', 'Opens once the current case is closed.'));
+    if (!done && !cur) {
+      if (!canOpen(c)) row.append(h('p', 'sub', 'Opens once the current case is closed.'));
+      else if (c.season && !closedNow) {
+        // only one position is saved: warn before leaving a case that is under way
+        const box = h('div', 'openbox');
+        const ask = btn('Open this case', () => {
+          box.replaceChildren(h('p', 'sub', 'Your place in the current case will start again from night 1. Your words, ink and pictures stay.'),
+            h('div', 'bkbtns', btn('Open anyway', () => openCase(c), 'primary'), btn('Cancel', () => box.replaceChildren(ask))));
+        }, 'primary');
+        box.append(ask); row.append(box);
+      } else row.append(btn('Open this case', () => openCase(c), 'primary'));
+    }
     list.append(row);
   }
   list.append(h('p', 'sub', 'More cases are being written.'));

@@ -37,7 +37,7 @@ Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-
 
 The app itself is feature-complete for now: wheel, ink economy, Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
 
-**Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, at the end of the list: The Star Cutter of Pennyfold Market (`xmasmarket`), The Lantern Pond of Frostmere (`icepond`), The Carol Book of Thistledown Church (`carolchoir`). A winter case shows a "Winter case" label and can be opened from the Cases shelf whenever the current case is closed, whatever the play order. To verify on a device.
+**Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, at the end of the list: The Star Cutter of Pennyfold Market (`xmasmarket`), The Lantern Pond of Frostmere (`icepond`), The Carol Book of Thistledown Church (`carolchoir`). A winter case shows a "Winter case" label and can be opened from the Cases shelf at any time, whatever the play order (1.24.1; a warning shows if another case is under way, since only one position is saved. Park-and-resume would need a state migration). To verify on a device.
 
 ## Next up
 
