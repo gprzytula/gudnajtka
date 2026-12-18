@@ -280,3 +280,10 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .revcard p { margin-top: .5em; line-height: 1.5; color: var(--amber); }
 .revcard p.ex { color: var(--dim); font-style: italic; }
 .revcard p.pos { color: var(--dim); font-style: italic; }
+
+/* story glossary: hard words in the story that open a small meaning card */
+.gloss { cursor: pointer; text-decoration: underline dotted rgba(217, 163, 92, .75); text-decoration-thickness: 1px; text-underline-offset: .22em; -webkit-tap-highlight-color: transparent; }
+.gloss:hover { text-decoration-color: var(--hi); }
+.gloss:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: 3px; }
+.lexitem.story { background: transparent; border-style: dashed; }
+.lexitem.story b { color: var(--ink); }

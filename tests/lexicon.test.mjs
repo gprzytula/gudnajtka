@@ -55,3 +55,14 @@ test('review data survives a backup round-trip', () => {
   const r = store.parseBackup(store.makeBackup(S));
   assert.equal(r.state.lexicon.LAMP.rev, 1);
 });
+
+test('story words are flagged and take part in review', () => {
+  const S = mk(), now = 1_000_000_000_000;
+  assert.equal(lex.add(S, 'POSTMISTRESS', { def: 'x', pl: 'y' }, { case: 'a', night: 0 }, false, true), true);
+  assert.equal(S.lexicon.POSTMISTRESS.story, true);
+  assert.equal(S.lexicon.LAMP.story, undefined);
+  assert.equal(lex.add(S, 'POSTMISTRESS', {}, { case: 'a', night: 0 }, false, true), false);
+  assert.equal(lex.dueCount(S, now), 3);
+  lex.review(S, 'POSTMISTRESS', true, now);
+  assert.equal(S.lexicon.POSTMISTRESS.rev, 1);
+});

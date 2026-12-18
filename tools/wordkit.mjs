@@ -7,13 +7,17 @@
 //        fills each page's extras (up to 20) from the dictionary of every word already defined in
 //        cases/*.json, keeps existing extras, and lists spellable common words that still need a def/pl
 //   node tools/wordkit.mjs assemble <draftDir> [--write]
-//        joins <draftDir>/case.json (id, title, suspects, solution) and night-1.json ... night-5.json
-//        into cases/<id>.json in the house JSON style, then fills extras as above
+//        joins <draftDir>/case.json (id, title, suspects, solution, optional glossary) and night-1.json ... night-5.json
+//        into cases/<id>.json in the house JSON style, then fills extras as above. A night file may carry a
+//        "glossary" object of hard story words; all of them are merged into the case's top-level "glossary".
+//   node tools/wordkit.mjs rare <case.json>
+//        lists story words that are neither common, glossed, nor part of the puzzle (the checker fails on these)
 //
 // Word list: tools/words.txt (common words, 3-7 letters). Add words to it when you find good ones.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { rareWords } from "./rare.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
@@ -110,16 +114,36 @@ if (cmd === "anchors") {
   const missing = fillExtras(c, dict);
   if (missing.length) { console.log("Common words with no def/pl yet (add them to the page's extras by hand if wanted):"); missing.forEach(m => console.log("  " + m)); }
   writeCase(c, pos[0], write);
+} else if (cmd === "rare" && pos[0]) {
+  const c = JSON.parse(readFileSync(pos[0], "utf8"));
+  const found = new Map();
+  for (const { word, loc } of rareWords(c)) found.set(word, [...(found.get(word) || []), loc]);
+  if (!found.size) console.log("No rare story words.");
+  for (const [w, locs] of [...found].sort((a, b) => a[0].localeCompare(b[0]))) console.log(`${w}  (${locs.join("; ")})`);
+  console.log(`${found.size} rare word(s). Simplify each, add it to the glossary, or add it to tools/known-words.txt if it is plain B1.`);
 } else if (cmd === "assemble" && pos[0]) {
   const dir = pos[0];
   const head = JSON.parse(readFileSync(join(dir, "case.json"), "utf8"));
   const nights = [];
+  const glossary = {};
+  const addGloss = (g, from) => {
+    for (const [k, e] of Object.entries(g || {})) {
+      const key = k.toLowerCase().trim().replace(/\s+/g, " ");
+      if (glossary[key]) console.log(`Glossary word "${key}" given twice (${from}); keeping the first`);
+      else glossary[key] = e;
+    }
+  };
+  addGloss(head.glossary, "case.json");
   for (let i = 1; i <= 5; i++) {
     const f = join(dir, `night-${i}.json`);
     if (!existsSync(f)) { console.log(`Missing ${f}`); process.exit(1); }
-    nights.push(JSON.parse(readFileSync(f, "utf8")));
+    const n = JSON.parse(readFileSync(f, "utf8"));
+    addGloss(n.glossary, `night ${i}`);
+    delete n.glossary;
+    nights.push(n);
   }
   const c = { id: head.id, title: head.title, suspects: head.suspects, solution: head.solution, nights };
+  if (Object.keys(glossary).length) c.glossary = glossary;
   const { dict } = loadCases(c.id);
   const missing = fillExtras(c, dict);
   if (missing.length) { console.log("Common words with no def/pl yet:"); missing.forEach(m => console.log("  " + m)); }

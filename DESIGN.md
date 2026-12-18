@@ -82,6 +82,10 @@ Each reward is soft and short (under 1.5 s). There are no sounds or bright flash
 4. Bonus word: the extra clue line fades in under the page, and the logbook gets a "stamped" mark in the corner.
 5. Finished page: the page curls slightly and the summary line reads "Page complete · +9 ◆".
 
+### Story glossary (tap to define)
+
+Hard words in the story text (suspect lines, intros, page text, bonus lines, cliffhangers, solution) that are not wheel words are listed in the case's optional `glossary`. In the story the first occurrence of each glossary word on a screen gets a dotted underline. Tapping it (or Enter/Space) opens the same word card as for puzzle words, and adds the word to the Lexicon marked "From the story". No ink is earned or spent. Inside the suspect buttons on the theory screen the word is a plain underlined span (no nested button): tapping it shows the card and does not select the suspect. Matching lives in `js/gloss.js` (case-insensitive, whole word, plural/possessive forms, longest key first).
+
 There are no level-ups, chests or random loot. The rewards are the story moving forward, the Lexicon growing and ink to spend.
 
 ### Spending (the Help sheet)
@@ -109,7 +113,7 @@ A screen reached from the title screen, listing every word you have found:
 
 - Word, meaning, Polish translation, the case and night it came from.
 - Sort by newest, A–Z or "By night" (grouped by case and night), with a search field.
-- Marks for "found yourself" or "helped", and a "learned" mark (manual, or automatic after 5 correct reviews in a row).
+- Marks for "found yourself", "helped" or "From the story" (words tapped in the story text; shown quieter, same review rules), and a "learned" mark (manual, or automatic after 5 correct reviews in a row).
 - **Review words** (title screen, only when words are due): an optional warm-up of up to 5 words. Show the meaning, then "I remembered" or "Not yet". Remembered words return after 1, 3, 7, 14, 30 days; a missed word returns after 6 hours. No scores or streaks. Review data (`rev`, `due`, `learned`) lives on each Lexicon entry.
 
 ---
@@ -176,6 +180,7 @@ A new night unlocks **after midnight local time** following the finished night, 
   "title": "The Lighthouse Keeper",
   "suspects": [{ "id": "mara", "name": "Mara Venn", "line": "The supply boat captain." }],
   "solution": { "suspect": "mara", "text": "..." },
+  "glossary": { "postmistress": { "def": "A woman who runs a small post office.", "pl": "naczelniczka poczty", "type": "noun", "ex": "..." } },
   "nights": [{
     "intro": "...",
     "cliffhanger": "...",
@@ -191,6 +196,8 @@ A new night unlocks **after midnight local time** following the finished night, 
   }]
 }
 ```
+
+`glossary` is optional. Keys are lowercase letters with single spaces or hyphens (multi-word allowed); `def` and `pl` are required, `type` and `ex` optional. A key must occur in the story text and must not be a core or bonus word.
 
 ### Saved data (localStorage key `nightlog.v1`)
 
@@ -224,6 +231,8 @@ Run before committing a case:
 - every word has `type`, `def`, `ex`, `pl`
 - word lengths and wheel size match the difficulty table
 - every `extras` word can be spelled from its wheel and is not a blank or the bonus
+- `glossary` entries are well formed, occur in the story text and are not core or bonus words
+- **rare story words**: every word in the story text must be common (`tools/known-words.txt`, plus inflections), a glossary word, a wheel word of the case, a suspect name or a proper noun. Anything else fails, so each hard word is either simplified or glossed. `node tools/wordkit.mjs rare <case.json>` lists them
 
 ---
 

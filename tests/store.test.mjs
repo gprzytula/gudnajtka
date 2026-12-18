@@ -49,3 +49,9 @@ test('wrongly typed fields fall back to defaults', () => {
   assert.equal(r.state.ink, store.defaults().ink);
   assert.deepEqual(r.state.settings, store.defaults().settings);
 });
+
+test('sanitise keeps the story flag on Lexicon entries', () => {
+  const S = store.defaults();
+  S.lexicon.POSTMISTRESS = { case: 'a', night: 0, self: false, t: 1, type: 'noun', def: 'x', ex: '', pl: 'y', story: true };
+  assert.equal(store.sanitise(JSON.parse(JSON.stringify(S))).lexicon.POSTMISTRESS.story, true);
+});

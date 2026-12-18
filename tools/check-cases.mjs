@@ -4,6 +4,8 @@
 import { readFileSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { glossKeysIn, KEY_RE } from "../js/gloss.js";
+import { rareWords, storyFields } from "./rare.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
@@ -150,7 +152,27 @@ function checkCase(c, entry) {
     });
     if (!nerrs.length) console.log(`OK   ${id} night ${ni + 1} intro (${wordCount(n.intro)} words)`);
   });
+  checkGlossary(c, id, words);
+  for (const { word, loc } of rareWords(c)) fail(`${id} ${loc}`, `rare story word "${word}": simplify it, add it to the case glossary, or add it to tools/known-words.txt if it is plain B1`);
   return { id, stats, words };
+}
+
+// Optional case glossary: { "postmistress": { def, pl, type?, ex? } }. Keys must occur in the story text.
+function checkGlossary(c, id, words) {
+  if (c.glossary === undefined) return;
+  const g = c.glossary;
+  if (!g || typeof g !== "object" || Array.isArray(g)) { fail(id, "glossary must be an object"); return; }
+  const text = storyFields(c).map((f) => f.text.replace(/\{([^{}]*)\}/g, (_, w) => w.toLowerCase())).join("\n");
+  const core = new Set(words.map((w) => w.w.toLowerCase()));
+  for (const [k, e] of Object.entries(g)) {
+    const where = `${id} glossary "${k}"`;
+    if (!KEY_RE.test(k)) fail(where, "key must be lowercase letters with single spaces or hyphens");
+    if (!e || typeof e !== "object") { fail(where, "entry must be an object"); continue; }
+    for (const f of ["def", "pl"]) if (!nonEmpty(e[f])) fail(where, `missing ${f}`);
+    for (const f of ["type", "ex"]) if (e[f] !== undefined && !nonEmpty(e[f])) fail(where, `${f} is empty`);
+    if (core.has(k)) fail(where, "is a core or bonus word of this case");
+    if (KEY_RE.test(k) && !glossKeysIn(text, { [k]: e }).has(k)) fail(where, "does not appear in any story text of the case");
+  }
 }
 
 const FILE_RE = /^[\w\-.]+\.json$/;

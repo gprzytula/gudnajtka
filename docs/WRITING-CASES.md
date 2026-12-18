@@ -14,6 +14,7 @@ The fast workflow (plan, parallel nights, `tools/wordkit.mjs` to assemble and fi
 - Night 5 must let the player name the culprit; the reveal comes after.
 - Bedtime tone: slow, sensory, no urgency. The story gets quieter toward the end of each night.
 - **Plain modern English (B1) for all story text**: page text, intros, cliffhangers, bonus lines, suspect lines and the solution. The reader is a non-native speaker who should follow the whole story, not only the blank words. Short sentences (mostly under 20 words), everyday vocabulary, no idioms, no old-fashioned or literary phrasing ("whoever left, left by boat", "took its news"), no inverted word order. The blank words are where the harder vocabulary lives; the words around them should be easy.
+- **Every rare story word is either simplified or glossed.** The checker fails on story words that are not common B1 (`tools/known-words.txt`), not wheel words and not in the case `glossary`. Prefer simplifying words that are just decoration (say "boat" instead of "canoe" if nothing depends on it). Gloss words that add flavour or matter for the clues ("surveyor", "postmistress"). Glossary entry: `def` in simple B1 English, `pl` accurate Polish with diacritics, optional `type` and `ex`. Keys are lowercase; the word is matched with plural and possessive forms. Only add a word to `known-words.txt` if it is plain B1.
 - Settings should differ between cases (lighthouse, train, bookshop, greenhouse...).
 
 ## Schema (minimal)
@@ -74,11 +75,11 @@ node tools/check-cases.mjs                      # all cases in index.json
 node tools/check-cases.mjs path/to/draft.json   # a draft, cross-checked against the index cases
 ```
 
-Errors give a non-zero exit code, and CI runs the checker before deploying. It checks structure, spellability, blank counts and lengths, duplicates inside and across cases, and prints a per-case summary line. It cannot judge story quality, Polish or definitions: review those yourself.
+Errors give a non-zero exit code, and CI runs the checker before deploying. It checks structure, spellability, blank counts and lengths, duplicates inside and across cases, and prints a per-case summary line. Rare story words are listed by `node tools/wordkit.mjs rare cases/<id>.json`. It cannot judge story quality, Polish or definitions: review those yourself.
 
 ## Review checklist
 
-- [ ] Checker passes with no errors; warnings understood.
+- [ ] Checker passes with no errors; warnings understood. No rare story word is left unglossed; glossary Polish checked.
 - [ ] Story is gentle, solvable, and every clue is stated before the solution.
 - [ ] 4 suspects, culprit not guessable from night 1; others genuinely cleared.
 - [ ] Every blank is deducible from its sentence; wording is natural, no stuffing.

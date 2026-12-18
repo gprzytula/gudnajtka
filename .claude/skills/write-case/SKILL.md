@@ -33,13 +33,14 @@ Spawn 5 general-purpose agents with `model: "sonnet"` at once, one per night (fo
 - "Write ONLY `drafts/<id>/night-N.json`: one night object `{ intro, cliffhanger, pages: [3 x { wheel, text, words, bonus, extras: {} }] }`. Use exactly the planned wheels, blanks and bonus, and state every clue fact the plan gives for this night. Leave `extras` empty (a script fills them)."
 - Language: plain modern B1 English, short sentences, no idioms or old-fashioned phrasing; intro 80-120 words, second person; cliffhanger one short gentle sentence; page text 2-5 sentences with the 4 `{BLANK}`s. British spelling.
 - Each blank and the bonus: `type`, `def` (simple B1), `ex` (one natural sentence), `pl` (accurate Polish with diacritics). Bonus also needs `line` (a clue or colour line).
+- Hard story words: if you use a word a B1 learner may not know (a job, an object, a place word), add it to a `"glossary"` object in your night file: `{ "surveyor": { "type": "noun", "def": "simple B1 meaning", "pl": "accurate Polish", "ex": "optional example" } }`, lowercase key, singular form. Better still, use a simpler word when the hard one is only decoration. Do not gloss wheel words (blanks, bonus).
 - "Report any Polish you are unsure of. Do not edit other files, do not commit."
 
 ## Step 3: assemble and check (you)
 
 1. `node tools/wordkit.mjs assemble drafts/<id> --write`
 2. For pages with few extras, add definitions for common words it lists (short B1 `def` + Polish `pl`) to that page's `extras` by hand, then run `extras ... --write` again.
-3. `node tools/check-cases.mjs cases/<id>.json` until there are no errors and no difficulty warning.
+3. `node tools/wordkit.mjs rare cases/<id>.json` lists story words that are not common B1 and not glossed; simplify them in the text or add them to the case `glossary` (night glossaries are merged by `assemble`). Then `node tools/check-cases.mjs cases/<id>.json` until there are no errors and no difficulty warning.
 4. Read the whole story once as a non-native reader: plain English? Every solution fact stated earlier? Each other suspect cleared? Tense and logic consistent across nights (the night agents did not see each other's text)? Fix it directly.
 5. Collect the uncertain Polish into one short list for the user.
 

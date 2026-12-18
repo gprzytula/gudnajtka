@@ -1,13 +1,14 @@
 # Gudnajtka roadmap
 
-Status as of 2026-12-18: **v1.4.0** live. Two cases: "The Lighthouse Keeper" and "The Snowbound Bookshop" (5 nights each, plain B1 English, 3-letter extras). Lexicon review, case shelf, unit tests and CI checks are in. New cases are written with the `write-case` skill.
+Status as of 2026-12-18: **v1.5.0** live. Two cases: "The Lighthouse Keeper" and "The Snowbound Bookshop" (5 nights each, plain B1 English, 3-letter extras). Lexicon review, case shelf, unit tests and CI checks are in. New cases are written with the `write-case` skill.
 
-## Done on 2026-12-18 (v1.2.0 to v1.4.0)
+## Done on 2026-12-18 (v1.2.0 to v1.5.0)
 
 - 1.2.0: case shelf, next-case note, end-of-all-cases message.
 - 1.3.0: Lexicon "By night" grouping, learned mark, optional "Review words" (spaced repetition); UI fixes (stamp, spacing, buy-a-letter cells); keyboard access for wheel and Help sheet; unit tests in CI.
 - 1.3.1: lighthouse story rewritten in plain B1 English after the first playthrough; 3-letter extras (cap raised to 20).
 - 1.4.0: second case, The Snowbound Bookshop.
+- 1.5.0: story glossary. Hard words in story text (intros, pages, bonus lines, cliffhangers, suspect lines, solution) get a dotted underline; tapping one shows meaning + Polish and adds it to the Lexicon as "From the story". The checker fails any rare story word that isn't glossed (`tools/known-words.txt` = plain B1 list; `node tools/wordkit.mjs rare <case>` lists them). Both cases glossed. **Check on the phone:** tap feel and underline visibility; on the good-night screen a tap on a word must not restart the fade (not tested in the browser); Polish: vicar "proboszcz, pastor", paste "klej (papierowy), pasta", canoe "kajak, kanu", plough "pług (śnieżny)", logbook.
 - Tooling: `tools/wordkit.mjs` (wheel ideas, spellable words, extras filled from a dictionary of every word already defined, draft assembler) and the `write-case` skill (plan, 5 nights in parallel, assemble, check). Target: a case in well under 18 minutes, batches of ~6.
 
 ## Next session: start here

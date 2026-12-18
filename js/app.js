@@ -2,6 +2,7 @@ import { ECONOMY, earn, spend, canAfford, letterOffer, translationCost, blankRew
 import * as store from './store.js';
 import * as lex from './lexicon.js';
 import { createWheel } from './wheel.js';
+import { glossSplit, glossEntry } from './gloss.js';
 
 // ---------------------------------------------------------------- setup
 const params = new URLSearchParams(location.search);
@@ -42,10 +43,46 @@ function btn(label, onclick, cls) {
   b.onclick = onclick;
   return b;
 }
-function paras(text, cls) {
+function paras(text, cls, seen) {
   const box = document.createDocumentFragment();
-  String(text || '').split(/\n+/).filter(Boolean).forEach(t => box.append(h('p', cls || 'story', t)));
+  String(text || '').split(/\n+/).filter(Boolean).forEach(t => {
+    const p = h('p', cls || 'story');
+    glossText(p, t, seen);
+    box.append(p);
+  });
   return box;
+}
+
+// ---- story glossary: hard words in story text open a small definition card when tapped.
+const glossary = () => (curCase() && curCase().glossary) || {};
+
+/** Appends text to parent; the first occurrence of each glossary word (per `seen`) becomes tappable.
+ *  inButton: the text sits inside a <button>, so the word is a plain span (no nested button role). */
+function glossText(parent, text, seen, inButton) {
+  const segs = glossSplit(text, glossary(), seen || new Set());
+  for (const sg of segs) {
+    if (!sg.key) { parent.append(sg.text); continue; }
+    const sp = h('span', 'gloss', sg.text);
+    const open = (e) => { e.stopPropagation(); e.preventDefault(); openGloss(sg.key); };
+    sp.addEventListener('pointerdown', (e) => e.stopPropagation());   // do not restart the good-night veil
+    sp.addEventListener('click', open);
+    if (!inButton) {
+      sp.setAttribute('role', 'button');
+      sp.tabIndex = 0;
+      sp.setAttribute('aria-label', sg.key + ', show meaning');
+      sp.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') open(e); });
+    }
+    parent.append(sp);
+  }
+}
+
+function openGloss(key) {
+  const info = glossEntry(glossary(), key);
+  if (!info) return;
+  const word = key.toUpperCase();
+  const isNew = lex.add(S, word, info, meta(), false, true);
+  if (isNew) save();
+  showCard(word, info, isNew);
 }
 function later(fn, ms) { timers.push(setTimeout(fn, reduce() ? 0 : ms)); }
 function save() { store.save(S); }
@@ -238,7 +275,7 @@ function introScreen() {
   const s = screen('center');
   const n = curNight();
   s.append(h('p', 'kicker', `${curCase().title}, night ${S.night + 1} of ${curCase().nights.length}`));
-  s.append(paras(n.intro));
+  s.append(paras(n.intro, 'story', new Set()));
   s.append(btn('Open the logbook', () => { S.screen = 'page'; S.page = 0; sel = null; save(); go('page'); }, 'primary'));
   s.append(btn('Menu', () => go('title'), 'link'));
   return s;
@@ -335,11 +372,12 @@ function renderBody(fresh) {
   const hasOpen = openBlanks().length > 0;
   if (!sel || f.has(sel) || !blanksOf(p).includes(sel)) sel = null;
 
+  const seen = new Set();   // glossary words already marked on this page
   const txt = h('p', 'pagetext');
   p.text.split(/(\{\w+\})/).forEach(part => {
     const m = /^\{(\w+)\}$/.exec(part);
     if (m) txt.append(blankEl(m[1].toUpperCase(), fresh));
-    else if (part) txt.append(part);
+    else if (part) glossText(txt, part, seen);
   });
   body.append(txt);
 
@@ -356,7 +394,11 @@ function renderBody(fresh) {
 
   // bonus
   const bonusFound = f.has(p.bonus.word);
-  if (bonusFound) body.append(h('div', 'bonusline' + (fresh.bonus ? ' fresh' : ''), p.bonus.line));
+  if (bonusFound) {
+    const bl = h('div', 'bonusline' + (fresh.bonus ? ' fresh' : ''));
+    glossText(bl, p.bonus.line, seen);
+    body.append(bl);
+  }
   else body.append(h('div', 'bonushint', 'A hidden word lingers in the letters.'));
   const oldStamp = box.querySelector('.stamp');
   if (oldStamp) oldStamp.remove();
@@ -689,6 +731,7 @@ function theoryScreen() {
     ? 'Name the person you believe is responsible. You cannot change it afterwards.'
     : 'Trust your instinct. There is no wrong answer yet.'));
   const list = h('div', 'suspects');
+  const seen = new Set();
   const opts = c.suspects.map(x => ({ id: x.id, name: x.name, line: x.line }));
   if (!last) opts.push({ id: 'unsure', name: 'Not sure yet', line: '' });
   const go2 = btn(last ? 'Accuse' : 'Close the logbook', () => {
@@ -696,7 +739,9 @@ function theoryScreen() {
   }, 'primary reveal');
   go2.classList.toggle('shown', !!S.suspects[key]);
   opts.forEach(o => {
-    const b = h('button', 'suspect' + (S.suspects[key] === o.id ? ' sel' : ''), h('span', 'sname', o.name), o.line ? h('span', 'sline', o.line) : null);
+    const sl = o.line ? h('span', 'sline') : null;
+    if (sl) glossText(sl, o.line, seen, true);
+    const b = h('button', 'suspect' + (S.suspects[key] === o.id ? ' sel' : ''), h('span', 'sname', o.name), sl);
     b.type = 'button';
     b.onclick = () => {
       S.suspects[key] = o.id; save();
@@ -718,8 +763,9 @@ function solutionScreen() {
   const who = c.suspects.find(x => x.id === c.solution.suspect);
   s.append(h('p', 'kicker', right ? 'You were right' : 'Not this time'));
   s.append(h('h2', '', who ? `It was ${who.name}` : 'The truth'));
-  if (who && who.line) s.append(h('p', 'sub', who.line));
-  s.append(paras(c.solution.text));
+  const seen = new Set();
+  if (who && who.line) { const sl = h('p', 'sub'); glossText(sl, who.line, seen); s.append(sl); }
+  s.append(paras(c.solution.text, 'story', seen));
   s.append(btn('Close the logbook', finishNight, 'primary'));
   return s;
 }
@@ -741,7 +787,7 @@ function finishNight() {
 function goodnightScreen() {
   const s = screen('center goodnight');
   const n = curNight();
-  s.append(paras(n.cliffhanger, 'story cliff'));
+  s.append(paras(n.cliffhanger, 'story cliff', new Set()));
   s.append(h('h2', '', 'Good night.'));
   s.append(h('p', 'ink-tonight', `Ink earned tonight: +${nightInk()} ◆`));
   const closed = S.done.includes(S.case);
@@ -788,12 +834,12 @@ function lexItem(r, redraw) {
   const learned = !!r.learned;
   const mark = btn(learned ? '✓ Learned' : 'Mark as learned', () => { lex.setLearned(S, r.word, !learned); save(); redraw(); }, 'link lmark');
   mark.setAttribute('aria-pressed', String(learned));
-  return h('article', 'lexitem' + (learned ? ' learned' : ''),
+  return h('article', 'lexitem' + (learned ? ' learned' : '') + (r.story ? ' story' : ''),
     h('div', 'lhead', h('b', '', r.word), r.type ? h('span', 'pos', r.type) : null),
     r.def ? h('p', 'def', r.def) : null,
     r.ex ? h('p', 'ex', '“' + r.ex + '”') : null,
     r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
-    h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.self ? 'Found yourself' : 'Helped'}.`),
+    h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.story ? 'From the story' : r.self ? 'Found yourself' : 'Helped'}.`),
     mark);
 }
 

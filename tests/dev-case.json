@@ -3,7 +3,7 @@
   "title": "Dev Case: The Lighthouse Keeper",
   "suspects": [
     { "id": "tobias", "name": "Tobias the fisherman", "line": "Guards his nets and his secrets. Ran when called." },
-    { "id": "hale", "name": "Mrs. Hale the postmistress", "line": "Carried a letter she would not show." },
+    { "id": "hale", "name": "Mrs. Hale the postmistress", "line": "The postmistress carried a letter she would not show." },
     { "id": "voss", "name": "Dr. Voss the surveyor", "line": "Arrived by a boat nobody knew." }
   ],
   "solution": { "suspect": "hale", "text": "The letter Mrs. Hale carried was a warning meant for the keeper.\nShe had burned the missing pages to protect a friend." },
@@ -98,5 +98,10 @@
         }
       ]
     }
-  ]
+  ],
+  "glossary": {
+    "postmistress": { "type": "noun", "def": "A woman who runs a small post office.", "pl": "naczelniczka poczty", "ex": "The postmistress knew everyone in the village." },
+    "surveyor": { "type": "noun", "def": "A person who measures and studies land.", "pl": "geodeta", "ex": "The surveyor walked the cliff with a long tape." },
+    "mainland": { "type": "noun", "def": "The main part of a country, not its islands.", "pl": "ląd stały", "ex": "Supplies come from the mainland by boat." }
+  }
 }

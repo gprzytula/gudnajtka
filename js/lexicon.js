@@ -1,13 +1,14 @@
 // Personal word list. Data only; the screen is drawn in app.js.
 
-/** Adds a word. Returns true if it is new to the Lexicon. */
-export function add(S, word, info, meta, self) {
+/** Adds a word. Returns true if it is new to the Lexicon. story = tapped in the story text (not a wheel word). */
+export function add(S, word, info, meta, self, story) {
   if (S.lexicon[word]) return false;
   info = info || {};
   S.lexicon[word] = {
     case: meta.case, night: meta.night, self: !!self, t: Date.now(),
     type: info.type || '', def: info.def || '', ex: info.ex || '', pl: info.pl || ''
   };
+  if (story) S.lexicon[word].story = true;   // a hard word met in the story text, not a puzzle word
   return true;
 }
 

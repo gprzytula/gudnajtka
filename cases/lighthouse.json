@@ -57,7 +57,7 @@
             "AIRS": { "type": "noun", "def": "A proud way of behaving, to seem more important than you are.", "ex": "She gave herself airs after winning the prize.", "pl": "wyniosłe maniery, zadzieranie nosa" },
             "OARS": { "type": "noun", "def": "Long flat poles used to row a boat.", "ex": "He pulled hard on the oars.", "pl": "wiosła" }
           },
-          "bonus": { "word": "SOIL", "line": "His boots had soil on them, not sand, so he had walked a long way inland before he reached the sea.", "type": "noun", "def": "The earth in which plants grow.", "ex": "The soil was dark and wet after the rain.", "pl": "gleba, ziemia" },
+          "bonus": { "word": "SOIL", "line": "His boots had soil on them, not sand, so he had walked a long way over the fields to reach the sea.", "type": "noun", "def": "The earth in which plants grow.", "ex": "The soil was dark and wet after the rain.", "pl": "gleba, ziemia" },
           "extras": {
             "SOLAR": { "def": "Of or from the sun.", "pl": "słoneczny" },
             "SAIL": { "def": "To travel on water in a boat; or the cloth that catches the wind.", "pl": "żeglować; żagiel" },
@@ -108,7 +108,7 @@
             "SPARE": { "type": "verb", "def": "To be able to give something, such as time or money, that you do not need.", "ex": "Can you spare a few minutes to help me?", "pl": "poświęcić, odżałować (czas, pieniądze)" },
             "RISE": { "type": "verb", "def": "To go up or become higher.", "ex": "Prices often rise in the summer.", "pl": "rosnąć, podnosić się" }
           },
-          "bonus": { "word": "PAIR", "line": "A pair of cups stood clean on the rack, as if he had shared one last cup of tea with someone.", "type": "noun", "def": "Two things of the same kind that are used together.", "ex": "She bought a new pair of boots.", "pl": "para" },
+          "bonus": { "word": "PAIR", "line": "A pair of cups stood clean on the shelf, as if he had shared one last cup of tea with someone.", "type": "noun", "def": "Two things of the same kind that are used together.", "ex": "She bought a new pair of boots.", "pl": "para" },
           "extras": {
             "PAIRS": { "def": "More than one pair.", "pl": "pary" },
             "PIERS": { "def": "Long structures built out over the water where boats can stop.", "pl": "mola, pomosty" },
@@ -495,5 +495,22 @@
         }
       ]
     }
-  ]
+  ],
+  "glossary": {
+    "alibi": { "type": "noun", "def": "Proof that a person was somewhere else when something happened.", "ex": "She had a good alibi: she was at work all day.", "pl": "alibi" },
+    "canoe": { "type": "noun", "def": "A small, light boat that you move with a short paddle.", "ex": "They crossed the lake in a canoe.", "pl": "kajak, kanu" },
+    "dockers": { "type": "noun", "def": "Men who load and unload boats at a port.", "ex": "The dockers carried the boxes off the ship.", "pl": "dokerzy, robotnicy portowi" },
+    "glassworks": { "type": "noun", "def": "A place where glass is made.", "ex": "He found a job at the glassworks near the river.", "pl": "huta szkła" },
+    "harbourmaster": { "type": "noun", "def": "The person who is in charge of a small port and its boats.", "ex": "The harbourmaster wrote down every boat that came in.", "pl": "kapitan portu" },
+    "hull": { "type": "noun", "def": "The main body of a boat, the part that sits in the water.", "ex": "The hull of the old boat was painted blue.", "pl": "kadłub" },
+    "jetty": { "type": "noun", "def": "A small wooden path built out into the water, where boats stop.", "ex": "We sat at the end of the jetty and watched the boats.", "pl": "pomost, molo" },
+    "lens": { "type": "noun", "def": "A thick, curved piece of glass that makes light stronger.", "ex": "The big lens sends the light far out to sea.", "pl": "soczewka" },
+    "logbook": { "type": "noun", "def": "A book where you write down what happens each day.", "ex": "The captain wrote the weather in the logbook.", "pl": "dziennik pokładowy, dziennik" },
+    "mainland": { "type": "noun", "def": "The main part of a country, not the islands near it.", "ex": "A boat takes people from the island to the mainland.", "pl": "ląd stały" },
+    "postmistress": { "type": "noun", "def": "A woman who is in charge of a small post office.", "ex": "The postmistress gave me a stamp for my letter.", "pl": "naczelniczka poczty" },
+    "quay": { "type": "noun", "def": "A stone place by the water where boats stop and people load them.", "ex": "Fishermen sat on the quay and mended their nets.", "pl": "nabrzeże" },
+    "seal": { "type": "noun", "def": "A mark made in soft wax on a letter, so you can see if it was opened.", "ex": "She broke the wax seal and opened the envelope.", "pl": "pieczęć lakowa, lak" },
+    "stubbornness": { "type": "noun", "def": "A strong wish to keep your own way, even when others say you are wrong.", "ex": "His stubbornness made it hard to change his mind.", "pl": "upór" },
+    "surveyor": { "type": "noun", "def": "A person who measures land and makes maps of it.", "ex": "The surveyor walked over the hill with a long tape.", "pl": "geodeta, mierniczy" }
+  }
 }
