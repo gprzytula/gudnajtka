@@ -1,0 +1,506 @@
+{
+  "id": "bakery",
+  "title": "The Harvest Loaf Card",
+  "suspects": [
+    { "id": "evan", "name": "Pastor Evan Reed", "line": "The village pastor, who leads the festival committee and a small music group." },
+    { "id": "dora", "name": "Dora Lund", "line": "A baker from the next town, who hopes to win the festival prize." },
+    { "id": "marek", "name": "Marek Wolski", "line": "The baker's nephew, who drives the bread van and dreams of his own bakery." },
+    { "id": "hazel", "name": "Hazel Frost", "line": "The village florist, who paints the festival signs and decorates every table." }
+  ],
+  "solution": {
+    "suspect": "hazel",
+    "text": "Hazel Frost took the recipe card, and she did it out of love. On Monday she heard Leon say that the old ink was almost gone and he could hardly read the card. Hazel knew about the spare key under the blue flowerpot, because the pot was her own gift to him. At about nine on Tuesday, Mr Dunn saw her at the bakery's back gate. She copied the card in big, clear letters on a sign, with pink chalk and paint, as a surprise for the festival table. The pink dust on the shelf and the small flat shoe print came from her. The others are cleared. Pastor Reed led a rehearsal in the church hall until half past nine, and the caretaker's book shows it. Dora Lund ate with two judges at the Fox and Pear until nearly ten, and the bill is timed. Marek drove to Brindle at 5.30 and came back at 10.30, and Dev the skater saw the van. On Sunday morning Hazel brought the card back with her sign, and Leon read it with a smile."
+  },
+  "nights": [
+    {
+      "intro": "It is Tuesday evening in Little Hallow, and the air is cold and clear. The village is getting ready for the Harvest Festival on Sunday. Lights glow in the windows, and the sound of hammers drifts across the green. You pull your coat tight and walk briskly towards Wolski's Bakery. Your shift starts at ten o'clock, so you have a little time to enjoy the quiet streets. Soon the smell of fresh bread wraps around you. Everything here is calm and familiar, and nothing is in a hurry. Take a slow breath and let the evening settle around you.",
+      "cliffhanger": "In the soft light of the lamp, a thin line of pink dust shines on the shelf.",
+      "pages": [
+        {
+          "wheel": "ACSFRT",
+          "text": "It was Tuesday evening, and the air was cold, so I walked {FAST} to work. Wolski's Bakery bakes the Harvest Loaf for the Sunday festival. My shift there starts at ten o'clock. On the green, people were building {CRAFTS} stalls and {RAFTS} for the river race, and I pulled my {SCARF} up to my chin.",
+          "words": {
+            "FAST": { "type": "adverb", "def": "At a high speed; quickly.", "ex": "She runs very fast when it rains.", "pl": "szybko" },
+            "CRAFTS": { "type": "noun", "def": "Things that people make by hand, such as pots or toys.", "ex": "The shop sells local crafts made by women in the village.", "pl": "rękodzieło, wyroby rzemieślnicze" },
+            "RAFTS": { "type": "noun", "def": "Flat boats made of wood or logs tied together.", "ex": "They paddled across the lake on a home-made raft.", "pl": "tratwy" },
+            "SCARF": { "type": "noun", "def": "A long piece of cloth worn round the neck to keep warm.", "ex": "She knitted a red scarf for her brother.", "pl": "szalik, szal" }
+          },
+          "bonus": { "word": "FACT", "line": "It was a fact that the Harvest Loaf was baked from one old recipe card.", "type": "noun", "def": "Something that is true and can be checked.", "ex": "It is a fact that water boils at one hundred degrees.", "pl": "fakt" },
+          "extras": {
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FAT": { "def": "oily substance in food; not thin", "pl": "tłuszcz, gruby" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "CART": { "def": "a small wheeled vehicle that is pushed or pulled", "pl": "wózek" },
+            "CAST": { "def": "To send light or a shadow onto something.", "pl": "rzucać, rzucić (światło)" },
+            "RAFT": { "def": "a flat floating structure made of logs", "pl": "tratwa" },
+            "SCAR": { "def": "a mark left on the skin after a wound heals", "pl": "blizna" },
+            "STAR": { "def": "A bright light in the night sky.", "pl": "gwiazda" },
+            "CRAFT": { "def": "skill in making things by hand; a boat or aircraft", "pl": "rzemiosło, łódź" }
+          }
+        },
+        {
+          "wheel": "RWHSTO",
+          "text": "Leon met me at the door, and his voice was {SHORT} and tired. 'The card is gone from the green tin,' he said, and it was the {WORST} news of his year. He {THROWS} his cap on the bench; the back door was locked, and nothing was broken. He had left at six for the committee meeting, so the bakery was empty until ten. To him, the card was {WORTH} more than any money in the shop.",
+          "words": {
+            "SHORT": { "type": "adjective", "def": "Using few words, often in an unfriendly way.", "ex": "He gave a short answer and then walked away.", "pl": "krótki, szorstki" },
+            "WORST": { "type": "adjective", "def": "The most bad; the least good.", "ex": "This is the worst weather we have had this year.", "pl": "najgorszy" },
+            "THROWS": { "type": "verb", "def": "Sends something through the air with the hand.", "ex": "She throws the ball to the dog.", "pl": "rzuca, rzucił" },
+            "WORTH": { "type": "adjective", "def": "Having a value of a certain amount; important to someone.", "ex": "This old watch is worth a lot of money.", "pl": "wart, wart więcej niż" }
+          },
+          "bonus": { "word": "SORT", "line": "The only sort of thing missing was the card; nothing else was gone.", "type": "noun", "def": "A kind or type of thing.", "ex": "What sort of cake is this?", "pl": "rodzaj, gatunek" },
+          "extras": {
+            "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
+            "HOW": { "def": "in what way or to what degree", "pl": "jak" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "TWO": { "def": "the number 2", "pl": "dwa, dwie" },
+            "WHO": { "def": "which person or people", "pl": "kto" },
+            "HOST": { "def": "A person who has guests at their home.", "pl": "gospodarz" },
+            "SHOT": { "def": "A try at something, or one photograph.", "pl": "próba; ujęcie" },
+            "SHOW": { "def": "to let something be seen; a performance", "pl": "pokazać, pokaz" },
+            "THROW": { "def": "to send something through the air with your hand", "pl": "rzucić" }
+          }
+        },
+        {
+          "wheel": "LAKHCS",
+          "text": "I checked the back kitchen, where Leon writes his menu board with white {CHALKS} only. On the shelf edge, a thin line of pink chalk dust caught the lamplight. When I touched the shelf, a tin gave a small {CLASH}. The back lock was tight, not {SLACK}, so the door had not been forced. Outside, the spare key was still under the blue flowerpot on the step of the {SHACK}, but the pot looked moved.",
+          "words": {
+            "CHALKS": { "type": "noun", "def": "Soft sticks used for writing or drawing on a board.", "ex": "The teacher wrote the date with yellow chalks.", "pl": "kreda, kredki" },
+            "CLASH": { "type": "noun", "def": "A loud sound of two hard things hitting each other.", "ex": "There was a clash of pans from the kitchen.", "pl": "brzęk, zgrzyt" },
+            "SLACK": { "type": "adjective", "def": "Not tight; loose.", "ex": "The rope was slack, so the boat moved on the water.", "pl": "luźny, nienapięty" },
+            "SHACK": { "type": "noun", "def": "A small, simple building made of wood.", "ex": "We kept the bicycles in a shack by the fence.", "pl": "szopa, drewniana buda" }
+          },
+          "bonus": { "word": "CASH", "line": "All the cash was still there, every note and every coin.", "type": "noun", "def": "Money in notes and coins.", "ex": "I paid for the bread in cash.", "pl": "gotówka" },
+          "extras": {
+            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASK": { "def": "To say something to get an answer.", "pl": "pytać, prosić" },
+            "LACK": { "def": "not having enough of something", "pl": "brak" },
+            "SACK": { "def": "a large bag made of cloth or paper", "pl": "worek" },
+            "CHALK": { "def": "a soft white stick used for writing on boards", "pl": "kreda" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Wednesday, and Little Hallow is quiet under a soft grey mist. You sleep through the afternoon, then wake with the smell of bread still in your hair. Leon is waiting in the kitchen with a pot of tea. His eyes are tired, but his voice is kind. Today he wants to talk about the card, and about the people who knew where it was kept. You pour the tea and open the logbook. Four names come up, and you write each one down with care. Each of these people is known to Leon, and none of them has spoken against him. Every name has a reason to be on the list.",
+      "cliffhanger": "By the back door, the blue flowerpot sits a little crooked on its step.",
+      "pages": [
+        {
+          "wheel": "EHDSRAT",
+          "text": "Leon and I sat in the kitchen and drank tea. He had {SHARED} the old story of the card with four people he trusted. They were Pastor Evan Reed, Dora Lund, his nephew Marek and Hazel Frost, the florist. Nobody felt any {HATRED} for him, and Leon said all four have warm {HEARTS}. I could not find a single {SHRED} of proof against any of them.",
+          "words": {
+            "SHARED": { "type": "verb", "def": "Told something to others, or gave part of something to them.", "ex": "She shared her lunch with her brother.", "pl": "podzielił się, podzieliła się" },
+            "HATRED": { "type": "noun", "def": "A very strong feeling of dislike or anger against someone.", "ex": "He felt no hatred for his old teacher.", "pl": "nienawiść" },
+            "HEARTS": { "type": "noun", "def": "The centre of love and feeling inside a person.", "ex": "Children often have warm hearts.", "pl": "serca" },
+            "SHRED": { "type": "noun", "def": "A very small piece of something.", "ex": "He tore the letter into small shreds.", "pl": "skrawek, odrobina" }
+          },
+          "bonus": { "word": "HASTE", "line": "Leon spoke in haste at first, and then he said sorry.", "type": "noun", "def": "Doing something very fast, often without enough care.", "ex": "He packed his bag in haste.", "pl": "pośpiech" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" }
+          }
+        },
+        {
+          "wheel": "EERLDCA",
+          "text": "Pastor Reed came in for his festival order. He is the {LEADER} of the festival committee and of the little trio of musicians. He ordered forty loaves, and a box of oat {CEREAL} for his breakfast. He said he was at a rehearsal in the church hall on Tuesday evening, beside an old baby {CRADLE} from last year's play. He sat down and {LACED} up his boots before he left.",
+          "words": {
+            "LEADER": { "type": "noun", "def": "A person who guides or runs a group.", "ex": "Our team needs a strong leader.", "pl": "przywódca, lider" },
+            "CEREAL": { "type": "noun", "def": "A food made from grain, often eaten at breakfast with milk.", "ex": "I eat cereal with milk every morning.", "pl": "płatki zbożowe, płatki śniadaniowe" },
+            "CRADLE": { "type": "noun", "def": "A small bed for a baby, which can rock.", "ex": "The baby slept in a wooden cradle.", "pl": "kołyska" },
+            "LACED": { "type": "verb", "def": "Tied with a string that goes through holes, as shoes are tied.", "ex": "She laced her trainers and went out for a run.", "pl": "zawiązał, zawiązała" }
+          },
+          "bonus": { "word": "DEER", "line": "A painted wooden deer stood by the door, ready for the festival.", "type": "noun", "def": "A wild animal with long legs, often with antlers.", "ex": "A deer stood still at the edge of the wood.", "pl": "jeleń, sarna" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "CARD": { "def": "A flat piece of plastic or paper that opens a door or gate.", "pl": "karta, przepustka" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
+            "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
+            "RACE": { "def": "To run or move fast to see who is first.", "pl": "ścigać się" },
+            "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "REED": { "def": "a tall grass that grows in water", "pl": "trzcina" }
+          }
+        },
+        {
+          "wheel": "RCTEASP",
+          "text": "I went to the church hall to check the pastor's story. The caretaker's book shows a rehearsal from 6 to 9.30, and I heard the {SCRAPE} of chairs as Mrs Pike and two others stacked them. The caretaker walked out with the pastor at 9.30, and they talked at the church gate until ten, so he could not have been at the bakery. The time is the key {ASPECT} here, and there were no {TRACES} of flour on him. The hall had plenty of {SPACE} for the musicians.",
+          "words": {
+            "SCRAPE": { "type": "noun", "def": "A short, rough sound of something moving over a hard surface.", "ex": "I heard a scrape as the box slid across the floor.", "pl": "zgrzyt, szuranie" },
+            "ASPECT": { "type": "noun", "def": "One part or side of a thing or a situation.", "ex": "The best aspect of summer is the long evenings.", "pl": "aspekt, element" },
+            "TRACES": { "type": "noun", "def": "Small marks or signs that show something was there.", "ex": "We found traces of paint on the table.", "pl": "ślady" },
+            "SPACE": { "type": "noun", "def": "An empty area where there is room for things or people.", "ex": "There is space for three chairs by the window.", "pl": "miejsce, przestrzeń" }
+          },
+          "bonus": { "word": "PEAS", "line": "Mrs Pike had made a pot of soup with green peas for the musicians.", "type": "noun", "def": "Small round green seeds that you can cook and eat.", "ex": "We ate peas with the fish.", "pl": "groszek" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Thursday, and the festival is only three days away. This morning the green is full of noise and bright colour. Helpers carry poles and boxes across the grass, and paper parrots turn slowly on their strings above the stalls. The children run between the tables, laughing. You walk to Wolski's Bakery for your night shift, and you feel the cold air on your face. Leon has been quiet, and the lost card is still on his mind. You have a few small clues now, and you will write them down carefully. Nothing needs to be rushed. Tonight the lamps are warm, the lane is calm, and you are ready to listen.",
+      "cliffhanger": "Outside the bakery, a long grey van waits by the lane with its engine cold.",
+      "pages": [
+        {
+          "wheel": "RORTAPS",
+          "text": "I walked across the green on Thursday morning, and helpers were hanging bright paper {PARROTS} from the poles. The {PASTOR} tied the last one with care and said he still wished the card could be found. Dora Lund came in early to enter the prize. On Monday she had heard Leon say the card was kept in the green tin. A raft race is a fun {SPORT}, so the men checked every rope and {STRAP} on the rafts.",
+          "words": {
+            "PARROTS": { "type": "noun", "def": "Brightly coloured birds with a curved beak.", "ex": "A parrot can learn to say simple words.", "pl": "papugi" },
+            "PASTOR": { "type": "noun", "def": "A church leader who looks after the people in a church.", "ex": "Our pastor visits the sick every week.", "pl": "pastor, duchowny" },
+            "SPORT": { "type": "noun", "def": "An activity or game that people play for fun or exercise.", "ex": "Swimming is my favourite sport.", "pl": "sport" },
+            "STRAP": { "type": "noun", "def": "A long, narrow band of leather or cloth that holds something.", "ex": "The strap of my watch broke.", "pl": "pasek" }
+          },
+          "bonus": { "word": "POST", "line": "One string was tied tight to a wooden post.", "type": "noun", "def": "A strong piece of wood or metal set upright in the ground.", "ex": "The fence hangs from a stone post.", "pl": "słup, słupek" },
+          "extras": {
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
+            "TOP": { "def": "the highest part of something", "pl": "szczyt, wierzch" },
+            "PART": { "def": "a piece or section of a whole", "pl": "część" },
+            "PAST": { "def": "the time before now", "pl": "przeszłość, przeszły" },
+            "PORT": { "def": "a town by the sea where ships load and unload", "pl": "port" },
+            "ROAR": { "def": "a long, loud, deep sound, like a lion", "pl": "ryk" },
+            "SOAP": { "def": "a product used with water to wash", "pl": "mydło" },
+            "SOAR": { "def": "To rise high into the sky, or to grow very quickly.", "pl": "szybować, wzbijać się" },
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
+            "SPAR": { "def": "to practise fighting or argue playfully", "pl": "sparować, kłócić się" },
+            "STAR": { "def": "A bright light in the night sky.", "pl": "gwiazda" },
+            "TRAP": { "def": "Something that catches an animal or a person.", "pl": "pułapka" }
+          }
+        },
+        {
+          "wheel": "ARMEHBC",
+          "text": "I visited Dora at the Fox and Pear, and Mrs Hale brought a jug of {CREAM} to our table. Dora has a small {CHAMBER} upstairs, and she has a lot of {CHARM}. Her stall sign is written in pink chalk, and she comes from Brindle, a town near the {BEACH}. On Tuesday she ate dinner with two judges from six until nearly ten. Mrs Hale's bill is timed at 9.50, so Dora could not have been at the bakery.",
+          "words": {
+            "CREAM": { "type": "noun", "def": "A thick, rich liquid made from milk, often put on cakes.", "ex": "She poured cream over the warm pudding.", "pl": "śmietana, krem" },
+            "CHAMBER": { "type": "noun", "def": "A room, especially a private room in a building.", "ex": "The old chamber had a tall window.", "pl": "pokój, komnata" },
+            "CHARM": { "type": "noun", "def": "A pleasant quality that makes people like you.", "ex": "The little village has a lot of charm.", "pl": "urok, wdzięk" },
+            "BEACH": { "type": "noun", "def": "The sandy or stony land beside the sea.", "ex": "We walked along the beach at sunset.", "pl": "plaża" }
+          },
+          "bonus": { "word": "BARE", "line": "The dining room had one bare wooden table by the window.", "type": "adjective", "def": "Empty, with nothing covering it.", "ex": "The bare trees looked grey in the cold.", "pl": "goły, nagi" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "BAR": { "def": "a long piece of wood or metal; a place to buy drinks", "pl": "drąg, bar" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAM": { "def": "meat from the back leg of a pig, often smoked", "pl": "szynka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "ACHE": { "def": "a continuous pain in part of the body", "pl": "ból" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
+            "EACH": { "def": "every one of two or more things", "pl": "każdy, każda" },
+            "HARE": { "def": "An animal like a large rabbit, with long ears and long back legs.", "pl": "zając" },
+            "HARM": { "def": "Damage or pain to a person or thing.", "pl": "szkoda, krzywda" },
+            "HEAR": { "def": "To notice sounds with your ears.", "pl": "słyszeć" },
+            "HERB": { "def": "a plant used to flavour food or make medicine", "pl": "zioło" },
+            "MARE": { "def": "A female horse.", "pl": "klacz" },
+            "RACE": { "def": "To run or move fast to see who is first.", "pl": "ścigać się" }
+          }
+        },
+        {
+          "wheel": "ISREDCN",
+          "text": "Marek was sweeping {CINDERS} from the oven, and when I came in he looked up and {CRIED}, 'Hello!' He dreams of his own bakery one day, and he said he wished for the card to be found. Leon has been worried {SINCE} Monday afternoon, when he held the card to the window and said the ink was almost gone, and he could hardly read it. Dora, Hazel and Marek were all in the shop then. On Saturday Marek will drive the pony cart, holding the {REINS} in both hands.",
+          "words": {
+            "CINDERS": { "type": "noun", "def": "Small burnt bits of wood or coal left after a fire.", "ex": "The cinders in the grate were still warm.", "pl": "popiół, żar" },
+            "CRIED": { "type": "verb", "def": "Called out loudly; past tense of cry.", "ex": "The boy cried out when he saw the dog.", "pl": "krzyknął, zawołał" },
+            "SINCE": { "type": "preposition", "def": "From a time in the past until now.", "ex": "She has lived here since May.", "pl": "od, odkąd" },
+            "REINS": { "type": "noun", "def": "Long straps held in the hands to guide a horse.", "ex": "He pulled gently on the reins.", "pl": "lejce" }
+          },
+          "bonus": { "word": "NICE", "line": "It was warm and nice inside the shop on Monday.", "type": "adjective", "def": "Pleasant, kind, or good to be with.", "ex": "The tea was nice and hot.", "pl": "miły, przyjemny" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "DICE": { "def": "small cubes with numbers, used in games", "pl": "kostki do gry" },
+            "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
+            "RICE": { "def": "small white grains that people eat", "pl": "ryż" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "SEND": { "def": "To make something go to someone.", "pl": "wysłać" },
+            "SIDE": { "def": "One of the flat surfaces of something, or one edge.", "pl": "bok, strona" },
+            "CIDER": { "def": "A drink made from apples.", "pl": "cydr" },
+            "NICER": { "def": "More pleasant or better. Used when comparing two things.", "pl": "przyjemniejszy, ładniejszy" },
+            "RESIN": { "def": "A sticky liquid from some trees, like pine. It goes hard when it dries.", "pl": "żywica" },
+            "RINSE": { "def": "To wash something quickly with clean water.", "pl": "opłukać, przepłukać" },
+            "RISEN": { "def": "Past participle of rise: gone up.", "pl": "wzeszło, wzrosło" },
+            "SIREN": { "def": "A machine that makes a loud warning sound.", "pl": "syrena" },
+            "DINER": { "def": "A person eating a meal in a restaurant.", "pl": "gość w restauracji" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Friday evening, and the air is cold and clear. Little Hallow is almost ready for Sunday. The stalls stand on the village green, and paper parrots hang on their strings above them. You walk to Wolski's Bakery with your hands in your pockets. Leon has gone home to rest, and the ovens are still warm. The card is still missing, but you know a little more now. Tonight you will look again at the back path, the lane, and the people who knew about the card. Take your time. There is no hurry, and the village is calm.",
+      "cliffhanger": "Behind brown paper in the florist's window, a lamp is still burning.",
+      "pages": [
+        {
+          "wheel": "MSOWEOH",
+          "text": "I searched the back path with my torch, and Leon had raked it smooth at six on Tuesday. {SOMEHOW} someone had crossed it since, and a small print lay in the pink dust. {WHOSE} print was it? It was far too small for Marek's or Dora's big boots. Lights were off in the {HOMES} along the lane, and a gingerbread {MOOSE} sat on the sill.",
+          "words": {
+            "SOMEHOW": { "type": "adverb", "def": "In a way that is not known or not clear.", "ex": "The lost key was found somehow, but nobody knew how.", "pl": "jakoś, jakimś sposobem" },
+            "WHOSE": { "type": "pronoun", "def": "Of which person. Used to ask who something belongs to.", "ex": "Whose umbrella is this by the door?", "pl": "czyj, czyja, czyje" },
+            "HOMES": { "type": "noun", "def": "Houses where people live.", "ex": "Many homes in the village have small gardens.", "pl": "domy, mieszkania" },
+            "MOOSE": { "type": "noun", "def": "A very large deer with wide, flat antlers.", "ex": "A moose once walked across our road in the forest.", "pl": "łoś, figurka łosia" }
+          },
+          "bonus": { "word": "SHOE", "line": "The mark was a small, flat shoe print, not a boot.", "type": "noun", "def": "A covering you wear on your foot, usually with a hard sole.", "ex": "She bought a pair of black leather shoes.", "pl": "but, pantofel" },
+          "extras": {
+            "HOW": { "def": "in what way or to what degree", "pl": "jak" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "WHO": { "def": "which person or people", "pl": "kto" },
+            "HOME": { "def": "the place where you live", "pl": "dom" },
+            "HOSE": { "def": "A long soft pipe that carries water.", "pl": "wąż ogrodowy, szlauch" },
+            "SHOW": { "def": "to let something be seen; a performance", "pl": "pokazać, pokaz" },
+            "SOME": { "def": "A number or amount of something.", "pl": "trochę, kilka" },
+            "WHOM": { "def": "which person, used as the object (formal)", "pl": "kogo, komu" }
+          }
+        },
+        {
+          "wheel": "DETSKRA",
+          "text": "Dev, a teenage {SKATER}, was still in the back lane when I went out. He stood in the {DARKEST} part, near the bins. On Tuesday evening he skated here and saw Marek's van leave for Brindle at 5.30 pm and come back at 10.30 pm. He told me to {TREAD} quietly on the stones, and the lamp made a {STARK} light on them.",
+          "words": {
+            "SKATER": { "type": "noun", "def": "A person who rides on skates or a skateboard.", "ex": "The skater spun twice on the smooth ice.", "pl": "łyżwiarz, deskorolkarz" },
+            "DARKEST": { "type": "adjective", "def": "Most dark, with the least light.", "ex": "The darkest room in our flat has no window.", "pl": "najciemniejszy, najciemniejsza" },
+            "TREAD": { "type": "verb", "def": "To walk with careful steps, putting your feet down gently.", "ex": "Please tread carefully on the wet steps.", "pl": "stąpać, iść ostrożnie" },
+            "STARK": { "type": "adjective", "def": "Very plain, bare, or harsh, with no soft edges.", "ex": "The stark white walls made the room feel cold.", "pl": "surowy, jaskrawy (o świetle)" }
+          },
+          "bonus": { "word": "RAKE", "line": "Leon raked the back path smooth at six, so any print came later.", "type": "verb", "def": "To smooth or clean soil or leaves with a tool that has metal teeth.", "ex": "We will rake the leaves into a big pile.", "pl": "grabić, wygrabiać" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "ASK": { "def": "To say something to get an answer.", "pl": "pytać, prosić" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "RATE": { "def": "How fast or how often something happens; a price.", "pl": "tempo; stawka" },
+            "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" }
+          }
+        },
+        {
+          "wheel": "FSOIRTL",
+          "text": "Hazel, the village {FLORIST}, set flowers in {TRIOS} on the festival tables. She told me she had once given Leon the blue flowerpot, and she knew about the spare key under it. She said she had been in her shop all Tuesday evening, behind brown paper. A thin {FROST} had formed on the roofs outside. The {LOFTS} above the shops were dark. Her small, flat shoes were by the door.",
+          "words": {
+            "FLORIST": { "type": "noun", "def": "A person who sells flowers or arranges them.", "ex": "The florist made a beautiful bunch for my mother.", "pl": "kwiaciarka, florystka" },
+            "TRIOS": { "type": "noun", "def": "A group of three people or things together.", "ex": "They sang in trios at the school concert.", "pl": "trójka, trio" },
+            "FROST": { "type": "noun", "def": "A thin white layer of ice that forms on cold things.", "ex": "The grass was white with frost this morning.", "pl": "szron, przymrozek" },
+            "LOFTS": { "type": "noun", "def": "Rooms or spaces at the top of a building, under the roof.", "ex": "We kept the old chairs in the loft.", "pl": "poddasza, strychy" }
+          },
+          "bonus": { "word": "FIRST", "line": "She was the first to ask whether the card had been found.", "type": "adjective", "def": "Coming before all others in order or time.", "ex": "She was the first person to arrive at the party.", "pl": "pierwszy, pierwsza" },
+          "extras": {
+            "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "FIST": { "def": "a hand with the fingers folded tightly into the palm", "pl": "pięść" },
+            "LIFT": { "def": "to raise something up; a machine that carries people up and down", "pl": "podnieść, winda" },
+            "LIST": { "def": "A series of names or things written one under another.", "pl": "lista, spis" },
+            "LOST": { "def": "Not knowing where you are or what to do.", "pl": "zagubiony" },
+            "RIOT": { "def": "A lot of different bright things, all mixed together.", "pl": "feeria, mieszanina" },
+            "SLOT": { "def": "a narrow opening for putting something in", "pl": "szczelina, otwór" },
+            "SOIL": { "def": "The earth in which plants grow.", "pl": "gleba, ziemia" },
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
+            "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
+            "TOIL": { "def": "Hard work that takes a lot of time and effort.", "pl": "harówka, trud" },
+            "TRIO": { "def": "A group of three.", "pl": "trójka, trio" },
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
+            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Saturday night, and the festival begins tomorrow morning. The village green is ready, and the stalls are full of bread and flowers. You sit in the warm bakery kitchen with your notebook and a cup of tea. Leon has gone to bed early, because his eyes are tired. Tonight you read your notes again, one page at a time. Four people knew about the card, and three of them have been cleared. You think about each clue slowly, and nobody is waiting for you. When you are ready, you will decide whom to name. The ovens are cooling down, and the kitchen is quiet and safe.",
+      "cliffhanger": "Outside the back door, something tall waits under a white cloth.",
+      "pages": [
+        {
+          "wheel": "HELESAS",
+          "text": "Mr Dunn was walking his two dogs on their {LEASHES} when I met him in the lane. He said it was no {HASSLE} for him to remember the time. At about nine on Tuesday, he saw Hazel at the bakery's back gate, on the grey {SHALE}. Later, he saw a big {EASEL} through her back window.",
+          "words": {
+            "LEASHES": { "type": "noun", "def": "A strap or cord that you fix to a dog's collar to walk it.", "ex": "She clipped the leash to her dog's collar.", "pl": "smycze" },
+            "HASSLE": { "type": "noun", "def": "Trouble or effort that makes something harder to do.", "ex": "Getting to the station was a hassle in the snow.", "pl": "kłopot, utrudnienie" },
+            "SHALE": { "type": "noun", "def": "A soft grey rock that breaks into thin flat layers.", "ex": "We walked on a path of loose shale.", "pl": "łupek" },
+            "EASEL": { "type": "noun", "def": "A wooden stand that holds a board or painting while an artist works.", "ex": "The painter set her easel by the window.", "pl": "sztaluga, statyw malarski" }
+          },
+          "bonus": { "word": "SLASH", "line": "He also saw a slash of pink paint on her sleeve.", "type": "noun", "def": "A long, thin mark made by a quick movement.", "ex": "A slash of red paint covered the wall.", "pl": "smuga, pręga" },
+          "extras": {
+            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "HEAL": { "def": "To make a person or a wound well again.", "pl": "leczyć, goić" },
+            "HEEL": { "def": "The back part of the foot or of a shoe.", "pl": "pięta, obcas" },
+            "LESS": { "def": "a smaller amount", "pl": "mniej" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "LEASE": { "def": "A written agreement to rent a building or land for a set time.", "pl": "umowa najmu, dzierżawa" },
+            "LEASH": { "def": "A strap or chain used to lead a dog.", "pl": "smycz" },
+            "SALES": { "def": "The number of things sold, or the act of selling.", "pl": "sprzedaż" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" }
+          }
+        },
+        {
+          "wheel": "LENSICE",
+          "text": "Lila was sitting on the step of her aunt's shop with a {SLICE} of cake. She is Hazel's {NIECE}, and she was very proud of her aunt's work. 'Auntie is making a surprise for the baker,' she told me, 'with pretty letters and a painted {SCENE}.' The committee must {LICENSE} every new sign, she added, so Auntie asked first.",
+          "words": {
+            "SLICE": { "type": "noun", "def": "A thin, flat piece cut from something.", "ex": "He ate a slice of toast for breakfast.", "pl": "kawałek, plaster" },
+            "NIECE": { "type": "noun", "def": "The daughter of your brother or sister.", "ex": "My niece is learning to swim this summer.", "pl": "bratanica, siostrzenica" },
+            "SCENE": { "type": "noun", "def": "A picture or view of a place or an event.", "ex": "The painter drew a farm scene with cows.", "pl": "scena, obraz, widok" },
+            "LICENSE": { "type": "verb", "def": "To give official permission to do or sell something.", "ex": "The town hall will license the new café next month.", "pl": "udzielić zezwolenia, licencjonować" }
+          },
+          "bonus": { "word": "LENS", "line": "Leon's glasses had a thick lens, and his eyes were getting weak.", "type": "noun", "def": "A curved piece of clear glass in glasses or a camera.", "ex": "The camera lens was covered in dust.", "pl": "soczewka" },
+          "extras": {
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "LINE": { "def": "A long thin mark, or a row of people or things.", "pl": "linia, rząd" },
+            "NICE": { "def": "Pleasant, kind, or good to be with.", "pl": "miły, przyjemny" },
+            "SEEN": { "def": "Past participle of see.", "pl": "widziany, widziano" },
+            "SINCE": { "def": "From a time in the past until now.", "pl": "od, odkąd" },
+            "SILENCE": { "def": "a state with no sound at all", "pl": "cisza" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
+            "LIES": { "def": "Things that are not true.", "pl": "kłamstwa" },
+            "LINES": { "def": "More than one line.", "pl": "linie, kreski" }
+          }
+        },
+        {
+          "wheel": "VLEEIDR",
+          "text": "Before dawn I found a tall sign by the back door, {VEILED} under a white cloth. Pink chalk marks stained the edge of the cloth, and a note was pinned to it: 'Back by dawn.' It had no name on it. Mrs Pike, the village {ELDER}, had passed by and seen nothing. Hazel had promised to {DELIVER} flowers at dawn. Down the lane, Mr Dunn was frying {LIVER} for his supper.",
+          "words": {
+            "VEILED": { "type": "adjective", "def": "Covered with a thin cloth, so you cannot see it clearly.", "ex": "The statue was veiled until the opening ceremony.", "pl": "zasłonięty, przykryty" },
+            "ELDER": { "type": "noun", "def": "An older person who is respected in a village or group.", "ex": "The elder of the village gave a short speech.", "pl": "starszy wsi, starsza osoba" },
+            "DELIVER": { "type": "verb", "def": "To take goods or letters to a place or person.", "ex": "The post office will deliver the parcel tomorrow.", "pl": "dostarczyć" },
+            "LIVER": { "type": "noun", "def": "An organ inside an animal's body, which some people cook and eat.", "ex": "Mum fried some liver and onions for dinner.", "pl": "wątróbka" }
+          },
+          "bonus": { "word": "DRIVE", "line": "Marek will drive the loaves to the green at six.", "type": "verb", "def": "To control a car, van or other vehicle and move it along.", "ex": "She drives her van to the market every Sunday.", "pl": "prowadzić (pojazd)" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "DEER": { "def": "A wild animal with long legs, often with antlers.", "pl": "jeleń, sarna" },
+            "DIVE": { "def": "To jump into water head first.", "pl": "nurkować, skakać do wody" },
+            "EVER": { "def": "At any time.", "pl": "kiedykolwiek" },
+            "EVIL": { "def": "very bad or wicked", "pl": "zły, zło" },
+            "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
+            "LIVE": { "def": "to be alive; living", "pl": "żyć; żywy" },
+            "REED": { "def": "a tall grass that grows in water", "pl": "trzcina" },
+            "REEL": { "def": "a round holder for thread or film; to stagger", "pl": "szpula; zataczać się" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "VEIL": { "def": "a thin cloth covering the face or head", "pl": "welon, zasłona" },
+            "DIVER": { "def": "A person who swims deep under water.", "pl": "nurek" },
+            "LEVER": { "def": "A bar that you push or pull to move or open something.", "pl": "dźwignia" },
+            "LIVED": { "def": "had your home in a place, in the past", "pl": "mieszkał, mieszkała" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "festival": { "type": "noun", "def": "A day or days of fun and special events for a village or town.", "pl": "festyn, święto" },
+    "committee": { "type": "noun", "def": "A small group of people chosen to organise something.", "pl": "komitet" },
+    "recipe": { "type": "noun", "def": "Written instructions for how to make a food.", "pl": "przepis" },
+    "harvest": { "type": "noun", "def": "The time of year when crops are gathered from the fields.", "pl": "żniwa, zbiory" },
+    "loaf": { "type": "noun", "def": "One whole loaf of bread, baked in one shape.", "pl": "bochenek" },
+    "bakery": { "type": "noun", "def": "A shop or place where bread and cakes are made.", "pl": "piekarnia" },
+    "flowerpot": { "type": "noun", "def": "A container that holds soil and plants.", "pl": "doniczka" },
+    "trio": { "type": "noun", "def": "A group of three people who play or sing together.", "pl": "trio" },
+    "rehearsal": { "type": "noun", "def": "Practice before a show or an event.", "pl": "próba" },
+    "caretaker": { "type": "noun", "def": "A person who looks after a building.", "pl": "dozorca, konserwator" },
+    "judge": { "type": "noun", "def": "A person who decides who wins a contest.", "pl": "sędzia" },
+    "raft": { "type": "noun", "def": "A flat boat made of logs or other things tied together.", "pl": "tratwa" },
+    "torch": { "type": "noun", "def": "A small light you hold in your hand, with batteries.", "pl": "latarka" },
+    "lane": { "type": "noun", "def": "A narrow road, often in a village.", "pl": "wąska uliczka, zaułek" },
+    "bin": { "type": "noun", "def": "A large container for rubbish.", "pl": "kosz, pojemnik na śmieci" },
+    "gingerbread": { "type": "noun", "def": "A sweet brown biscuit flavoured with ginger.", "pl": "piernik, pierniczek" },
+    "sill": { "type": "noun", "def": "The flat ledge at the bottom of a window.", "pl": "parapet" }
+  }
+}
