@@ -52,6 +52,8 @@ Releases A and B shipped together as 1.12.0.
 
 ## To verify on a real Android device
 
+- Rereading pages (1.15.1): "Previous page" on the page screen and "Reread the pages" on the suspects screen; check no ink is granted twice.
+
 - [ ] The good-night fade (about 10 s), page curl and ink-drop animations feel calm.
 - [ ] Story glossary: tapping a dotted word feels right and the underline is visible. On the good-night screen, tapping a glossed word must not restart the fade (not tested in a browser).
 - [ ] Clue strip height with long definitions on small screens (it scrolls after about 5 lines). Long pages with the Large text size.

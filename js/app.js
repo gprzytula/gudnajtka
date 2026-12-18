@@ -311,7 +311,9 @@ function pageScreen() {
   const s = screen('pagescreen' + (turning ? ' turn' : ''));
   turning = false;
   s.append(h('div', 'candle', h('i', '')));
-  const head = h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), inkEl());
+  const head = h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'));
+  if (S.page > 0) head.append(btn('Previous page', prevPage, 'link'));
+  head.append(inkEl());
   s.append(head);
 
   const box = h('div', 'pagebox');
@@ -476,6 +478,13 @@ function renderClue(fresh) {
   t.append(h('span', 'cluehead', `${w.length} letters · ${info.type || 'word'}`), ' ', info.def || '');
   if (hh.pl && info.pl) t.append(h('span', 'plhint', 'Polish: ' + info.pl));
   clue.append(t);
+}
+
+// Reread: go back to an earlier page. Finished pages render read-only (their words are filled in);
+// progress and rewards are keyed per page, so nothing is granted twice.
+function prevPage() {
+  if (S.page <= 0) return;
+  sel = null; S.page -= 1; S.screen = 'page'; save(); go('page');
 }
 
 function nextPage() {
@@ -908,6 +917,7 @@ function theoryScreen() {
   s.append(h('p', 'story small', last
     ? 'Name the person you believe is responsible. You cannot change it afterwards.'
     : 'Trust your instinct. There is no wrong answer yet.'));
+  s.append(btn('Reread the pages', () => { sel = null; S.page = 0; S.screen = 'page'; save(); go('page'); }, 'link'));
   const list = h('div', 'suspects');
   const seen = new Set();
   const opts = c.suspects.map(x => ({ id: x.id, name: x.name, line: x.line }));

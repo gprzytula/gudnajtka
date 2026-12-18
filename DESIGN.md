@@ -148,10 +148,10 @@ A screen reached from the title screen, listing every word you have found:
 | Title | Owl, current case and night, "Begin" / "Continue", Lexicon, Review words (when due), Cases, Settings, ◆ balance. |
 | Case shelf | All cases with their state. A new case can be opened only after the current one is finished (one saved position). The case that can be opened is the first unfinished one **after the current case** in play order, then any earlier one (`nextCase()` in `js/app.js`), so a short demo placed first never blocks a player who is already further on; it stays on the shelf for later. A new player starts with `cases[0]`, the one-night demo. |
 | Intro | Scene text, "Open the logbook". |
-| Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. |
+| Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. From page 2 on, a "Previous page" link lets the player reread earlier pages (read-only: finished pages show their words filled in, rewards are keyed per page so nothing is granted twice). |
 | Help sheet | The 4 options from section 4, with costs and the balance. |
 | Word card | As in section 4. |
-| Theory | Suspects, choice saved. Night 5 is the final accusation (no "Not sure yet"). |
+| Theory | Suspects, choice saved. Night 5 is the final accusation (no "Not sure yet"). A "Reread the pages" link returns to page 1 of the night. |
 | Solution | After the accusation: who it was and why. |
 | Plate | After page 3, when the case has a picture: the picture, the 3 new pieces fading in, a short caption, "Turn the page" (section 9). Saved as screen `plate`. |
 | Haiku shelf / Slip | Section 10. Reached from the title screen. |
