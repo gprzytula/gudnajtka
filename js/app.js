@@ -299,6 +299,12 @@ function pageScreen() {
   box.append(no, body);
   s.append(box);
 
+  // clue strip: the meaning of the chosen blank, always in view (no scrolling, no menu)
+  const clue = h('div', 'clue');
+  clue.id = 'clue';
+  clue.setAttribute('aria-live', 'polite');
+  s.append(clue);
+
   const c = h('div', 'controls');
   const building = h('div', 'building');
   building.id = 'building';
@@ -331,7 +337,7 @@ function blankEl(w, fresh) {
   const isFound = foundSet().has(w);
   const bought = new Set((S.bought[key] && S.bought[key][w]) || []);
   const isFresh = fresh.word === w;
-  const sp = h('span', 'blank' + (isFound ? ' found' : '') + (isFresh ? ' fresh' : '') + (!isFound && sel === w ? ' sel' : ''));
+  const sp = h('span', 'blank' + (isFound ? ' found' : '') + (isFresh ? ' fresh' : '') + (!isFound && w === helpTarget() ? ' sel' : ''));
   if (isFound) {
     sp.setAttribute('aria-label', w.toLowerCase());
   } else {
@@ -381,8 +387,9 @@ function renderBody(fresh) {
   });
   body.append(txt);
 
-  // meaning / translation hints for open words
-  blanksOf(p).filter(w => !f.has(w)).forEach(w => {
+  // meaning / translation hints for the other open words (the chosen one is in the clue strip)
+  const target = helpTarget();
+  blanksOf(p).filter(w => !f.has(w) && w !== target).forEach(w => {
     const hh = (S.hints[key] && S.hints[key][w]) || {};
     if (!hh.m && !hh.pl) return;
     const info = p.words[w] || {};
@@ -419,6 +426,33 @@ function renderBody(fresh) {
   }
   const hb = $('helpbtn');
   if (hb) hb.disabled = !hasOpen;
+  renderClue(fresh);
+}
+
+function showMeaning(w) {
+  hintsFor(w).m = 1; save(); sel = w; renderBody({ hint: w });
+}
+
+function renderClue(fresh) {
+  const clue = $('clue');
+  if (!clue) return;
+  clue.replaceChildren();
+  const w = helpTarget();
+  clue.hidden = !w;
+  if (!w) return;
+  const info = curPage().words[w] || {};
+  const hh = (S.hints[pk()] && S.hints[pk()][w]) || {};
+  if (!hh.m) {
+    const b = btn(h('span', '', `Show the meaning of the ${w.length}-letter word`), () => showMeaning(w), 'cluebtn');
+    b.append(h('span', 'clueprice', 'free'));
+    clue.append(b);
+    if (openBlanks().length > 1) clue.append(h('p', 'cluenote', 'Tap a blank in the page to choose another word.'));
+    return;
+  }
+  const t = h('div', 'cluetext' + (fresh.hint === w ? ' fresh' : ''));
+  t.append(h('span', 'cluehead', `${w.length} letters · ${info.type || 'word'}`), ' ', info.def || '');
+  if (hh.pl && info.pl) t.append(h('span', 'plhint', 'Polish: ' + info.pl));
+  clue.append(t);
 }
 
 function nextPage() {
@@ -651,8 +685,8 @@ function fillHelp() {
     h('div', 'shead', h('h3', '', 'Help'), h('span', 'sbal', `You have ${S.ink} ◆`)),
     h('div', 'target', miniCells(w), h('span', 'tlen', `${w.length} letters`)),
     openBlanks().length > 1 ? h('p', 'snote', 'Tap another blank in the page to help with a different word.') : null,
-    option('Meaning', 'Word type, length and definition', 'free', !hh.m, () => {
-      hintsFor(w).m = 1; save(); closeSheet(); sel = w; renderBody({ hint: w });
+    option('Meaning', hh.m ? 'Shown above the letters' : 'Word type, length and definition', hh.m ? 'shown' : 'free', !hh.m, () => {
+      closeSheet(); showMeaning(w);
     }),
     option('Polish translation', hh.pl ? 'Already shown' : 'The word in Polish',
       hh.pl ? 'shown' : (plCost ? `${plCost} ◆` : 'free'),

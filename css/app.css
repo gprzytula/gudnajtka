@@ -137,6 +137,16 @@ button:disabled { opacity: .35; cursor: default; }
 .complete { margin-top: 12px; text-align: center; }
 .complete .sum { color: var(--hi); font-style: italic; margin-bottom: 12px; letter-spacing: .04em; }
 
+/* clue strip: meaning of the chosen blank, between the page and the wheel */
+.clue { flex: none; position: relative; z-index: 1; margin: 0 14px; max-height: 7.4em; overflow-y: auto; scrollbar-width: none; }
+.clue[hidden] { display: none; }
+.clue::-webkit-scrollbar { display: none; }
+.cluetext { padding: 4px 12px; border-left: 2px solid rgba(217, 163, 92, .45); font-size: .92rem; font-style: italic; color: var(--ink); line-height: 1.45; }
+.cluetext.fresh { animation: fade 1200ms ease-out both; }
+.cluehead { font-style: normal; font-size: .8rem; letter-spacing: .08em; color: var(--amber); }
+button.cluebtn { width: 100%; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 16px; font-size: .92rem; text-align: left; border-style: dashed; border-radius: 12px; }
+.clueprice { flex: none; font-size: .8rem; font-style: italic; color: var(--dim); }
+.cluenote { margin: 4px 0 0; font-size: .78rem; font-style: italic; color: var(--dim); text-align: center; }
 .controls { flex: none; padding: 4px 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .building { height: 2.3rem; font-size: 1.55rem; letter-spacing: .3em; color: var(--hi); text-transform: uppercase; display: flex; align-items: center; padding-left: .3em; }
 .building.miss { animation: dimout 600ms ease-out both; }

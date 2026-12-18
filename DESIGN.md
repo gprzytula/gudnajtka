@@ -90,7 +90,9 @@ There are no level-ups, chests or random loot. The rewards are the story moving 
 
 ### Spending (the Help sheet)
 
-Tap **Help** to open a bottom sheet. You choose a blank first, by tapping it in the text; with no blank chosen, the first open blank is used.
+Tap **Help** to open a bottom sheet. You choose a blank first, by tapping it in the text; with no blank chosen, the first open blank is used. The chosen blank is highlighted.
+
+**Clue strip:** between the page and the wheel, always in view. For the chosen blank it shows a one-tap "Show the meaning of the N-letter word · free" button; once used, it shows the word type, length and definition, plus the Polish translation if bought. The free Meaning never needs the Help sheet or scrolling. Meanings shown for other open words appear as lines under the page text.
 
 | Help | Cost | What it does |
 |---|---|---|
