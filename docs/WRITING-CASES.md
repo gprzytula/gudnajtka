@@ -2,6 +2,8 @@
 
 A case is one mystery: 5 nights, 3 pages per night, 4 core words per page. Target: about 18 cases, 1,000+ words. Cases are plain JSON in `cases/<id>.json`, listed in `cases/index.json`. Full schema: `DESIGN.md`.
 
+The fast workflow (plan, parallel nights, `tools/wordkit.mjs` to assemble and fill extras) is the `write-case` skill: `.claude/skills/write-case/SKILL.md`.
+
 ## Story rules
 
 - Gentle and non-violent. Cosy stakes: a missing person who turns out safe, a lost object, a secret kept out of pride or kindness. No death, weapons, gore or cruelty.

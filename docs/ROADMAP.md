@@ -1,6 +1,14 @@
 # Gudnajtka roadmap
 
-Status as of 2026-12-18: **v1.4.0**. Two cases: "The Lighthouse Keeper" and "The Snowbound Bookshop" (5 nights each, plain B1 English, 3-letter extras). The owl icon works.
+Status as of 2026-12-18: **v1.4.0** live. Two cases: "The Lighthouse Keeper" and "The Snowbound Bookshop" (5 nights each, plain B1 English, 3-letter extras). Lexicon review, case shelf, unit tests and CI checks are in. New cases are written with the `write-case` skill.
+
+## Done on 2026-12-18 (v1.2.0 to v1.4.0)
+
+- 1.2.0: case shelf, next-case note, end-of-all-cases message.
+- 1.3.0: Lexicon "By night" grouping, learned mark, optional "Review words" (spaced repetition); UI fixes (stamp, spacing, buy-a-letter cells); keyboard access for wheel and Help sheet; unit tests in CI.
+- 1.3.1: lighthouse story rewritten in plain B1 English after the first playthrough; 3-letter extras (cap raised to 20).
+- 1.4.0: second case, The Snowbound Bookshop.
+- Tooling: `tools/wordkit.mjs` (wheel ideas, spellable words, extras filled from a dictionary of every word already defined, draft assembler) and the `write-case` skill (plan, 5 nights in parallel, assemble, check). Target: a case in well under 18 minutes, batches of ~6.
 
 Tick items off here as they are done, and add new findings.
 
@@ -43,7 +51,7 @@ Goal: improve the app before writing more stories. The target is a few months of
 ## 4. Missing parts (from DESIGN.md or found since)
 
 - [x] (1.4.0) **A second case:** "The Snowbound Bookshop" (avg core length 5.55). Played only in a browser (night 1 page 1); play it through on the phone. Polish to check: MASTER "mistrzowski", HEALER "uzdrowiciel", RESENT "mieć za złe", TRADES "zawody, rzemiosła", STARING "wpatrując się".
-- [ ] **Content pace:** about 30 cases for 6 months. Plan: draft in batches of ~6 (parallel agents, one setting and difficulty step each, split by night if one agent is slow), run the checker over the batch, review clues and plain English, then one short list of uncertain Polish for a native check. Each page caps at 20 extras, so some valid words are not rewarded.
+- [ ] **Content pace:** about 30 cases for 6 months. Use the `write-case` skill in batches of ~6 (one setting and difficulty step each), then one short list of uncertain Polish for a native check. Next: first batch (cases 3-8).
 - [x] (1.2.0) **End of all cases:** a calm "more cases coming" screen and/or replay with Lexicon review.
 - [x] **Backup / restore** (built; file download, clipboard and file picker still to verify on Android) of progress (Settings → copy backup code / paste to restore). Progress lives only in the browser storage on the device, and reinstalling the app erases it.
 - [x] (1.3.0) **Lexicon review**.
