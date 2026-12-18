@@ -2,7 +2,7 @@
 
 A case is one mystery: 5 nights, 3 pages per night, 4 core words per page. Target: about 18 cases, 1,000+ words. Cases are plain JSON in `cases/<id>.json`, listed in `cases/index.json`. Full schema: `DESIGN.md`.
 
-The fast workflow (plan, parallel nights, `tools/wordkit.mjs` to assemble and fill extras) is the `write-case` skill: `.claude/skills/write-case/SKILL.md`.
+The fast workflow is the `write-case` skill: `.claude/skills/write-case/SKILL.md`. Tools in `tools/wordkit.mjs`: `plan` (proposes all 15 wheels with blanks and bonus, clear of existing cases), `story` (story text only, for read-throughs), `clash` (word overlap between draft cases), `assemble`, `extras`, `rare`.
 
 ## Story rules
 

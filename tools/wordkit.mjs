@@ -5,11 +5,20 @@
 //   node tools/wordkit.mjs spell <WHEEL> [...]      common words spellable from a wheel (* = already used as core/bonus)
 //   node tools/wordkit.mjs extras <case.json> [--write]
 //        fills each page's extras (up to 20) from the dictionary of every word already defined in
-//        cases/*.json, keeps existing extras, and lists spellable common words that still need a def/pl
+//        cases/*.json and tools/dict.json, keeps existing extras, and lists spellable common words that still need a def/pl
 //   node tools/wordkit.mjs assemble <draftDir> [--write]
 //        joins <draftDir>/case.json (id, title, suspects, solution, optional glossary) and night-1.json ... night-5.json
 //        into cases/<id>.json in the house JSON style, then fills extras as above. A night file may carry a
 //        "glossary" object of hard story words; all of them are merged into the case's top-level "glossary".
+//   node tools/wordkit.mjs plan [--seed N] [--avg X] [--json]
+//        proposes 15 wheels (anchor word scrambled, 4 blanks, bonus, alternatives) for one new case: all spellable,
+//        within the night's length range, unused in existing cases, no anagram pairs on a page. New --seed = new set.
+//        --json prints it as JSON: save it as drafts/<id>/wheels.json. Words in other drafts/*/ are excluded
+//        too (pass --id <id> so a case's own draft is not excluded), so batch plans don't clash.
+//   node tools/wordkit.mjs story <case.json | draftDir>
+//        prints only the story text (no definitions/extras) for a read-through; draftDir = case.json + night-N.json
+//   node tools/wordkit.mjs clash <dir> <dir> ...
+//        lists core/bonus words used in more than one draft dir (reads wheels.json, night-N.json in each)
 //   node tools/wordkit.mjs rare <case.json>
 //        lists story words that are neither common, glossed, nor part of the puzzle (the checker fails on these)
 //
@@ -46,6 +55,12 @@ function loadCases(skipId) {
       if (p.bonus) { const b = p.bonus; if (!dict[b.word]) dict[b.word] = { def: b.def, pl: b.pl }; if (!mine) used.set(b.word, `${c.id} n${ni + 1}p${pi + 1}`); }
       for (const [w, e] of Object.entries(p.extras || {})) if (!dict[w] && e.def && e.pl) dict[w] = { def: e.def, pl: e.pl };
     }));
+  }
+  // tools/dict.json: shared definitions for common words no case has defined yet ({ WORD: { def, pl } })
+  const df = join(root, "tools", "dict.json");
+  if (existsSync(df)) {
+    try { for (const [w, e] of Object.entries(JSON.parse(readFileSync(df, "utf8")))) if (!dict[w] && e.def && e.pl) dict[w] = { def: e.def, pl: e.pl }; }
+    catch (e) { console.log("tools/dict.json is not valid JSON: " + e.message); }
   }
   return { dict, used };
 }
@@ -87,6 +102,144 @@ function writeCase(c, path, write) {
   const text = ser(c) + "\n";
   if (write) { writeFileSync(path, text); console.log(`Wrote ${path}`); }
   else console.log(`(dry run: add --write to save ${path})`);
+}
+
+
+/* ---- plan ---- */
+// Same table as DIFFICULTY in check-cases.mjs: [wheel size, min blank, max blank] per night.
+const DIFFICULTY = [[6, 4, 6], [7, 4, 6], [7, 5, 7], [7, 5, 7], [7, 5, 7]];
+const rngFrom = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
+const keyOf = (w) => [...w].sort().join("");
+// SKATE/SKATER, CANDLE/CANDLES: too alike to sit on one page
+const related = (a, b) => { const [x, y] = a.length <= b.length ? [a, b] : [b, a]; return y.startsWith(x) && y.length - x.length <= 2; };
+const shuffled = (arr, rng) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+function caseAvgs() {
+  const out = [];
+  for (const f of readdirSync(casesDir).filter(f => f.endsWith(".json") && f !== "index.json")) {
+    let c; try { c = JSON.parse(readFileSync(join(casesDir, f), "utf8")); } catch { continue; }
+    if (!c.nights) continue;
+    let n = 0, len = 0;
+    for (const nt of c.nights) for (const p of nt.pages) for (const w of Object.keys(p.words || {})) { n++; len += w.length; }
+    if (n) out.push(len / n);
+  }
+  return out;
+}
+
+function planOnce(rng, used, anchorSubs, target) {
+  const taken = new Set(), keys = new Set(), wheelKeys = new Set(), pages = [];
+  for (let ni = 0; ni < 5; ni++) {
+    const [size, minL, maxL] = DIFFICULTY[ni];
+    for (let pi = 0; pi < 3; pi++) {
+      const top = shuffled(anchorSubs[size], rng).slice(0, 200);
+      let page = null, found = 0;
+      for (const { a, subs } of top) {
+        if (wheelKeys.has(keyOf(a))) continue;
+        const pool = subs.filter(w => !used.has(w) && !taken.has(w) && !keys.has(keyOf(w)));
+        const byKey = new Map();
+        for (const w of shuffled(pool, rng)) if (!byKey.has(keyOf(w))) byKey.set(keyOf(w), w);
+        const uniq = [...byKey.values()];
+        const inRange = uniq.filter(w => w.length >= minL && w.length <= maxL);
+        const atMax = inRange.filter(w => w.length === maxL);
+        if (!atMax.length) continue;
+        const blanks = [atMax[0]];
+        const ks = new Set([keyOf(atMax[0])]);
+        for (const w of inRange.map(w => [w, w.length + rng() * 0.6]).sort((x, y) => y[1] - x[1]).map(x => x[0])) {
+          if (blanks.length >= 4) break;
+          if (!ks.has(keyOf(w)) && !blanks.some(b => related(b, w))) { blanks.push(w); ks.add(keyOf(w)); }
+        }
+        if (blanks.length < 4) continue;
+        const bpool = uniq.filter(w => w.length >= 4 && w.length <= 5 && !ks.has(keyOf(w)) && !blanks.some(b => related(b, w)));
+        const bonus = bpool[0] || uniq.find(w => w.length >= 4 && !ks.has(keyOf(w)) && !blanks.some(b => related(b, w)));
+        if (!bonus) continue;
+        let wheel = a;
+        for (let t = 0; t < 50 && (wheel === a || blanks.includes(wheel)); t++) wheel = shuffled([...a], rng).join("");
+        if (wheel === a || blanks.includes(wheel)) continue;
+        const cand = { night: ni + 1, page: pi + 1, wheel, anchor: a, blanks, bonus, range: [minL, maxL], pool: uniq, score: -Math.abs(blanks.reduce((t, w) => t + w.length, 0) / 4 - target) + rng() * 0.3 };
+        // aim at the target length, not above it: long words are scarce and later cases need them
+        if (!page || cand.score > page.score) page = cand;
+        if (++found >= 12) break;
+      }
+      if (!page) return null;
+      pages.push(page);
+      for (const w of [...page.blanks, page.bonus]) { taken.add(w); keys.add(keyOf(w)); }
+      wheelKeys.add(keyOf(page.anchor));
+    }
+  }
+  const all = new Set(pages.flatMap(p => [...p.blanks, p.bonus]));
+  for (const p of pages) {
+    const pk = new Set([...p.blanks, p.bonus].map(keyOf));
+    const mine = [...p.blanks, p.bonus];
+    p.alt = p.pool.filter(w => !all.has(w) && w.length >= p.range[0] && w.length <= p.range[1] && !pk.has(keyOf(w)) && !mine.some(b => related(b, w)))
+      .sort((a, b) => b.length - a.length).slice(0, 3);
+    delete p.pool; delete p.score;
+  }
+  return pages;
+}
+
+function makePlan(seed, minAvg, selfId) {
+  const { used } = loadCases();
+  // words already planned in other drafts of this batch are taken too
+  const dd = join(root, "drafts");
+  if (existsSync(dd)) for (const d of readdirSync(dd)) {
+    if (d === selfId || !existsSync(join(dd, d, "wheels.json")) && !existsSync(join(dd, d, "night-1.json"))) continue;
+    for (const w of wordsOfDir(join(dd, d))) if (!used.has(w)) used.set(w, "drafts/" + d);
+  }
+  const anchorSubs = {};
+  for (const size of [6, 7]) anchorSubs[size] = WORDS.filter(w => w.length === size)
+    .map(a => ({ a, subs: WORDS.filter(w => w.length >= 4 && w !== a && canSpell(w, a)).concat([a]) }))
+    .filter(x => x.subs.length >= 8).sort((x, y) => y.subs.length - x.subs.length);
+  const rng = rngFrom(seed);
+  let best = null;
+  for (let t = 0; t < 300; t++) {
+    const pages = planOnce(rng, used, anchorSubs, minAvg + 0.05);
+    if (!pages) continue;
+    const core = pages.flatMap(p => p.blanks);
+    const avg = core.reduce((s, w) => s + w.length, 0) / core.length;
+    if (!best || (best.avg < minAvg && avg > best.avg)) best = { pages, avg };
+    if (avg >= minAvg) break;
+  }
+  return best;
+}
+
+/* ---- story ---- */
+function readDraft(path) {
+  if (!existsSync(path)) { console.log(`Not found: ${path}`); process.exit(1); }
+  if (!path.endsWith(".json")) {
+    const c = JSON.parse(readFileSync(join(path, "case.json"), "utf8"));
+    c.nights = [];
+    for (let i = 1; i <= 5; i++) { const f = join(path, `night-${i}.json`); if (existsSync(f)) c.nights.push(JSON.parse(readFileSync(f, "utf8"))); }
+    return c;
+  }
+  return JSON.parse(readFileSync(path, "utf8"));
+}
+function storyText(c) {
+  const L = [c.title || c.id, "", "SUSPECTS"];
+  for (const s of c.suspects || []) L.push(`${s.name}: ${s.line}`);
+  (c.nights || []).forEach((n, i) => {
+    L.push("", `== NIGHT ${i + 1} ==`, `Intro: ${n.intro}`);
+    (n.pages || []).forEach((p, j) => {
+      L.push(`P${j + 1}: ${p.text}`);
+      if (p.bonus) L.push(`  bonus ${p.bonus.word}: ${p.bonus.line}`);
+    });
+    L.push(`Cliffhanger: ${n.cliffhanger}`);
+  });
+  if (c.solution) L.push("", `== SOLUTION (${c.solution.suspect}) ==`, c.solution.text);
+  return L.join("\n");
+}
+
+/* ---- clash ---- */
+const readJsonSafe = (f) => { try { return JSON.parse(readFileSync(f, "utf8")); } catch { return {}; } };
+function wordsOfDir(dir) {
+  const out = new Set();
+  const wf = join(dir, "wheels.json");
+  if (existsSync(wf)) for (const p of readJsonSafe(wf).pages || []) for (const w of [...p.blanks, p.bonus]) out.add(w);
+  for (let i = 1; i <= 5; i++) {
+    const f = join(dir, `night-${i}.json`);
+    if (!existsSync(f)) continue;
+    for (const p of readJsonSafe(f).pages || []) { for (const w of Object.keys(p.words || {})) out.add(w); if (p.bonus) out.add(p.bonus.word); }
+  }
+  return out;
 }
 
 const isMain = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
@@ -148,6 +301,30 @@ if (cmd === "anchors") {
   const missing = fillExtras(c, dict);
   if (missing.length) { console.log("Common words with no def/pl yet:"); missing.forEach(m => console.log("  " + m)); }
   writeCase(c, join(casesDir, c.id + ".json"), write);
+} else if (cmd === "plan") {
+  const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; };
+  const seed = +(opt("--seed") ?? 1);
+  const avgs = caseAvgs();
+  const minAvg = opt("--avg") !== undefined ? +opt("--avg") : (avgs.length ? Math.max(...avgs) : 0);
+  const best = makePlan(seed, minAvg, opt("--id"));
+  if (!best) { console.log("No plan found; try another --seed."); process.exit(1); }
+  const avg = +best.avg.toFixed(2);
+  if (args.includes("--json")) {
+    const rows = best.pages.map(({ night, page, wheel, blanks, bonus, alt }) => "  " + JSON.stringify({ night, page, wheel, blanks, bonus, alt }));
+    console.log(`{ "seed": ${seed}, "avg": ${avg}, "pages": [\n${rows.join(",\n")}\n] }`);
+  } else {
+    console.log(`plan seed ${seed}: avg core length ${avg} (target ${minAvg.toFixed(2)}${avg >= minAvg ? ", met" : ", NOT met: try another --seed or lower --avg"})`);
+    for (const p of best.pages) console.log(`N${p.night} P${p.page}  wheel ${p.wheel}  blanks: ${p.blanks.join(" ")}  bonus: ${p.bonus}  [alt: ${p.alt.join(" ")}]`);
+    console.log("Wheel = scrambled anchor word. --json output goes to drafts/<id>/wheels.json.");
+  }
+} else if (cmd === "story" && pos[0]) {
+  console.log(storyText(readDraft(pos[0])));
+} else if (cmd === "clash" && pos.length) {
+  const seen = new Map();
+  for (const d of pos) for (const w of wordsOfDir(d)) seen.set(w, [...(seen.get(w) || []), d]);
+  const bad = [...seen].filter(([, ds]) => ds.length > 1).sort((a, b) => a[0].localeCompare(b[0]));
+  for (const [w, ds] of bad) console.log(`${w}: ${ds.join(", ")}`);
+  console.log(bad.length ? `${bad.length} clash(es).` : "No clashes across the given drafts.");
 } else if (isMain) {
-  console.log(readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").slice(1).filter(l => l.startsWith("//")).map(l => l.replace(/^\/\/ ?/, "")).join("\n"));
+  console.log(readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").slice(1).join("\n").split(/\n(?!\/\/)/)[0].split("\n").map(l => l.replace(/^\/\/ ?/, "")).join("\n"));
 }
