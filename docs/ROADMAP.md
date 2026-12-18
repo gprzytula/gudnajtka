@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-18: **v1.21.0**, twenty-one cases live: a one-night demo, then twenty cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-18: **v1.22.0**, twenty-six cases live: a one-night demo, then twenty-five cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -23,6 +23,11 @@ Status as of 2026-12-18: **v1.21.0**, twenty-one cases live: a one-night demo, t
 18. The Hall Cupboard at Thistleby School (village school)
 19. The Silver Mouthpiece of Pennywell Band (village brass band)
 20. The Bell of Tram Nine at Pennerby Depot (heritage tram depot)
+21. The Missing Sack of Heron Mill (windmill)
+22. The Missing Wheel of Hollin Farm (farm dairy)
+23. The Brass Barometer of Saltmere Station (harbour lifeboat station)
+24. The Brass Bell of Prosser's Ironmongers (hardware shop)
+25. The Marrow Cup of Wickerby Allotments (allotment show)
 
 Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-plate.mjs` (joins captions). Skills: `write-case` (with `_brief-plate.md`) and `write-haiku`.
 
@@ -31,7 +36,7 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 ## Next up
 
 1. **Native-speaker Polish check** (list in "Polish to check" below). One short pass by a native speaker.
-2. **Next cases (14+).** Case 15, The Quilt Square at Meadowby Hall, shipped in 1.17.0 (Polish to check: SLAVE "harować", AGED, PLOVER, POLAR). Case 16, The Otter of Saltwick Pier, shipped in 1.18.0. Case 17, The Treble Rope of Larkwell Tower, shipped in 1.19.0 (Polish to check: TREBLE, SCORES, RIOTS, SENATE, TUFT, BLIND, PLEASE). Case 18, The Hall Cupboard at Thistleby School, shipped in 1.20.0 (word pool is thin: avg core length 5.53, so the difficulty WARN is expected; longer-word plans may need a lower --avg or fewer reuse gaps). Cases 19 and 20 shipped in 1.21.0. The wheel planner ran out of words after case 20, so about 380 more common words were added to tools/words.txt (plans work again at --avg 5.3 to 5.4). Expect to add words again after a few more cases. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
+2. **Next cases (14+).** Case 15, The Quilt Square at Meadowby Hall, shipped in 1.17.0 (Polish to check: SLAVE "harować", AGED, PLOVER, POLAR). Case 16, The Otter of Saltwick Pier, shipped in 1.18.0. Case 17, The Treble Rope of Larkwell Tower, shipped in 1.19.0 (Polish to check: TREBLE, SCORES, RIOTS, SENATE, TUFT, BLIND, PLEASE). Case 18, The Hall Cupboard at Thistleby School, shipped in 1.20.0 (word pool is thin: avg core length 5.53, so the difficulty WARN is expected; longer-word plans may need a lower --avg or fewer reuse gaps). Cases 19 and 20 shipped in 1.21.0, cases 21 to 25 in 1.22.0 (planned at --avg 5.3, so avg core length is 5.37 to 5.47 and the difficulty WARN is expected; written as five cases in parallel with Haiku agents). The wheel planner ran out of words after case 20, so about 380 more common words were added to tools/words.txt (plans work again at --avg 5.3 to 5.4). Expect to add words again after a few more cases. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
 3. **A real bedtime playthrough on the phone**, of a case other than the lighthouse (The Snowbound Bookshop has only been played in a desktop browser). Note word difficulty, ink balance, story length, and whether it makes you sleepy.
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
@@ -84,6 +89,7 @@ Words whose Polish translation should get a native-speaker look.
 - **Chimes (case 17):** TREBLE "najwyższy dzwon", SCORES "mnóstwo", RIOTS "feeria barw", BEER (ginger beer in the text), PLEASE, PALED, CRANE, RIDGE, BLIND "roleta", STERN, TUFT, sally.
 - **School (case 18):** WILDER, WIRED, ROOST, MOST, SODA "chleb sodowy", BEARD, DIET, MORALLY, STAID, SENT, ROLL, MATCH, STOMACH, RAID, PLANE, MEANT, ROARED, HEATER, BORDER, boarder "wychowanek internatu".
 - **Brassband (case 19):** TRAMPS, SPAR, SPRITE, LUNAR, FLING, JACKS (the game), SKATE, PUTTER, TEMPT, RAVING, FEVER, BELLOWS "miech", harmonium.
+- **Cases 21-25 (1.22.0):** windmill GLOBE "klosz", FEELS, MERIT, STANDBY, LATTER, canes; dairy DOLLARS (odd in a British village), MASKED, MADNESS, SPREE, DOCTORS (vets); lifeboat BEING, SALOON, LOANS, FORMATS, STEM "rurka", MATES; ironmonger RATES, MICRO, CLIMATE, NORMS, READS, thee; allotment LEST, SNEAKER (gloss as trainer), SNIPE, SEWER, CADETS, MARBLE, RAILS.
 - **Tramdepot (case 20):** ITCHES, CLOTHE, BRAY, TREATY, TERM, TRIM, ROBE, PATCHED, COSTUME, CUSTOM, TOKEN, FINED, WHILST, WHITES, DIVERS, SLIPPER, PERIL, FEASTS, bowler, curator.
 - **Cases 3-12, core and bonus words:** PIERCE, SPORE, SLIDE "szkiełko", WHINE, vicar, sachet, reels, taped, planted, HAVE, DENT, URGES, SLAB, BAT, LIVEN, TEENS, SHINGLE, RAVE "impreza", GOWN, STOLE, SPITE "przekora", PLAID, flask, DISPLAY, HEIST, TASTE, LINED, LADEN, SHARP, SPEAR, VENTS, STEED "rumak, wierzchowiec", TRUDGE "wlec się, brnąć", LODGE, SNARED "zaczepił się", RALLY, RETAIL "detaliczny", stagehand "pracownik techniczny sceny", lockside "brzeg przy śluzie".
 - **Shared extras in `tools/dict.json`:** ACE, GLEN, TUNER, CAPE, SLUMP, TUCKS, RIOT, FONDEST, rouge, ACRE, LEASE, STUB "ogryzek", CRAFT "łódź".
