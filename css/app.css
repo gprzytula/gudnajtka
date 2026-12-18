@@ -116,7 +116,7 @@ button:disabled { opacity: .35; cursor: default; }
 .blank { display: inline-flex; gap: 2px; vertical-align: baseline; margin: 0 3px; padding: 5px 2px; border-radius: 4px; transition: background 600ms ease-out; }
 .blank:not(.found) { cursor: pointer; }
 .blank.sel { background: rgba(217, 163, 92, .12); }
-.blank .c { display: inline-block; width: .78em; height: 1.15em; border-bottom: 2px solid var(--dim); font-style: normal; text-align: center; line-height: 1.05em; color: var(--hi); }
+.blank .c { display: inline-block; width: .78em; height: 1.15em; border-bottom: 2px solid var(--dim); font-style: normal; text-align: center; line-height: 1.05em; color: var(--write, var(--hi)); }
 .blank .c.got { border-bottom-color: transparent; font-weight: bold; }
 .blank .c.bt { color: var(--bought); font-weight: normal; font-style: italic; border-bottom-color: rgba(154, 141, 120, .4); }
 .blank.found .c { border-bottom-color: transparent; width: auto; min-width: .5em; }
@@ -297,3 +297,36 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .gloss:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: 3px; }
 .lexitem.story { background: transparent; border-style: dashed; }
 .lexitem.story b { color: var(--ink); }
+
+/* ink colours (bought in the Ink shop): only the letters you write change */
+.ink-moon { --write: #a9c5ee; }
+.ink-sage { --write: #bad39f; }
+.ink-plum { --write: #e0adc9; }
+.inksample { margin-top: 10px; font-style: italic; font-size: 1.05rem; color: var(--write, var(--hi)); }
+
+/* case closed page + stamp */
+.closedscreen { overflow-y: auto; }
+.casepage { width: 100%; max-width: 24em; margin: 0 auto 18px; padding: 26px 22px 22px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(var(--paper), var(--paper2)); text-align: center; }
+.casepage h2 { margin: .3em 0 .9em; }
+.ledger { display: flex; flex-direction: column; gap: .35em; color: var(--ink); line-height: 1.5; }
+.ledger p { animation: fade 900ms ease-out both; }
+.ledger p:nth-child(2) { animation-delay: 250ms; }
+.ledger p:nth-child(3) { animation-delay: 500ms; }
+.ledger p:nth-child(4) { animation-delay: 750ms; }
+.closedline { margin: 1.2em auto 0; animation: fade 1200ms 2000ms ease-out both; }
+.casestamp { width: fit-content; margin: 22px auto 4px; padding: 8px 20px; border: 3px solid #c9694a; color: #c9694a; border-radius: 6px; text-transform: uppercase; letter-spacing: .2em; font-size: 1.4rem; line-height: 1.25; text-align: center; opacity: .9; transform: rotate(-8deg); animation: casestampin 1200ms 1000ms ease-out both; }
+.casestamp small { display: block; margin-top: 3px; font-size: .6rem; letter-spacing: .14em; }
+.casestamp.double { border-style: double; border-width: 7px; }
+.casestamp.round { width: 9.6rem; height: 9.6rem; padding: 0 .6rem; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.15rem; box-shadow: inset 0 0 0 5px var(--paper2), inset 0 0 0 7px #c9694a; }
+.casestamp.mini { margin: 8px 0 0; padding: 3px 10px; border-width: 2px; font-size: .72rem; letter-spacing: .14em; animation: none; opacity: .75; transform: rotate(-6deg); }
+.casestamp.mini.double { border-width: 5px; }
+.casestamp.mini.round { width: 4.6rem; height: 4.6rem; padding: 0 .3rem; font-size: .6rem; box-shadow: inset 0 0 0 3px var(--paper2), inset 0 0 0 4px #c9694a; }
+.shelfstamp { margin-left: 4px; }
+@keyframes casestampin { from { opacity: 0; transform: rotate(-8deg) scale(1.35); } to { opacity: .9; transform: rotate(-8deg) scale(1); } }
+
+/* ink shop (Settings) */
+.shopbal { color: var(--hi); font-style: italic; margin: 4px 0 2px; }
+.shoplabel { color: var(--dim); font-size: .9rem; letter-spacing: .08em; margin: 10px 0 2px; }
+.shopinfo { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; padding: 0 16px 6px; }
+.shopinfo:empty { display: none; }
+.stampprev { align-self: stretch; padding: 8px 0 14px 14px; background: var(--paper2); border-radius: 8px; }

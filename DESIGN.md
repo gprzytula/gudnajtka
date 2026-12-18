@@ -31,6 +31,8 @@ Intro scene ─► Page 1 ─► Page 2 ─► Page 3 ─► Theory ─► Good 
 3. **Theory**: pick a suspect or "Not sure yet". Night 5 is the final accusation, followed by the solution.
 4. **Good night**: a one-line cliffhanger, the ink earned tonight, then the screen fades to black.
 
+After the final night's solution there is one extra step, the **case-closed page**, before Good night (see section 4).
+
 Progress is saved after every word, so closing the app mid-page is fine.
 
 ---
@@ -86,7 +88,22 @@ Each reward is soft and short (under 1.5 s). There are no sounds or bright flash
 
 Hard words in the story text (suspect lines, intros, page text, bonus lines, cliffhangers, solution) that are not wheel words are listed in the case's optional `glossary`. In the story the first occurrence of each glossary word on a screen gets a dotted underline. Tapping it (or Enter/Space) opens the same word card as for puzzle words, and adds the word to the Lexicon marked "From the story". No ink is earned or spent. Inside the suspect buttons on the theory screen the word is a plain underlined span (no nested button): tapping it shows the card and does not select the suspect. Matching lives in `js/gloss.js` (case-insensitive, whole word, plural/possessive forms, longest key first).
 
-There are no level-ups, chests or random loot. The rewards are the story moving forward, the Lexicon growing and ink to spend.
+### Case closed (the stamp)
+
+After the final night's solution, "Close the logbook" opens a **case file page** (screen `closed`, saved so a reload returns to it): the case title, a short ledger that fades in line by line (nights, new Lexicon words from this case, ink earned on this case, who you named and whether you were right), then a rust-red **CASE CLOSED** stamp with the date fading and scaling in over about 1.2 s (instant under `prefers-reduced-motion`). Below it: "Well read, detective." or, after a wrong accusation, "The clues pointed the other way this time. The whole truth is in the logbook." The button "Put it on the shelf" continues to Good night. The summary is written once into `S.closed[caseId]` by `caseSummary()` in `js/cosmetics.js`. Closed cases on the case shelf carry a small stamp in the player's chosen style.
+
+### The Ink shop (Settings)
+
+Spare ink buys how the logbook looks. It never changes the puzzles, hints or difficulty, and each look is bought once.
+
+| Look | Options | Price |
+|---|---|---|
+| Ink colour (the letters you write into blanks) | Sepia (free, default), Moon blue, Sage green, Plum rose | 20 ◆ each |
+| Stamp style (case-closed page and shelf) | Plain (free, default), Round seal, Double frame | 25 ◆ each |
+
+Tapping a look you own equips it. Tapping one you do not own shows a preview (sample text, or a small stamp) and a "Buy ... for N ◆" button, disabled with "You need N more ◆" when short. Prices live in `ECONOMY.cosmetic`, the catalogue and buy/equip rules in `js/cosmetics.js`.
+
+There are no level-ups, chests or random loot. The rewards are the story moving forward, the Lexicon growing, a stamped case file and ink to spend.
 
 ### Spending (the Help sheet)
 
@@ -132,9 +149,10 @@ A screen reached from the title screen, listing every word you have found:
 | Word card | As in section 4. |
 | Theory | Suspects, choice saved. Night 5 is the final accusation (no "Not sure yet"). |
 | Solution | After the accusation: who it was and why. |
+| Case closed | Final night only, after the solution: case file ledger and the CASE CLOSED stamp (section 4). |
 | Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
 | Lexicon / Review | See section 5. |
-| Settings | Show Polish while solving (on/off), text size, dimming strength, "I am not sleeping, play next", backup / restore of progress, reset progress (two taps), installed version. |
+| Settings | Show Polish while solving (on/off), text size, dimming strength, "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
 
 ### Next night
 
@@ -165,6 +183,7 @@ css/app.css
 js/app.js             screens, navigation, rewards, Help sheet, backup UI, SW registration
 js/wheel.js           letter wheel input (tap + drag, pointer events, keyboard)
 js/economy.js         ECONOMY constants, earn/spend logic
+js/cosmetics.js       Ink shop catalogue, buy/equip rules, case-closed summary
 js/store.js           localStorage save/load, migrations, backup parsing
 js/lexicon.js         Lexicon list and spaced-repetition review
 js/gloss.js           story glossary matching
@@ -220,13 +239,15 @@ A case has 4 suspects and 5 nights of 3 pages, each page with 4 blanks, 1 bonus 
 Abridged example; the full shape and defaults are in `defaults()` in `js/store.js`.
 
 ```json
-{ "v": 1, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
+{ "v": 2, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
   "found": { "lighthouse/0/0": ["ALERT"] }, "bought": { "lighthouse/0/0": { "TALE": [0, 2] } },
   "extras": ["RATE"], "lexicon": { "ALERT": { "case": "lighthouse", "night": 0, "self": true } },
-  "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 } }
+  "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 },
+  "closed": { "lighthouse": { "nights": 5, "words": 38, "ink": 240, "right": true, "named": "Mara", "at": 1797596205506 } },
+  "cosmetics": { "owned": ["stamp:round"], "ink": "sepia", "stamp": "round" } }
 ```
 
-The `v` field allows migrations. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
+The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
 
 ### Offline and updates
 

@@ -5,7 +5,7 @@ export function setKey(k) { KEY = k; }
 
 export function defaults() {
   return {
-    v: 1,
+    v: 2,
     ink: ECONOMY.start,
     case: null, night: 0, page: 0,
     screen: 'new',            // new | intro | page | theory | solution | goodnight
@@ -21,21 +21,32 @@ export function defaults() {
     done: [],                 // finished case ids
     nightClosed: {},          // "case/night": true
     unlockAt: null,           // ms timestamp, next night opens after this
-    settings: { pl: false, dim: 1, size: 1, override: false }
+    settings: { pl: false, dim: 1, size: 1, override: false },
+    closed: {},               // caseId: summary written when the case is closed (see cosmetics.js)
+    cosmetics: { owned: [], ink: 'sepia', stamp: 'plain' }   // bought looks (added in v2)
   };
 }
 
 function kind(x) { return Array.isArray(x) ? 'array' : x === null ? 'null' : typeof x; }
 
 // Shape normalisation shared by load() and parseBackup(). Returns a clean state or null.
+export const VERSION = 2;
 export function sanitise(d) {
-  if (!d || typeof d !== 'object' || Array.isArray(d) || d.v !== 1) return null; // future: migrate older versions here
+  // v1 -> v2 adds `closed` and `cosmetics`; keys missing from an old save take their defaults.
+  if (!d || typeof d !== 'object' || Array.isArray(d) || (d.v !== 1 && d.v !== 2)) return null;
   const base = defaults();
   const s = { ...base };
   for (const k of Object.keys(base)) {
     if (k in d && (kind(d[k]) === kind(base[k]) || base[k] === null || d[k] === null)) s[k] = d[k];
   }
   s.settings = { ...base.settings, ...(d.settings && typeof d.settings === 'object' && !Array.isArray(d.settings) ? d.settings : {}) };
+  s.v = VERSION;
+  const cz = d.cosmetics && typeof d.cosmetics === 'object' && !Array.isArray(d.cosmetics) ? d.cosmetics : {};
+  s.cosmetics = {
+    owned: Array.isArray(cz.owned) ? cz.owned.filter(x => typeof x === 'string') : [],
+    ink: typeof cz.ink === 'string' ? cz.ink : base.cosmetics.ink,
+    stamp: typeof cz.stamp === 'string' ? cz.stamp : base.cosmetics.stamp
+  };
   return s;
 }
 
@@ -82,7 +93,7 @@ export function parseBackup(text) {
     let b;
     try { b = JSON.parse(t); } catch (e) { return { ok: false, reason: 'That does not look like a backup.' }; }
     if (!b || typeof b !== 'object' || b.app !== 'gudnajtka' || b.kind !== 'backup') return { ok: false, reason: 'This is not a Gudnajtka backup.' };
-    if (b.v !== 1) return { ok: false, reason: 'This backup is from a different version of the app.' };
+    if (b.v !== 1 && b.v !== 2) return { ok: false, reason: 'This backup is from a different version of the app.' };
     const state = sanitise(b.state);
     if (!state) return { ok: false, reason: 'The progress inside this backup is damaged.' };
     const savedAt = typeof b.savedAt === 'string' && !isNaN(Date.parse(b.savedAt)) ? b.savedAt : null;

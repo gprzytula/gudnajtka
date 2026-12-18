@@ -30,6 +30,7 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 - [ ] Clue strip height with long definitions on small screens (it scrolls after about 5 lines). Long pages with the Large text size.
 - [ ] Backup: file download, "Copy backup code" and the restore file picker.
 - [ ] With reduced motion on (Android: Settings, Accessibility, Remove animations), everything is instant.
+- [ ] Case-closed page (1.11.0): the stamp animation feels calm, the stamp and ledger fit small screens, and the Ink shop previews are readable in the dark. Only checked in a desktop browser at 375x812 so far.
 
 ## Content
 
@@ -55,6 +56,9 @@ Words whose Polish translation should get a native-speaker look.
 - Screen-reader testing (TalkBack) was considered and dropped as not needed. Wheel letters are keyboard-focusable and the Help sheet traps focus.
 
 ## Ideas for later (not planned)
+
+- More Ink shop looks if the first two sell: logbook covers on the title screen, and "save a letter" (buy one free letter hint for later).
+- Check after a few weeks of play whether 20 to 25 ink per look feels right (see `ECONOMY.cosmetic`).
 
 - A very soft haptic tick when a word is found (Vibration API, off by default).
 - More translation languages via a `tr` map instead of only `pl`.

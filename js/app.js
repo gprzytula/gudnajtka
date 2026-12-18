@@ -3,6 +3,7 @@ import * as store from './store.js';
 import * as lex from './lexicon.js';
 import { createWheel } from './wheel.js';
 import { glossSplit, glossEntry } from './gloss.js';
+import * as cos from './cosmetics.js';
 
 // ---------------------------------------------------------------- setup
 const params = new URLSearchParams(location.search);
@@ -126,7 +127,7 @@ async function loadCases() {
 
 // ---------------------------------------------------------------- rendering core
 const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, theory: theoryScreen,
-  solution: solutionScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen,
+  solution: solutionScreen, closed: closedScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen,
   shelf: shelfScreen, review: reviewScreen };
 
 function go(v) { view = v; render(); if (v === 'title') applyUpdate(); }
@@ -135,10 +136,12 @@ function applySettings() {
   const root = document.documentElement;
   root.classList.remove('s0', 's1', 's2');
   root.classList.add('s' + S.settings.size);
+  [...root.classList].filter(x => x.startsWith('ink-')).forEach(x => root.classList.remove(x));
+  root.classList.add('ink-' + cos.current(S, 'ink'));
 }
 function dimLevel() {
   if (view === 'page') return S.page + 1;
-  if (view === 'theory' || view === 'solution') return 4;
+  if (view === 'theory' || view === 'solution' || view === 'closed') return 4;
   if (view === 'goodnight') return 5;
   return 0;
 }
@@ -806,15 +809,43 @@ function solutionScreen() {
 
 function finishNight() {
   const key = nk();
+  let stamp = false;
   if (!S.nightClosed[key]) {
     S.nightClosed[key] = true;
     earn(S, ECONOMY.earn.night, key);
-    if (isLastNight()) { if (!S.done.includes(S.case)) S.done.push(S.case); S.unlockAt = null; }
-    else S.unlockAt = nextMidnight();
+    if (isLastNight()) {
+      if (!S.done.includes(S.case)) S.done.push(S.case);
+      S.unlockAt = null;
+      S.closed[S.case] = cos.caseSummary(S, curCase(), S.suspects[key]);
+      stamp = true;
+    } else S.unlockAt = nextMidnight();
   }
-  S.screen = 'goodnight';
+  S.screen = stamp ? 'closed' : 'goodnight';
   save();
-  go('goodnight');
+  go(S.screen);
+}
+
+// ---------------------------------------------------------------- case closed (the stamp)
+const stampEl = (extra, label, date) => {
+  const st = h('div', 'casestamp ' + cos.current(S, 'stamp') + (extra ? ' ' + extra : ''), h('span', '', label));
+  if (date) st.append(h('small', '', date));
+  return st;
+};
+function closedScreen() {
+  const s = screen('center closedscreen');
+  const c = curCase();
+  const info = S.closed[c.id] || (S.closed[c.id] = cos.caseSummary(S, c, S.suspects[nk()]));
+  const date = new Date(info.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  const ledger = h('div', 'ledger',
+    h('p', '', `${info.nights} nights in the logbook`),
+    info.words > 0 && h('p', '', `${info.words} new ${info.words === 1 ? 'word' : 'words'} in your Lexicon`),
+    info.ink > 0 && h('p', '', `Ink earned on this case: ${info.ink} ◆`),
+    info.named && h('p', '', `You named ${info.named}. ${info.right ? 'You were right.' : 'Not this time.'}`));
+  const page = h('section', 'casepage',
+    h('p', 'kicker', 'Case file'), h('h2', '', c.title), ledger, stampEl('', 'Case closed', date),
+    h('p', 'sub closedline', info.right ? 'Well read, detective.' : 'The clues pointed the other way this time. The whole truth is in the logbook.'));
+  s.append(page, btn('Put it on the shelf', () => { S.screen = 'goodnight'; save(); go('goodnight'); }, 'primary'));
+  return s;
 }
 
 // ---------------------------------------------------------------- good night
@@ -854,6 +885,7 @@ function shelfScreen() {
     const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : 'Waiting';
     const row = h('section', 'shelfcase' + (done ? ' closed' : '') + (cur ? ' current' : ''),
       h('h3', '', c.title), h('p', 'kicker', `${c.nights.length} nights · ${note}`));
+    if (done) row.append(stampEl('mini shelfstamp', 'Case closed'));
     if (!done && !cur) row.append(canOpen(c) ? btn('Open this case', () => openCase(c), 'primary') : h('p', 'sub', 'Opens once the current case is closed.'));
     list.append(row);
   }
@@ -1039,6 +1071,49 @@ function backupSection() {
     file, area, msg);
 }
 
+function inkShop() {
+  const row = h('div', 'setrow col inkshop', h('div', 'settext', h('span', 'otitle', 'Ink shop'),
+    h('span', 'odesc', 'Spend spare ink on how your logbook looks. It never changes the puzzles.')));
+  const bal = h('p', 'shopbal');
+  const parts = [['ink', 'Ink colour'], ['stamp', 'Stamp style']].map(([type, label]) => {
+    let picked = null;
+    const box = h('div', 'shoptype', h('p', 'shoplabel', label));
+    const chips = h('div', 'sorts');
+    const info = h('div', 'shopinfo');
+    const draw = () => {
+      bal.textContent = `You have ${S.ink} ◆`;
+      chips.replaceChildren(...cos.CATALOG[type].map(it => {
+        const own = cos.owns(S, type, it.id);
+        const on = own && cos.current(S, type) === it.id;
+        const b = btn(own ? it.name : `${it.name} · ${it.cost} ◆`, () => {
+          if (own) { cos.equip(S, type, it.id); picked = null; save(); applySettings(); } else picked = it;
+          draw();
+        }, 'chip' + (on || (picked && picked.id === it.id) ? ' on' : ''));
+        b.setAttribute('aria-pressed', String(on));
+        return b;
+      }));
+      info.replaceChildren();
+      if (picked) {
+        const prev = type === 'ink' ? h('p', 'inksample ink-' + picked.id, 'The night is quiet.')
+          : h('div', 'stampprev', h('div', 'casestamp mini ' + picked.id, h('span', '', 'Case closed')));
+        const can = S.ink >= picked.cost;
+        const buyBtn = btn(`Buy ${picked.name} for ${picked.cost} ◆`, () => {
+          if (cos.buy(S, type, picked.id).ok) { cos.equip(S, type, picked.id); picked = null; save(); applySettings(); }
+          redrawAll();
+        }, 'primary');
+        buyBtn.disabled = !can;
+        info.append(prev, can ? buyBtn : h('p', 'odesc', `You need ${picked.cost - S.ink} more ◆. Ink comes with every word you find.`));
+      }
+    };
+    box.append(chips, info);
+    return { box, draw };
+  });
+  const redrawAll = () => parts.forEach(x => x.draw());
+  redrawAll();
+  row.append(bal, ...parts.map(p => p.box));
+  return row;
+}
+
 function settingsScreen() {
   const s = screen('listscreen');
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Settings')));
@@ -1074,6 +1149,7 @@ function settingsScreen() {
     choice('Dimming', 'How much each page dims as the night goes on.', 'dim', [[0, 'Off'], [0.5, 'Gentle'], [1, 'Normal']]),
     toggle('I am not sleeping, play next', 'Opens the next night before midnight.', 'override'));
 
+  box.append(inkShop());
   box.append(backupSection());
 
   let armed = false, armTimer = 0;
@@ -1118,7 +1194,7 @@ async function init() {
   S.night = Math.max(0, Math.min(S.night, c.nights.length - 1));
   S.page = Math.max(0, Math.min(S.page, c.nights[S.night].pages.length - 1));
   save();
-  view = ['intro', 'page', 'theory', 'solution'].includes(S.screen) ? S.screen : 'title';
+  view = ['intro', 'page', 'theory', 'solution', 'closed'].includes(S.screen) ? S.screen : 'title';
   render();
 }
 

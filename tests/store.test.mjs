@@ -32,7 +32,7 @@ test('bad input is rejected', () => {
     '', '   ', 'hello world', '{not json', '[]', 'null', '12',
     JSON.stringify({ ...good, app: 'other' }),
     JSON.stringify({ ...good, kind: 'state' }),
-    JSON.stringify({ ...good, v: 2 }),
+    JSON.stringify({ ...good, v: 3 }),
     JSON.stringify({ ...good, state: null }),
     JSON.stringify({ ...good, state: { v: 9 } }),
     '{"a":"' + 'x'.repeat(3 * 1024 * 1024) + '"}',
@@ -54,4 +54,29 @@ test('sanitise keeps the story flag on Lexicon entries', () => {
   const S = store.defaults();
   S.lexicon.POSTMISTRESS = { case: 'a', night: 0, self: false, t: 1, type: 'noun', def: 'x', ex: '', pl: 'y', story: true };
   assert.equal(store.sanitise(JSON.parse(JSON.stringify(S))).lexicon.POSTMISTRESS.story, true);
+});
+
+test('a v1 save migrates to v2 and keeps its progress', () => {
+  const old = { v: 1, ink: 33, case: 'a', night: 2, done: ['a'], settings: { pl: true } };
+  const s = store.sanitise(old);
+  assert.equal(s.v, 2);
+  assert.equal(s.ink, 33);
+  assert.deepEqual(s.done, ['a']);
+  assert.equal(s.settings.pl, true);
+  assert.deepEqual(s.closed, {});
+  assert.deepEqual(s.cosmetics, { owned: [], ink: 'sepia', stamp: 'plain' });
+});
+
+test('a v1 backup is accepted', () => {
+  const b = JSON.stringify({ app: 'gudnajtka', kind: 'backup', v: 1, savedAt: new Date().toISOString(), state: { v: 1, ink: 7 } });
+  const r = store.parseBackup(b);
+  assert.equal(r.ok, true);
+  assert.equal(r.state.v, 2);
+  assert.equal(r.state.ink, 7);
+});
+
+test('damaged cosmetics fall back to safe values', () => {
+  const s = store.sanitise({ v: 2, cosmetics: { owned: ['ink:moon', 5, null], ink: 9, stamp: 'round' } });
+  assert.deepEqual(s.cosmetics, { owned: ['ink:moon'], ink: 'sepia', stamp: 'round' });
+  assert.deepEqual(store.sanitise({ v: 2, cosmetics: [] }).cosmetics, store.defaults().cosmetics);
 });
