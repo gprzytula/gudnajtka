@@ -55,3 +55,16 @@ One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1
 1. Add `{ "id", "file", "title" }` to `cases/index.json` (order = play order).
 2. Quick browser check: `node tools/serve.mjs`, set the previous case as done in localStorage, open Cases, "Open this case", enter one blank and one 3-letter extra.
 3. Bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit. Push only when the user says so.
+
+## Lessons from the 12-case batch (1.7.0-1.10.0)
+
+Measured workflow that worked: per case, 5 Haiku night agents (prompt = "Follow drafts/_brief-night.md exactly. Case id: X. Night: N."), then 1 Haiku review agent (`_brief-review.md`), then fixes, assemble, extras, check. About 8-10 agents at once was fine for Haiku; each night agent costs ~80k tokens, so cases cost roughly 500k Haiku tokens.
+
+- **Apply review fixes with a small Node script** of `[file, old, new]` triples (exact match once, also try the curly apostrophe `’`), printing ok/MISS. Re-read any MISS; after a replace, grep the sentence (an edit once left a doubled "and and" / duplicated clause).
+- **Skip review fixes that drop a blank word** (the wheel plan needs it). Reword around it instead.
+- **Review catches that recur:** alibi time gaps (windows not fully covered), solution facts never stated on a page, a signed note that names the culprit too early, present tense in past-tense pages, bonus line missing its bonus word, blank used with an unnatural collocation.
+- **Checker quirks:** "70th", "A.G.", "gran's" are tokenised into rare fragments ("th", "g", "gran's"); reword or add the token to `tools/known-words.txt`. A glossary entry must not be a core/bonus word of the case (delete it from the night file, then re-assemble). Duplicate glossary keys across nights are harmless.
+- **Order of finishing a case:** `assemble` -> `extras --write` -> `check-cases` -> add plain B1 words to `tools/known-words.txt` or glossary -> collect missing extras words (output of `extras`) into one file -> ONE Haiku agent adds them to `tools/dict.json` for all cases -> `extras --write` again. Pages with fewer than 3 extras fail until the dict is filled.
+- **Names:** `plan` does not check character names. Grep `cases/*.json` and other `drafts/*/case.json` for the planned names before writing (first batch had Greta/Ines/Oskar/Pike in four cases).
+- **Index order:** keep average core length non-decreasing (the checker WARNs otherwise, harmless). Finish the highest-average cases last.
+- **Do before pushing:** `git show HEAD | grep` for the user's name/email/local paths.
