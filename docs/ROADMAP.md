@@ -1,6 +1,6 @@
 # Gudnajtka roadmap
 
-Status as of 2026-12-18: **v1.3.1** live. The lighthouse case was rewritten in plain B1 English and accepts 3-letter words. The owl icon works.
+Status as of 2026-12-18: **v1.4.0**. Two cases: "The Lighthouse Keeper" and "The Snowbound Bookshop" (5 nights each, plain B1 English, 3-letter extras). The owl icon works.
 
 Tick items off here as they are done, and add new findings.
 
@@ -42,7 +42,8 @@ Goal: improve the app before writing more stories. The target is a few months of
 
 ## 4. Missing parts (from DESIGN.md or found since)
 
-- [ ] **A second case** (and a third). Different setting, same schema, passes the checker. Only one case exists, so what happens after the final night is untested in practice.
+- [x] (1.4.0) **A second case:** "The Snowbound Bookshop" (avg core length 5.55). Played only in a browser (night 1 page 1); play it through on the phone. Polish to check: MASTER "mistrzowski", HEALER "uzdrowiciel", RESENT "mieć za złe", TRADES "zawody, rzemiosła", STARING "wpatrując się".
+- [ ] **Content pace:** about 30 cases for 6 months. Plan: draft in batches of ~6 (parallel agents, one setting and difficulty step each, split by night if one agent is slow), run the checker over the batch, review clues and plain English, then one short list of uncertain Polish for a native check. Each page caps at 20 extras, so some valid words are not rewarded.
 - [x] (1.2.0) **End of all cases:** a calm "more cases coming" screen and/or replay with Lexicon review.
 - [x] **Backup / restore** (built; file download, clipboard and file picker still to verify on Android) of progress (Settings → copy backup code / paste to restore). Progress lives only in the browser storage on the device, and reinstalling the app erases it.
 - [x] (1.3.0) **Lexicon review**.
