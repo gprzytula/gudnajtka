@@ -10,9 +10,15 @@ Status as of 2026-12-18: **v1.4.0** live. Two cases: "The Lighthouse Keeper" and
 - 1.4.0: second case, The Snowbound Bookshop.
 - Tooling: `tools/wordkit.mjs` (wheel ideas, spellable words, extras filled from a dictionary of every word already defined, draft assembler) and the `write-case` skill (plan, 5 nights in parallel, assemble, check). Target: a case in well under 18 minutes, batches of ~6.
 
+## Next session: start here
+
+1. **First batch of cases 3-8** with the `write-case` skill (`.claude/skills/write-case/SKILL.md`). This is its first real run: time it, and fix the skill or `tools/wordkit.mjs` where it is slow or unclear. The user wants about 30 cases (6 months); content is the priority now.
+2. **Waiting on the user's phone:** a playthrough of The Snowbound Bookshop, and a native check of the uncertain Polish listed in section 2 and section 4.
+3. Small open items: section 1 (bedtime notes, optional reduced motion), section 2 (GARDEN/DANGER, odd extras), section 5 (yearly Actions check).
+
 Tick items off here as they are done, and add new findings.
 
-## 0. Next: make the app ready for months of content
+## 0. Done: make the app ready for months of content
 
 Goal: improve the app before writing more stories. The target is a few months of nightly play: many cases and thousands of words. One case is 5 nights, 15 pages, 60 blank words, 15 bonus words and about 100 extras. So about 90 nights means about 18 cases and over 1,000 core words. That shapes the work below.
 
