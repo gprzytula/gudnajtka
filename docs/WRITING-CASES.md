@@ -11,13 +11,17 @@ The rules for every case: story, language, words, wheels and review. A case is o
 - Gentle and non-violent. Cosy stakes: a missing person who turns out safe, a lost object, a secret kept out of pride or kindness. No death, weapons, gore or cruelty.
 - 4 suspects, each with a motive and an alibi. Exactly one is the answer; `solution.text` explains it and why the other three are cleared.
 - Fair, deducible clues. Every fact needed to solve it must appear in the page text or bonus lines before the end. Do not rely on a surprise fact first stated in the solution.
-- 5 nights, one chapter each. Each night has an `intro` (80-120 words, calm, second person, ends with a settled mood) and a `cliffhanger` (one sentence, a small hook, not a scare).
+- 5 nights, one chapter each (the first case, the short demo, has just 1 night and 3 pages; the checker accepts 1 to 5 nights). Each night has an `intro` (80-120 words, calm, second person, ends with a settled mood) and a `cliffhanger` (one sentence, a small hook, not a scare).
 - Each page's text is 2-4 sentences with exactly 4 `{BLANKS}` that fit the context. The context must make each blank guessable but not obvious.
 - Night 5 must let the player name the culprit; the reveal comes after.
 - Bedtime tone: slow, sensory, no urgency. The story gets quieter toward the end of each night.
 - **Plain modern English (B1) for all story text**: page text, intros, cliffhangers, bonus lines, suspect lines and the solution. The reader is a non-native speaker who should follow the whole story, not only the blank words. Short sentences (mostly under 20 words), everyday vocabulary, no idioms, no old-fashioned or literary phrasing ("whoever left, left by boat", "took its news"), no inverted word order. The blank words are where the harder vocabulary lives; the words around them should be easy.
 - **Every rare story word is either simplified or glossed.** The checker fails on story words that are not common B1 (`tools/known-words.txt`), not wheel words and not in the case `glossary`. Prefer simplifying words that are just decoration (say "boat" instead of "canoe" if nothing depends on it). Gloss words that add flavour or matter for the clues ("surveyor", "postmistress"). Glossary entry: `def` in simple B1 English, `pl` accurate Polish with diacritics, optional `type` and `ex`. Keys are lowercase; the word is matched with plural and possessive forms. Only add a word to `known-words.txt` if it is plain B1.
 - Settings should differ between cases (see `cases/index.json` for what exists).
+
+## Picture captions
+
+Every case has a picture (`cases/<id>.plate.json`) and a caption on each night (`"plate": { "title", "text" }` after the cliffhanger). Captions are story text: plain B1, calm, present tense, 40 to 70 words (the checker warns outside 25 to 80), only what the player already knows by that night, no culprit named early. See `.claude/skills/write-case/_brief-plate.md`.
 
 ## Wheels and words
 

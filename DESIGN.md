@@ -12,7 +12,7 @@ Other docs: [README](README.md) (overview, install), [docs/WRITING-CASES.md](doc
 |---|---|
 | Helps you fall asleep | No timers, scores against others, streaks, sounds or flashing. The screen gets dimmer as the night goes on. |
 | Feels productive | Every word comes with its meaning, an example and a Polish translation. Words you find go into your personal Lexicon. |
-| Not repetitive | Each case is a new story with its own words. Difficulty rises over the 5 nights of a case. |
+| Not repetitive | Each case is a new story with its own words. Difficulty rises over the 5 nights of a case. A new player begins with a short one-night demo case. |
 | Has an ending | One chapter per night. After the last page there's a good-night screen, and the app doesn't offer "one more". |
 | Low maintenance and secure | Plain HTML, CSS and JS with 0 dependencies. A static site on GitHub Pages. No network calls at runtime besides loading its own files. |
 | Fair for non-native speakers | Free meaning hints, letters you can buy, and a safety net so you are never stuck. |
@@ -146,7 +146,7 @@ A screen reached from the title screen, listing every word you have found:
 | Screen | Contents |
 |---|---|
 | Title | Owl, current case and night, "Begin" / "Continue", Lexicon, Review words (when due), Cases, Settings, ◆ balance. |
-| Case shelf | All cases with their state. A new case can be opened only after the current one is finished (one saved position). |
+| Case shelf | All cases with their state. A new case can be opened only after the current one is finished (one saved position). The case that can be opened is the first unfinished one **after the current case** in play order, then any earlier one (`nextCase()` in `js/app.js`), so a short demo placed first never blocks a player who is already further on; it stays on the shelf for later. A new player starts with `cases[0]`, the one-night demo. |
 | Intro | Scene text, "Open the logbook". |
 | Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. |
 | Help sheet | The 4 options from section 4, with costs and the balance. |
@@ -206,6 +206,8 @@ data/haiku.json       the haiku book (section 10)
 tools/                dev only, plain Node, no packages
   check-cases.mjs     content validator (also run in CI)
   wordkit.mjs         case-writing helper (plan, spell, extras, assemble, story, clash, names, rare)
+  add-plate.mjs       joins a case picture's captions into the case file and the index
+  plate-sheet.html    contact sheet to look at the pictures (open via serve.mjs)
   rare.mjs            rare-story-word finder shared by the checker and wordkit
   serve.mjs           static dev server
   words.txt           word list (about 5,800 words)

@@ -13,6 +13,8 @@ Tools (plain Node, no packages):
 - `node tools/wordkit.mjs plan [--id <id>] [--seed N] [--avg X] [--json]`: proposes all 15 wheels (anchor, 4 blanks, bonus, `[alt: ...]` swaps), already clear of every existing case and of the words in other `drafts/*/` dirs (`--id` = this case's own draft, not excluded). Re-run with another `--seed` for a different set. `--avg` lowers the length target if the default cannot be met.
 - `node tools/wordkit.mjs anchors 7 30` / `spell WHEEL`: fallbacks for swapping a single page (`*` = used in the last 9 cases, extras only).
 - `node tools/wordkit.mjs clash drafts/a drafts/b ...`: core/bonus words used in more than one draft (reads `wheels.json` and `night-N.json`).
+- `node tools/add-plate.mjs <id>`: joins `drafts/<id>/captions.json` into the case file (one caption per night, inserted after each cliffhanger) and sets `plate` in `cases/index.json`.
+- `tools/plate-sheet.html`: contact sheet of the pictures. Run `node tools/serve.mjs`, open `http://127.0.0.1:8765/tools/plate-sheet.html?ids=<id>,<id>` (no ids = all cases).
 - `node tools/wordkit.mjs story <case.json | drafts/<id>>`: story text only, for read-throughs.
 - `node tools/wordkit.mjs assemble drafts/<id> --write`: joins the parts into `cases/<id>.json`, fills extras from the shared dictionary, lists undefined common words.
 - `node tools/wordkit.mjs rare cases/<id>.json`, `extras cases/<id>.json --write`, `node tools/check-cases.mjs`, `node --test tests/*.test.mjs`.
@@ -50,13 +52,17 @@ One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1
 4. `node tools/wordkit.mjs rare cases/<id>.json`: simplify each rare word in the text, or add it to the case `glossary` (night glossaries are merged by `assemble`). Then `node tools/check-cases.mjs cases/<id>.json` until no errors and no difficulty warning.
 5. Collect the uncertain Polish into one short list for the user.
 
-## Step 3b: the picture (optional but wanted)
+## Step 3b: the picture (every case gets one)
 
-Each case may have a picture that grows by one layer per page (DESIGN.md section 9). Look at `cases/lighthouse.plate.json` as the quality bar.
+Each case has a picture that grows by one layer per page (DESIGN.md section 9); a case with no picture skips the Plate step but should not ship without one. `cases/lighthouse.plate.json` is the quality bar. The reusable agent brief is `_brief-plate.md` (it holds the file format, composition rules and caption rules).
 
 1. Plan 15 layers as a story of what appears: ground and water first, then the main building, then the details that matter to the solution last. Keep every shape inside `viewBox` `0 0 300 200`; use `ink` for outlines, `ink2` for dark solid shapes, `wash` for faint areas, `glow` for light. Layers 13 to 15 should hold the detail that matches the solution.
 2. Write `cases/<id>.plate.json` and five night captions (`"plate": { "title", "text" }` in each night of the case file, 40 to 70 words, plain B1, only what the player already knows by that night).
-3. Add `"plate": "<id>.plate.json"` to the entry in `cases/index.json`, run `node tools/check-cases.mjs`, and look at the Plate screen in the browser at 375x812 for night 1 and night 5. Draw it with the main agent or a Sonnet agent; Haiku drawings usually need a retry.
+3. Delegate the drawing: one Haiku agent per case ("Follow .claude/skills/write-case/_brief-plate.md exactly. Case id: X."), 3 or 4 at a time. It writes `cases/<id>.plate.json` and `drafts/<id>/captions.json`. With the composition rules in the brief, Haiku pictures were good enough for cases 2 to 12 and the demo.
+4. Run `node tools/add-plate.mjs <id>` to join the captions and the index entry, then `node tools/check-cases.mjs` and `node tools/wordkit.mjs rare cases/<id>.json`.
+5. **Look at it.** Open `tools/plate-sheet.html` for the picture (check that buildings have bodies under their roofs, nothing floats, the culprit's secret is not shown too early), then play the Plate screen at 375x812 for night 1 and night 5.
+
+**Short demo case:** a case may have 1 to 5 nights (the checker accepts it). The first case, `demo` ("The Garden Cup"), has 1 night, 3 pages, 3 suspects' worth of clues and a 3-layer picture (so 1 layer per page and one caption). Use it as the model if a short case is ever wanted again. A short case is exempt from the rising-difficulty WARN, but its words still follow the 10-case reuse gap, so plan its wheels with `wordkit plan` like any other case.
 
 ## Step 4: release
 

@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Plate contact sheet (dev only)</title>
+<!-- Dev tool, not deployed. Run `node tools/serve.mjs`, then open
+     http://127.0.0.1:8765/tools/plate-sheet.html?ids=lighthouse,bakery
+     (no ids = every case in cases/index.json). Shows each picture at once, all 15 layers.
+     Draws like the app does (createElementNS, same four classes) but with its own colours, so use it to
+     judge shapes, not exact tones. Add &layers=7 to show only the first 7 layers. -->
+<body style="background:#14100b;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px">
+<style>
+  .ink{stroke:#e6c98e;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .ink2{fill:#4a3a26}.wash{fill:rgba(230,201,142,.14)}.glow{fill:#ffcf70}
+  svg{width:100%;background:#1c160e}p{color:#ccb;font:12px sans-serif;margin:2px}
+</style>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const N = 'http://www.w3.org/2000/svg';
+const idx = await (await fetch('../cases/index.json')).json();
+const ids = q.get('ids') ? q.get('ids').split(',') : idx.cases.filter(c => c.plate).map(c => c.id);
+const max = Number(q.get('layers')) || 15;
+const ATTR = { w: 'width', h: 'height' };   // rect size keys are w and h in the plate files
+for (const id of ids) {
+  const p = await (await fetch(`../cases/${id}.plate.json`)).json();
+  const box = document.createElement('div');
+  const label = document.createElement('p'); label.textContent = id; box.append(label);
+  const svg = document.createElementNS(N, 'svg'); svg.setAttribute('viewBox', p.viewBox);
+  p.layers.slice(0, max).forEach(layer => layer.forEach(o => {
+    const e = document.createElementNS(N, o.t);
+    for (const k in o) if (k !== 't' && k !== 'c' && k !== 'sw') e.setAttribute(ATTR[k] || k, o[k]);
+    e.setAttribute('class', o.c);
+    e.style.strokeWidth = o.sw || 1.8;
+    svg.append(e);
+  }));
+  box.append(svg); document.body.append(box);
+}
+</script>

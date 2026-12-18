@@ -19,11 +19,11 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 
 ### A. Content work (cases, stories, Polish, grammar, definitions)
 
-1. **New cases** use the `write-case` skill (`.claude/skills/write-case/SKILL.md`): plan, write nights in parallel with cheap agents, assemble, check, release.
+1. **New cases** use the `write-case` skill (`.claude/skills/write-case/SKILL.md`): plan, write nights in parallel with cheap agents, assemble, check, add a picture, release. Every case has a picture (`cases/<id>.plate.json` plus a caption per night); the first case, `demo`, is a short one-night case so a new player reaches an ending in one sitting (the checker accepts 1 to 5 nights). **Haiku** (the poem book, `data/haiku.json`) has its own skill, `write-haiku`: real classic poems only.
 2. **Rules for all story text** are in `docs/WRITING-CASES.md`: gentle and non-violent, fair clues, plain modern B1 English, British spelling, accurate Polish with diacritics, rare words simplified or glossed. Read it before writing or editing any story text.
 3. **Case file schema** is in `DESIGN.md` (section "Case file format"). Do not duplicate it elsewhere.
 4. **Fixing wording in an existing case** (`cases/<id>.json`): edit the JSON directly, keep every `{BLANK}`, bonus word and clue, then run the checks below. Never read whole case files just to browse: use `node tools/wordkit.mjs story cases/<id>.json` for the story text only.
-5. **Checks** (all must pass before commit):
+5. **Checks** (all must pass before commit; the checker also validates every picture, caption and `data/haiku.json`):
    ```
    node tools/check-cases.mjs                      # all cases (or pass one draft path)
    node tools/wordkit.mjs rare cases/<id>.json     # rare story words: simplify or add to glossary
@@ -46,12 +46,17 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
    | `js/economy.js` | `ECONOMY` constants, earn/spend rules. |
    | `js/store.js` | Save/load, migrations, backup parsing. |
    | `js/lexicon.js` | Word list and spaced-repetition review. |
+| `js/cosmetics.js` | Ink shop catalogue, buy/equip rules, case-closed summary. |
+| `js/plate.js` | Case picture: validation and pieces earned (pure). |
+| `js/haiku.js` | Haiku shelf: table, buy, good-night pick (pure). |
    | `js/gloss.js` | Story glossary matching (tap-to-define words). |
    | `sw.js` | Precache + cache-first service worker, `APP_VERSION`. |
+| `cases/<id>.plate.json` | The case picture: 15 layers of simple shapes (DESIGN.md section 9). |
+| `data/haiku.json` | The haiku book (DESIGN.md section 10). |
 
-3. **A new JS/CSS/icon file must be added to `CORE` in `sw.js`** and to the `cp` line in `.github/workflows/pages.yml`, or it will not work offline or on Pages.
+3. **A new JS/CSS/icon/data file must be added to `CORE` in `sw.js`** and to the `cp` line in `.github/workflows/pages.yml` (it copies `index.html css js cases data icons sw.js manifest`), or it will not work offline or on Pages. Case picture files are cached automatically with their case.
 4. **Run locally:** `node tools/serve.mjs`, then http://127.0.0.1:8765/. With `?case=tests/dev-case.json`, progress is stored under `nightlog.dev`, so real progress is not touched.
-5. **Tests:** `node --test tests/*.test.mjs` (economy, store, lexicon, gloss). Pure logic belongs in testable modules, not in `app.js`. CI runs the tests and the case checker before every deploy.
+5. **Tests:** `node --test tests/*.test.mjs` (economy, store, lexicon, gloss, cosmetics, plate, haiku). Pure logic belongs in testable modules, not in `app.js`. CI runs the tests and the case checker before every deploy.
 6. **Test in a browser** at a mobile viewport (375x812). Service workers may not register in embedded preview browsers, so offline, install and update behaviour must be verified on a real Android device (Chrome, installed PWA).
 7. **Visual work:** use the `frontend-design:frontend-design` skill, and stay inside the candle-lit logbook look.
 8. **Release:** bump `APP_VERSION` in `sw.js`, commit, push to `main`. Pages deploys in about a minute, and an installed app switches to the new version on the title screen.
@@ -60,11 +65,12 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 
 ```
 index.html  css/  js/  sw.js  manifest.webmanifest  icons/   the app (deployed)
-cases/                  index.json + one JSON per case (deployed)
-tools/                  check-cases, wordkit, rare, serve, word lists (dev only)
+cases/                  index.json + one JSON per case + one <id>.plate.json picture per case (deployed)
+data/                   haiku.json, the haiku book (deployed)
+tools/                  check-cases, wordkit, add-plate, plate-sheet.html, rare, serve, word lists (dev only)
 tests/                  node:test unit tests + dev-case.json (dev only)
 docs/                   ROADMAP.md, WRITING-CASES.md, banner + screenshots
-.claude/skills/         write-case skill and agent briefs
+.claude/skills/         write-case and write-haiku skills, agent briefs (_brief-plan, _brief-night, _brief-review, _brief-plate)
 .github/workflows/      pages.yml (check, test, copy files to Pages, no build)
 drafts/                 git-ignored case drafts
 ```
@@ -77,6 +83,7 @@ drafts/                 git-ignored case drafts
 | `DESIGN.md` | The spec: flow, economy, screens, schema, saved data, security. |
 | `docs/WRITING-CASES.md` | Story, language and difficulty rules, review checklist. |
 | `docs/ROADMAP.md` | Open items, unverified-on-device list, Polish to check, ideas. Start here for "what next". |
-| `.claude/skills/write-case/` | The step-by-step case-writing workflow. |
+| `.claude/skills/write-case/` | The step-by-step case-writing workflow, including the case picture. |
+| `.claude/skills/write-haiku/` | How to add classic haiku to the haiku book. |
 
 Update the doc that owns a fact instead of repeating it. When you finish something or find something, update `docs/ROADMAP.md`.

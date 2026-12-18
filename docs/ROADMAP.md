@@ -16,6 +16,8 @@ Status as of 2026-12-18: **v1.13.0**, thirteen cases live: a one-night demo, the
 11. The Brass Eyepiece (observatory)
 12. The Apples of Old Bess (orchard)
 
+Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-plate.mjs` (joins captions). Skills: `write-case` (with `_brief-plate.md`) and `write-haiku`.
+
 The app itself is feature-complete for now: wheel, ink economy, Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
 
 ## Next up
