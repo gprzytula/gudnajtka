@@ -1,6 +1,6 @@
 // Release an update by bumping APP_VERSION. The app applies a new version
 // the next time it shows the title screen (never in the middle of a page).
-const APP_VERSION = '1.13.0';
+const APP_VERSION = '1.14.0';
 const CACHE = 'nightlog-' + APP_VERSION;
 
 const CORE = [

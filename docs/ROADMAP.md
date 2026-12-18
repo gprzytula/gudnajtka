@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-18: **v1.13.0**, thirteen cases live: a one-night demo, then twelve cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-18: **v1.14.0**, fourteen cases live: a one-night demo, then thirteen cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -15,6 +15,7 @@ Status as of 2026-12-18: **v1.13.0**, thirteen cases live: a one-night demo, the
 10. The Harvest Loaf Card (bakery)
 11. The Brass Eyepiece (observatory)
 12. The Apples of Old Bess (orchard)
+13. The Silent Post Office Bell (village post office)
 
 Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-plate.mjs` (joins captions). Skills: `write-case` (with `_brief-plate.md`) and `write-haiku`.
 
@@ -23,7 +24,7 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 ## Next up
 
 1. **Native-speaker Polish check** (list in "Polish to check" below). One short pass by a native speaker.
-2. **Plan the next batch of cases (13+).** Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
+2. **Next cases (14+).** `drafts/pottery` ("The Moon Jug") is planned, nights not written yet (fix the SLAVE idiom in night 4 page 2; Odile and chains words need Polish check). Plan more after that. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
 3. **A real bedtime playthrough on the phone**, of a case other than the lighthouse (The Snowbound Bookshop has only been played in a desktop browser). Note word difficulty, ink balance, story length, and whether it makes you sleepy.
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
@@ -67,6 +68,7 @@ Words whose Polish translation should get a native-speaker look.
 
 - **Lighthouse extras:** SIR, ARE, HER, LED, ELSE, NOTE.
 - **Bookshop:** MASTER "mistrzowski", HEALER "uzdrowiciel", RESENT "mieć za złe", TRADES "zawody, rzemiosła", STARING "wpatrując się". Glossary: vicar "proboszcz, pastor", paste "klej (papierowy), pasta", canoe "kajak, kanu", plough "pług (śnieżny)", logbook.
+- **Postoffice (case 13):** WHITER, THREW, EARTHS, PEARLS, SCOOP, TONIC, SAGE, MINCE, CHAIN, regal, galley, tissue.
 - **Cases 3-12, core and bonus words:** PIERCE, SPORE, SLIDE "szkiełko", WHINE, vicar, sachet, reels, taped, planted, HAVE, DENT, URGES, SLAB, BAT, LIVEN, TEENS, SHINGLE, RAVE "impreza", GOWN, STOLE, SPITE "przekora", PLAID, flask, DISPLAY, HEIST, TASTE, LINED, LADEN, SHARP, SPEAR, VENTS, STEED "rumak, wierzchowiec", TRUDGE "wlec się, brnąć", LODGE, SNARED "zaczepił się", RALLY, RETAIL "detaliczny", stagehand "pracownik techniczny sceny", lockside "brzeg przy śluzie".
 - **Shared extras in `tools/dict.json`:** ACE, GLEN, TUNER, CAPE, SLUMP, TUCKS, RIOT, FONDEST, rouge, ACRE, LEASE, STUB "ogryzek", CRAFT "łódź".
 
