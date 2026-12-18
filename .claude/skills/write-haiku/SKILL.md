@@ -5,7 +5,7 @@ description: Add classic Japanese haiku to the Gudnajtka haiku book (data/haiku.
 
 # Adding haiku to the haiku book
 
-The haiku shelf (DESIGN.md section 10) draws from `data/haiku.json`. The book is real classic poetry, so **accuracy matters more than volume**. Currently 58 haiku; the plan is about 60 to 80 with every season well covered (the checker prints the count).
+The haiku shelf (DESIGN.md section 10) draws from `data/haiku.json`. The book is real classic poetry, so **accuracy matters more than volume**. The plan is about 60 to 80 with every season well covered (the checker prints the count).
 
 ## Rules
 

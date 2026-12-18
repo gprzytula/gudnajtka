@@ -17,4 +17,4 @@ Rules in short (the printed WRITING-CASES.md wins):
 - Each blank and the bonus: `type`, `def` (simple B1, the sense used), `ex` (a new natural sentence, not copied), `pl` (accurate Polish with diacritics; "broda" is a beard, not a chin: check false friends).
 - Hard story words (a job, object, place) that are not plain B1 go in `glossary` (lowercase singular key). Better: use a simpler word. Do not gloss wheel words.
 
-Do not edit other files, do not commit. Report in under 60 words: done, lint result, and any Polish you are unsure of (word: your translation).
+Do not edit other files, do not commit. Report briefly: done, lint result, and any Polish you are unsure of (word: your translation).

@@ -5,7 +5,7 @@ description: Write one or more new Gudnajtka mystery cases (cases/<id>.json) qui
 
 # Writing Gudnajtka cases fast
 
-Rules live in `docs/WRITING-CASES.md` (story, language, wheels, difficulty, review checklist; the JSON schema is in `DESIGN.md`). Read it first. This skill is the cheap **workflow**: the main agent coordinates and applies fixes, Sonnet agents plan and review, Haiku agents write the nights.
+Rules live in `docs/WRITING-CASES.md` (story, language, wheels, difficulty, review checklist; the JSON schema is in `DESIGN.md`). Read it first. This skill is the cheap **workflow**: the main agent coordinates and applies fixes, Sonnet agents plan, Haiku agents write the nights, review them and fill the dictionary.
 
 **Cost notes:** the main agent never reads full case JSON files or word lists. Use `wordkit story`, `wordkit rare`, `wordkit plan` and the checker output. Drafts live in `drafts/<id>/` (git-ignored).
 
@@ -38,29 +38,23 @@ Tools (plain Node, no packages):
 
 ## Step 2: write the 5 nights in parallel (Haiku subagents)
 
-One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1-2 cases per session). Reusable agent briefs: `_brief-plan.md`, `_brief-night.md`, `_brief-review.md` in this skill's folder (point each agent at one, with the id and night). **Token rule:** each agent costs mostly per tool call (the context is re-read every turn), so the night brief makes the agent work in 3 calls: `wordkit brief` (one read), one Write, `wordkit lint`. Do not ask agents to read files one by one. Each brief contains:
-- Read `docs/WRITING-CASES.md`, `drafts/<id>/case.json` and `drafts/<id>/plan.md`; **follow the story bible exactly** (voice, tense, names, places, timeline).
-- "Write ONLY `drafts/<id>/night-N.json`: `{ intro, cliffhanger, pages: [3 x { wheel, text, words, bonus, extras: {} }] }`. Use exactly the planned wheels, blanks and bonus, and state every clue fact the plan gives for this night. Leave `extras` empty."
-- Language: plain modern B1 English, short sentences, no idioms; cliffhanger one short gentle sentence; page text 2-5 sentences with the 4 `{BLANK}`s. British spelling.
-- Each blank and the bonus: `type`, `def` (simple B1), `ex` (one natural sentence), `pl` (accurate Polish with diacritics). Bonus also `line`.
-- Hard story words (a job, an object, a place word) go in a `"glossary"` object in the night file: `{ "surveyor": { "type": "noun", "def": "simple B1 meaning", "pl": "accurate Polish", "ex": "optional" } }`, lowercase singular key. Better: use a simpler word when the hard one is only decoration. Do not gloss wheel words.
-- "Report any Polish you are unsure of. Do not edit other files, do not commit."
+One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1-2 cases per session). Reusable agent briefs: `_brief-plan.md`, `_brief-night.md`, `_brief-review.md` in this skill's folder (point each agent at one, with the id and night). **Token rule:** each agent costs mostly per tool call (the context is re-read every turn), so the night brief makes the agent work in 3 calls: `wordkit brief` (one read), one Write, `wordkit lint`. Do not ask agents to read files one by one. `_brief-night.md` holds the full night rules (language, extras, glossary, report), so do not restate them in the prompt.
 
 ## Step 3: read-through, assemble, check
 
-1. **Read-through:** run `node tools/wordkit.mjs lint drafts/<id>` yourself first (free), then `node tools/wordkit.mjs story drafts/<id>`. For a batch, give each case to one Sonnet reviewer agent (`story` output + the story bible) with this checklist: plain B1 English; every fact in the solution stated earlier; every other suspect cleared; consistent with the story bible (names, tense, timeline); gentle. It **reports** issues with exact quotes and does NOT edit. The main agent applies the fixes (Edit on the night files).
+1. **Read-through:** run `node tools/wordkit.mjs lint drafts/<id>` yourself first (free), then `node tools/wordkit.mjs story drafts/<id>`. For a batch, give each case to one Haiku reviewer agent (`story` output + the story bible) with this checklist: plain B1 English; every fact in the solution stated earlier; every other suspect cleared; consistent with the story bible (names, tense, timeline); gentle. It **reports** issues with exact quotes and does NOT edit. The main agent applies the fixes (Edit on the night files).
 2. `node tools/wordkit.mjs assemble drafts/<id> --write` (each case).
-3. **Missing extras:** after assembling all cases of the batch, collect the common spellable words `assemble` listed as undefined. One Sonnet agent writes a short B1 `def` + accurate Polish `pl` for all of them at once (across all cases) into `tools/dict.json` (`{ "WORD": { "def", "pl" } }`, keep existing entries, valid JSON). Then re-run `extras cases/<id>.json --write` for each case: it fills extras from that shared dictionary. The dictionary grows with each batch, so later cases need fewer new definitions.
+3. **Missing extras:** after assembling all cases of the batch, collect the common spellable words `assemble` listed as undefined. One Haiku agent writes a short B1 `def` + accurate Polish `pl` for all of them at once (across all cases) into `tools/dict.json` (`{ "WORD": { "def", "pl" } }`, keep existing entries, valid JSON). Then re-run `extras cases/<id>.json --write` for each case: it fills extras from that shared dictionary. The dictionary grows with each batch, so later cases need fewer new definitions.
 4. `node tools/wordkit.mjs rare cases/<id>.json`: simplify each rare word in the text, or add it to the case `glossary` (night glossaries are merged by `assemble`). Then `node tools/check-cases.mjs cases/<id>.json` until no errors and no difficulty warning.
 5. Collect the uncertain Polish into one short list for the user.
 
 ## Step 3b: the picture (every case gets one)
 
-Each case has a picture that grows by one layer per page (DESIGN.md section 9); a case with no picture skips the Plate step but should not ship without one. `cases/lighthouse.plate.json` is the quality bar. The reusable agent brief is `_brief-plate.md` (it holds the file format, composition rules and caption rules).
+Each case has a picture that grows by one layer per page (DESIGN.md section 9); every case ships with a picture. `cases/lighthouse.plate.json` is the quality bar. The reusable agent brief is `_brief-plate.md` (it holds the file format, composition rules and caption rules).
 
 1. Plan 15 layers as a story of what appears: ground and water first, then the main building, then the details that matter to the solution last. Keep every shape inside `viewBox` `0 0 300 200`; use `ink` for outlines, `ink2` for dark solid shapes, `wash` for faint areas, `glow` for light. Layers 13 to 15 should hold the detail that matches the solution.
 2. Write `cases/<id>.plate.json` and five night captions (`"plate": { "title", "text" }` in each night of the case file, 40 to 70 words, plain B1, only what the player already knows by that night).
-3. Delegate the drawing: one Haiku agent per case ("Follow .claude/skills/write-case/_brief-plate.md exactly. Case id: X."), 3 or 4 at a time. It writes `cases/<id>.plate.json` and `drafts/<id>/captions.json`. With the composition rules in the brief, Haiku pictures were good enough for cases 2 to 12 and the demo.
+3. Delegate the drawing: one Haiku agent per case ("Follow .claude/skills/write-case/_brief-plate.md exactly. Case id: X."), 3 or 4 at a time. It writes `cases/<id>.plate.json` and `drafts/<id>/captions.json`. With the composition rules in the brief, Haiku pictures are good enough.
 4. Run `node tools/add-plate.mjs <id>` to join the captions and the index entry, then `node tools/check-cases.mjs` and `node tools/wordkit.mjs rare cases/<id>.json`.
 5. **Look at it.** Open `tools/plate-sheet.html` for the picture (check that buildings have bodies under their roofs, nothing floats, the culprit's secret is not shown too early), then play the Plate screen at 375x812 for night 1 and night 5.
 
@@ -70,11 +64,11 @@ Each case has a picture that grows by one layer per page (DESIGN.md section 9); 
 
 1. Add `{ "id", "file", "title" }` to `cases/index.json` (order = play order).
 2. Quick browser check: `node tools/serve.mjs`, set the previous case as done in localStorage, open Cases, "Open this case", enter one blank and one 3-letter extra.
-3. Bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit. Push only when the user says so.
+3. Bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit. Push to `main`.
 
 ## Practical notes
 
-Workflow that works: per case, 5 Haiku night agents (prompt = "Follow .claude/skills/write-case/_brief-night.md exactly. Case id: X. Night: N."), then 1 Haiku review agent (`_brief-review.md`), then fixes, assemble, extras, check. About 8-10 agents at once is fine for Haiku; each night agent cost ~80k tokens before the `brief`/`lint` change (most of it was repeated reads and several tool calls; the inputs are only ~7k tokens), so a case cost roughly 680k in total. The 3-call night brief should bring that down; measure the next case and note the figure here. Do not run dozens of Sonnet agents at once: ~55 of them used a whole 5-hour usage limit.
+Workflow that works: per case, 5 Haiku night agents (prompt = "Follow .claude/skills/write-case/_brief-night.md exactly. Case id: X. Night: N."), then 1 Haiku review agent (`_brief-review.md`), then fixes, assemble, extras, check. About 8-10 agents at once is fine for Haiku; each night agent works in three tool calls (`brief`, one Write, `lint`), which keeps a case cheap. Running dozens of Sonnet agents at once can use up the whole 5-hour usage limit, so keep batches small.
 
 - **Apply review fixes with a small Node script** of `[file, old, new]` triples (exact match once, also try the curly apostrophe `’`), printing ok/MISS. Re-read any MISS; after a replace, grep the sentence (an edit once left a doubled "and and" / duplicated clause).
 - **Skip review fixes that drop a blank word** (the wheel plan needs it). Reword around it instead.

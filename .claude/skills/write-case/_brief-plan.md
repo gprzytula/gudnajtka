@@ -46,4 +46,4 @@ Night 5 page 3 should let the player name the culprit; the reveal is only in `so
 
 Each blank must fit naturally in a sentence of this story. Plan how each of the 60 blanks and 15 bonus words is used (one short hint per word). Words with a sad or harsh sense (e.g. CURSE, CRASH, SHAME) should be used in a mild everyday sense ("the wind cursed" no; "a little crash of plates" yes).
 
-Do not commit, do not edit files outside `drafts/<id>/`. Report in under 120 words: title, culprit, any swapped words, anything you were unsure about.
+Do not commit, do not edit files outside `drafts/<id>/`. Report briefly: title, culprit, any swapped words, anything you were unsure about.

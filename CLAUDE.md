@@ -29,7 +29,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
    node tools/wordkit.mjs rare cases/<id>.json     # rare story words: simplify or add to glossary
    ```
 6. Word list tooling lives in `tools/wordkit.mjs` (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint). Shared data: `tools/words.txt` (word list), `tools/dict.json` (shared extras definitions), `tools/known-words.txt` (plain B1 words allowed in story text).
-7. **Delegation:** the main agent plans and reviews; Haiku/Sonnet agents write nights (briefs in `.claude/skills/write-case/_brief-*.md`). Keep batches small (a few agents at a time) and verify results before committing.
+7. **Delegation:** the main agent plans and reviews; Sonnet agents plan; Haiku agents write nights, review them and fill the dictionary (briefs in `.claude/skills/write-case/_brief-*.md`). Keep batches small (a few agents at a time) and verify results before committing.
 8. **Release** (content changes are cache-first, so a version bump is required): add the case to `cases/index.json` (order = play order), bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit, push to `main`.
 
 ### B. App work (UI, buttons, animations, economy, storage, offline)
