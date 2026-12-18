@@ -81,16 +81,17 @@
 | | |
 |---|---|
 | 🔤 **Letter wheel** | Tap or drag across 6 to 7 letters. It works with a keyboard too. |
-| 🕵️ **12 cosy mysteries** | A lighthouse, a bookshop, a night train, a greenhouse, an orchard and more. Five nights each, four suspects, fair clues, and nobody gets hurt. |
+| 🕵️ **14 cosy mysteries** | A lighthouse, a bookshop, a night train, a greenhouse, an orchard, a post office, a pottery studio and more. Five nights each, four suspects, fair clues, and nobody gets hurt. |
 | 🔍 **Hidden bonus word** | Every page hides one extra word. Find it and a new clue line appears. |
 | ✨ **Extra words** | Other real words from the wheel, even 3-letter ones, are accepted for a little ink. |
 | 📖 **Word cards** | Meaning in simple English, an example, and an accurate Polish translation. |
+| 📜 **Reread pages** | Go back to earlier logbook pages any time, from "Previous page" or on the suspects screen. Nothing is paid twice. |
 | 🔖 **Tap-to-define story** | Hard words in the story have a dotted underline. Tap one to see what it means. |
 | ◆ **Ink** | A soft currency for helping yourself. The meaning is always free. Polish, a letter or a whole word costs a little ink, and a safety net means you are never stuck at night. |
 | 📚 **Lexicon** | Every word you meet, with search, sorting and a "learned" mark. |
 | 🖼️ **Case picture** | Every case grows a small picture as you go, three pieces a night, and you see the whole picture when the case is closed. |
 | 🌱 **A short first case** | New players start with "The Garden Cup", a one-night mini mystery, so they reach a first ending in one sitting. Then the five-night cases follow. |
-| 🌸 **Haiku shelf** | Six sealed haiku slips to unseal with ink, from a book of 58 classics. Each shows the Japanese, romaji, English and Polish, with a short note on what it may mean. |
+| 🌸 **Haiku shelf** | Six sealed haiku slips, one per mood, to unseal with ink, from a book of 58 classics. Each shows the Japanese, romaji, English and Polish, with a short note on what it may mean. |
 | 🔁 **Review words** | An optional little warm-up of up to 5 words. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |
 | 🕯️ **Dimming pages** | Every page is a bit darker than the last, with slow, gentle animations. They switch off if your phone asks for reduced motion. |
 | 🌌 **One chapter a night** | The next night unlocks after local midnight, so there is no "one more". |

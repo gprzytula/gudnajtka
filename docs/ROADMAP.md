@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-18: **v1.14.0**, fourteen cases live: a one-night demo, then thirteen cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-18: **v1.16.0**, fifteen cases live: a one-night demo, then fourteen cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -25,7 +25,7 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 ## Next up
 
 1. **Native-speaker Polish check** (list in "Polish to check" below). One short pass by a native speaker.
-2. **Next cases (14+).** `drafts/pottery` ("The Moon Jug") is planned, nights not written yet (fix the SLAVE idiom in night 4 page 2; Odile and chains words need Polish check). Plan more after that. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
+2. **Next cases (14+).** Case 14, The Moon Jug (pottery), shipped in 1.15.0 (its Odile and chains words still need a Polish check). Plan case 15 next. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
 3. **A real bedtime playthrough on the phone**, of a case other than the lighthouse (The Snowbound Bookshop has only been played in a desktop browser). Note word difficulty, ink balance, story length, and whether it makes you sleepy.
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)

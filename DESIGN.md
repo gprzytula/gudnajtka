@@ -205,7 +205,7 @@ data/haiku.json       the haiku book (section 10)
 
 tools/                dev only, plain Node, no packages
   check-cases.mjs     content validator (also run in CI)
-  wordkit.mjs         case-writing helper (plan, spell, extras, assemble, story, clash, names, rare)
+  wordkit.mjs         case-writing helper (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint, anchors)
   add-plate.mjs       joins a case picture's captions into the case file and the index
   plate-sheet.html    contact sheet to look at the pictures (open via serve.mjs)
   rare.mjs            rare-story-word finder shared by the checker and wordkit
@@ -291,7 +291,7 @@ Run before committing a case (`node tools/check-cases.mjs`, CI runs it too):
 
 ## 9. The case picture (Plates)
 
-**Status: built in 1.12.0**, all 13 cases have a picture since 1.13.0. Gives each case a calm read-only moment and a visible sense of progress, and breaks the "same wheel, 15 times" feel without adding a new puzzle.
+**Status: built in 1.12.0**, every case has a picture (all 13 since 1.13.0, and each new case ships with one). Gives each case a calm read-only moment and a visible sense of progress, and breaks the "same wheel, 15 times" feel without adding a new puzzle.
 
 ### What the player sees
 
@@ -344,7 +344,7 @@ State version **3** adds `plates: { "<caseId>": <number of pieces already shown>
 
 ### Authoring
 
-Pictures are drawn once per case by a model and checked by eye. The `write-case` skill gets a "picture" step after assembly; plan the 15 layers as a story of what appears (ground, building, light, door, boat...), so the last pieces are the detail that matches the solution. The first picture (lighthouse) is made by the main agent as a quality bar before any cheaper agent is asked to draw (SVG shapes from Haiku may need a retry). Backfill of cases 2 to 12 follows.
+Pictures are drawn once per case by a model and checked by eye. The `write-case` skill gets a "picture" step after assembly; plan the 15 layers as a story of what appears (ground, building, light, door, boat...), so the last pieces are the detail that matches the solution. The first picture (lighthouse) is made by the main agent as a quality bar before any cheaper agent is asked to draw (SVG shapes from Haiku may need a retry). Cases 2 to 12 and the demo were backfilled in 1.13.0.
 
 ---
 
