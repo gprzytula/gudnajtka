@@ -202,15 +202,19 @@ if (draftArg) {
   }
 }
 
-// Cross-case checks
+// Cross-case checks: a core/bonus word may come back only REUSE_GAP or more cases later
+// (in play order). Seeing an old word again months later works as review.
+const REUSE_GAP = 10;   // keep in sync with tools/wordkit.mjs
 const seen = new Map();
-for (const r of results) {
+results.forEach((r, ci) => {
+  const mine = new Map();
   for (const { w, loc, kind } of r.words) {
     const prev = seen.get(w);
-    if (prev && prev.loc.split(" ")[0] !== loc.split(" ")[0]) fail("cross-case", `${kind} word ${w} at ${loc} already used as ${prev.kind} word at ${prev.loc}`);
-    else if (!prev) seen.set(w, { loc, kind });
+    if (prev && ci - prev.ci < REUSE_GAP) fail("cross-case", `${kind} word ${w} at ${loc} was used as ${prev.kind} word at ${prev.loc}, only ${ci - prev.ci} case(s) earlier (needs ${REUSE_GAP})`);
+    mine.set(w, { loc, kind, ci });
   }
-}
+  for (const [w, v] of mine) seen.set(w, v);
+});
 let prevAvg = null, prevId = null;
 console.log("");
 for (const r of results) {

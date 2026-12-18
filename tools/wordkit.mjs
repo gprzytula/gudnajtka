@@ -43,13 +43,21 @@ export function canSpell(word, wheel) {
 
 // Every word defined in an existing case, as a dictionary { WORD: { def, pl, type?, ex? } },
 // plus the set of core/bonus words (these may not be core/bonus again in a new case).
+// "used" holds only words of the last REUSE_GAP-1 cases in cases/index.json: older core words may come back.
+const REUSE_GAP = 10;   // keep in sync with tools/check-cases.mjs
+function recentIds() {
+  try {
+    const ids = JSON.parse(readFileSync(join(casesDir, "index.json"), "utf8")).cases.map(e => e.id);
+    return new Set(ids.slice(-(REUSE_GAP - 1)));
+  } catch { return null; }
+}
 function loadCases(skipId) {
-  const dict = {}, used = new Map();
+  const dict = {}, used = new Map(), recent = recentIds();
   for (const f of readdirSync(casesDir).filter(f => f.endsWith(".json") && f !== "index.json")) {
     let c;
     try { c = JSON.parse(readFileSync(join(casesDir, f), "utf8")); } catch { continue; }
     if (!c.nights) continue;
-    const mine = c.id === skipId;
+    const mine = c.id === skipId || (recent && !recent.has(c.id));
     c.nights.forEach((n, ni) => n.pages.forEach((p, pi) => {
       for (const [w, e] of Object.entries(p.words || {})) { if (!dict[w]) dict[w] = { def: e.def, pl: e.pl }; if (!mine) used.set(w, `${c.id} n${ni + 1}p${pi + 1}`); }
       if (p.bonus) { const b = p.bonus; if (!dict[b.word]) dict[b.word] = { def: b.def, pl: b.pl }; if (!mine) used.set(b.word, `${c.id} n${ni + 1}p${pi + 1}`); }

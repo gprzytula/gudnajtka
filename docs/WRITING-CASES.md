@@ -56,7 +56,7 @@ Extras may also carry optional `type` and `ex` (example); the Lexicon shows them
 - Extras: 3-20 common words per page (3-letter words included) that can be spelled from the wheel and are not blanks or the bonus. Short definition and Polish only. List every common word the wheel allows, so players are not rejected for valid words.
 - British spelling. `def` in simple B1 English (short, no harder words than the word being defined). `ex` is one natural sentence. `type` is noun, verb, adjective, adverb...
 - Polish (`pl`): accurate, with diacritics, the sense used in the sentence. Give two short options with a comma when helpful. Flag any doubtful translation for a native speaker.
-- Do not repeat any core or bonus word across cases (the checker enforces it). Extras may repeat.
+- A core or bonus word may come back only 10 or more cases later (in play order; the checker enforces it, and seeing an old word again works as review). Extras may repeat freely.
 
 ## Difficulty across cases
 
@@ -75,7 +75,7 @@ node tools/check-cases.mjs                      # all cases in index.json
 node tools/check-cases.mjs path/to/draft.json   # a draft, cross-checked against the index cases
 ```
 
-Errors give a non-zero exit code, and CI runs the checker before deploying. It checks structure, spellability, blank counts and lengths, duplicates inside and across cases, and prints a per-case summary line. Rare story words are listed by `node tools/wordkit.mjs rare cases/<id>.json`. It cannot judge story quality, Polish or definitions: review those yourself.
+Errors give a non-zero exit code, and CI runs the checker before deploying. It checks structure, spellability, blank counts and lengths, duplicates inside a case and core words reused within 10 cases, and prints a per-case summary line. Rare story words are listed by `node tools/wordkit.mjs rare cases/<id>.json`. It cannot judge story quality, Polish or definitions: review those yourself.
 
 ## Review checklist
 
@@ -98,7 +98,7 @@ Setting: <place and era>
 Tone: <for example cosy, wistful, a little funny>
 Culprit idea (optional): <suspect and gentle motive>
 Difficulty: case number <N> of ~18; core words should average slightly longer than the previous case (<avg length>).
-Words already used in other cases (do not reuse as core or bonus): run `node tools/check-cases.mjs` for the list, or read cases/*.json.
+Words used as core or bonus in the last 9 cases may not be reused: `node tools/wordkit.mjs plan` already avoids them, and the checker reports any clash.
 
 Requirements: 4 suspects, 5 nights x 3 pages, 4 {BLANKS} per page, 80-120 word intros, one-sentence cliffhangers, fair clues, no violence. British spelling, B1 definitions, accurate Polish with diacritics.
 

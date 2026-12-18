@@ -13,7 +13,7 @@ Status as of 2026-12-18: **v1.5.0** live. Two cases: "The Lighthouse Keeper" and
 
 ## Next session: start here
 
-Note (write-case tooling, 2026-12-18): `wordkit plan` proposes all 15 wheels and skips words used in other drafts, `story` prints story text only, `clash` checks a batch, and `tools/dict.json` holds shared extras definitions. `tools/words.txt` grew to about 5,800 words. **Capacity:** with "no core word repeated across cases", the planner runs out after about 16 more cases (about 18 in total), mostly because good 7-letter wheels with four unused 5-7 letter words run out. Before the batch that goes past case 18, decide: let core words repeat after N cases (it doubles as review), or grow the list further.
+Note (write-case tooling, 2026-12-18): `wordkit plan` proposes all 15 wheels and skips words used in other drafts, `story` prints story text only, `clash` checks a batch, and `tools/dict.json` holds shared extras definitions. `tools/words.txt` grew to about 5,800 words. **Capacity:** core and bonus words may come back 10 or more cases later (checker and planner, `REUSE_GAP` in both tools). A test planned 40 cases in a row at full difficulty (avg 5.55), so the word pool is no longer a limit.
 
 1. **First batch of cases 3-8** with the `write-case` skill (`.claude/skills/write-case/SKILL.md`). This is its first real run: time it, and fix the skill or `tools/wordkit.mjs` where it is slow or unclear. The user wants about 30 cases (6 months); content is the priority now.
 2. **Waiting on the user's phone:** a playthrough of The Snowbound Bookshop, and a native check of the uncertain Polish listed in section 2 and section 4.

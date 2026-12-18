@@ -11,7 +11,7 @@ Rules live in `docs/WRITING-CASES.md` (story, language, schema, wheels, difficul
 
 Tools (plain Node, no packages):
 - `node tools/wordkit.mjs plan [--id <id>] [--seed N] [--avg X] [--json]`: proposes all 15 wheels (anchor, 4 blanks, bonus, `[alt: ...]` swaps), already clear of every existing case and of the words in other `drafts/*/` dirs (`--id` = this case's own draft, not excluded). Re-run with another `--seed` for a different set. `--avg` lowers the length target if the default cannot be met.
-- `node tools/wordkit.mjs anchors 7 30` / `spell WHEEL`: fallbacks for swapping a single page (`*` = already used, extras only).
+- `node tools/wordkit.mjs anchors 7 30` / `spell WHEEL`: fallbacks for swapping a single page (`*` = used in the last 9 cases, extras only).
 - `node tools/wordkit.mjs clash drafts/a drafts/b ...`: core/bonus words used in more than one draft (reads `wheels.json` and `night-N.json`).
 - `node tools/wordkit.mjs story <case.json | drafts/<id>>`: story text only, for read-throughs.
 - `node tools/wordkit.mjs assemble drafts/<id> --write`: joins the parts into `cases/<id>.json`, fills extras from the shared dictionary, lists undefined common words.
