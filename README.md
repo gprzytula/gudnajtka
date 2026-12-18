@@ -42,6 +42,16 @@
     <td align="center"><b>Who did it?</b><br>pick a suspect</td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/screenshots/plate.jpg" alt="The case picture of the lighthouse, with a short caption" width="200"></td>
+    <td align="center"><img src="docs/screenshots/haiku.jpg" alt="The haiku shelf with six sealed slips and the haiku you own" width="200"></td>
+    <td align="center"><img src="docs/screenshots/slip.jpg" alt="An unsealed haiku with Japanese, romaji, English, Polish and what it may mean" width="200"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>The case picture</b><br>it grows a little each night</td>
+    <td align="center"><b>Haiku shelf</b><br>spend spare ink on poems</td>
+    <td align="center"><b>A haiku slip</b><br>Japanese, English, Polish</td>
+  </tr>
+  <tr>
     <td align="center"><img src="docs/screenshots/goodnight.png" alt="The good night screen with a cliffhanger, fading to black" width="200"></td>
     <td align="center"><img src="docs/screenshots/lexicon.png" alt="The Lexicon, a list of every word you found" width="200"></td>
     <td align="center"><img src="docs/screenshots/settings.png" alt="Settings with text size, dimming and backup" width="200"></td>
