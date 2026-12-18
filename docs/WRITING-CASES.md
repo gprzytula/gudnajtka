@@ -11,6 +11,7 @@ A case is one mystery: 5 nights, 3 pages per night, 4 core words per page. Targe
 - Each page's text is 2-4 sentences with exactly 4 `{BLANKS}` that fit the context. The context must make each blank guessable but not obvious.
 - Night 5 must let the player name the culprit; the reveal comes after.
 - Bedtime tone: slow, sensory, no urgency. The story gets quieter toward the end of each night.
+- **Plain modern English (B1) for all story text**: page text, intros, cliffhangers, bonus lines, suspect lines and the solution. The reader is a non-native speaker who should follow the whole story, not only the blank words. Short sentences (mostly under 20 words), everyday vocabulary, no idioms, no old-fashioned or literary phrasing ("whoever left, left by boat", "took its news"), no inverted word order. The blank words are where the harder vocabulary lives; the words around them should be easy.
 - Settings should differ between cases (lighthouse, train, bookshop, greenhouse...).
 
 ## Schema (minimal)
@@ -49,7 +50,7 @@ Extras may also carry optional `type` and `ex` (example); the Lexicon shows them
 - Pick a 7-letter word or a letter set with many anagrams and sub-words (for example LANTERN gives ALERT, LEARNT, LATER, LEARN). One blank should use the whole wheel (night 2: the longest blank is 6 letters).
 - Blanks: 4 per page, all different within the case. Letters can be reused only as the wheel allows (a letter used twice in the word needs it twice on the wheel).
 - Bonus: 1 per page, 4+ letters, spellable from the wheel, not a blank. It carries a clue line.
-- Extras: 3-10 common words per page that can be spelled from the wheel and are not blanks or the bonus. Short definition and Polish only. List every common word the wheel allows, so players are not rejected for valid words.
+- Extras: 3-20 common words per page (3-letter words included) that can be spelled from the wheel and are not blanks or the bonus. Short definition and Polish only. List every common word the wheel allows, so players are not rejected for valid words.
 - British spelling. `def` in simple B1 English (short, no harder words than the word being defined). `ex` is one natural sentence. `type` is noun, verb, adjective, adverb...
 - Polish (`pl`): accurate, with diacritics, the sense used in the sentence. Give two short options with a comma when helpful. Flag any doubtful translation for a native speaker.
 - Do not repeat any core or bonus word across cases (the checker enforces it). Extras may repeat.

@@ -1,6 +1,6 @@
 # Gudnajtka roadmap
 
-Status as of 2026-12-18: **v1.3.0** (committed; check on the phone). One complete case, "The Lighthouse Keeper" (5 nights). The icon is a sleepy owl.
+Status as of 2026-12-18: **v1.3.1** live. The lighthouse case was rewritten in plain B1 English and accepts 3-letter words. The owl icon works.
 
 Tick items off here as they are done, and add new findings.
 
@@ -19,15 +19,17 @@ Goal: improve the app before writing more stories. The target is a few months of
 
 - [x] Offline: airplane mode → close the app fully → open. It should load and play. (Works.)
 - [x] Finger drag across the wheel feels smooth, with no accidental page scroll. (Works.)
-- [ ] The home-screen icon changed to the owl. Still the old icon on 2026-12-17. Chrome refreshes an installed app's icon only when it rechecks the manifest, which can take a few days of opening the app. Reinstalling would force it, but wait for backup/restore first so no progress is lost.
-- [ ] Play nights 1–5 of the lighthouse case. Only page 1 of night 1 was played in a browser. Nights 2–5 passed the content checker but were never played.
+- [x] (2026-12-18) The owl shows and looks nice. Earlier note: still the old icon on 2026-12-17. Chrome refreshes an installed app's icon only when it rechecks the manifest, which can take a few days of opening the app. Reinstalling would force it, but wait for backup/restore first so no progress is lost.
+- [x] (2026-12-18) First full playthrough of the lighthouse case on the phone. Feedback is in section 2.
 - [ ] The good-night fade (about 10 s) and the page curl / ink-drop animations look calm on the phone. First feedback: animations work but "can be better". See section 0.
-- [ ] With reduced motion on (Android: Settings → Accessibility → Remove animations), everything is instant.
+- [ ] (optional, only if you use it) With reduced motion on (Android: Settings → Accessibility → Remove animations), everything is instant.
 - [ ] Notes from real bedtime use: word difficulty, ink balance, story length, does it make you sleepy?
 
 ## 2. Content fixes
 
 - [x] Native-speaker review of 4 uncertain Polish translations (checked: fine) in `cases/lighthouse.json`: RANGE "kuchnia (piec kuchenny)", AIRS "wyniosłe maniery", LANTERN "komora latarni morskiej", COASTER "statek żeglugi przybrzeżnej".
+- [x] (1.3.1) **Story language is too old-fashioned** (playthrough 2026-12-18): even knowing the blank words, a non-native reader does not always follow the whole story. Rewrite page text, intros, cliffhangers and the solution in plain modern B1 English (short sentences, no idioms or archaic phrasing), keeping every blank, bonus and clue. Add the rule to `docs/WRITING-CASES.md`.
+- [x] (1.3.1) **3-letter words are rejected** (playthrough 2026-12-18): blanks are 4+ letters by design, but no page lists any 3-letter extras, so common words like ARE or SEA give nothing. Add common 3-letter extras (the checker already allows them; raise the 10-extras cap if needed). Done: 133 three-letter and 22 other extras added; cap raised to 20. A few pages are at the cap and still miss some common words (night 2 p3: DATE, LATE, TIDE; night 4 p1: GATE, STAR, NEAR; night 4 p2: CARE, CASE, RACE). Native-speaker check of a few Polish extras: SIR, ARE, HER, LED, ELSE, NOTE.
 - [ ] Optionally drop the least common extras (DEMO, TERSE, SLEET) if they feel odd.
 - [ ] Night 1 page 1 has the anagram blanks GARDEN/DANGER. The text separates them, but check it doesn't confuse.
 
@@ -35,7 +37,7 @@ Goal: improve the app before writing more stories. The target is a few months of
 
 - [x] (1.3.0, check on phone) Long pages: tighter spacing and line height. They can still scroll on small phones with the large text size.
 - [x] (1.3.0) Bonus stamp is smaller and sits in the page-number row; no overlap.
-- [x] (1.3.0, check on phone) Buy-a-letter cells: gaps removed so each tap target is about 48 px (7 letters at 360 px); 8+ letters are still a little narrower.
+- [x] (1.3.0, fine on the phone) Buy-a-letter cells: gaps removed so each tap target is about 48 px (7 letters at 360 px); 8+ letters are still a little narrower.
 - [x] (owl since 1.1.0) The title screen still shows the lighthouse drawing (`lampSvg()` in `js/app.js`). Decide: the owl on the title (app identity), or keep a per-case picture.
 
 ## 4. Missing parts (from DESIGN.md or found since)
@@ -53,7 +55,7 @@ Goal: improve the app before writing more stories. The target is a few months of
 - [x] Run `node tools/check-cases.mjs` in the deploy workflow before uploading, so a broken case can't go live.
 - [x] Add `.gitattributes` (`* text=auto eol=lf`) to stop the LF/CRLF warnings on Windows.
 - [x] (1.3.0) `node --test tests/*.test.mjs` covers economy, store and lexicon; also run in CI.
-- [x] (1.3.0, partly) Wheel letters are keyboard-focusable and the wheel has a group label; the Help sheet traps focus and returns it to the Help button. Still to try with TalkBack on the phone.
+- [x] (1.3.0, partly) Wheel letters are keyboard-focusable and the wheel has a group label; the Help sheet traps focus and returns it to the Help button. Screen-reader (TalkBack) testing dropped: not needed.
 - [ ] Watch the GitHub Actions versions once a year (updated to checkout v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5 in Dec 2026).
 
 ## 6. Ideas for later (not planned)

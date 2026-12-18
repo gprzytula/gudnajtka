@@ -99,7 +99,7 @@ function checkPage(c, ni, pi, page, seenWords) {
 
   const extras = page.extras || {};
   const ek = Object.keys(extras);
-  if (ek.length < 3 || ek.length > 10) errs.push(`${ek.length} extras, expected 3-10`);
+  if (ek.length < 3 || ek.length > 20) errs.push(`${ek.length} extras, expected 3-20`);
   for (const w of ek) {
     if (!isUpper(w)) { errs.push(`extra ${w} must be uppercase A-Z`); continue; }
     if (w.length < 3) errs.push(`extra ${w} is shorter than 3 letters`);
