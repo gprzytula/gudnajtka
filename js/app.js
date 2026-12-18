@@ -131,6 +131,7 @@ async function loadCases() {
         if (!plate.validatePlate(p, plate.layerCount(c)).length) c.plateData = p;   // a bad picture is simply left out
       } catch (err) { /* no picture: the case plays without the Plate page */ }
     }
+    if (e.season === 'winter') c.season = 'winter';   // a seasonal case may be opened out of order
     out.push(c);
   }
   return out;
@@ -1039,13 +1040,13 @@ function shelfScreen() {
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Cases')));
   const list = h('div', 'shelf');
   const nxt = nextCase();
-  const canOpen = (c) => c === nxt && S.done.includes(S.case);
+  const canOpen = (c) => (c === nxt || c.season) && S.done.includes(S.case);
   for (const c of cases) {
     const done = S.done.includes(c.id);
     const cur = c.id === S.case && !done;
     const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : 'Waiting';
     const row = h('section', 'shelfcase' + (done ? ' closed' : '') + (cur ? ' current' : ''),
-      h('h3', '', c.title), h('p', 'kicker', `${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'} · ${note}`));
+      h('h3', '', c.title), h('p', 'kicker', `${c.season ? 'Winter case · ' : ''}${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'} · ${note}`));
     if (c.plateData && (done || cur)) {
       const n = plate.piecesEarned(S, c.id, c);
       if (n > 0) row.append(h('div', 'platebox thumb', plateSvg(c.plateData, n, 99).svg));

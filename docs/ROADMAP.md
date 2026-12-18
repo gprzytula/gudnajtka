@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-18: **v1.23.1**, thirty cases live: a one-night demo, then twenty-nine cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-18: **v1.24.0**, thirty-three cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then twenty-nine cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -36,6 +36,8 @@ Status as of 2026-12-18: **v1.23.1**, thirty cases live: a one-night demo, then 
 Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-plate.mjs` (joins captions). Skills: `write-case` (with `_brief-plate.md`) and `write-haiku`.
 
 The app itself is feature-complete for now: wheel, ink economy, Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
+
+**Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, at the end of the list: The Star Cutter of Pennyfold Market (`xmasmarket`), The Lantern Pond of Frostmere (`icepond`), The Carol Book of Thistledown Church (`carolchoir`). A winter case shows a "Winter case" label and can be opened from the Cases shelf whenever the current case is closed, whatever the play order. To verify on a device.
 
 ## Next up
 
@@ -94,6 +96,7 @@ Words whose Polish translation should get a native-speaker look.
 - **School (case 18):** WILDER, WIRED, ROOST, MOST, SODA "chleb sodowy", BEARD, DIET, MORALLY, STAID, SENT, ROLL, MATCH, STOMACH, RAID, PLANE, MEANT, ROARED, HEATER, BORDER, boarder "wychowanek internatu".
 - **Brassband (case 19):** TRAMPS, SPAR, SPRITE, LUNAR, FLING, JACKS (the game), SKATE, PUTTER, TEMPT, RAVING, FEVER, BELLOWS "miech", harmonium.
 - **Cases 21-25 (1.22.0):** windmill GLOBE "klosz", FEELS, MERIT, STANDBY, LATTER, canes; dairy DOLLARS (odd in a British village), MASKED, MADNESS, SPREE, DOCTORS (vets); lifeboat BEING, SALOON, LOANS, FORMATS, STEM "rurka", MATES; ironmonger RATES, MICRO, CLIMATE, NORMS, READS, thee; allotment LEST, SNEAKER (gloss as trainer), SNIPE, SEWER, CADETS, MARBLE, RAILS.
+- **Winter cases (1.24.0):** xmasmarket cutter "foremka", TIED, SHOT, TILE, RACING, MALLS, REALMS, LACED, CLEAR, LIVER; icepond OBLIGED, BOILED, THOUGH, SEDAN, TUTORS "instruktorzy", SNIPPED, PACE, LEANED, GRADE, PECAN, SPLICE; carolchoir STAMP, TRAMPS, PASTE, SPLAT, TREBLE "dyskant", SLASH, ACRE, TRASH, SPEAR, RATTLE, RAIDED, BRAIDED, mince pie. Also reread xmasmarket night 5 (the bonus line names Nadia early).
 - **Cases 26-29 (1.23.0):** smokehouse PRICKED, CRIED, CURRENT, NODES, FONTS, GROWN, OWING, RATE, SMART, TAPED, PANEL, TONIC, CREEP, ERECT, THINKS, GRIEF, ELDERS, flask, gull, hinges; clockshop TAILED, DELTA, STAKE, TUCKS, STARK, TONICS, FLORA, FORUM, HUNTERS, USHER, CLEARS, barrel "bęben", chime "kurant", vicar, earful, flair; mobilelibrary ROTATE, TREATS, TIER, SUPPORT, PROPS, SPROUT, RATIO, LADEN, LEAN, SNARED, ROPED, RANGE, CRUDE, DROP, GLENS, RINGS, BEATS, SALES, CASES; cricketpavilion SWORE, PLEAS, MULES, OUNCE, CURVE, GENES, SEEING, BLADE, TREAD, CHATTER, STEAD, RING, GRIND, urn "bojler".
 - **Tramdepot (case 20):** ITCHES, CLOTHE, BRAY, TREATY, TERM, TRIM, ROBE, PATCHED, COSTUME, CUSTOM, TOKEN, FINED, WHILST, WHITES, DIVERS, SLIPPER, PERIL, FEASTS, bowler, curator.
 - **Cases 3-12, core and bonus words:** PIERCE, SPORE, SLIDE "szkiełko", WHINE, vicar, sachet, reels, taped, planted, HAVE, DENT, URGES, SLAB, BAT, LIVEN, TEENS, SHINGLE, RAVE "impreza", GOWN, STOLE, SPITE "przekora", PLAID, flask, DISPLAY, HEIST, TASTE, LINED, LADEN, SHARP, SPEAR, VENTS, STEED "rumak, wierzchowiec", TRUDGE "wlec się, brnąć", LODGE, SNARED "zaczepił się", RALLY, RETAIL "detaliczny", stagehand "pracownik techniczny sceny", lockside "brzeg przy śluzie".
