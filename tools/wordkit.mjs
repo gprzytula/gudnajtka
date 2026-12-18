@@ -15,6 +15,10 @@
 //        within the night's length range, unused in existing cases, no anagram pairs on a page. New --seed = new set.
 //        --json prints it as JSON: save it as drafts/<id>/wheels.json. Words in other drafts/*/ are excluded
 //        too (pass --id <id> so a case's own draft is not excluded), so batch plans don't clash.
+//   node tools/wordkit.mjs names [--id <id>] [<draftDir>]
+//        lists the suspect names already used by cases/*.json and drafts/*/case.json (other than --id). With a draftDir,
+//        checks that draft's case.json suspects against them and reports repeated first names or surnames. `plan` prints
+//        the taken-names list too. (Narrator and helper names are not in case.json: grep plan.md yourself.)
 //   node tools/wordkit.mjs story <case.json | draftDir>
 //        prints only the story text (no definitions/extras) for a read-through; draftDir = case.json + night-N.json
 //   node tools/wordkit.mjs clash <dir> <dir> ...
@@ -250,6 +254,24 @@ function wordsOfDir(dir) {
   return out;
 }
 
+
+/* ---- names ---- */
+const TITLES = new Set(["mr", "mrs", "ms", "miss", "dr", "captain", "pastor", "old", "the"]);
+function nameTokens(full) { return String(full).split(/[\s.]+/).filter(t => t && !TITLES.has(t.toLowerCase())); }
+function takenNames(excludeId) {
+  const taken = new Map(); // lowercase token -> "Full Name (source)"
+  const add = (suspects, src) => { for (const sp of suspects || []) for (const t of nameTokens(sp.name)) { const k = t.toLowerCase(); if (!taken.has(k)) taken.set(k, sp.name + " (" + src + ")"); } };
+  for (const f of readdirSync(casesDir)) {
+    if (!f.endsWith(".json") || f === "index.json" || f === excludeId + ".json") continue;
+    try { add(JSON.parse(readFileSync(join(casesDir, f), "utf8")).suspects, "cases/" + f); } catch {}
+  }
+  const dd = join(root, "drafts");
+  if (existsSync(dd)) for (const d of readdirSync(dd)) {
+    if (d === excludeId || !existsSync(join(dd, d, "case.json"))) continue;
+    try { add(JSON.parse(readFileSync(join(dd, d, "case.json"), "utf8")).suspects, "drafts/" + d); } catch {}
+  }
+  return taken;
+}
 const isMain = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 const [cmd, ...args] = isMain ? process.argv.slice(2) : ["--none"];
 const write = args.includes("--write");
@@ -324,6 +346,21 @@ if (cmd === "anchors") {
     console.log(`plan seed ${seed}: avg core length ${avg} (target ${minAvg.toFixed(2)}${avg >= minAvg ? ", met" : ", NOT met: try another --seed or lower --avg"})`);
     for (const p of best.pages) console.log(`N${p.night} P${p.page}  wheel ${p.wheel}  blanks: ${p.blanks.join(" ")}  bonus: ${p.bonus}  [alt: ${p.alt.join(" ")}]`);
     console.log("Wheel = scrambled anchor word. --json output goes to drafts/<id>/wheels.json.");
+    const tk = [...takenNames(opt("--id")).keys()].sort();
+    console.log("Suspect names already used (do not reuse): " + tk.join(", "));
+  }
+} else if (cmd === "names") {
+  const i = args.indexOf("--id");
+  const dir = pos[0];
+  const own = i >= 0 ? args[i + 1] : (dir ? resolve(dir).split(/[\\/]/).pop() : undefined);
+  const taken = takenNames(own);
+  if (!dir) { console.log([...taken.keys()].sort().join(", ")); }
+  else {
+    const c = JSON.parse(readFileSync(join(dir, "case.json"), "utf8"));
+    let bad = 0;
+    for (const sp of c.suspects || []) for (const t of nameTokens(sp.name)) { const hit = taken.get(t.toLowerCase()); if (hit) { bad++; console.log(sp.name + ": '" + t + "' is already used by " + hit); } }
+    console.log(bad ? bad + " name clash(es)." : "No name clashes.");
+    process.exitCode = bad ? 1 : 0;
   }
 } else if (cmd === "story" && pos[0]) {
   console.log(storyText(readDraft(pos[0])));
