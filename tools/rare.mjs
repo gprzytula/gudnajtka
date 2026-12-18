@@ -92,7 +92,7 @@ export function rareWords(c, known = knownWords()) {
     let masked = t;
     if (Object.keys(gl).length) {
       const keys = glossKeysIn(t, gl);
-      if (keys.size) for (const k of keys) masked = masked.replace(new RegExp(k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/ /g, "\\s+") + "(?:['\u2019]s?|\\w*)", "gi"), (m) => " ".repeat(m.length));
+      if (keys.size) for (const k of keys) masked = masked.replace(new RegExp("\\b" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/ /g, "\\s+") + "(?:['\u2019]s?|\\w*)", "gi"), (m) => " ".repeat(m.length));
     }
     for (const m of masked.matchAll(TOKEN)) {
       let w = m[0];

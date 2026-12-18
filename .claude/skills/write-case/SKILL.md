@@ -34,7 +34,7 @@ Tools (plain Node, no packages):
 
 ## Step 2: write the 5 nights in parallel (Sonnet subagents)
 
-One general-purpose agent per night, `model: "sonnet"`, all at once (batch: any number of cases, but one night per agent). Each brief contains:
+One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1-2 cases per session; ~55 parallel Sonnet agents used the whole 5-hour limit in 20 minutes). Reusable agent briefs: `.claude/skills/write-case/_brief-plan.md`, `_brief-night.md`, `_brief-review.md` (point each agent at one, with the id and night). Each brief contains:
 - Read `docs/WRITING-CASES.md`, `drafts/<id>/case.json` and `drafts/<id>/plan.md`; **follow the story bible exactly** (voice, tense, names, places, timeline).
 - "Write ONLY `drafts/<id>/night-N.json`: `{ intro, cliffhanger, pages: [3 x { wheel, text, words, bonus, extras: {} }] }`. Use exactly the planned wheels, blanks and bonus, and state every clue fact the plan gives for this night. Leave `extras` empty."
 - Language: plain modern B1 English, short sentences, no idioms; cliffhanger one short gentle sentence; page text 2-5 sentences with the 4 `{BLANK}`s. British spelling.

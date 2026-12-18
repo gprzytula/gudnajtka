@@ -1,6 +1,6 @@
 # Gudnajtka roadmap
 
-Status as of 2026-12-18: **v1.6.0** live. Two cases: "The Lighthouse Keeper" and "The Snowbound Bookshop" (5 nights each, plain B1 English, 3-letter extras). Lexicon review, case shelf, unit tests and CI checks are in. New cases are written with the `write-case` skill.
+Status as of 2026-12-18: **v1.7.0**. Four cases: "The Lighthouse Keeper", "The Snowbound Bookshop", "The Paper Crown" (theatre) and "The Name Board of the Dolly Gray" (canal boats) (5 nights each, plain B1 English, 3-letter extras). Lexicon review, case shelf, unit tests and CI checks are in. New cases are written with the `write-case` skill.
 
 ## Done on 2026-12-18 (v1.2.0 to v1.6.0)
 
@@ -16,7 +16,7 @@ Status as of 2026-12-18: **v1.6.0** live. Two cases: "The Lighthouse Keeper" and
 
 Note (write-case tooling, 2026-12-18): `wordkit plan` proposes all 15 wheels and skips words used in other drafts, `story` prints story text only, `clash` checks a batch, and `tools/dict.json` holds shared extras definitions. `tools/words.txt` grew to about 5,800 words. **Capacity:** core and bonus words may come back 10 or more cases later (checker and planner, `REUSE_GAP` in both tools). A test planned 40 cases in a row at full difficulty (avg 5.55), so the word pool is no longer a limit.
 
-1. **First batch of cases 3-8** with the `write-case` skill (`.claude/skills/write-case/SKILL.md`). This is its first real run: time it, and fix the skill or `tools/wordkit.mjs` where it is slow or unclear. The user wants about 30 cases (6 months); content is the priority now.
+1. **Finish the batch in drafts/ (cases 5-12).** 1.7.0 added cases 3-4 (theatre, canalboat). Eight more are planned in `drafts/<id>/` (git-ignored, on this PC only): case.json + plan.md + wheels.json are done for nighttrain, greenhouse, museum, ferry, observatory, bakery, mountainhut, orchard; some night files exist (nighttrain 2,4; greenhouse 4; museum 5; ferry 2; mountainhut 3; orchard 3). Write the missing nights, review, assemble, check. **Cost lesson:** the first run launched ~55 Sonnet agents at once and used the whole 5-hour limit in ~20 minutes. Use Haiku agents (`.claude/skills/write-case/_brief-*.md` are reusable briefs), a few at a time, 1-2 cases per session. Haiku nights needed a few continuity fixes from the review but were fine. Polish to check from 1.7.0: STEED "rumak, wierzchowiec", TRUDGE "wlec się, brnąć", LODGE, SNARED "zaczepił się", RALLY, RETAIL "detaliczny", stagehand "pracownik techniczny sceny", lockside "brzeg przy śluzie", and the new shared extras in `tools/dict.json` (ACE, GLEN, TUNER, CAPE).
 2. **Waiting on the user's phone:** a playthrough of The Snowbound Bookshop, and a native check of the uncertain Polish listed in section 2 and section 4.
 3. Small open items: section 1 (bedtime notes, optional reduced motion), section 2 (GARDEN/DANGER, odd extras), section 5 (yearly Actions check).
 
