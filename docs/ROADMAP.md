@@ -16,6 +16,7 @@ Status as of 2026-12-18: **v1.14.0**, fourteen cases live: a one-night demo, the
 11. The Brass Eyepiece (observatory)
 12. The Apples of Old Bess (orchard)
 13. The Silent Post Office Bell (village post office)
+14. The Moon Jug (village pottery studio)
 
 Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-plate.mjs` (joins captions). Skills: `write-case` (with `_brief-plate.md`) and `write-haiku`.
 
