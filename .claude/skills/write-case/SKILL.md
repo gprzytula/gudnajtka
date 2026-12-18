@@ -16,6 +16,8 @@ Tools (plain Node, no packages):
 - `node tools/add-plate.mjs <id>`: joins `drafts/<id>/captions.json` into the case file (one caption per night, inserted after each cliffhanger) and sets `plate` in `cases/index.json`.
 - `tools/plate-sheet.html`: contact sheet of the pictures. Run `node tools/serve.mjs`, open `http://127.0.0.1:8765/tools/plate-sheet.html?ids=<id>,<id>` (no ids = all cases).
 - `node tools/wordkit.mjs story <case.json | drafts/<id>>`: story text only, for read-throughs.
+- `node tools/wordkit.mjs split drafts/<id>` / `brief drafts/<id> N`: `split` cuts `plan.md` into `bible.md` + `night-N.plan.md`; `brief` prints everything one night agent needs (rules, case.json, bible, that night's plan and wheels, JSON template) in one call.
+- `node tools/wordkit.mjs lint drafts/<id> [N]`: mechanical checks of the night files (wheels/blanks/bonus vs `wheels.json`, each blank once, bonus in its line, intro length, def/ex/pl present, US spelling, present tense). Night agents run it themselves; run it again before the review.
 - `node tools/wordkit.mjs assemble drafts/<id> --write`: joins the parts into `cases/<id>.json`, fills extras from the shared dictionary, lists undefined common words.
 - `node tools/wordkit.mjs rare cases/<id>.json`, `extras cases/<id>.json --write`, `node tools/check-cases.mjs`, `node --test tests/*.test.mjs`.
 
@@ -32,11 +34,11 @@ Tools (plain Node, no packages):
    - **Cleared-suspect schedule:** which suspect is cleared on which night, and by what fact.
    Then, per night: the 3 pages (wheel, 4 blanks, bonus from `wheels.json`) and **the exact clue facts each page, bonus line or cliffhanger must state**. Every fact in `solution.text` is assigned to a page, intro or cliffhanger before night 5.
 
-**Batch:** one Sonnet agent per case does Step 1 (brief: setting idea, the `plan --json` output, WRITING-CASES.md, the plan.md structure above; it writes `case.json`, `plan.md`, `wheels.json`). Main agent first makes the wheel plans **one after another**: `node tools/wordkit.mjs plan --json --id <id> > drafts/<id>/wheels.json` for each case in turn. `plan` skips every word already in other `drafts/*/` dirs, so the plans cannot clash. Then the planning agents run in parallel. After any manual swap, run `node tools/wordkit.mjs clash drafts/a drafts/b ...`. Main agent reviews each `plan.md` quickly.
+**Batch:** one Sonnet agent per case does Step 1 (brief: setting idea, the `plan --json` output, WRITING-CASES.md, the plan.md structure above; it writes `case.json`, `plan.md`, `wheels.json`). Main agent first makes the wheel plans **one after another**: `node tools/wordkit.mjs plan --json --id <id> > drafts/<id>/wheels.json` for each case in turn. `plan` skips every word already in other `drafts/*/` dirs, so the plans cannot clash. Then the planning agents run in parallel. After any manual swap, run `node tools/wordkit.mjs clash drafts/a drafts/b ...`. Main agent reviews each `plan.md` quickly, then runs `node tools/wordkit.mjs split drafts/<id>` (the night agents read `bible.md` and their own `night-N.plan.md`, not the whole plan).
 
 ## Step 2: write the 5 nights in parallel (Haiku subagents)
 
-One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1-2 cases per session). Reusable agent briefs: `_brief-plan.md`, `_brief-night.md`, `_brief-review.md` in this skill's folder (point each agent at one, with the id and night). Each brief contains:
+One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1-2 cases per session). Reusable agent briefs: `_brief-plan.md`, `_brief-night.md`, `_brief-review.md` in this skill's folder (point each agent at one, with the id and night). **Token rule:** each agent costs mostly per tool call (the context is re-read every turn), so the night brief makes the agent work in 3 calls: `wordkit brief` (one read), one Write, `wordkit lint`. Do not ask agents to read files one by one. Each brief contains:
 - Read `docs/WRITING-CASES.md`, `drafts/<id>/case.json` and `drafts/<id>/plan.md`; **follow the story bible exactly** (voice, tense, names, places, timeline).
 - "Write ONLY `drafts/<id>/night-N.json`: `{ intro, cliffhanger, pages: [3 x { wheel, text, words, bonus, extras: {} }] }`. Use exactly the planned wheels, blanks and bonus, and state every clue fact the plan gives for this night. Leave `extras` empty."
 - Language: plain modern B1 English, short sentences, no idioms; cliffhanger one short gentle sentence; page text 2-5 sentences with the 4 `{BLANK}`s. British spelling.
@@ -46,7 +48,7 @@ One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1
 
 ## Step 3: read-through, assemble, check
 
-1. **Read-through:** `node tools/wordkit.mjs story drafts/<id>`. For a batch, give each case to one Sonnet reviewer agent (`story` output + the story bible) with this checklist: plain B1 English; every fact in the solution stated earlier; every other suspect cleared; consistent with the story bible (names, tense, timeline); gentle. It **reports** issues with exact quotes and does NOT edit. The main agent applies the fixes (Edit on the night files).
+1. **Read-through:** run `node tools/wordkit.mjs lint drafts/<id>` yourself first (free), then `node tools/wordkit.mjs story drafts/<id>`. For a batch, give each case to one Sonnet reviewer agent (`story` output + the story bible) with this checklist: plain B1 English; every fact in the solution stated earlier; every other suspect cleared; consistent with the story bible (names, tense, timeline); gentle. It **reports** issues with exact quotes and does NOT edit. The main agent applies the fixes (Edit on the night files).
 2. `node tools/wordkit.mjs assemble drafts/<id> --write` (each case).
 3. **Missing extras:** after assembling all cases of the batch, collect the common spellable words `assemble` listed as undefined. One Sonnet agent writes a short B1 `def` + accurate Polish `pl` for all of them at once (across all cases) into `tools/dict.json` (`{ "WORD": { "def", "pl" } }`, keep existing entries, valid JSON). Then re-run `extras cases/<id>.json --write` for each case: it fills extras from that shared dictionary. The dictionary grows with each batch, so later cases need fewer new definitions.
 4. `node tools/wordkit.mjs rare cases/<id>.json`: simplify each rare word in the text, or add it to the case `glossary` (night glossaries are merged by `assemble`). Then `node tools/check-cases.mjs cases/<id>.json` until no errors and no difficulty warning.
@@ -72,7 +74,7 @@ Each case has a picture that grows by one layer per page (DESIGN.md section 9); 
 
 ## Practical notes
 
-Workflow that works: per case, 5 Haiku night agents (prompt = "Follow .claude/skills/write-case/_brief-night.md exactly. Case id: X. Night: N."), then 1 Haiku review agent (`_brief-review.md`), then fixes, assemble, extras, check. About 8-10 agents at once is fine for Haiku; each night agent costs ~80k tokens, so a case costs roughly 500k Haiku tokens. Do not run dozens of Sonnet agents at once: ~55 of them used a whole 5-hour usage limit.
+Workflow that works: per case, 5 Haiku night agents (prompt = "Follow .claude/skills/write-case/_brief-night.md exactly. Case id: X. Night: N."), then 1 Haiku review agent (`_brief-review.md`), then fixes, assemble, extras, check. About 8-10 agents at once is fine for Haiku; each night agent cost ~80k tokens before the `brief`/`lint` change (most of it was repeated reads and several tool calls; the inputs are only ~7k tokens), so a case cost roughly 680k in total. The 3-call night brief should bring that down; measure the next case and note the figure here. Do not run dozens of Sonnet agents at once: ~55 of them used a whole 5-hour usage limit.
 
 - **Apply review fixes with a small Node script** of `[file, old, new]` triples (exact match once, also try the curly apostrophe `’`), printing ok/MISS. Re-read any MISS; after a replace, grep the sentence (an edit once left a doubled "and and" / duplicated clause).
 - **Skip review fixes that drop a blank word** (the wheel plan needs it). Reword around it instead.

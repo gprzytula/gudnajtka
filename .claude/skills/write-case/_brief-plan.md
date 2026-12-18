@@ -18,7 +18,7 @@ Write exactly three things in `drafts/<id>/`:
 - 4 suspects with a motive and an alibi each. Exactly one did it. The culprit must not be obvious on night 1. Each other suspect is cleared by a concrete fact on a specific night (nights 2-4 ideally; the last one by night 5 page 1 or 2).
 - Fair: every fact in `solution.text` appears earlier in a page text, bonus line, intro or cliffhanger. Assign each fact to a place.
 - Plain modern B1 English, short sentences, no idioms, no old-fashioned phrasing. Avoid rare words; if a rare word matters (a job, an object), list it in the bible as a glossary word.
-- British spelling. Names: easy to read, varied (not all English; can include one Polish or other European name).
+- British spelling everywhere, also in hints: if a planned word is US-only (e.g. TIRE), pick one from its `alt` list. If a blank has a harsh or idiom-only use (e.g. SLAVE), plan a plain everyday sense and say so in the report. Names: easy to read, varied (not all English; can include one Polish or other European name).
 
 ## plan.md structure
 ```

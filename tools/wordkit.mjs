@@ -23,6 +23,16 @@
 //        prints only the story text (no definitions/extras) for a read-through; draftDir = case.json + night-N.json
 //   node tools/wordkit.mjs clash <dir> <dir> ...
 //        lists core/bonus words used in more than one draft dir (reads wheels.json, night-N.json in each)
+//   node tools/wordkit.mjs split <draftDir>
+//        cuts drafts/<id>/plan.md into bible.md (everything before "# Night plans") and night-N.plan.md (one file per
+//        night). Night agents then read only bible.md + their own night plan, not the other four nights.
+//   node tools/wordkit.mjs brief <draftDir> <N>
+//        prints everything a night agent needs in ONE call: the writing rules, case.json, bible.md, night-N.plan.md,
+//        this night's wheels and a JSON template. Runs split first if needed. Saves the agent several read calls.
+//   node tools/wordkit.mjs lint <draftDir> [N]
+//        cheap mechanical checks of night-N.json (all nights, or only N) against wheels.json: JSON, wheels/blanks/bonus,
+//        each blank once, bonus in its line and not in the text, intro length, def/ex/pl present, US spellings,
+//        present tense in page texts. Run it before a night agent reports and before the review. Exit 1 on errors.
 //   node tools/wordkit.mjs rare <case.json>
 //        lists story words that are neither common, glossed, nor part of the puzzle (the checker fails on these)
 //
@@ -30,6 +40,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { spawnSync } from "node:child_process";
 import { rareWords } from "./rare.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -362,6 +373,89 @@ if (cmd === "anchors") {
     console.log(bad ? bad + " name clash(es)." : "No name clashes.");
     process.exitCode = bad ? 1 : 0;
   }
+} else if (cmd === "split" && pos[0]) {
+  const plan = readFileSync(join(pos[0], "plan.md"), "utf8");
+  const i = plan.search(/^# Night plans/m);
+  if (i < 0) { console.log('plan.md has no "# Night plans" heading'); process.exitCode = 1; }
+  else {
+    writeFileSync(join(pos[0], "bible.md"), plan.slice(0, i).trimEnd() + "\n");
+    const parts = plan.slice(i).split(/^(?=## Night \d)/m).slice(1);
+    for (const p of parts) { const n = p.match(/^## Night (\d)/)[1]; writeFileSync(join(pos[0], `night-${n}.plan.md`), p.trimEnd() + "\n"); }
+    console.log(`bible.md + ${parts.length} night plan file(s) written in ${pos[0]}`);
+  }
+} else if (cmd === "brief" && pos[0] && pos[1]) {
+  const dir = pos[0], n = pos[1];
+  if (!existsSync(join(dir, "bible.md")) || !existsSync(join(dir, `night-${n}.plan.md`))) {
+    const r = spawnSync(process.execPath, [fileURLToPath(import.meta.url), "split", dir], { encoding: "utf8" }); process.stderr.write(r.stdout);
+  }
+  const rd = (f) => readFileSync(f, "utf8").trim();
+  const wf = join(dir, "wheels.json");
+  const wheels = existsSync(wf) ? JSON.parse(readFileSync(wf, "utf8")).pages.filter(x => String(x.night) === n) : [];
+  const tpl = { intro: "80-120 words, second person, present tense", cliffhanger: "one short gentle sentence, present tense",
+    pages: [{ wheel: "WHEEL", text: "Past-tense logbook text with {BLANK1} {BLANK2} {BLANK3} {BLANK4}.",
+      words: { BLANK1: { type: "noun", def: "simple B1 meaning", ex: "a new natural sentence", pl: "polskie tłumaczenie" } },
+      bonus: { word: "BONUS", line: "one short past-tense sentence containing BONUS", type: "noun", def: "...", ex: "...", pl: "..." }, extras: {} }],
+    glossary: { "hardword": { type: "noun", def: "simple B1 meaning", pl: "polskie tłumaczenie" } } };
+  console.log("=== WRITING RULES (docs/WRITING-CASES.md) ===\n" + rd(join(root, "docs", "WRITING-CASES.md")));
+  console.log("\n=== case.json ===\n" + rd(join(dir, "case.json")));
+  console.log("\n=== STORY BIBLE ===\n" + rd(join(dir, "bible.md")));
+  console.log("\n=== NIGHT PLAN ===\n" + rd(join(dir, `night-${n}.plan.md`)));
+  console.log("\n=== WHEELS FOR THIS NIGHT (use exactly) ===\n" + wheels.map(w => JSON.stringify(w)).join("\n"));
+  console.log("\n=== JSON TEMPLATE (3 pages; omit glossary if empty; leave extras {}) ===\n" + JSON.stringify(tpl, null, 1));
+} else if (cmd === "lint" && pos[0]) {
+  const dir = pos[0], only = pos[1];
+  const wf = join(dir, "wheels.json");
+  const wheels = existsSync(wf) ? JSON.parse(readFileSync(wf, "utf8")).pages : [];
+  const US = /\b(tire|tires|color|colors|colored|gray|center|centers|neighbor|neighbors|favorite|honor|theater|harbor|flavor|labor|mom|realize|organize|apologize|program|check|cozy|pajamas|aluminum|curb|jewelry|mold|plow|skeptical|travelling|traveled|gotten)\b/gi;
+  const PRES = /\b(comes|sees|is|are|has|hangs|sits|lies|stands|looks|smells|feels|says|tells|takes|gives|goes|holds|sign|signs|see|find|finds)\b/g;
+  let errs = 0, warns = 0;
+  const E = (m) => { errs++; console.log("ERROR " + m); }, W = (m) => { warns++; console.log("warn  " + m); };
+  for (let n = 1; n <= 5; n++) {
+    if (only && String(n) !== only) continue;
+    const f = join(dir, `night-${n}.json`);
+    if (!existsSync(f)) { if (only) E(`night-${n}.json missing`); continue; }
+    let d; try { d = JSON.parse(readFileSync(f, "utf8")); } catch (e) { E(`night ${n}: invalid JSON (${e.message})`); continue; }
+    const iw = String(d.intro || "").trim().split(/\s+/).length;
+    if (iw < 80 || iw > 120) E(`night ${n} intro is ${iw} words (80-120)`);
+    if (!d.cliffhanger) E(`night ${n} has no cliffhanger`);
+    if ((d.pages || []).length !== 3) E(`night ${n} needs 3 pages`);
+    (d.pages || []).forEach((p, i) => {
+      const at = `night ${n} page ${i + 1}`, plan = wheels.find(x => x.night === n && x.page === i + 1);
+      if (plan) {
+        if (p.wheel !== plan.wheel) E(`${at} wheel ${p.wheel} != planned ${plan.wheel}`);
+        if ([...Object.keys(p.words || {})].sort().join() !== [...plan.blanks].sort().join()) E(`${at} blanks differ from wheels.json`);
+        if (p.bonus?.word !== plan.bonus) W(`${at} bonus ${p.bonus?.word} != planned ${plan.bonus} (update wheels.json if intended)`);
+      }
+      const text = String(p.text || "");
+      for (const b of Object.keys(p.words || {})) {
+        const c = text.split("{" + b + "}").length - 1;
+        if (c !== 1) E(`${at} {${b}} appears ${c} times`);
+        const w = (p.words[b] || {}); for (const k of ["type", "def", "ex", "pl"]) if (!w[k]) E(`${at} ${b} has no ${k}`);
+        const bare = text.replace(/\{[A-Z]+\}/g, " ");
+        if (new RegExp("\\b" + b + "\\b", "i").test(bare)) E(`${at} blank word ${b} also appears as plain text`);
+      }
+      const bw = p.bonus?.word;
+      if (!bw) E(`${at} has no bonus`);
+      else {
+        if (!new RegExp("\\b" + bw + "\\b", "i").test(p.bonus.line || "")) E(`${at} bonus line does not contain ${bw}`);
+        if (new RegExp("\\b" + bw + "\\b", "i").test(text)) E(`${at} bonus word ${bw} appears in the page text`);
+        const wc = count(p.wheel || ""), bc = count(bw);
+        if (Object.keys(bc).some(k => (bc[k] || 0) > (wc[k] || 0))) E(`${at} bonus ${bw} is not spellable from wheel ${p.wheel}`);
+        for (const k of ["type", "def", "ex", "pl", "line"]) if (!p.bonus[k]) E(`${at} bonus has no ${k}`);
+      }
+      const all = [text, p.bonus?.line || ""].join(" ");
+      for (const m of all.matchAll(US)) W(`${at} US spelling? "${m[0]}"`);
+      const bare = text.replace(/"[^"]*"|“[^”]*”/g, "");
+      const pres = [...bare.matchAll(PRES)].map(m => m[0]);
+      if (pres.length) W(`${at} present tense? ${[...new Set(pres)].join(", ")}`);
+    });
+    for (const k of Object.keys(d.glossary || {})) {
+      const blanks = (d.pages || []).flatMap(p => [...Object.keys(p.words || {}), p.bonus?.word || ""]).map(x => x.toLowerCase());
+      if (blanks.includes(k.toLowerCase())) E(`night ${n} glossary "${k}" is a core/bonus word`);
+    }
+  }
+  console.log(`lint: ${errs} error(s), ${warns} warning(s)`);
+  process.exitCode = errs ? 1 : 0;
 } else if (cmd === "story" && pos[0]) {
   console.log(storyText(readDraft(pos[0])));
 } else if (cmd === "clash" && pos.length) {

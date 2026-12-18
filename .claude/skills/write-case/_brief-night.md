@@ -2,29 +2,19 @@
 
 Gudnajtka is a calm bedtime word-wheel mystery for a Polish adult who reads plain B1 English.
 
-Read: `docs/WRITING-CASES.md`, `drafts/<id>/case.json`, `drafts/<id>/plan.md`, `drafts/<id>/wheels.json`. For the JSON shape of one night, look at the first night of `cases/bookshop.json` (read only ~80 lines). **Follow the story bible exactly** (voice, tense, names, places, timeline).
+**Work in exactly 3 tool calls (this keeps the job cheap):**
+1. Run `node tools/wordkit.mjs brief drafts/<id> <N>`. It prints everything you need: the writing rules, case.json, the story bible, this night's plan, this night's wheels and a JSON template. Do not open any other file.
+2. Write `drafts/<id>/night-<N>.json` with ONE Write call (valid JSON, shaped like the template). **Follow the story bible exactly** (voice, tense, names, places, timeline).
+3. Run `node tools/wordkit.mjs lint drafts/<id> <N>`. Fix every ERROR (use Edit) and re-run until it prints 0 errors. Warnings about present tense: page texts and bonus lines are past tense (the intro and cliffhanger are present); fix them unless the word is inside quoted speech. "bonus != planned" means you deviated from wheels.json: avoid that, but say so in the report.
 
-Write ONLY `drafts/<id>/night-<N>.json`:
-```json
-{
-  "intro": "...",
-  "cliffhanger": "...",
-  "pages": [
-    { "wheel": "XXXXXXX", "text": "... {WORD} ...",
-      "words": { "WORD": { "type": "noun", "def": "...", "ex": "...", "pl": "..." } },
-      "bonus": { "word": "BONUS", "line": "...", "type": "...", "def": "...", "ex": "...", "pl": "..." },
-      "extras": {} }
-  ],
-  "glossary": { "word": { "type": "noun", "def": "...", "pl": "..." } }
-}
-```
-- Use exactly the planned wheel, 4 blanks and bonus of each of your 3 pages (from `wheels.json`), and state every clue fact the plan gives for this night. Leave `extras` empty.
-- Each blank appears exactly once in its page text as `{WORD}` (uppercase, exact form). Do not use any of the page's blank words elsewhere in that text.
-- Intro: 80-120 words, second person, present tense, calm, ends settled. Cliffhanger: one short gentle sentence.
-- Page text: 2-5 short sentences with the 4 `{BLANK}`s; each blank guessable from context but not obvious. Bonus `line`: one short sentence with a small clue or detail.
-- Language: plain modern B1 English, short sentences (mostly under 15 words), everyday words, no idioms, no literary or old-fashioned phrasing, no inverted word order. British spelling.
-- Each blank and the bonus: `type`, `def` (simple B1, short, no harder words than the word itself; the sense used in the text), `ex` (one natural sentence, NOT copied from the page), `pl` (accurate Polish with diacritics, the sense used; two short options with a comma when helpful).
-- Hard story words (a job, object, place word) that are not plain B1 go in `glossary` (lowercase singular key, `type`, `def`, `pl`). Better: use a simpler word when the hard one is only decoration. Do not gloss wheel words. Omit `glossary` if empty.
-- Validate: the file must be valid JSON (run `node -e "JSON.parse(require('fs').readFileSync('drafts/<id>/night-<N>.json','utf8'))"`).
+Rules in short (the printed WRITING-CASES.md wins):
+- Use exactly the planned wheel, 4 blanks and bonus of each of your 3 pages, and state every clue fact the night plan gives. Leave `extras` empty.
+- Each blank appears exactly once in its page text as `{WORD}` (uppercase). Do not use a blank word, or the bonus word, anywhere else in that page text. The bonus word must be in the bonus `line`.
+- Intro 80-120 words, second person, present tense, calm, ends settled. Cliffhanger one short gentle sentence, new information (not a repeat of a page).
+- Page text 2-5 short sentences, past tense, each blank guessable from context but not obvious. Bonus `line`: one short past-tense sentence with a small clue.
+- Plain modern B1 English, short sentences, everyday words, no idioms, no literary phrasing. **British spelling** (tyre, colour, grey, centre).
+- Alibis must cover the whole time window of the theft, not just part of it.
+- Each blank and the bonus: `type`, `def` (simple B1, the sense used), `ex` (a new natural sentence, not copied), `pl` (accurate Polish with diacritics; "broda" is a beard, not a chin: check false friends).
+- Hard story words (a job, object, place) that are not plain B1 go in `glossary` (lowercase singular key). Better: use a simpler word. Do not gloss wheel words.
 
-Do not edit other files, do not commit. Report in under 60 words: done, and any Polish you are unsure of (word: your translation).
+Do not edit other files, do not commit. Report in under 60 words: done, lint result, and any Polish you are unsure of (word: your translation).
