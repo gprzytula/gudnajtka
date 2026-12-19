@@ -28,7 +28,7 @@ let sel = null;            // chosen blank on the page screen
 let wheel = null;
 let shownInk = 0;
 let timers = [];
-let cardEl = null, cardTimer = 0;
+let cardEl = null;
 let sheetEl = null, scrimEl = null;
 let installEvent = null;
 let lexQ = '', lexSort = 'new';
@@ -162,7 +162,6 @@ function dimLevel() {
 
 function render() {
   timers.forEach(clearTimeout); timers = [];
-  clearTimeout(cardTimer);
   glossOverride = null;
   $layer.replaceChildren();
   cardEl = sheetEl = scrimEl = null;
@@ -627,14 +626,16 @@ function showCard(word, info, isNew) {
   if (info.ex) c.append(h('p', 'ex', '“' + info.ex + '”'));
   if (info.pl) c.append(h('p', 'pl', h('span', 'tag', 'PL'), info.pl));
   if (isNew) c.append(h('p', 'new', '★ new in your Lexicon'));
-  c.onclick = () => dismissCard();
+  // The card stays until the player closes it, so there is time to read the meaning and the Polish.
+  const row = h('div', 'cardbtns', btn('Got it', () => dismissCard(), 'link'));
+  if (!glossOverride && S.lexicon[word] && !S.lexicon[word].hidden) {
+    row.append(btn('Too simple, skip Lexicon', () => { lex.hide(S, word); save(); dismissCard(); }, 'link'));
+  }
+  c.append(row);
   $layer.append(c);
   cardEl = c;
-  clearTimeout(cardTimer);
-  cardTimer = setTimeout(() => dismissCard(), ECONOMY.cardMs);
 }
 function dismissCard(instant) {
-  clearTimeout(cardTimer);
   const c = cardEl;
   if (!c) return;
   cardEl = null;
@@ -1088,7 +1089,8 @@ function lexItem(r, redraw) {
     r.ex ? h('p', 'ex', '“' + r.ex + '”') : null,
     r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
     h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.story ? 'From the story' : r.self ? 'Found yourself' : 'Helped'}.`),
-    mark);
+    mark,
+    btn('Too simple, hide', () => { lex.hide(S, r.word); save(); redraw(); }, 'link lmark'));
 }
 
 function lexiconScreen() {
@@ -1100,7 +1102,21 @@ function lexiconScreen() {
   q.autocomplete = 'off';
   const sorts = h('div', 'sorts');
   const list = h('div', 'lexlist');
+  // words marked too simple: kept apart, and can be brought back
+  const hid = h('div', 'hiddenwords');
+  let hidOpen = false;
+  const drawHidden = () => {
+    const rows = lex.hiddenList(S);
+    hid.replaceChildren();
+    if (!rows.length) return;
+    const box = h('div', 'hidlist');
+    box.hidden = !hidOpen;
+    const toggle = btn(`Hidden simple words (${rows.length})`, () => { hidOpen = !hidOpen; box.hidden = !hidOpen; }, 'link');
+    rows.forEach(r => box.append(h('p', 'hidrow', h('b', '', r.word), btn('Bring back', () => { lex.unhide(S, r.word); save(); draw(); }, 'link'))));
+    hid.append(toggle, box);
+  };
   const draw = () => {
+    drawHidden();
     sorts.replaceChildren(
       ...[['new', 'Newest'], ['az', 'A to Z'], ['case', 'By night']].map(([id, label]) => {
         const b = btn(label, () => { lexSort = id; draw(); }, 'chip' + (lexSort === id ? ' on' : ''));
@@ -1122,7 +1138,7 @@ function lexiconScreen() {
     } else rows.forEach(r => list.append(lexItem(r, draw)));
   };
   q.oninput = () => { lexQ = q.value; draw(); };
-  s.append(q, sorts, list);
+  s.append(q, sorts, list, hid);
   draw();
   return s;
 }
@@ -1388,8 +1404,6 @@ window.addEventListener('beforeinstallprompt', (e) => {
   installEvent = e;
   if (view === 'title' && cases.length) render();
 });
-// any touch dismisses the word card and still reaches what is underneath
-document.addEventListener('pointerdown', () => dismissCard(), true);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSheet(); dismissCard(); } });
 
 // ---------------------------------------------------------------- updates

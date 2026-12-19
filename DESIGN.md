@@ -82,7 +82,7 @@ Each reward is soft and short (under 1.5 s). There are no sounds or bright flash
 
 1. The word **writes itself into the blank**, letter by letter in ink (about 60 ms per letter).
 2. A small **ink drop floats** from the blank to the ◆ counter, which ticks up with a gentle glow.
-3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. Tap or wait 4 s to dismiss.
+3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. It stays until the player taps "Got it", so there is time to read the meaning and the Polish. A second button, "Too simple, skip Lexicon", marks the word as too simple: it leaves the Lexicon list, count and review, and is never added again (the entry stays with `hidden: true`, so no state migration). The Lexicon screen has a "Too simple, hide" button per word and a "Hidden simple words" list with "Bring back".
 4. Bonus word: the extra clue line fades in under the page, and the logbook gets a "stamped" mark in the corner.
 5. Finished page: the page curls slightly and the summary line reads "Page complete · +9 ◆".
 

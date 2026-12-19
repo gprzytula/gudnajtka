@@ -5,8 +5,7 @@ export const ECONOMY = Object.freeze({
   cost: Object.freeze({ translation: 2, letter: 3, word: 8 }),
   cosmetic: Object.freeze({ ink: 20, stamp: 25 }),   // one-off prices in the Ink shop
   haiku: Object.freeze({ price: 20, table: 6 }),   // one slip costs 20 ◆; six sealed slips lie on the table
-  safetyBelow: 3,   // below this balance, one letter per page is free
-  cardMs: 4000      // how long the word card stays
+  safetyBelow: 3    // below this balance, one letter per page is free
 });
 
 /** Add ink to the balance and remember where it came from (key = page or night). */

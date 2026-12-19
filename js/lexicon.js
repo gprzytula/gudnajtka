@@ -12,12 +12,27 @@ export function add(S, word, info, meta, self, story) {
   return true;
 }
 
-export function count(S) { return Object.keys(S.lexicon).length; }
+export function count(S) { return Object.values(S.lexicon).filter(e => !e.hidden).length; }
+
+/** Mark a word as too simple: it leaves the list and the review, and is never added again.
+ *  The entry stays (with hidden: true) so add() still sees it. */
+export function hide(S, word) {
+  const e = S.lexicon[word];
+  if (e) e.hidden = true;
+}
+export function unhide(S, word) {
+  const e = S.lexicon[word];
+  if (e) delete e.hidden;
+}
+export function hiddenList(S) {
+  return Object.entries(S.lexicon).filter(([, e]) => e.hidden).map(([word, e]) => ({ word, ...e }))
+    .sort((a, b) => a.word.localeCompare(b.word));
+}
 
 /** sort: "new" (newest first) or "az". q matches word, meaning and Polish. */
 export function list(S, { q = '', sort = 'new' } = {}) {
   const needle = q.trim().toLowerCase();
-  let rows = Object.entries(S.lexicon).map(([word, e]) => ({ word, ...e }));
+  let rows = Object.entries(S.lexicon).filter(([, e]) => !e.hidden).map(([word, e]) => ({ word, ...e }));
   if (needle) {
     rows = rows.filter(r =>
       r.word.toLowerCase().includes(needle) ||
@@ -38,14 +53,14 @@ export const LEARNED_AFTER = GAPS.length;                   // remembered this m
 /** Words due for review: not learned, due now or never reviewed. Oldest due first. */
 export function due(S, now = Date.now(), limit = 5) {
   return Object.entries(S.lexicon)
-    .filter(([, e]) => !e.learned && (e.due || 0) <= now)
+    .filter(([, e]) => !e.hidden && !e.learned && (e.due || 0) <= now)
     .sort((a, b) => (a[1].due || a[1].t || 0) - (b[1].due || b[1].t || 0))
     .slice(0, limit)
     .map(([word, e]) => ({ word, ...e }));
 }
 
 export function dueCount(S, now = Date.now()) {
-  return Object.values(S.lexicon).filter(e => !e.learned && (e.due || 0) <= now).length;
+  return Object.values(S.lexicon).filter(e => !e.hidden && !e.learned && (e.due || 0) <= now).length;
 }
 
 /** Record a review. Remembered words wait longer; a missed word comes back in a few hours. */

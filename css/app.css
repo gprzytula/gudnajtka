@@ -27,7 +27,6 @@ p { margin: 0; }
 #dimmer { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 4; transition: opacity 1600ms ease-out; }
 #layer { position: fixed; inset: 0; pointer-events: none; z-index: 6; }
 #layer > * { pointer-events: auto; }
-#layer > .card { pointer-events: none; }
 #veil { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 9; }
 #veil.go { opacity: .94; transition: opacity 14s linear 6s; }
 .nojs { padding: 2rem; }
@@ -175,7 +174,7 @@ button.cluebtn { width: 100%; min-height: 44px; display: flex; align-items: cent
 /* word card */
 .card { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); width: min(92vw, 420px); margin-left: calc(min(92vw, 420px) / -2);
   background: #17110b; border: 1px solid var(--dim); border-radius: 14px; padding: 14px 18px 14px; box-shadow: 0 10px 34px rgba(0, 0, 0, .85);
-  animation: rise 800ms ease-out both; z-index: 7; cursor: pointer; }
+  animation: rise 800ms ease-out both; z-index: 7; }
 .card.out { animation: sink 500ms ease-out both; }
 @keyframes rise { from { opacity: 0; transform: translateY(34px); } to { opacity: 1; transform: none; } }
 @keyframes sink { from { opacity: 1; } to { opacity: 0; transform: translateY(16px); } }
@@ -183,6 +182,10 @@ button.cluebtn { width: 100%; min-height: 44px; display: flex; align-items: cent
 .pos { color: var(--dim); font-style: italic; font-size: .88rem; margin-left: 8px; }
 .card p, .lexitem p { margin-top: .4em; font-size: .96rem; line-height: 1.45; color: var(--amber); }
 .card p.ex { color: var(--dim); font-style: italic; }
+.card .cardbtns { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; }
+.card .cardbtns button.link { padding: 10px 6px; min-height: 44px; }
+.hiddenwords { margin-top: 20px; }
+.hidrow { display: flex; justify-content: space-between; align-items: center; color: var(--dim); }
 .card p.new { color: var(--hi); font-size: .88rem; font-style: italic; }
 .pl { color: var(--ink); }
 .tag { display: inline-block; margin-right: 8px; padding: 0 6px; border: 1px solid var(--line); border-radius: 6px; font-size: .74rem; color: var(--dim); letter-spacing: .08em; }

@@ -47,7 +47,7 @@ export function equip(S, type, id) {
 export function caseSummary(S, c, lastGuess, now = Date.now()) {
   const prefix = c.id + '/';
   const ink = Object.entries(S.earned).reduce((n, [k, v]) => n + (k.startsWith(prefix) ? v : 0), 0);
-  const words = Object.values(S.lexicon).filter(e => e && e.case === c.id && !e.story).length;
+  const words = Object.values(S.lexicon).filter(e => e && e.case === c.id && !e.story && !e.hidden).length;
   const who = c.suspects.find(x => x.id === lastGuess);
   return {
     nights: c.nights.length,

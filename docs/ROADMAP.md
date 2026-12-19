@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-19: **v1.25.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-19: **v1.27.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -72,6 +72,7 @@ Releases A and B shipped together as 1.12.0.
 
 ## To verify on a real Android device
 
+- Word card (1.27.0): stays until "Got it"; check it does not get in the way of the wheel, and that "Too simple, skip Lexicon" and the Lexicon "Hidden simple words" list work.
 - Rereading pages (1.15.1): "Previous page" on the page screen and "Reread the pages" on the suspects screen; check no ink is granted twice.
 
 - [ ] The good-night fade (about 10 s), page curl and ink-drop animations feel calm.

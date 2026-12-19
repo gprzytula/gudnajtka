@@ -66,3 +66,17 @@ test('story words are flagged and take part in review', () => {
   lex.review(S, 'POSTMISTRESS', true, now);
   assert.equal(S.lexicon.POSTMISTRESS.rev, 1);
 });
+
+test('a word marked too simple leaves list, count and review, and is not added again', () => {
+  const S = mk();
+  lex.hide(S, 'LAMP');
+  assert.equal(lex.count(S), 1);
+  assert.deepEqual(lex.list(S).map(r => r.word), ['BOAT']);
+  assert.deepEqual(lex.due(S).map(r => r.word), ['BOAT']);
+  assert.equal(lex.dueCount(S), 1);
+  assert.equal(lex.add(S, 'LAMP', { def: 'again' }, { case: 'a', night: 2 }, true), false);
+  assert.equal(lex.count(S), 1);
+  assert.deepEqual(lex.hiddenList(S).map(r => r.word), ['LAMP']);
+  lex.unhide(S, 'LAMP');
+  assert.equal(lex.count(S), 2);
+});
