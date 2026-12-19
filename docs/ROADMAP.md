@@ -87,7 +87,7 @@ Releases A and B shipped together as 1.12.0.
 
 ### Polish to check
 
-Words whose Polish translation should get a native-speaker look.
+Words whose Polish translation should get a native-speaker look. **All reviewed by the player in Dec 2026, no changes needed.** The list stays as a record of what was checked.
 
 - **Lighthouse extras:** SIR, ARE, HER, LED, ELSE, NOTE.
 - **Bookshop:** MASTER "mistrzowski", HEALER "uzdrowiciel", RESENT "mieć za złe", TRADES "zawody, rzemiosła", STARING "wpatrując się". Glossary: vicar "proboszcz, pastor", paste "klej (papierowy), pasta", canoe "kajak, kanu", plough "pług (śnieżny)", logbook.
