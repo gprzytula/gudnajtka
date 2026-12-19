@@ -145,7 +145,7 @@ A screen reached from the title screen, listing every word you have found:
 
 | Screen | Contents |
 |---|---|
-| Title | Owl, current case and night, "Begin" / "Continue", Lexicon, Review words (when due), Cases, Settings, ◆ balance. |
+| Title | Owl, current case and night, "Begin" / "Continue", Lexicon, Review words (when due), Word hunt (section 11), Cases, Settings, ◆ balance. |
 | Case shelf | All cases with their state. A new case can be opened only after the current one is finished (one saved position). The case that can be opened is the first unfinished one **after the current case** in play order, then any earlier one (`nextCase()` in `js/app.js`), so a short demo placed first never blocks a player who is already further on; it stays on the shelf for later. An index entry with `"season": "winter"` is a seasonal case: it shows a "Winter case" label and can be opened from the shelf at any time, out of order (if another case is under way, a warning says its place restarts at night 1; words, ink and pictures stay), and it never becomes the automatic next case. A new player starts with `cases[0]`, the one-night demo. |
 | Intro | Scene text, "Open the logbook". |
 | Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. From page 2 on, a "Previous page" link lets the player reread earlier pages (read-only: finished pages show their words filled in, rewards are keyed per page so nothing is granted twice). |
@@ -158,6 +158,7 @@ A screen reached from the title screen, listing every word you have found:
 | Case closed | Final night only, after the solution: case file ledger and the CASE CLOSED stamp (section 4). |
 | Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
 | Lexicon / Review | See section 5. |
+| Word hunt | Section 11: wheel, word slots, clue strip, Help, word card. |
 | Settings | Show Polish while solving (on/off), text size, dimming strength, "Light the letters of a word" (default off: tapping a blank fades the wheel letters it does not use), "Haiku at good night" (default off), "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
 
 ### Next night
@@ -421,3 +422,71 @@ State version **3** (the same bump as Plates) adds `haiku: { owned: ["h01", ...]
 
 A typical night earns about 44 ◆ and 60 haiku (58 written so far) cost about 1200 ◆, so a player who buys only haiku would need about 27 full nights to see them all. That is about 5.5 cases: the sink lasts well past the first cases without forcing a purchase. If real play shows ink still piling up, add a second tier (see the roadmap).
 
+
+---
+
+## 11. Word hunt (a second way to play)
+
+### What it is
+
+A quiet side mode reached from the title screen. You get one letter wheel and a row of empty word slots: "Find 10 words". There is no story around the words, so you guess them from the letters alone. It reuses the wheels of the logbook pages, whose words already have meanings, examples and Polish, so it needs no new content.
+
+There is **no clock**. The bedtime rules (section 1) forbid timers, so the "race" is only against the count of words left ("4 of 10 found"). There is no score, no streak and no "best time".
+
+### Where the words come from
+
+- A hunt is one logbook page: its `wheel`, and the pool of its `words` (blanks), `bonus.word` and `extras`, each with `def`, `pl` and optional `type`/`ex`.
+- **Targets**: up to `ECONOMY.hunt.target` (10) words of 4 or more letters from that pool, chosen in this order: words that use every wheel letter, then blanks, then the bonus word, then extras from longest to shortest, ties A-Z. Shown sorted by length, then A-Z.
+- A page is eligible only if it gives at least `ECONOMY.hunt.min` (8) targets; then the hunt asks for that many (8, 9 or 10).
+- Other pool words (3-letter words, or 4+ letter words past the target count) are still accepted: "Also a word: TEA" appears softly under the slots. They earn nothing, fill no slot and are not added to the Lexicon.
+- Spoilers: only pages from nights the player has already finished (`S.nightClosed`) or from closed cases (`S.done`) are used, so a hunt never shows words from a story not yet read. A new player who has finished no night sees the button disabled with "Finish your first night to open the word hunt."
+- The next hunt is picked at random among eligible pages not yet hunted (`S.hunt.done`); when all are done, the list starts over.
+
+### The screen (`hunt`)
+
+- Top: "Word hunt", the counter "4 of 10 found", the ◆ balance, and a "Back" link to the title.
+- **Slots**: one row of empty cells per target word (like the logbook blanks, smaller). Tapping a slot chooses it (highlighted, same as choosing a blank). Found words are written in, letter by letter, in the equipped ink colour; bought letters show in the lighter ink.
+- **Clue strip** under the slots, as on a page: for the chosen slot, "Show the meaning of the N-letter word · free"; once used, word type, length and definition (plus Polish if bought).
+- The **wheel** and the Clear · Shuffle · Enter · Help buttons, as on a page. The "Light the letters" setting works on the chosen slot.
+- A wrong word: the same gentle "miss" as on a page, no penalty.
+- Finding a target: the word writes into its slot, an ink drop floats to the counter, and the same **word card** opens (word, type, meaning, example, Polish, "★ new in your Lexicon").
+- **Finished**: when every slot is filled, the slots stay on screen, a line reads "All 10 found · +N ◆", and two buttons: "Another hunt" and "Back to the logbook". Nothing starts by itself.
+- "Give up" (a quiet link, two taps like reset): fills the remaining slots in light ink, earns nothing for them, and marks the hunt finished.
+
+### Help (the same sheet as on a page)
+
+| Help | Cost |
+|---|---|
+| Meaning | Free |
+| Polish translation | 2 ◆ (free while "Show Polish" is on) |
+| Reveal a letter | 3 ◆ (safety net: free once per hunt below 3 ◆) |
+| Reveal the word | 8 ◆, no ink for that word |
+
+Prices are the existing `ECONOMY.cost` values. A hunt's help state lives under the key `hunt` (not a page key), so it never mixes with logbook pages.
+
+### Rewards
+
+| Action | Ink |
+|---|---|
+| Find a target word with no help | +2 (`ECONOMY.hunt.word`) |
+| Find a target word after a hint or bought letter | +1 (`ECONOMY.hunt.helped`) |
+| Finish the hunt (all slots, without "Give up") | +3 (`ECONOMY.hunt.finish`) |
+
+Kept smaller than a logbook night (a full hunt is about 20-23 ◆), so the story stays the main source of ink. Each hunt pays once.
+
+Found target words go into the **Lexicon** like page words (`case`, `night` from the source page, `self` true unless helped), with `hunt: true`; a word already in the Lexicon is not changed. The Lexicon shows "From a word hunt" for such entries, like "From the story".
+
+### Code
+
+| File | Job |
+|---|---|
+| `js/hunt.js` (new, pure) | `pool(page)`, `targets(page, n)`, `eligible(cases, S)` (page keys), `pickNext(keys, S, rnd)`, `check(word, hunt, page)` → `target` / `also` / `miss`, `reward(helped)`. |
+| `js/economy.js` | `ECONOMY.hunt = { target: 10, min: 8, word: 2, helped: 1, finish: 3 }`. |
+| `js/app.js` | Title button, `hunt` screen, reuse of wheel, clue strip, Help sheet and word card. |
+| `js/store.js` | v4 state (below). |
+| `tests/hunt.test.mjs` | Targets order and count, eligibility, check, rewards, v3 → v4 migration. |
+| `sw.js`, `pages.yml` | `js/hunt.js` in `CORE` (`js/` is already copied). |
+
+### Saved data
+
+State version **4** adds `hunt: { cur: null | { key: "case/night/page", found: [WORD], bought: { WORD: [cell] }, hints: { WORD: { m, pl, l } }, free: false, gaveUp: false, paid: false }, done: ["case/night/page"] }`. `sanitise()` fills the default `{ cur: null, done: [] }` for v1-v3 saves and backups, and drops a `cur` whose fields have the wrong types. `done` keeps at most 600 keys.

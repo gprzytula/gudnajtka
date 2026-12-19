@@ -92,6 +92,7 @@
 | 🖼️ **Case picture** | Every case grows a small picture as you go, three pieces a night, and you see the whole picture when the case is closed. |
 | 🌱 **A short first case** | New players start with "The Garden Cup", a one-night mini mystery, so they reach a first ending in one sitting. Then the five-night cases follow. |
 | 🌸 **Haiku shelf** | Six sealed haiku slips, one per mood, to unseal with ink, from a book of 58 classics. Each shows the Japanese, romaji, English and Polish, with a short note on what it may mean. |
+| 🔎 **Word hunt** | A side mode with no story: one letter wheel from a night you have already read, and 8 to 10 hidden words to find from the letters alone. The same free meanings, Polish and letter hints as the logbook, and no clock. |
 | 🔁 **Review words** | An optional little warm-up of up to 5 words. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |
 | 🕯️ **Dimming pages** | Every page is a bit darker than the last, with slow, gentle animations. They switch off if your phone asks for reduced motion. |
 | 🌌 **One chapter a night** | The next night unlocks after local midnight, so there is no "one more". |

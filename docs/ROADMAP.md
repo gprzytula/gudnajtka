@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-19: **v1.27.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-19: **v1.28.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -37,7 +37,7 @@ Status as of 2026-12-19: **v1.27.0**, thirty-five cases live (including three wi
 
 Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-plate.mjs` (joins captions). Skills: `write-case` (with `_brief-plate.md`) and `write-haiku`.
 
-The app itself is feature-complete for now: wheel, ink economy, Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
+The app itself is feature-complete for now: wheel, ink economy, word hunt mode (1.28.0, DESIGN.md section 11; not yet checked on a device), Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
 
 **Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, in the list after case 29 (cases 30 and 31 come after them in the file, so the 10-case word gap in the checker counts the winter cases as positions): The Star Cutter of Pennyfold Market (`xmasmarket`), The Lantern Pond of Frostmere (`icepond`), The Carol Book of Thistledown Church (`carolchoir`). A winter case shows a "Winter case" label and can be opened from the Cases shelf at any time, whatever the play order (1.24.1; a warning shows if another case is under way, since only one position is saved. Park-and-resume would need a state migration). To verify on a device.
 

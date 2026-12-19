@@ -1,4 +1,4 @@
-import { ECONOMY, earn, spend, canAfford, letterOffer, translationCost, blankReward } from './economy.js';
+import { ECONOMY, earn, spend, canAfford, letterOffer, letterOfferUsed, translationCost, blankReward } from './economy.js';
 import * as store from './store.js';
 import * as lex from './lexicon.js';
 import { createWheel } from './wheel.js';
@@ -7,6 +7,7 @@ import { glossSplit, glossEntry } from './gloss.js';
 import * as cos from './cosmetics.js';
 import * as plate from './plate.js';
 import * as hk from './haiku.js';
+import * as hunt from './hunt.js';
 
 // ---------------------------------------------------------------- setup
 const params = new URLSearchParams(location.search);
@@ -35,6 +36,8 @@ let lexQ = '', lexSort = 'new';
 let rev = { words: [], i: 0, shown: false };
 let haikuData = [];          // data/haiku.json (empty if it failed to load)
 let slipId = null, glossOverride = null, tonight = null;
+let H = null;                // word hunt in view: { cur, page, c, night, targets, pool } (see huntScreen)
+let lastAlso = '';           // the last accepted non-target word, shown softly under the hunt slots
 
 // ---------------------------------------------------------------- helpers
 function h(tag, cls, ...kids) {
@@ -101,9 +104,30 @@ const nk = () => `${S.case}/${S.night}`;
 const isLastNight = () => S.night === curCase().nights.length - 1;
 const foundArr = () => S.found[pk()] || (S.found[pk()] = []);
 const foundSet = () => new Set(S.found[pk()] || []);
-const hintsFor = (w) => ((S.hints[pk()] || (S.hints[pk()] = {}))[w] || (S.hints[pk()][w] = {}));
+// The Help sheet, clue strip and blanks work on a logbook page or a word hunt. In a hunt,
+// the help state lives in S.hunt.cur (not under a page key), so it never mixes with pages.
+const inHunt = () => view === 'hunt' && !!H;
+const hintsFor = (w) => {
+  if (inHunt()) return H.cur.hints[w] || (H.cur.hints[w] = {});
+  return (S.hints[pk()] || (S.hints[pk()] = {}))[w] || (S.hints[pk()][w] = {});
+};
+const hintOf = (w) => (inHunt() ? H.cur.hints[w] : S.hints[pk()] && S.hints[pk()][w]) || {};
+const boughtOf = (w) => (inHunt() ? H.cur.bought[w] : S.bought[pk()] && S.bought[pk()][w]) || [];
+const boughtFor = (w) => {
+  if (inHunt()) return H.cur.bought[w] || (H.cur.bought[w] = []);
+  const b = S.bought[pk()] || (S.bought[pk()] = {});
+  return b[w] || (b[w] = []);
+};
+const infoOf = (w) => (inHunt() ? H.pool[w] : curPage().words[w]) || {};
+const isFoundW = (w) => (inHunt() ? H.cur.found.includes(w) : foundSet().has(w));
+const givenW = (w) => inHunt() && H.cur.gaveUp && !H.cur.found.includes(w);   // filled in by "Give up"
+const letterDeal = () => (inHunt() ? letterOfferUsed(S, H.cur.free) : letterOffer(S, pk()));
+const redraw = (fresh) => (inHunt() ? renderHunt(fresh) : renderBody(fresh));
 const blanksOf = (p) => [...p.text.matchAll(/\{(\w+)\}/g)].map(m => m[1].toUpperCase());
-const openBlanks = () => { const f = foundSet(); return blanksOf(curPage()).filter(w => !f.has(w)); };
+const openBlanks = () => {
+  if (inHunt()) return H.cur.gaveUp ? [] : H.targets.filter(w => !H.cur.found.includes(w));
+  const f = foundSet(); return blanksOf(curPage()).filter(w => !f.has(w));
+};
 const meta = () => ({ case: S.case, night: S.night });
 
 function unlocked() { return S.settings.override || !S.unlockAt || Date.now() >= S.unlockAt; }
@@ -141,7 +165,7 @@ async function loadCases() {
 // ---------------------------------------------------------------- rendering core
 const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, plate: plateScreen, theory: theoryScreen,
   solution: solutionScreen, closed: closedScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen,
-  shelf: shelfScreen, review: reviewScreen, haiku: haikuScreen, slip: slipScreen };
+  shelf: shelfScreen, review: reviewScreen, haiku: haikuScreen, slip: slipScreen, hunt: huntScreen };
 
 function go(v) { view = v; render(); if (v === 'title') applyUpdate(); }
 
@@ -154,6 +178,7 @@ function applySettings() {
 }
 function dimLevel() {
   if (view === 'page') return S.page + 1;
+  if (view === 'hunt') return 2;
   if (view === 'plate') return 3;
   if (view === 'theory' || view === 'solution' || view === 'closed') return 4;
   if (view === 'goodnight') return 5;
@@ -163,6 +188,7 @@ function dimLevel() {
 function render() {
   timers.forEach(clearTimeout); timers = [];
   glossOverride = null;
+  if (view !== 'hunt') H = null;
   $layer.replaceChildren();
   cardEl = sheetEl = scrimEl = null;
   if (wheel) { wheel.destroy(); wheel = null; }
@@ -280,10 +306,12 @@ function titleScreen() {
   const row = h('div', 'rowlinks',
     btn(`Lexicon (${lex.count(S)})`, () => go('lexicon')),
     lex.dueCount(S) > 0 && btn('Review words', startReview),
+    huntButton(),
     cases.length > 1 && btn('Cases', () => go('shelf')),
     haikuData.length > 0 && btn('Haiku', () => go('haiku')),
     btn('Settings', () => go('settings')));
   s.append(row);
+  if (!huntKeys().length) s.append(h('p', 'sub huntnote', 'Finish your first night to open the word hunt.'));
   if (installEvent) {
     s.append(btn('Install app', async () => {
       const ev = installEvent; installEvent = null;
@@ -325,6 +353,12 @@ function pageScreen() {
   box.append(no, body);
   s.append(box);
 
+  wheelControls(s, p.wheel, () => renderBody({}));
+  return s;
+}
+
+/** Clue strip, word being built, wheel and Clear / Shuffle / Enter / Help: shared by the page and the word hunt. */
+function wheelControls(s, letters, ready) {
   // clue strip: the meaning of the chosen blank, always in view (no scrolling, no menu)
   const clue = h('div', 'clue');
   clue.id = 'clue';
@@ -349,19 +383,18 @@ function pageScreen() {
   queueMicrotask(() => {
     if (!host.isConnected) return;
     wheel = createWheel(host, {
-      letters: p.wheel,
+      letters,
       onChange: (w) => { building.textContent = w; },
       onSubmit: submitWord
     });
-    renderBody({});
+    ready();
   });
-  return s;
 }
 
 function blankEl(w, fresh) {
-  const key = pk();
-  const isFound = foundSet().has(w);
-  const bought = new Set((S.bought[key] && S.bought[key][w]) || []);
+  const given = givenW(w);
+  const isFound = isFoundW(w) || given;
+  const bought = new Set(given ? [...w].map((_, i) => i) : boughtOf(w));
   const isFresh = fresh.word === w;
   const sp = h('span', 'blank' + (isFound ? ' found' : '') + (isFresh ? ' fresh' : '') + (!isFound && w === helpTarget() ? ' sel' : ''));
   if (isFound) {
@@ -370,7 +403,7 @@ function blankEl(w, fresh) {
     sp.tabIndex = 0;
     sp.setAttribute('role', 'button');
     sp.setAttribute('aria-label', `Blank word, ${w.length} letters. Choose for help.`);
-    const pick = () => { sel = w; renderBody({}); };
+    const pick = () => { sel = w; redraw({}); };
     sp.onclick = pick;
     sp.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } };
   }
@@ -459,7 +492,7 @@ function renderBody(fresh) {
 }
 
 function showMeaning(w) {
-  hintsFor(w).m = 1; save(); sel = w; renderBody({ hint: w });
+  hintsFor(w).m = 1; save(); sel = w; redraw({ hint: w });
 }
 
 function renderClue(fresh) {
@@ -469,13 +502,13 @@ function renderClue(fresh) {
   const w = helpTarget();
   clue.hidden = !w;
   if (!w) return;
-  const info = curPage().words[w] || {};
-  const hh = (S.hints[pk()] && S.hints[pk()][w]) || {};
+  const info = infoOf(w);
+  const hh = hintOf(w);
   if (!hh.m) {
     const b = btn(h('span', '', `Show the meaning of the ${w.length}-letter word`), () => showMeaning(w), 'cluebtn');
     b.append(h('span', 'clueprice', 'free'));
     clue.append(b);
-    if (openBlanks().length > 1) clue.append(h('p', 'cluenote', 'Tap a blank in the page to choose another word.'));
+    if (openBlanks().length > 1) clue.append(h('p', 'cluenote', inHunt() ? 'Tap a slot to choose another word.' : 'Tap a blank in the page to choose another word.'));
     return;
   }
   const t = h('div', 'cluetext' + (fresh.hint === w ? ' fresh' : ''));
@@ -509,6 +542,7 @@ function miss() {
 function submitWord(raw) {
   const word = (raw || '').toUpperCase();
   if (word.length < 3) { if (word.length) miss(); else if (wheel) wheel.clear(); return; }
+  if (inHunt()) return submitHunt(word);
   const p = curPage(), f = foundSet();
   if (blanksOf(p).includes(word)) {
     if (f.has(word)) return miss();
@@ -538,7 +572,7 @@ function pulseWheel() {
 }
 
 function wasHelped(w) {
-  const hh = (S.hints[pk()] && S.hints[pk()][w]) || {};
+  const hh = hintOf(w);
   return !!(hh.pl || hh.l);
 }
 
@@ -651,7 +685,7 @@ function helpTarget() {
 }
 
 function openHelp() {
-  if (!openBlanks().length) return;
+  if (!openBlanks().length || (inHunt() && huntFinished())) return;
   closeSheet(true);
   scrimEl = h('div', 'scrim');
   scrimEl.onclick = () => closeSheet();
@@ -689,8 +723,7 @@ function closeSheet(instant) {
 }
 
 function miniCells(w) {
-  const key = pk();
-  const bought = new Set((S.bought[key] && S.bought[key][w]) || []);
+  const bought = new Set(boughtOf(w));
   const row = h('div', 'minicells');
   for (let i = 0; i < w.length; i++) {
     row.append(h('span', 'mc' + (bought.has(i) ? ' bt' : ''), bought.has(i) ? w[i].toLowerCase() : ' '));
@@ -712,18 +745,17 @@ function fillHelp() {
   if (!sh) return;
   const w = helpTarget();
   if (!w) return closeSheet();
-  const key = pk(), p = curPage();
-  const hh = (S.hints[key] && S.hints[key][w]) || {};
+  const hh = hintOf(w);
   const plCost = translationCost(S);
-  const lo = letterOffer(S, key);
-  const bought = (S.bought[key] && S.bought[key][w]) || [];
+  const lo = letterDeal();
+  const bought = boughtOf(w);
   const hasEmpty = bought.length < w.length;
-  const hasPl = !!(p.words[w] && p.words[w].pl);
+  const hasPl = !!infoOf(w).pl;
 
-  sh.replaceChildren(
+  sh.replaceChildren(...[
     h('div', 'shead', h('h3', '', 'Help'), h('span', 'sbal', `You have ${S.ink} ◆`)),
     h('div', 'target', miniCells(w), h('span', 'tlen', `${w.length} letters`)),
-    openBlanks().length > 1 ? h('p', 'snote', 'Tap another blank in the page to help with a different word.') : null,
+    openBlanks().length > 1 ? h('p', 'snote', inHunt() ? 'Tap another slot to help with a different word.' : 'Tap another blank in the page to help with a different word.') : null,
     option('Meaning', hh.m ? 'Shown above the letters' : 'Word type, length and definition', hh.m ? 'shown' : 'free', !hh.m, () => {
       closeSheet(); showMeaning(w);
     }),
@@ -731,7 +763,7 @@ function fillHelp() {
       hh.pl ? 'shown' : (plCost ? `${plCost} ◆` : 'free'),
       !hh.pl && hasPl && canAfford(S, plCost), () => {
         if (!spend(S, plCost)) return;
-        hintsFor(w).pl = 1; save(); setInkShown(false); closeSheet(); sel = w; renderBody({ hint: w });
+        hintsFor(w).pl = 1; save(); setInkShown(false); closeSheet(); sel = w; redraw({ hint: w });
       }),
     option('Reveal a letter', 'You choose which cell to fill',
       lo.free ? 'free now' : `${lo.cost} ◆`,
@@ -739,23 +771,23 @@ function fillHelp() {
     option('Reveal the word', 'Fills it in. No ink for this word.', `${ECONOMY.cost.word} ◆`,
       canAfford(S, ECONOMY.cost.word), () => {
         if (!spend(S, ECONOMY.cost.word)) return;
-        S.bought[key] = S.bought[key] || {};
-        S.bought[key][w] = [...w].map((_, i) => i);
+        const arr = boughtFor(w);
+        arr.length = 0;
+        arr.push(...[...w].map((_, i) => i));
         hintsFor(w).l = 1;
         setInkShown(false);
         closeSheet();
-        foundBlank(w, true);
+        foundWord(w, true);
       }),
-    h('p', 'snote', 'The hidden word cannot be bought.'),
-    btn('Close', () => closeSheet(), 'link'));
+    inHunt() ? null : h('p', 'snote', 'The hidden word cannot be bought.'),
+    btn('Close', () => closeSheet(), 'link')].filter(Boolean));
 }
 
 function fillChooser(w) {
   const sh = sheetEl;
   if (!sh) return;
-  const key = pk();
-  const bought = new Set((S.bought[key] && S.bought[key][w]) || []);
-  const lo = letterOffer(S, key);
+  const bought = new Set(boughtOf(w));
+  const lo = letterDeal();
   const row = h('div', 'pickcells');
   for (let i = 0; i < w.length; i++) {
     if (bought.has(i)) {
@@ -776,20 +808,165 @@ function fillChooser(w) {
 }
 
 function buyLetter(w, i) {
-  const key = pk();
-  const lo = letterOffer(S, key);
-  if (lo.free) S.freeUsed[key] = true;
+  const lo = letterDeal();
+  if (lo.free) { if (inHunt()) H.cur.free = true; else S.freeUsed[pk()] = true; }
   else if (!spend(S, lo.cost)) return;
-  S.bought[key] = S.bought[key] || {};
-  const arr = S.bought[key][w] = S.bought[key][w] || [];
+  const arr = boughtFor(w);
   if (!arr.includes(i)) arr.push(i);
   hintsFor(w).l = 1;
   setInkShown(false);
   closeSheet();
-  if (arr.length >= w.length) { save(); return foundBlank(w, true); }
+  if (arr.length >= w.length) { save(); return foundWord(w, true); }
   sel = w;
   save();
-  renderBody({ cell: { w, i } });
+  redraw({ cell: { w, i } });
+}
+
+// a word found on a page, or a target found in a word hunt
+function foundWord(w, revealed) { return inHunt() ? foundTarget(w, revealed) : foundBlank(w, revealed); }
+
+// ---------------------------------------------------------------- word hunt (DESIGN.md section 11)
+// One logbook page's wheel, with the page's words as empty slots. It reuses the page's wheel, clue strip,
+// Help sheet, blanks, word card and ink drop; the hunt's own state lives in S.hunt.cur.
+let holdFin = false;   // the finished line waits a moment after the last word, like "Page complete"
+
+function huntKeys() { return hunt.eligible(cases, S); }
+function huntButton() {
+  const b = btn('Word hunt', openHunt);
+  if (!huntKeys().length) b.disabled = true;
+  return b;
+}
+/** Where a hunt's page lives, with its targets and pool; null if that page is no longer in the case files. */
+function huntLoad(cur) {
+  if (!cur) return null;
+  const [id, n, p] = cur.key.split('/');
+  const c = cases.find(x => x.id === id);
+  const pg = c && c.nights[+n] && c.nights[+n].pages[+p];
+  if (!pg) return null;
+  const targets = hunt.targets(pg);
+  cur.found = cur.found.filter(w => targets.includes(w));
+  return { cur, page: pg, c, night: +n, targets, pool: hunt.pool(pg) };
+}
+function huntFinished() { return H.cur.gaveUp || H.targets.every(w => H.cur.found.includes(w)); }
+function huntMarkDone() {
+  if (!S.hunt.done.includes(H.cur.key)) S.hunt.done = [...S.hunt.done, H.cur.key].slice(-600);
+}
+function openHunt() {
+  const L = huntLoad(S.hunt.cur);
+  if (L && !(L.cur.gaveUp || L.targets.every(w => L.cur.found.includes(w)))) { sel = null; lastAlso = ''; return go('hunt'); }
+  newHunt();
+}
+function newHunt() {
+  const keys = huntKeys();
+  const key = hunt.pickNext(keys, S);
+  if (!key) return go('title');
+  if (keys.every(k => S.hunt.done.includes(k))) S.hunt.done = S.hunt.done.filter(k => !keys.includes(k));   // all hunted: start over
+  S.hunt.cur = { key, found: [], bought: {}, hints: {}, free: false, gaveUp: false, paid: false };
+  sel = null; lastAlso = '';
+  save(); go('hunt');
+}
+
+function huntScreen() {
+  H = huntLoad(S.hunt.cur);
+  holdFin = false;
+  if (!H) { S.hunt.cur = null; save(); view = 'title'; return titleScreen(); }
+  const s = screen('pagescreen huntscreen');
+  s.append(h('div', 'candle', h('i', '')));
+  s.append(h('header', 'bar', btn('‹ Back', () => { sel = null; go('title'); }, 'link menu'), inkEl()));
+  const box = h('div', 'pagebox huntbox');
+  const count = h('div', 'pageno');
+  count.id = 'huntcount';
+  count.setAttribute('aria-live', 'polite');
+  const body = h('div', 'pagebody');
+  body.id = 'huntbody';
+  box.append(count, body);
+  s.append(box);
+  wheelControls(s, H.page.wheel, () => renderHunt({}));
+  return s;
+}
+
+function renderHunt(fresh) {
+  const body = $('huntbody');
+  if (!body || !H) return;
+  const cur = H.cur, n = H.targets.length;
+  const open = openBlanks();
+  if (!sel || !open.includes(sel)) sel = null;
+  const fin = huntFinished() && !holdFin;
+  $('huntcount').textContent = `Word hunt · ${cur.found.length} of ${n} found`;
+
+  body.replaceChildren();
+  const slots = h('div', 'slots');
+  H.targets.forEach(w => slots.append(blankEl(w, fresh)));
+  body.append(slots);
+  if (lastAlso) body.append(h('p', 'alsoword', `Also a word: ${lastAlso}`));
+
+  if (fin) {
+    const done = h('div', 'complete' + (fresh.complete ? ' fresh' : ''),
+      h('p', 'sum', `${cur.gaveUp ? 'Hunt closed' : `All ${n} found`} · +${hunt.inkEarned(cur)} ◆`),
+      h('div', 'huntbtns', btn('Another hunt', newHunt, 'primary'), btn('Back to the logbook', () => { sel = null; go('title'); })));
+    body.append(done);
+    if (fresh.complete) later(() => done.scrollIntoView({ block: 'nearest', behavior: reduce() ? 'auto' : 'smooth' }), 600);
+  } else if (!huntFinished()) {
+    let armed = false, armTimer = 0;
+    const giveUp = btn('Give up', () => {
+      if (!armed) {
+        armed = true; giveUp.textContent = 'Tap again to show the words';
+        armTimer = setTimeout(() => { armed = false; giveUp.textContent = 'Give up'; }, 4000);
+        return;
+      }
+      clearTimeout(armTimer);
+      cur.gaveUp = true; huntMarkDone(); sel = null; save(); redraw({ complete: true });
+    }, 'link giveup');
+    body.append(giveUp);
+  }
+  if (wheel) wheel.mark(S.settings.letters && sel ? usedLetters(H.page.wheel, sel) : null);
+  const hb = $('helpbtn');
+  if (hb) hb.disabled = huntFinished();
+  renderClue(fresh);
+}
+
+function submitHunt(word) {
+  if (huntFinished()) { if (wheel) wheel.clear(); return; }
+  const r = hunt.check(word, H.cur, H.page);
+  if (r === 'target') {
+    pulseWheel();
+    if (wheel) wheel.clear();
+    lastAlso = '';
+    return foundTarget(word, false);
+  }
+  if (r === 'also') {   // a real word of this page that earns nothing
+    if (wheel) wheel.clear();
+    lastAlso = word;
+    return renderHunt({});
+  }
+  miss();
+  if (lastAlso) { lastAlso = ''; renderHunt({}); }
+}
+
+function foundTarget(word, revealed) {
+  const cur = H.cur;
+  cur.found.push(word);
+  const helped = revealed || wasHelped(word);
+  const gain = revealed ? 0 : hunt.reward(helped);
+  earn(S, gain, null);
+  const isNew = lex.add(S, word, H.pool[word], { case: H.c.id, night: H.night }, !helped, false, true);
+  sel = null;
+  const finishing = huntFinished();
+  if (finishing) {
+    huntMarkDone();
+    if (!cur.paid) { cur.paid = true; earn(S, ECONOMY.hunt.finish, null); }
+    holdFin = true;
+  }
+  save();
+  renderHunt({ word });
+  const from = document.querySelector('.blank.fresh');
+  if (gain) later(() => flyDrop(from), 420);
+  later(() => showCard(word, H.pool[word] || {}, isNew), 760);
+  if (finishing) later(() => {
+    holdFin = false;
+    renderHunt({ complete: true });
+    flyDrop(document.querySelector('.complete .sum'));
+  }, 1500);
 }
 
 // ---------------------------------------------------------------- plate (the case picture)
@@ -1088,7 +1265,7 @@ function lexItem(r, redraw) {
     r.def ? h('p', 'def', r.def) : null,
     r.ex ? h('p', 'ex', '“' + r.ex + '”') : null,
     r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
-    h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.story ? 'From the story' : r.self ? 'Found yourself' : 'Helped'}.`),
+    h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.story ? 'From the story' : r.hunt ? 'From a word hunt' : r.self ? 'Found yourself' : 'Helped'}.`),
     mark,
     btn('Too simple, hide', () => { lex.hide(S, r.word); save(); redraw(); }, 'link lmark'));
 }

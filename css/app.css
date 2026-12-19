@@ -373,3 +373,16 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .gnhaiku .slipja { font-size: 1.15rem; margin: 0; }
 .gnhaiku .slipen { font-size: .98rem; margin: .3em 0 0; }
 .haikubox .shopinfo { padding: 0; align-items: stretch; }
+
+/* word hunt: the page's words as empty slots, in two columns so the wheel stays in view */
+.huntbox { padding-bottom: 12px; }
+.huntbox .pageno { padding-right: 0; text-align: center; }
+.slots { display: grid; grid-template-columns: 1fr 1fr; gap: 0 10px; }
+.slots .blank { margin: 0; padding: 0 4px; min-height: 44px; align-items: center; justify-content: flex-start; font-size: 1.02rem; border-radius: 6px; }
+.slots .blank .c { width: .76em; height: 1.05em; }
+.slots .blank.found .c { width: .76em; }
+.alsoword { margin: 4px 0 2px; text-align: center; font-size: .88rem; font-style: italic; color: var(--dim); animation: fade 900ms ease-out both; }
+.huntbox .complete { margin-top: 6px; }
+.huntbtns { display: flex; flex-direction: column; gap: 8px; align-items: center; }
+button.giveup { display: block; margin: 4px auto 0; min-height: 44px; }
+.huntnote { margin: 12px 0 0; }

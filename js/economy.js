@@ -5,6 +5,7 @@ export const ECONOMY = Object.freeze({
   cost: Object.freeze({ translation: 2, letter: 3, word: 8 }),
   cosmetic: Object.freeze({ ink: 20, stamp: 25 }),   // one-off prices in the Ink shop
   haiku: Object.freeze({ price: 20, table: 6 }),   // one slip costs 20 ◆; six sealed slips lie on the table
+  hunt: Object.freeze({ target: 10, min: 8, word: 2, helped: 1, finish: 3 }),   // word hunt (DESIGN.md section 11)
   safetyBelow: 3    // below this balance, one letter per page is free
 });
 
@@ -28,6 +29,12 @@ export function spend(S, cost) {
 /** Price of "Reveal a letter" for the current page, including the safety net. */
 export function letterOffer(S, pageKey) {
   if (S.ink < ECONOMY.safetyBelow && !S.freeUsed[pageKey]) return { cost: 0, free: true };
+  return { cost: ECONOMY.cost.letter, free: false };
+}
+
+/** Same offer for a word hunt, whose free letter is remembered in the hunt itself. */
+export function letterOfferUsed(S, used) {
+  if (S.ink < ECONOMY.safetyBelow && !used) return { cost: 0, free: true };
   return { cost: ECONOMY.cost.letter, free: false };
 }
 

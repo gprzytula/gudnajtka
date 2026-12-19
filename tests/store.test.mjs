@@ -32,7 +32,7 @@ test('bad input is rejected', () => {
     '', '   ', 'hello world', '{not json', '[]', 'null', '12',
     JSON.stringify({ ...good, app: 'other' }),
     JSON.stringify({ ...good, kind: 'state' }),
-    JSON.stringify({ ...good, v: 4 }),
+    JSON.stringify({ ...good, v: 9 }),
     JSON.stringify({ ...good, state: null }),
     JSON.stringify({ ...good, state: { v: 9 } }),
     '{"a":"' + 'x'.repeat(3 * 1024 * 1024) + '"}',
@@ -59,7 +59,7 @@ test('sanitise keeps the story flag on Lexicon entries', () => {
 test('a v1 save migrates to v2 and keeps its progress', () => {
   const old = { v: 1, ink: 33, case: 'a', night: 2, done: ['a'], settings: { pl: true } };
   const s = store.sanitise(old);
-  assert.equal(s.v, 3);
+  assert.equal(s.v, 4);
   assert.deepEqual(s.plates, {});
   assert.deepEqual(s.haiku, { owned: [], lastShown: [] });
   assert.equal(s.ink, 33);
@@ -73,7 +73,7 @@ test('a v1 backup is accepted', () => {
   const b = JSON.stringify({ app: 'gudnajtka', kind: 'backup', v: 1, savedAt: new Date().toISOString(), state: { v: 1, ink: 7 } });
   const r = store.parseBackup(b);
   assert.equal(r.ok, true);
-  assert.equal(r.state.v, 3);
+  assert.equal(r.state.v, 4);
   assert.equal(r.state.ink, 7);
 });
 
@@ -85,7 +85,7 @@ test('damaged cosmetics fall back to safe values', () => {
 
 test('a v2 save migrates to v3 and keeps cosmetics', () => {
   const s = store.sanitise({ v: 2, ink: 50, cosmetics: { owned: ['ink:moon'], ink: 'moon', stamp: 'plain' } });
-  assert.equal(s.v, 3);
+  assert.equal(s.v, 4);
   assert.equal(s.ink, 50);
   assert.equal(s.cosmetics.ink, 'moon');
   assert.deepEqual(s.plates, {});

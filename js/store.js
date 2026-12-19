@@ -5,7 +5,7 @@ export function setKey(k) { KEY = k; }
 
 export function defaults() {
   return {
-    v: 3,
+    v: 4,
     ink: ECONOMY.start,
     case: null, night: 0, page: 0,
     screen: 'new',            // new | intro | page | theory | solution | goodnight
@@ -25,17 +25,41 @@ export function defaults() {
     closed: {},               // caseId: summary written when the case is closed (see cosmetics.js)
     cosmetics: { owned: [], ink: 'sepia', stamp: 'plain' },   // bought looks (added in v2)
     plates: {},               // caseId: how many picture pieces have already been shown (added in v3)
-    haiku: { owned: [], lastShown: [] }   // unsealed haiku ids, and recent good-night haiku (added in v3)
+    haiku: { owned: [], lastShown: [] },   // unsealed haiku ids, and recent good-night haiku (added in v3)
+    hunt: { cur: null, done: [] }   // word hunt: the hunt under way, and page keys already hunted (added in v4)
   };
 }
 
 function kind(x) { return Array.isArray(x) ? 'array' : x === null ? 'null' : typeof x; }
 
+const isObj = (x) => x && typeof x === 'object' && !Array.isArray(x);
+const strs = (a, max) => Array.isArray(a) ? a.filter(x => typeof x === 'string' && x.length < 80).slice(0, max) : [];
+// The hunt under way is dropped as a whole if any field has the wrong type.
+function cleanCur(c) {
+  if (!isObj(c) || typeof c.key !== 'string' || !c.key || c.key.length > 120 || !Array.isArray(c.found) || !isObj(c.bought) || !isObj(c.hints)) return null;
+  for (const f of ['free', 'gaveUp', 'paid']) if (f in c && typeof c[f] !== 'boolean') return null;
+  const bought = {}, hints = {};
+  for (const [w, cells] of Object.entries(c.bought)) {
+    if (!Array.isArray(cells)) return null;
+    bought[w] = [...new Set(cells.filter(i => Number.isInteger(i) && i >= 0 && i < 40))];
+  }
+  for (const [w, hh] of Object.entries(c.hints)) {
+    if (!isObj(hh)) return null;
+    hints[w] = {};
+    for (const k of ['m', 'pl', 'l']) if (hh[k]) hints[w][k] = 1;
+  }
+  return { key: c.key, found: [...new Set(strs(c.found, 40))], bought, hints, free: !!c.free, gaveUp: !!c.gaveUp, paid: !!c.paid };
+}
+function cleanHunt(h) {
+  const o = isObj(h) ? h : {};
+  return { cur: cleanCur(o.cur), done: [...new Set(strs(o.done, 100000))].filter(k => k.length < 120).slice(-600) };
+}
+
 // Shape normalisation shared by load() and parseBackup(). Returns a clean state or null.
-export const VERSION = 3;
+export const VERSION = 4;
 export function sanitise(d) {
   // v1 -> v2 adds `closed` and `cosmetics`; keys missing from an old save take their defaults.
-  if (!d || typeof d !== 'object' || Array.isArray(d) || ![1, 2, 3].includes(d.v)) return null;
+  if (!d || typeof d !== 'object' || Array.isArray(d) || ![1, 2, 3, 4].includes(d.v)) return null;
   const base = defaults();
   const s = { ...base };
   for (const k of Object.keys(base)) {
@@ -55,6 +79,7 @@ export function sanitise(d) {
   const hk = d.haiku && typeof d.haiku === 'object' && !Array.isArray(d.haiku) ? d.haiku : {};
   const ids = (a) => Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && x.length < 40))].slice(0, 500) : [];
   s.haiku = { owned: ids(hk.owned), lastShown: ids(hk.lastShown).slice(-7) };
+  s.hunt = cleanHunt(d.hunt);
   return s;
 }
 
@@ -101,7 +126,7 @@ export function parseBackup(text) {
     let b;
     try { b = JSON.parse(t); } catch (e) { return { ok: false, reason: 'That does not look like a backup.' }; }
     if (!b || typeof b !== 'object' || b.app !== 'gudnajtka' || b.kind !== 'backup') return { ok: false, reason: 'This is not a Gudnajtka backup.' };
-    if (![1, 2, 3].includes(b.v)) return { ok: false, reason: 'This backup is from a different version of the app.' };
+    if (![1, 2, 3, 4].includes(b.v)) return { ok: false, reason: 'This backup is from a different version of the app.' };
     const state = sanitise(b.state);
     if (!state) return { ok: false, reason: 'The progress inside this backup is damaged.' };
     const savedAt = typeof b.savedAt === 'string' && !isNaN(Date.parse(b.savedAt)) ? b.savedAt : null;
