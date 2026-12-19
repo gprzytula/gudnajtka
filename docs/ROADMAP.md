@@ -113,10 +113,11 @@ Words whose Polish translation should get a native-speaker look.
 - [x] xmasmarket night 5 (1.24.2): the TIED bonus line no longer names Nadia (now "the ribbons on the candle stall").
 - [x] Picture captions checked (1.24.2): no case names its culprit in the night 1-4 captions (the museum caption on night 4 mentions Ida's sister Rose, but the story reveals that on the same night). The drawn shapes were also looked at for all cases up to layer 12 on the contact sheet (`tools/plate-sheet.html?layers=12`): they show places and objects, not the culprit or the motive, so no early reveal. How they look on a phone is still open.
 - [x] Difficulty WARN (this release): the checker now warns only when a case's average core length is more than 0.15 below an earlier case's (`DIFFICULTY_SLACK` in `tools/check-cases.mjs`). The six small drops (ferry, pier, badger, brassband, windmill, icepond, all under 0.15) no longer warn.
+- [x] Cases 30-31 checked in a 375x812 browser (blank, 3-letter extra, both listed in the index with working pictures), and the windmill, dairy and lifeboat pictures reviewed at layer 15: fine.
 
 ## Engineering
 
-- [ ] Check the GitHub Actions versions once a year (currently checkout v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5, set Dec 2026).
+- [ ] Check the GitHub Actions versions once a year (checked 19 Dec 2026: checkout v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5 are all the latest majors; next check Dec 2027).
 - Screen-reader testing (TalkBack) was considered and dropped as not needed. Wheel letters are keyboard-focusable and the Help sheet traps focus.
 
 ## Ideas for later (not planned)
