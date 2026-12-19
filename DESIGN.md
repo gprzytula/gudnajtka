@@ -158,7 +158,7 @@ A screen reached from the title screen, listing every word you have found:
 | Case closed | Final night only, after the solution: case file ledger and the CASE CLOSED stamp (section 4). |
 | Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
 | Lexicon / Review | See section 5. |
-| Settings | Show Polish while solving (on/off), text size, dimming strength, "Haiku at good night" (default off), "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
+| Settings | Show Polish while solving (on/off), text size, dimming strength, "Light the letters of a word" (default off: tapping a blank fades the wheel letters it does not use), "Haiku at good night" (default off), "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
 
 ### Next night
 
@@ -191,6 +191,7 @@ js/wheel.js           letter wheel input (tap + drag, pointer events, keyboard)
 js/economy.js         ECONOMY constants, earn/spend logic
 js/cosmetics.js       Ink shop catalogue, buy/equip rules, case-closed summary
 js/plate.js           case picture: validation, pieces earned (pure)
+js/letters.js         which wheel letters a word uses (pure)
 js/haiku.js           haiku shelf: table, buy, good-night pick (pure)
 js/store.js           localStorage save/load, migrations, backup parsing
 js/lexicon.js         Lexicon list and spaced-repetition review

@@ -48,6 +48,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
    | `js/lexicon.js` | Word list and spaced-repetition review. |
 | `js/cosmetics.js` | Ink shop catalogue, buy/equip rules, case-closed summary. |
 | `js/plate.js` | Case picture: validation and pieces earned (pure). |
+| `js/letters.js` | Which wheel letters a word uses, for the "Light the letters" setting (pure). |
 | `js/haiku.js` | Haiku shelf: table, buy, good-night pick (pure). |
    | `js/gloss.js` | Story glossary matching (tap-to-define words). |
    | `sw.js` | Precache + cache-first service worker, `APP_VERSION`. |

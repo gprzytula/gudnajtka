@@ -21,7 +21,7 @@ export function defaults() {
     done: [],                 // finished case ids
     nightClosed: {},          // "case/night": true
     unlockAt: null,           // ms timestamp, next night opens after this
-    settings: { pl: false, dim: 1, size: 1, override: false, haiku: false },
+    settings: { pl: false, dim: 1, size: 1, override: false, haiku: false, letters: false },
     closed: {},               // caseId: summary written when the case is closed (see cosmetics.js)
     cosmetics: { owned: [], ink: 'sepia', stamp: 'plain' },   // bought looks (added in v2)
     plates: {},               // caseId: how many picture pieces have already been shown (added in v3)

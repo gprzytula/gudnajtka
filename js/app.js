@@ -2,6 +2,7 @@ import { ECONOMY, earn, spend, canAfford, letterOffer, translationCost, blankRew
 import * as store from './store.js';
 import * as lex from './lexicon.js';
 import { createWheel } from './wheel.js';
+import { usedLetters } from './letters.js';
 import { glossSplit, glossEntry } from './gloss.js';
 import * as cos from './cosmetics.js';
 import * as plate from './plate.js';
@@ -439,6 +440,9 @@ function renderBody(fresh) {
     const st = h('div', 'stamp' + (fresh.bonus ? ' fresh' : ''), h('span', '', 'found'));
     box.append(st);
   }
+
+  // optional: light the wheel letters the chosen blank uses
+  if (wheel) wheel.mark(S.settings.letters && sel ? usedLetters(p.wheel, sel) : null);
 
   // completion
   box.classList.toggle('done', !!S.pageDone[key]);
@@ -1325,6 +1329,7 @@ function settingsScreen() {
     toggle('Show Polish while solving', 'The Polish translation is free in the Help sheet.', 'pl'),
     choice('Text size', 'Larger text if you read in the dark.', 'size', [[0, 'Small'], [1, 'Medium'], [2, 'Large']]),
     choice('Dimming', 'How much each page dims as the night goes on.', 'dim', [[0, 'Off'], [0.5, 'Gentle'], [1, 'Normal']]),
+    toggle('Light the letters of a word', 'Tap a blank and the wheel lights the letters it uses. Other letters fade.', 'letters'),
     haikuData.length > 0 && toggle('Haiku at good night', 'Shows one of your unsealed haiku on the last screen of the night.', 'haiku'),
     toggle('I am not sleeping, play next', 'Opens the next night before midnight.', 'override'));
 

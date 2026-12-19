@@ -116,6 +116,13 @@ export function createWheel(host, { letters, onChange, onSubmit }) {
       }
       layout();
     },
+    // flags: array of booleans per letter (true = used by the chosen word), or null to clear
+    mark(flags) {
+      btns.forEach((b, i) => {
+        b.classList.toggle('lit', !!flags && flags[i]);
+        b.classList.toggle('faint', !!flags && !flags[i]);
+      });
+    },
     destroy() { el.remove(); }
   };
 }

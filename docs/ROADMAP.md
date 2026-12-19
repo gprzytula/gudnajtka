@@ -43,9 +43,9 @@ The app itself is feature-complete for now: wheel, ink economy, Help sheet, word
 
 ## Next up
 
-1. **Native-speaker Polish check** (list in "Polish to check" below). One short pass by a native speaker.
+1. [x] **Native-speaker Polish check** done (Dec 2026): the full "Polish to check" list was reviewed by the player, no changes needed. The haiku (Japanese, romaji, Polish) check is separate (see the haiku section).
 2. **Next cases (14+).** Case 15, The Quilt Square at Meadowby Hall, shipped in 1.17.0 (Polish to check: SLAVE "harować", AGED, PLOVER, POLAR). Case 16, The Otter of Saltwick Pier, shipped in 1.18.0. Case 17, The Treble Rope of Larkwell Tower, shipped in 1.19.0 (Polish to check: TREBLE, SCORES, RIOTS, SENATE, TUFT, BLIND, PLEASE). Case 18, The Hall Cupboard at Thistleby School, shipped in 1.20.0 (word pool is thin: avg core length 5.53, so the difficulty WARN is expected; longer-word plans may need a lower --avg or fewer reuse gaps). Cases 19 and 20 shipped in 1.21.0, cases 21 to 25 in 1.22.0 (planned at --avg 5.3, so avg core length is 5.37 to 5.47 and the difficulty WARN is expected; written as five cases in parallel with Haiku agents). The wheel planner ran out of words after case 20, so about 380 more common words were added to tools/words.txt (plans work again at --avg 5.3 to 5.4). Expect to add words again after a few more cases. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
-3. **A real bedtime playthrough on the phone**, of a case other than the lighthouse (The Snowbound Bookshop has only been played in a desktop browser). Note word difficulty, ink balance, story length, and whether it makes you sleepy.
+3. [x] **Bedtime playthrough** done (Dec 2026). Finding: the words are a little hard to guess, so 1.26.0 adds the "Light the letters" setting. Still to check on the phone: does it help?
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
 
@@ -121,6 +121,7 @@ Words whose Polish translation should get a native-speaker look.
 - Screen-reader testing (TalkBack) was considered and dropped as not needed. Wheel letters are keyboard-focusable and the Help sheet traps focus.
 
 ## Ideas for later (not planned)
+- [x] Word difficulty (playtest, Dec 2026: "a little hard to guess"): shipped the Settings option "Light the letters of a word" (1.26.0): tapping a blank fades the wheel letters it does not use. Still open: easier early words, or a free first letter, if the player still finds it hard.
 
 - More Ink shop looks if the first two sell: logbook covers on the title screen, and "save a letter" (buy one free letter hint for later).
 - Check after a few weeks of play whether 20 to 25 ink per look feels right (see `ECONOMY.cosmetic`).

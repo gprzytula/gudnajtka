@@ -164,6 +164,9 @@ button.cluebtn { width: 100%; min-height: 44px; display: flex; align-items: cent
 .wheel .letter::after { content: ''; position: absolute; inset: -30%; border-radius: 50%; opacity: 0; pointer-events: none; background: radial-gradient(circle, rgba(246, 223, 176, .4), transparent 66%); transition: opacity 500ms ease-out; }
 .wheel .letter.on { background: #6b4a22; color: #fff1d2; scale: 1.08; }
 .wheel .letter.on::after { opacity: 1; }
+.wheel .letter.lit { border-color: rgba(246, 223, 176, .85); color: #fff1d2; }
+.wheel .letter.lit::after { opacity: .7; }
+.wheel .letter.faint { opacity: .4; }
 @keyframes settleletter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .wheel .pulse { position: absolute; left: 50%; top: 50%; width: 46%; height: 46%; margin: -23% 0 0 -23%; border-radius: 50%; pointer-events: none; opacity: 0;
   background: radial-gradient(circle, rgba(246, 223, 176, .45), rgba(217, 163, 92, .18) 45%, transparent 70%); animation: wpulse 1500ms ease-out both; }
