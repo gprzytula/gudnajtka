@@ -36,7 +36,7 @@ Every case has a picture (`cases/<id>.plate.json`) and a caption on each night (
 
 ## Difficulty
 
-Per-night wheel size, blank length and rarity are in `DESIGN.md`, section 3. Across cases, aim for gently rising difficulty: later cases use somewhat longer, less common words (the checker warns when a later case's average core word length is below an earlier one's). Keep the first night of every case approachable.
+Per-night wheel size, blank length and rarity are in `DESIGN.md`, section 3. Across cases, aim for gently rising difficulty: later cases use somewhat longer, less common words (the checker warns when a later case's average core word length is more than 0.15 below an earlier one's). Keep the first night of every case approachable.
 
 ## Run the checker
 

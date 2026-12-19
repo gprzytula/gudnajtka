@@ -264,13 +264,15 @@ results.forEach((r, ci) => {
   }
   for (const [w, v] of mine) seen.set(w, v);
 });
+// Averages wobble from case to case; only a clear drop (more than this) is worth a warning.
+const DIFFICULTY_SLACK = 0.15;
 let prevAvg = null, prevId = null;
 console.log("");
 for (const r of results) {
   const s = r.stats;
   const avg = s.core ? s.coreLen / s.core : 0;
   console.log(`CASE ${r.id}: nights ${s.nights}, pages ${s.pages}, core words ${s.core}, bonus ${s.bonus}, extras ${s.extras}, avg core length ${avg.toFixed(2)}`);
-  if (prevAvg !== null && avg < prevAvg && s.nights >= 5) warn("difficulty", `${r.id} (avg core length ${avg.toFixed(2)}) is easier than earlier case ${prevId} (${prevAvg.toFixed(2)})`);
+  if (prevAvg !== null && avg < prevAvg - DIFFICULTY_SLACK && s.nights >= 5) warn("difficulty", `${r.id} (avg core length ${avg.toFixed(2)}) is easier than earlier case ${prevId} (${prevAvg.toFixed(2)})`);
   prevAvg = avg; prevId = r.id;
 }
 

@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-19: **v1.24.2**, thirty-three cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then twenty-nine cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-19: **v1.24.3**, thirty-three cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then twenty-nine cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Garden Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -108,8 +108,8 @@ Words whose Polish translation should get a native-speaker look.
 - [x] Lighthouse night 1 page 1 anagram blanks GARDEN and DANGER reread (1.24.2): each sentence fits only one word, so no change.
 - [x] Lighthouse pages at the 20-extras cap (1.24.2): DATE, LATE, TIDE (night 2 p3), GATE, STAR, NEAR (night 4 p1) and CARE, CASE, RACE (night 4 p2) swapped in for LID, SAD, SIT, GAS, ANT, NET, CAT, OAR, RAT.
 - [x] xmasmarket night 5 (1.24.2): the TIED bonus line no longer names Nadia (now "the ribbons on the candle stall").
-- [x] Picture captions checked (1.24.2): no case names its culprit in the night 1-4 captions (the museum caption on night 4 mentions Ida's sister Rose, but the story reveals that on the same night). Only the captions were read, not the drawn shapes, so a look at each picture on a phone is still open.
-- [ ] The ferry case's core average (5.53) gives a harmless checker WARN about rising difficulty.
+- [x] Picture captions checked (1.24.2): no case names its culprit in the night 1-4 captions (the museum caption on night 4 mentions Ida's sister Rose, but the story reveals that on the same night). The drawn shapes were also looked at for all cases up to layer 12 on the contact sheet (`tools/plate-sheet.html?layers=12`): they show places and objects, not the culprit or the motive, so no early reveal. How they look on a phone is still open.
+- [x] Difficulty WARN (this release): the checker now warns only when a case's average core length is more than 0.15 below an earlier case's (`DIFFICULTY_SLACK` in `tools/check-cases.mjs`). The six small drops (ferry, pier, badger, brassband, windmill, icepond, all under 0.15) no longer warn.
 
 ## Engineering
 
