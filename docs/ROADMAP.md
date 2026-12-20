@@ -52,6 +52,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - boatyard (strict 25% → 57%; first letter 63% → 87%)
    - lighthouse (first letter 85% → 85%, page 5.1 repaired; already good, 3 sentences edited)
    - bookshop (first letter 82% → 88%)
+   - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
 
