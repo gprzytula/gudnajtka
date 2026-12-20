@@ -50,6 +50,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
 4. **Guessability fix, case by case** (from the Dec 2026 playthrough: the text often does not point to the blank word, and the English is too literary). Blind guess test (word length only) on four cases before the fix: demo 50%, lighthouse 48%, boatyard 25%, xmasmarket 25%. The skill measures with the first letter shown (`blind --first`, close to real play). Use the `fix-case` skill: Haiku agents rewrite the page texts only (blanks, wheels and saved progress unchanged), a fresh Haiku guesser re-tests, target 80%+. Rules now in `docs/WRITING-CASES.md` and the night brief, so new cases are written this way. Done (before → after):
    - demo (strict 50% → 92%)
    - boatyard (strict 25% → 57%; first letter 63% → 87%)
+   - lighthouse (first letter 85% → 85%, page 5.1 repaired; already good, 3 sentences edited)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
 
