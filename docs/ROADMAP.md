@@ -58,6 +58,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - museum (first letter 62% → 83%)
    - ferry (first letter 75% → 90%)
    - mountainhut (first letter 78% → 82%)
+   - bakery (first letter 60% → 80%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
