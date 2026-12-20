@@ -80,6 +80,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - cricketpavilion (first letter 73% → 93%)
    - xmasmarket (first letter 65% → 83%)
    - icepond (first letter 68% → 88%)
+   - carolchoir (first letter 58% → 83%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
