@@ -15,11 +15,11 @@
     {
       "intro": "You are the night conductor of the Snowline Sleeper. It is a slow train that climbs from Marlen to Kalden, and the journey takes five nights across the snowy mountains. The carriages are warm, and the passengers are settling down for the night. Mrs Lind, in carriage 4, has lost her brass music box. It was a gift for her sister, and she is worried. Four people were near her shelf this evening: an attendant, a cook, a teenager and a quiet passenger. You open your logbook, pour a cup of tea and begin to write. There is time, and the night is calm.",
       "cliffhanger": "On the shelf, I find one thin green thread.",
-      "plate": {"title":"The quiet track","text":"A long dark track runs across the white land. Under a pale moon, the mountains rise above the snow, and stars fill the sky. The rails are empty for now. The night is calm and quiet. You know only what the logbook says so far: Mrs Lind has lost her music box."},
+      "plate": { "title": "The quiet track", "text": "A long dark track runs across the white land. Under a pale moon, the mountains rise above the snow, and stars fill the sky. The rails are empty for now. The night is calm and quiet. You know only what the logbook says so far: Mrs Lind has lost her music box." },
       "pages": [
         {
           "wheel": "VNEETS",
-          "text": "The Snowline Sleeper left Marlen at {SEVEN} in the evening. The journey to Kalden takes five nights. I walked the corridors and checked the warm {VENTS} in every carriage. Mrs Lind, in carriage 4, looked {TENSE} and asked to talk about the {EVENTS} on the train.",
+          "text": "The Snowline Sleeper left Marlen at {SEVEN} o'clock in the evening. The journey to Kalden takes five nights. I walked the corridors and checked the warm air {VENTS} in every carriage. Mrs Lind, in carriage 4, was worried. She looked {TENSE} and asked to talk about the strange {EVENTS} on the train.",
           "words": {
             "SEVEN": { "type": "number", "def": "The number 7.", "ex": "There are seven days in a week.", "pl": "siedem" },
             "VENTS": { "type": "noun", "def": "Small openings that let fresh air into a room or a carriage.", "ex": "Warm air came out of the vents in the floor.", "pl": "kratki wentylacyjne, otwory wentylacyjne" },
@@ -44,7 +44,7 @@
         },
         {
           "wheel": "RSEOCU",
-          "text": "The box played the lullaby “Silver Moon”, a gift for her sister Maren’s big birthday in Kalden. A small paper {SCORE} of the tune was tucked inside the lid. “Of {COURSE} I kept it safe,” she said. She did not {CURSE} her bad luck; she only sat down. We spoke quietly so as not to {ROUSE} the other passengers.",
+          "text": "The box played the lullaby “Silver Moon”, a gift for her sister Maren’s big birthday in Kalden. A small paper {SCORE}, the written music of the tune, was tucked inside the lid. “Of {COURSE} I kept it safe,” she said. She was sad, but she did not {CURSE} her bad luck. She only sat down. We spoke very quietly, so we would not {ROUSE} the sleeping passengers.",
           "words": {
             "SCORE": { "type": "noun", "def": "Written music, with all the notes of a tune on paper.", "ex": "She read the score before she played the piano.", "pl": "nuty, zapis nutowy" },
             "COURSE": { "type": "phrase", "def": "Used to say yes, or to show that something is obvious.", "ex": "Of course you can come to the party.", "pl": "oczywiście, naturalnie" },
@@ -67,7 +67,7 @@
         },
         {
           "wheel": "ASRHPE",
-          "text": "At quarter past ten, Mrs Lind put the box on the small shelf at the front of carriage 4, then went to fetch her grey wool stole. At half past eleven, the box was gone. She said the same {PHRASE} again: “It was just here.” Her eyes were {SHARP} as she searched the floor. My lamp made a long {SPEAR} of light along the corridor, and it was a quiet {PHASE} of the night.",
+          "text": "At quarter past ten, Mrs Lind put the box on the small shelf at the front of carriage 4. Then she went to fetch her grey wool stole, and at half past eleven the box was gone. She kept saying the same short {PHRASE}: “It was just here.” She searched the floor with quick, {SHARP} eyes, and she missed nothing. My lamp threw a long, pointed beam of light, like a {SPEAR}, along the corridor. The night had moved into a quiet {PHASE}, when most people sleep.",
           "words": {
             "PHRASE": { "type": "noun", "def": "A short group of words that people say together.", "ex": "He used the same phrase every time he was late.", "pl": "zwrot, wyrażenie" },
             "SHARP": { "type": "adjective", "def": "Quick to notice things; very alert.", "ex": "The old dog has sharp ears.", "pl": "bystry, przenikliwy" },
@@ -103,11 +103,11 @@
     {
       "intro": "The second night begins in a small village high in the hills. By day the Snowline Sleeper rests here, and the train is quiet. You sleep a little, drink strong tea and read your notes again. Four people were near the shelf: an attendant, a cook, a teenager and a quiet passenger. You decide to ask about each of them, one by one. In the evening the train climbs again, and Mrs Lind brings you a cup of tea in your warm office. Snow falls softly outside, and the wheels make a slow, steady sound.",
       "cliffhanger": "Somewhere in the train, a tiny bell rings once and stops.",
-      "plate": {"title":"The carriages","text":"The Snowline Sleeper stands on the track now. It is a row of warm carriages with a black engine at the front, and smoke rises from its chimney into the cold air. Each carriage is split into small rooms. You know that four people were near Mrs Lind's shelf, and you have a place to begin your questions."},
+      "plate": { "title": "The carriages", "text": "The Snowline Sleeper stands on the track now. It is a row of warm carriages with a black engine at the front, and smoke rises from its chimney into the cold air. Each carriage is split into small rooms. You know that four people were near Mrs Lind's shelf, and you have a place to begin your questions." },
       "pages": [
         {
           "wheel": "ESHLIGN",
-          "text": "Elsa Voss locked the gate between carriages seven and eight at half past ten every night. On the first night, the train stopped at Hallen from half past ten until a quarter past eleven. Elsa was on the platform, helping a woman with her arm in a {SLING}. They loaded a {SLEIGH} with bags under a {SINGLE} lamp, and Mr Brandt, the station master, wrote it in his book. Later the train crossed white {GLENS}.",
+          "text": "Elsa Voss locked the gate between carriages seven and eight at half past ten every night. On the first night, the train stopped at Hallen from half past ten until a quarter past eleven. Elsa was on the platform, helping a woman with a broken arm in a {SLING}. They loaded the bags onto a horse-drawn {SLEIGH}, under a {SINGLE} lamp, the only light on the platform. Mr Brandt, the station master, wrote it in his book. Later the train crossed the snowy {GLENS}, the valleys between the hills.",
           "words": {
             "SLING": { "type": "noun", "def": "A band of cloth that holds a hurt arm against your body.", "ex": "He wore a sling for a month after he fell.", "pl": "temblak, usztywnienie na temblaku" },
             "SLEIGH": { "type": "noun", "def": "A vehicle for snow that a horse pulls.", "ex": "The children rode in a sleigh across the snow.", "pl": "sanie" },
@@ -139,7 +139,7 @@
         },
         {
           "wheel": "SIRIAGN",
-          "text": "Pavel Novak, the cook, bakes in the dining car and hums old songs all day. On the first night, he asked Mrs Lind to play the box for him at dinner, and he liked the tune. In the warm kitchen, the {RAISIN} buns were {RISING} in the oven, and bags of {GRAINS} stood by the wall. A small bell sat on the counter, and every guest could {RING} it.",
+          "text": "Pavel Novak, the cook, bakes in the dining car and hums old songs all day. On the first night, he asked Mrs Lind to play the box for him at dinner, and he liked the tune. In the warm kitchen, he had made sweet {RAISIN} buns, the kind with dried fruit inside. The dough was soft and warm, so the buns were {RISING} in the oven. Bags of wheat, rice and other {GRAINS} stood by the wall. A small bell sat on the counter, so every guest could {RING} it to call the cook.",
           "words": {
             "RAISIN": { "type": "noun", "def": "A small dried grape, often put in cakes and bread.", "ex": "She put one raisin on top of each cake.", "pl": "rodzynka" },
             "RISING": { "type": "verb", "def": "Getting bigger and lighter as it bakes, like bread.", "ex": "The bread was rising slowly in the warm kitchen.", "pl": "rosnący, rosnąć (o cieście)" },
@@ -168,7 +168,7 @@
         },
         {
           "wheel": "SFGIERN",
-          "text": "Mrs Lind was once a church {SINGER}, and she slept in compartment 11 of carriage 4. A quiet man, Oskar Pell, had compartment 12, and the rest of the carriage was empty on this trip. Before dinner, she played the box in the corridor, and Oskar tapped his {FINGER} at the fifth note. She said that note was always a little wrong. Far away, a {SIREN} sounded. Winter's {REIGN} over the hills felt very long.",
+          "text": "Mrs Lind was once a church {SINGER} who sang every Sunday, and she slept in compartment 11 of carriage 4. A quiet man, Oskar Pell, had compartment 12, and the rest of the carriage was empty on this trip. Before dinner, she played the box in the corridor, and Oskar tapped his {FINGER} on his knee at the fifth note. She said that note was always a little wrong. Far away, a {SIREN} sounded over the snow, a long, rising cry. Winter had ruled the hills for months, and its {REIGN} felt very long.",
           "words": {
             "SINGER": { "type": "noun", "def": "A person who sings, often as a job.", "ex": "My aunt is a singer in a small choir.", "pl": "śpiewak, śpiewaczka" },
             "FINGER": { "type": "noun", "def": "One of the long thin parts at the end of your hand.", "ex": "She pointed one finger at the door.", "pl": "palec (u ręki)" },
@@ -202,11 +202,11 @@
     {
       "intro": "It is the third night on the Snowline Sleeper. The train waited a long time for the snow to be cleared from the track, so it moves slowly now through the white hills. You walk the corridors with your keys and your logbook. Mrs Lind is quiet and tired, and she hopes you will find her box. You talk to the passengers one by one. The cook smiles often. The teenager is full of questions. The quiet man in carriage four keeps his long black case close. Nothing is rushed tonight. The lamps are soft, and the train rocks gently from side to side. The answer is somewhere in these carriages, and you will take your time to find it.",
       "cliffhanger": "Late at night, one very soft note drifts along the corridor.",
-      "plate": {"title":"Windows in the snow","text":"Now the windows glow warmly along the carriages. Snow drifts gently past the glass, and dark pine trees stand at the edges of the line. The train is slow in the white hills, and every light tells you someone is awake. You have spoken with all four people by now, and each one has a reason to be near the shelf."},
+      "plate": { "title": "Windows in the snow", "text": "Now the windows glow warmly along the carriages. Snow drifts gently past the glass, and dark pine trees stand at the edges of the line. The train is slow in the white hills, and every light tells you someone is awake. You have spoken with all four people by now, and each one has a reason to be near the shelf." },
       "pages": [
         {
           "wheel": "ECLSTSO",
-          "text": "I searched every {CLOSETS} in carriages three and four, using my keys. I checked the shelves above the seats and the narrow {SLOTS} by the doors. The dining car {CLOSES} at half past eleven, and I looked there too. Mrs Lind's grey wool {STOLE} was folded on her seat, but the box was not beside it.",
+          "text": "I opened every cupboard, or {CLOSETS}, in carriages three and four, using my keys. I checked the shelves above the seats and the narrow letter {SLOTS} by the doors. The dining car opens at six and {CLOSES} at half past eleven, and I looked there too. Mrs Lind’s grey wool {STOLE}, a long, warm cloth she wore over her shoulders, was folded on her seat, but the box was not beside it.",
           "words": {
             "CLOSETS": { "type": "noun", "def": "A small room or cupboard used to store things.", "ex": "The spare sheets are kept in the hall closet.", "pl": "schowek, szafa wnękowa" },
             "SLOTS": { "type": "noun", "def": "A long, narrow opening, for putting something into.", "ex": "Put your coin in the slot.", "pl": "szczelina, wąski otwór" },
@@ -236,7 +236,7 @@
         },
         {
           "wheel": "FWSORLE",
-          "text": "On the first night, the dining car was warm and full of voices. Paper {FLOWERS} stood in glasses on every table. The train climbed {SLOWER} up the hill, and Pavel had the lamps turned {LOWER}. The {LOSER} of the card game washed all the cups. Pavel stayed in his kitchen until half past eleven and never left it.",
+          "text": "On the first night, the dining car was warm and full of voices. Bright paper {FLOWERS} stood in glasses on every table, because no fresh ones grew in the snow. The train climbed the steep hill, moving {SLOWER} than before. Pavel had the lamps turned {LOWER}, so the room was soft and dim. The {LOSER} of the card game had to wash all the cups. Pavel stayed in his kitchen until half past eleven and never left it.",
           "words": {
             "FLOWERS": { "type": "noun", "def": "The coloured parts of a plant, often with a sweet smell.", "ex": "The garden is full of flowers in spring.", "pl": "kwiaty" },
             "SLOWER": { "type": "adverb", "def": "At a lower speed; not as fast.", "ex": "He drove slower in the rain.", "pl": "wolniej" },
@@ -269,7 +269,7 @@
         },
         {
           "wheel": "APEPDLC",
-          "text": "Jonas came to my desk to {PLEAD} with Mrs Lind to let him hold the box. She said not tonight, and he {CLAPPED} softly and smiled. Then he sat on the bench and ate a red {APPLE}. I {PLACED} a short note about the box in my logbook. Oskar Pell said he had slept early and heard nothing.",
+          "text": "Jonas came to my desk and tried to {PLEAD} with Mrs Lind, begging her to let him hold the box. She said not tonight, and he {CLAPPED} his hands softly, a quiet clap, and smiled. Then he sat on the bench and ate a red {APPLE}. I did not want to forget, so I {PLACED} a short note about the box on the page of my logbook, in its right spot. Oskar Pell said he had slept early and heard nothing.",
           "words": {
             "PLEAD": { "type": "verb", "def": "To ask someone very strongly and with feeling for something.", "ex": "He pleaded with the teacher for more time.", "pl": "błagać, prosić" },
             "CLAPPED": { "type": "verb", "def": "Hit your hands together to make a sound, to show you like something.", "ex": "The crowd clapped at the end of the show.", "pl": "klaskał, klasnął" },
@@ -303,11 +303,11 @@
     {
       "intro": "On the fourth night, the Snowline Sleeper climbs the highest pass. The engine works hard, and the carriages sway slowly from side to side. Outside, the snow is deep and blue under the moon. Mrs Lind sits quietly in the dining car with her cup of tea. She is tired, but she is still hopeful. You tell her that you have learned a lot about the people near her. Three of them have good reasons to be somewhere else. Only one is left to think about. You pull your warm coat close, open the logbook, and wait for the night.",
       "cliffhanger": "Under door twelve, a thin line of light goes out.",
-      "plate": {"title":"The empty shelf","text":"A lamp shines on a post beside the platform. Inside the dining car, a small table holds a vase of flowers. In carriage four, the shelf stands empty. The box that once sat there is gone, and the space is still waiting for it. Three of the four people have a clear story now, and only one of them still needs checking."},
+      "plate": { "title": "The empty shelf", "text": "A lamp shines on a post beside the platform. Inside the dining car, a small table holds a vase of flowers. In carriage four, the shelf stands empty. The box that once sat there is gone, and the space is still waiting for it. Three of the four people have a clear story now, and only one of them still needs checking." },
       "pages": [
         {
           "wheel": "IRGKWNO",
-          "text": "Jonas was {WORKING} on his homework in his bed in carriage eight. He told me he was going to a {ROWING} camp in Kalden. He had no money {OWING} to anyone, and he tried to {WRING} water out of his wet gloves. Elsa locked the gate between carriages seven and eight at half past ten, and the key stayed in her pocket all night.",
+          "text": "Jonas was {WORKING} on his homework in his bed in carriage eight. He told me he was going to a {ROWING} camp in Kalden, where he would learn to move a small boat on the water. He had paid every bill, so he had no money {OWING} to anyone. His gloves were dripping, so he tried to {WRING} the water out of them. Elsa locked the gate between carriages seven and eight at half past ten, and the key stayed in her pocket all night.",
           "words": {
             "WORKING": { "type": "verb", "def": "Doing a job or a task.", "ex": "She is working on a letter to her sister.", "pl": "pracował, pracowała" },
             "ROWING": { "type": "noun", "def": "The sport of moving a small boat with long oars.", "ex": "Rowing on the lake is good exercise.", "pl": "wioślarstwo" },
@@ -340,7 +340,7 @@
         },
         {
           "wheel": "ESLATNT",
-          "text": "In the dining car, Oskar Pell opened his black case, lined with dark green felt, to show me a tuning fork. He is a shy piano tuner, and he has great {TALENTS} with sound. He goes to Kalden to tune the old town hall piano. I copied the {LATEST} train times onto the {SLATE} board. Mrs Lind said her box was always in a poor {STATE}, and its tune was never quite true.",
+          "text": "In the dining car, Oskar Pell opened his black case, lined with dark green felt, to show me a tuning fork. He is a shy piano tuner, and he has great {TALENTS} for sound, many special gifts. He goes to Kalden to tune the old town hall piano. The list of train times had changed again, so I copied the {LATEST} times onto the small {SLATE} board by the door, in chalk. Mrs Lind said her box was always in a poor {STATE}, or condition, old and worn, and its tune was never quite true.",
           "words": {
             "TALENTS": { "type": "noun", "def": "Natural skills that a person is good at.", "ex": "She has many talents, and music is one of them.", "pl": "talenty, uzdolnienia" },
             "LATEST": { "type": "adjective", "def": "The newest; the most recent.", "ex": "Have you heard the latest news?", "pl": "najnowszy, ostatni" },
@@ -373,7 +373,7 @@
         },
         {
           "wheel": "LEGVANI",
-          "text": "I was {LEAVING} the dining car at three in the morning. Pavel had {GIVEN} me a {NAVEL} orange for Mrs Lind, so I walked to carriage four. I stood at an {ANGLE} by the window, and I heard one soft, steady note. Then came a tiny, slow tune from near compartment twelve, and I smelled a little machine oil.",
+          "text": "I was just {LEAVING} the dining car at three in the morning. Pavel had {GIVEN} me an orange for Mrs Lind, a sweet {NAVEL} orange with a small mark on top, so I walked to carriage four. I leaned at an {ANGLE} by the window, so I could hear better. Then I heard one soft, steady note, and a tiny, slow tune came from near compartment twelve. I smelled a little machine oil.",
           "words": {
             "LEAVING": { "type": "verb", "def": "Going away from a place.", "ex": "We are leaving the house at eight.", "pl": "w trakcie opuszczania" },
             "GIVEN": { "type": "verb", "def": "Past form of give: handed something to someone.", "ex": "She has given me a warm scarf.", "pl": "dany, podarowany" },
@@ -409,11 +409,11 @@
     {
       "intro": "It is the last night on the Snowline Sleeper. You feel the train slow down as it climbs the final hill before Kalden. Outside, the snow glows blue in the early dark. Inside, the carriages are warm and quiet. For four nights you have walked up and down the train. You have listened to every story and checked every shelf. Mrs Lind still hopes to find her music box before her sister's birthday party. Tonight you will sit down with your logbook and put the pieces in order. There is no need to rush. The answer is nearer than you think, and it may be a kind one.",
       "cliffhanger": "The mountains turn gold, and the answer is clear.",
-      "plate": {"title":"The last clue","text":"The black case from the dining car sits on a seat in carriage four, with its handle up. Beside it, a tuning fork and a small brass screw lie on the floor. A green thread hangs from the shelf. Far ahead, the spire of Kalden church rises above the hills. You have seen all these pieces before, and now they fit together."},
+      "plate": { "title": "The last clue", "text": "The black case from the dining car sits on a seat in carriage four, with its handle up. Beside it, a tuning fork and a small brass screw lie on the floor. A green thread hangs from the shelf. Far ahead, the spire of Kalden church rises above the hills. You have seen all these pieces before, and now they fit together." },
       "pages": [
         {
           "wheel": "EPDSETI",
-          "text": "{DESPITE} the cold, I walked up the train once more before dawn. Outside door 12, I {SPIED} a small metal screw on the carpet. Mrs Lind said it matched the screws in her music box. I did not think anyone had done it out of {SPITE}. The train was slow because the hill was very {STEEP}.",
+          "text": "I was tired, but I walked up the train once more before dawn, {DESPITE} the bitter cold. Outside door 12, I {SPIED} a small metal screw on the carpet. It caught the light of my lamp. Mrs Lind said it matched the screws in her music box. I did not think anyone had done it out of {SPITE}, just to be unkind. The train was slow because the hill was very {STEEP}.",
           "words": {
             "DESPITE": { "type": "preposition", "def": "Even though something is difficult or unpleasant.", "ex": "She went swimming despite the rain.", "pl": "mimo, pomimo" },
             "SPIED": { "type": "verb", "def": "Saw something small that was hard to notice.", "ex": "She spied a bird high in the tree.", "pl": "dostrzegł, dostrzegła" },
@@ -446,7 +446,7 @@
         },
         {
           "wheel": "MEPSOIR",
-          "text": "Mrs Lind made me a {PROMISE} that she would not be cross. I did not want to {IMPOSE} on her, so I kept my questions short. Her {PRIME} concern was to give the box to Maren. I thought about the green thread, the screw and the soft note at three. Far ahead, I saw the {SPIRE} of Kalden church.",
+          "text": "Mrs Lind made me a {PROMISE} that she would not be cross. I did not want to {IMPOSE} on her and be a trouble to her, so I kept my questions short. Her {PRIME} concern was to give the box to Maren, before anything else. I thought about the green thread, the screw and the soft note at three. Far ahead, I saw the tall, pointed {SPIRE} of Kalden church.",
           "words": {
             "PROMISE": { "type": "noun", "def": "A statement that you will certainly do something, or not do it.", "ex": "He made a promise to call every day.", "pl": "obietnica, przyrzeczenie" },
             "IMPOSE": { "type": "verb", "def": "To ask someone for time or help when it may be a problem for them.", "ex": "I do not want to impose on my friends.", "pl": "narzucać się, sprawiać kłopot" },
@@ -479,7 +479,7 @@
         },
         {
           "wheel": "SSONAIP",
-          "text": "An old stone bridge {SPANS} the river as we pull into Kalden. The warm tea room at the station is an {OASIS} after the cold night. Oskar Pell is a {PIANO} tuner, and sound is his great {PASSION}. His black case is lined with dark green felt, and the thread on the shelf was green too.",
+          "text": "An old stone bridge {SPANS} the river, from one bank to the other, as we pull into Kalden. The warm tea room at the station is a calm {OASIS} after the cold night. Oskar Pell is a {PIANO} tuner, and sound is his great {PASSION}. His black case is lined with dark green felt, and the thread on the shelf was green too.",
           "words": {
             "SPANS": { "type": "verb", "def": "Goes from one side of something to the other.", "ex": "A long bridge spans the lake.", "pl": "przecina, rozciąga się nad" },
             "OASIS": { "type": "noun", "def": "A quiet, pleasant place in a hard or busy place.", "ex": "The little garden was an oasis in the city.", "pl": "oaza" },
