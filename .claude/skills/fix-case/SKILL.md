@@ -13,7 +13,7 @@ description: Make one existing Gudnajtka case easier to read and solve - rewrite
 
 ## Steps (one case, id `<id>`)
 
-Find the next case: the "Guessability fix" list in `docs/ROADMAP.md` names the done ones; take the first case of `cases/index.json` that is not done.
+Find the next case: the first row marked "to fix" in the local log `drafts/fix-case-log.md` (git-ignored; one row per case in play order, with the fixed / to-fix counts at the top). If the log is missing, rebuild it from `cases/index.json` and the "Guessability fix" list in `docs/ROADMAP.md`.
 
 1. **Baseline test.** One Haiku agent: "Working directory: <repo>. Follow .claude/skills/fix-case/_brief-guess.md exactly. Case: cases/<id>.json. Guess file: <scratchpad>/guess0-<id>.txt". Then run `node tools/wordkit.mjs score cases/<id>.json <file>`. Note the %. (Already 80%+ with no weak page: tell the user and only polish what they point to.)
 2. **Rewrite.** One Haiku agent: "Working directory: <repo>. Read .claude/skills/fix-case/_brief-rewrite.md and follow it exactly for case id <id> (cases/<id>.json, output drafts/rewrite/<id>.json)." Its report lists weak anchors.
@@ -27,7 +27,7 @@ Find the next case: the "Guessability fix" list in `docs/ROADMAP.md` names the d
    ```
    Simplify any rare word in the new text (or add it to the case `glossary` with B1 `def` and accurate Polish `pl`).
 6. **Re-test** with a NEW Haiku guesser (never one that saw the text): guess file `<scratchpad>/guess1-<id>.txt`, then `score`. Below 80% or a page with 2+ misses: rewrite only the missed sentences yourself or send the misses (`page: WORD, guessed X`) to the rewrite agent with SendMessage, retext, and test once more with another fresh guesser. Stop after that and report what is still weak.
-7. **Record:** add `<id> (before% → after%)` to the "Guessability fix" list in `docs/ROADMAP.md`. Commit: `<id>: guessable blanks, plainer page text (blind test X% → Y%)`.
+7. **Record:** in `drafts/fix-case-log.md` set the case row to "fixed" with its scores and date, and update the "Fixed: X of N. To fix: Y." line. Add `<id> (before% → after%)` to the "Guessability fix" list in `docs/ROADMAP.md`. Tell the user the new counts. Commit: `<id>: guessable blanks, plainer page text (blind test X% → Y%)`.
 8. **Release** (per batch of fixed cases, when the user says so): bump `APP_VERSION` in `sw.js` (patch), `node --test tests/*.test.mjs`, `node tools/check-cases.mjs`, commit, push to `main`.
 
 ## Tools (in `tools/wordkit.mjs`)
