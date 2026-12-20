@@ -76,6 +76,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - allotment (first letter 65% → 90%)
    - smokehouse (first letter 68% → 87%)
    - clockshop (first letter 67% → 83%)
+   - mobilelibrary (first letter 70% → 83%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
