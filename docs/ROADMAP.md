@@ -64,6 +64,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - postoffice (first letter 77% → 80%)
    - pottery (first letter 73% → 78%)
    - quilt (first letter 68% → 82%)
+   - pier (first letter 72% → 87%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
