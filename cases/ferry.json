@@ -15,11 +15,11 @@
     {
       "intro": "You stand on the pier at Hollin Island in the warm evening. The water is calm, and the sky is turning pink and gold. Kit, the young deckhand of the little ferry Marigold, hurries up to you with a worried face. A parcel meant for Mr Finn went missing somewhere on the crossing, and Kit wants your help. He hands you his logbook, where he writes down everything that happens on board. Four people were on or near the back deck. You open the first page and begin to read, slowly. Around you the lights come on, one by one, and they shine on the water. Everything feels quiet and settled, and there is still time to read.",
       "cliffhanger": "By the bench on the back deck, I find a little flour on the boards.",
-      "plate": {"title":"The ferry at the pier","text":"The little ferry Marigold rests beside the wooden pier. The water is calm and wide, with small waves washing against the hull. A low cabin sits on the deck, and its two windows glow warm and yellow. A tall wheelhouse rises above them. Nothing else has happened yet. The evening is quiet, and the boat is waiting."},
+      "plate": { "title": "The ferry at the pier", "text": "The little ferry Marigold rests beside the wooden pier. The water is calm and wide, with small waves washing against the hull. A low cabin sits on the deck, and its two windows glow warm and yellow. A tall wheelhouse rises above them. Nothing else has happened yet. The evening is quiet, and the boat is waiting." },
       "pages": [
         {
           "wheel": "RTEASE",
-          "text": "The little ferry Marigold left the mainland at seven in {EASTER} week. The evening was warm. Passengers came on board to {REST} after a day in the shops, and some of them began to {STARE} at the water. The captain liked to {TEASE} me about my knots.",
+          "text": "The little ferry Marigold left the mainland at seven, in the busy {EASTER} holiday week. The evening was warm and calm. Passengers came on board to {REST} after a long day of shopping. Some of them began to {STARE} at the water. The captain liked to {TEASE} me about my knots, but he was always kind.",
           "words": {
             "EASTER": { "type": "noun", "def": "A spring holiday in March or April, when many people have a week off.", "ex": "We visited our grandparents at Easter.", "pl": "Wielkanoc, tydzień wielkanocny" },
             "REST": { "type": "verb", "def": "To relax and stop working or moving for a while.", "ex": "After the long walk, we sat down to rest.", "pl": "odpoczywać, wypoczywać" },
@@ -52,7 +52,7 @@
         },
         {
           "wheel": "GLADER",
-          "text": "A {LARGE} grey post bag lay under the bench at the back of the deck. Inside were letters and one flat parcel in brown paper, tied with red string. The sun {GLARED} off the water as we crossed. Mia Dale, who is six, told me she got the top {GRADE} in her spelling test. She hopes to dance in the {GLADE} of trees behind the harbour tomorrow.",
+          "text": "A {LARGE} grey post bag lay under the bench at the back of the deck, bigger than a small travel bag. Inside were letters and one flat parcel in brown paper, tied with red string. The sun was so bright that it {GLARED} off the water as we crossed. Mia Dale, who is six, got full marks and the top {GRADE} in her spelling test. She hopes to dance tomorrow in a {GLADE}, a small open space among the trees behind the harbour.",
           "words": {
             "LARGE": { "type": "adjective", "def": "Big in size or amount.", "ex": "She ordered a large cup of coffee.", "pl": "duży, wielki" },
             "GLARED": { "type": "verb", "def": "Shone with a harsh, bright light that hurts the eyes.", "ex": "The lamp glared in my eyes all night.", "pl": "razić, lśnić ostro" },
@@ -85,7 +85,7 @@
         },
         {
           "wheel": "EVHLSA",
-          "text": "The galley door opens onto the back deck, right beside the bag. Freya cut a loaf in {HALVES} and gave one half to the crew. A dog waited by the door on its {LEASH}. Clara came by to {HAVE} a cup of tea. Mr Finn joked that tomorrow was a day like any other. He would not even {SHAVE}.",
+          "text": "The galley door opens onto the back deck, right beside the bag. Freya cut a loaf into two same-sized {HALVES} and gave one to the crew. A dog waited by the door, pulling on its {LEASH}. Clara came by and asked to {HAVE} a cup of tea. Mr Finn joked that tomorrow was a day like any other, so he would not even {SHAVE} his beard.",
           "words": {
             "HALVES": { "type": "noun", "def": "Two equal parts of something.", "ex": "We split the apple into halves.", "pl": "połówki, połowy" },
             "LEASH": { "type": "noun", "def": "A strap or chain used to lead a dog.", "ex": "Please keep your dog on a leash in the park.", "pl": "smycz" },
@@ -111,11 +111,11 @@
     {
       "intro": "The lanterns are lit along the pier, and the island glows softly in the dusk. You stand beside Kit while he counts the post bag again, slowly, one parcel at a time. The count is the same as before. One parcel is missing. Kit closes the bag and looks at the dark water. He asks you to think about something simple: who could reach the back deck while the ferry crossed? You nod and open the logbook. The air smells of salt and warm bread. Nobody is in a hurry tonight. You read page by page, and the lights move gently on the water.",
       "cliffhanger": "Felix says his sketchbook may know something nobody saw.",
-      "plate": {"title":"Lanterns and a post bag","text":"Lanterns now light the pier, one on each wooden post. On the back deck lies a grey post bag, its string loose. Beside the deck stands a small galley with a glowing window and a chimney. This is where the parcel went missing. Everything is still calm, and the lanterns stay lit over the water."},
+      "plate": { "title": "Lanterns and a post bag", "text": "Lanterns now light the pier, one on each wooden post. On the back deck lies a grey post bag, its string loose. Beside the deck stands a small galley with a glowing window and a chimney. This is where the parcel went missing. Everything is still calm, and the lanterns stay lit over the water." },
       "pages": [
         {
           "wheel": "LEFITRS",
-          "text": "At the pier I counted the bag again, and it was one parcel short. I tried to {STIFLE} a yawn. Many people waited for the island's old spring {RITES}, a kind of ceremony, and they lit lanterns along the pier. At seven, Freya had carried ten {LITRES} of milk across the back deck. Her coffee {FILTER} was still wet on the shelf.",
+          "text": "At the pier I counted the bag again, and it was one parcel short. I put my hand over my mouth to {STIFLE} a yawn. Many people came for the island's old spring {RITES}, a kind of ceremony, and they lit lanterns along the pier. At seven, Freya carried ten {LITRES} of milk in two heavy cans across the back deck. Her paper coffee {FILTER} was still wet, because she had just rinsed it under the tap.",
           "words": {
             "STIFLE": { "type": "verb", "def": "To stop yourself from doing something, like a yawn or a laugh.", "ex": "He tried to stifle a laugh in the quiet room.", "pl": "powstrzymać, stłumić" },
             "RITES": { "type": "noun", "def": "Special actions that people do at a certain time, often for old customs.", "ex": "The village still keeps its old summer rites.", "pl": "obrzędy, rytuały" },
@@ -148,7 +148,7 @@
         },
         {
           "wheel": "ARTLTSI",
-          "text": "The captain stood at the wheel the whole crossing, and patience is one of his best {TRAITS}. At half past seven I stood beside him in the narrow channel until we docked. The Marigold left long white {TRAILS} of foam, and Freya had put a tray of jam {TARTS} on the shelf. The old signal post by the channel stands on one tall {STILT} of wood.",
+          "text": "The captain stood at the wheel the whole crossing. He is calm and patient, and that is one of his best {TRAITS}. At half past seven I stood beside him in the narrow channel until we docked. The Marigold left long white {TRAILS} of foam behind her as she moved. Freya had put a tray of jam {TARTS} on the shelf. The old signal post by the channel stands above the water on one tall wooden {STILT}.",
           "words": {
             "TRAITS": { "type": "noun", "def": "Parts of a person's character.", "ex": "Kindness is one of her best traits.", "pl": "cechy charakteru, cechy" },
             "TRAILS": { "type": "noun", "def": "Long lines that something leaves behind it.", "ex": "The plane left white trails in the sky.", "pl": "smugi, ślady" },
@@ -181,7 +181,7 @@
         },
         {
           "wheel": "ERCRATE",
-          "text": "I searched the whole boat, but I found no {TRACE} of the parcel. Clara was upset. She has had a long {CAREER} as the island postwoman. On the green, men began to {ERECT} a big white tent. Felix said he wanted to {CREATE} a painting of the harbour at night.",
+          "text": "I searched the whole boat, but I found no {TRACE} of the parcel, not even a torn piece of paper. Clara was upset. She has had a long {CAREER} as the island postwoman, and she has never lost a parcel. On the green, men began to {ERECT} a big white tent with long poles and ropes. Felix, the painter, said he wanted to {CREATE} a painting of the harbour at night.",
           "words": {
             "TRACE": { "type": "noun", "def": "A small sign that someone or something was there.", "ex": "There was no trace of the cat in the garden.", "pl": "ślad" },
             "CAREER": { "type": "noun", "def": "The work that a person does for many years of their life.", "ex": "She had a long career as a teacher.", "pl": "kariera, praca zawodowa" },
@@ -217,11 +217,11 @@
     {
       "intro": "The evening is calm on the pier at Hollin. The lights of the Marigold shine on the dark water. You sit beside Felix Moss on an old wooden bench. He is a painter who draws everything he sees. On his knees he opens his sketchbook, and he turns the pages slowly, one by one. Every drawing has the time and date written at the top. The breeze is soft, and the boats rock gently in the harbour. Kit is nearby, writing in the logbook. Nobody is in a hurry tonight. Felix smiles and says that his pictures always tell the truth. The sky turns soft pink above the green, and the day is slowly ending.",
       "cliffhanger": "Clara says she sat in the cabin all evening, and Mrs Dale is waiting to speak.",
-      "plate": {"title":"The green hill and bench","text":"Behind the harbour, a green hill rises under a pale sky. Two trees stand on its slope. A wooden bench sits on the pier, and a bicycle rests close by. Felix often sits here to draw. Every picture he makes has the date and time written at the top. The day is slowly ending, and the pier is quiet."},
+      "plate": { "title": "The green hill and bench", "text": "Behind the harbour, a green hill rises under a pale sky. Two trees stand on its slope. A wooden bench sits on the pier, and a bicycle rests close by. Felix often sits here to draw. Every picture he makes has the date and time written at the top. The day is slowly ending, and the pier is quiet." },
       "pages": [
         {
           "wheel": "OLLNGAS",
-          "text": "Felix carried two {GALLONS} of white paint for a sign on the green. He walked {ALONG} the back deck at seven, with his sketchbook open. Every page has the time and date at the top. Clara's van has a {SLOGAN} on its door: Every letter finds a home. Mr Finn had been to the hair {SALON} that afternoon.",
+          "text": "Felix carried two {GALLONS} of white paint, in big tins, for a sign on the green. He walked {ALONG} the back deck at seven, with his sketchbook open. Every page has the time and date at the top. Clara's van has a {SLOGAN}, a short line painted on its door: Every letter finds a home. Mr Finn had his hair cut at the hair {SALON} that afternoon.",
           "words": {
             "GALLONS": { "type": "noun", "def": "A unit for measuring liquids, such as paint or water.", "ex": "We needed two gallons of water for the plants.", "pl": "galon" },
             "ALONG": { "type": "preposition", "def": "From one end of something to the other, following its length.", "ex": "We walked along the river after dinner.", "pl": "wzdłuż" },
@@ -247,7 +247,7 @@
         },
         {
           "wheel": "SLDEADR",
-          "text": "Felix climbed two {LADDERS} to the top deck, where the light was best. From there he could see the whole back deck and the bag. His bicycle, left near the bench, had a wet {SADDLE}. The parcel label was printed on a {LASER} printer, neat and black. Clara would {DREAD} telling Mr Finn that his parcel was lost.",
+          "text": "Felix climbed up two {LADDERS} to the top deck, where the light was best. From there he could see the whole back deck and the bag. His bicycle, left near the bench, had a wet {SADDLE}, the seat where the rider sits. The parcel label was printed on a {LASER} printer, neat and black. Clara was unhappy about it, because she would {DREAD} telling Mr Finn that his parcel was lost.",
           "words": {
             "LADDERS": { "type": "noun", "def": "A frame with steps, used to climb up to a high place.", "ex": "He needed a ladder to change the light bulb.", "pl": "drabiny" },
             "SADDLE": { "type": "noun", "def": "The seat on a bicycle or a horse, where you sit.", "ex": "The saddle of my bike is too high.", "pl": "siodełko, siodło" },
@@ -280,7 +280,7 @@
         },
         {
           "wheel": "ALPNDTE",
-          "text": "Felix's drawing for half past seven shows the bag and the flat parcel with red string. He {PLANTED} himself on his folding chair at the rail, then {TAPED} a loose page back in. From 7.32 he drew Mr Finn at the front, next to a bicycle with a bent {PEDAL}, until the ferry reached the pier. Mr Finn, who had a {DENTAL} check at the dentist that week, says Felix drew him the whole time.",
+          "text": "Felix's drawing for half past seven shows the bag and the flat parcel with red string. He sat on his folding chair at the rail, with his feet {PLANTED} flat on the deck, not moving. Then he {TAPED} a loose page back into his sketchbook, using sticky tape. From 7.32 until the ferry reached the pier, he drew Mr Finn at the front, next to a bicycle with a bent {PEDAL}, the part you push with your foot. Mr Finn, who had a {DENTAL} check at the dentist that week, says Felix drew him the whole time.",
           "words": {
             "PLANTED": { "type": "verb", "def": "Past tense of plant: put something in a place and leave it there.", "ex": "She planted tulips in the garden last spring.", "pl": "postawił, osadził" },
             "TAPED": { "type": "verb", "def": "Past tense of tape: stuck something down with sticky tape.", "ex": "He taped the box shut before the trip.", "pl": "przykleił (taśmą)" },
@@ -316,11 +316,11 @@
     {
       "intro": "It is late on the Marigold, and the cabin is quiet. You sit with Kit, the deckhand, in the covered seats near the door. Kit has his logbook open on his knee, and he writes slowly and neatly. Mrs Dale sits beside her small daughter Mia. Mia holds her toy hare and tries hard to stay awake. Outside, the sea hums softly against the hull. Kit wants to write down who was in this cabin during the crossing. You lean back and listen. Nothing needs to be rushed tonight. Each fact goes onto the page, one by one, and the little lamp glows steady above you.",
       "cliffhanger": "Mia whispers that she saw something under a tea towel.",
-      "plate": {"title":"Moon over the cabin","text":"The moon rises above the island, and two stars shine near it. A small lamp glows beside the cabin, where a bench waits under the window. On the back deck, a tray stands on a low stand, covered with a cloth. The night is calm and still. Everything on the boat is resting now."},
+      "plate": { "title": "Moon over the cabin", "text": "The moon rises above the island, and two stars shine near it. A small lamp glows beside the cabin, where a bench waits under the window. On the back deck, a tray stands on a low stand, covered with a cloth. The night is calm and still. Everything on the boat is resting now." },
       "pages": [
         {
           "wheel": "CARTPHE",
-          "text": "Clara sat in the cabin from the start of the crossing. She read a {CHAPTER} aloud to Mia while I watched the water. The old red {CARPET} was soft under my boots. Mia {CREPT} to the cabin door once to see the lights, and a {PATCH} of sunset shone on the window.",
+          "text": "Clara sat in the cabin from the start of the crossing. She read one {CHAPTER} of a story book aloud to Mia, while I watched the water. The old red {CARPET} on the cabin floor was soft under my boots. Mia {CREPT} quietly, on tiptoe, to the cabin door once, to see the lights. A bright {PATCH} of sunset shone through the window.",
           "words": {
             "CHAPTER": { "type": "noun", "def": "One part of a book, with its own number or title.", "ex": "She read the first chapter before bed.", "pl": "rozdział" },
             "CARPET": { "type": "noun", "def": "A thick floor covering made of soft material.", "ex": "Our bedroom has a blue carpet.", "pl": "dywan, wykładzina" },
@@ -353,7 +353,7 @@
         },
         {
           "wheel": "NSEALDT",
-          "text": "Mrs Dale said Clara never left the cabin, from the start to the last rope. Golden light {SLANTED} across the water as we came in. Freya had baked forty rolls with {SALTED} butter, twice as many as usual. A {STAND} by the wall held a big tray under a cloth, and Clara's green {SEDAN} waited on the pier.",
+          "text": "Mrs Dale said Clara never left the cabin, from the start to the last rope. The sun was low, so golden light {SLANTED} in a long, sideways line across the water as we came in. Freya had baked forty rolls with {SALTED} butter, twice as many as usual. A tall cake {STAND}, a table with a flat top, by the wall held a big tray under a cloth. Clara's green {SEDAN}, her car, waited on the pier.",
           "words": {
             "SLANTED": { "type": "adjective", "def": "Sloping, not straight up or flat.", "ex": "The roof is slanted, so the snow slides off.", "pl": "pochyły, ukośny" },
             "SALTED": { "type": "adjective", "def": "Having salt added to it.", "ex": "She likes salted nuts with her tea.", "pl": "solony" },
@@ -386,7 +386,7 @@
         },
         {
           "wheel": "SRISENU",
-          "text": "Freya is always up before {SUNRISE} to bake her bread. Tonight the moon had {RISEN} above the castle {RUINS}, and there were no {SIRENS}, only quiet. When I asked about the parcel, Freya wiped flour from her hands. She said she was in the galley all evening.",
+          "text": "Freya is always up before {SUNRISE}, when the sky is still dark, to bake her bread. Tonight the moon had {RISEN} slowly above the old castle {RUINS}, the broken walls on the hill. There were no police {SIRENS}, only quiet. When I asked about the parcel, Freya wiped flour from her hands. She said she was in the galley all evening.",
           "words": {
             "SUNRISE": { "type": "noun", "def": "The time in the morning when the sun first appears.", "ex": "We walked to the beach to see the sunrise.", "pl": "wschód słońca" },
             "RISEN": { "type": "verb", "def": "Past participle of rise: gone up or appeared above something.", "ex": "The bread has risen in the warm kitchen.", "pl": "wzniósł się, wzeszedł" },
@@ -415,7 +415,7 @@
     {
       "intro": "It is the last evening of your visit to Hollin, and the air is still and warm. The white tent on the green glows softly in the dark. Kit sits beside you on the pier with the logbook open on his knees. Tomorrow Mr Finn turns eighty, and the whole island is keeping a secret for him. You read the clues again, slowly and calmly. Each page brings back a small detail from the crossing. Nothing bad has happened, and nobody is in trouble. Behind you, the boat rocks gently against the pier. You turn the last pages with care, and you feel the answer come quietly into place.",
       "cliffhanger": "Freya looks at the old bread bin, and then she looks at you.",
-      "plate": {"title":"Tent and old bin","text":"On the back deck stands an old bread bin, and its lid has a small dent. A brown tea towel with orange spots lies beside it. A small parcel sits on top of the bin, tied with string. On the green, a warm tent glows in the dark, ready for a party. The picture is complete now, and the last piece fits in place."},
+      "plate": { "title": "Tent and old bin", "text": "On the back deck stands an old bread bin, and its lid has a small dent. A brown tea towel with orange spots lies beside it. A small parcel sits on top of the bin, tied with string. On the green, a warm tent glows in the dark, ready for a party. The picture is complete now, and the last piece fits in place." },
       "pages": [
         {
           "wheel": "YNOSEMK",
@@ -441,7 +441,7 @@
         },
         {
           "wheel": "IULSETG",
-          "text": "Mia saw the cook cross the back deck with a flat bundle. It was wrapped in a brown tea towel with orange spots, the {UGLIEST} one in the galley. Freya was a {GUEST} at Anna's wedding, and they were school friends. Anna phoned the galley last week, and she booked a hotel {SUITE} for a friend next month. Freya looked at the floor with a little {GUILT}.",
+          "text": "Mia saw the cook cross the back deck with a flat bundle. It was wrapped in a brown tea towel with big orange spots. It was the {UGLIEST} towel in the galley, and nobody liked it. Freya was invited as a {GUEST} to Anna's wedding, and they were school friends. Anna phoned the galley last week, and she booked a hotel {SUITE} for a friend next month. Freya looked at the floor with a little {GUILT}, as if she had done something wrong.",
           "words": {
             "UGLIEST": { "type": "adjective", "def": "The most unpleasant to look at.", "ex": "That is the ugliest hat I have ever seen.", "pl": "najbrzydszy, najbrzydsza" },
             "GUEST": { "type": "noun", "def": "A person who is invited to visit someone's home or an event.", "ex": "We had a guest for dinner.", "pl": "gość" },
@@ -474,7 +474,7 @@
         },
         {
           "wheel": "ORHENEW",
-          "text": "I searched the back deck and the cabin, but the parcel was {NOWHERE}. Freya keeps a {NEWER} bin for daily rolls, and an old one she never opens. I asked {WHERE} she had put the ginger cake for tomorrow, and she looked at the old bin. A grey {HERON} stood still on the pier, watching the water.",
+          "text": "I searched the back deck and the cabin, but the parcel was {NOWHERE} to be found. Freya keeps a {NEWER} bin for her daily rolls, and an old one that she never opens. I asked {WHERE} she had put the ginger cake for tomorrow, and she looked at the old bin. A grey {HERON}, a tall bird with long legs, stood still on the pier, watching the water.",
           "words": {
             "NOWHERE": { "type": "adverb", "def": "Not in any place.", "ex": "My keys are nowhere to be found.", "pl": "nigdzie" },
             "NEWER": { "type": "adjective", "def": "Made or bought more recently; not old.", "ex": "She bought a newer car last year.", "pl": "nowszy" },
