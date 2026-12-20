@@ -70,6 +70,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - brassband (first letter 77% → 87%)
    - tramdepot (first letter 70% → 90%)
    - windmill (first letter 75% → 87%)
+   - dairy (first letter 68% → 87%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
