@@ -73,6 +73,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - dairy (first letter 68% → 87%)
    - lifeboat (first letter 63% → 88%)
    - ironmonger (first letter 58% → 85%)
+   - allotment (first letter 65% → 90%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
