@@ -66,6 +66,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - quilt (first letter 68% → 82%)
    - pier (first letter 72% → 87%)
    - chimes (first letter 73% → 87%)
+   - badger (first letter 73% → 92%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
