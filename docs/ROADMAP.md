@@ -68,6 +68,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - chimes (first letter 73% → 87%)
    - badger (first letter 73% → 92%)
    - brassband (first letter 77% → 87%)
+   - tramdepot (first letter 70% → 90%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
