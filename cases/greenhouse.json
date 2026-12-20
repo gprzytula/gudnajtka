@@ -15,11 +15,11 @@
     {
       "intro": "It is late February, and the evening air outside Linden Park is cold and still. You are the night gardener. Each night you check the heating in the big glasshouse, and you walk slowly along the benches. Tonight is special, because the Moon Orchid has a large pale bud. It may open for the first time in nine years. Four people care for this orchid: Mr Roe, the head gardener; Priya, a plant scientist; Tomasz, who runs the park cafe; and Greta, a shy and kind volunteer. You make a cup of tea and begin your round. The glass is warm, the lights are low, and the plants are quiet. Everything is calm and in its place.",
       "cliffhanger": "By the corner window, a thin line of soil and bark leads away across the floor.",
-      "plate": {"title":"The glasshouse at night","text":"The big glasshouse stands low and warm beside the park. A single lamp glows inside, where the heating holds at twenty degrees. The glass is dark and calm, and the plants are quiet. Somewhere in there, the Moon Orchid waits for its bud to open."},
+      "plate": { "title": "The glasshouse at night", "text": "The big glasshouse stands low and warm beside the park. A single lamp glows inside, where the heating holds at twenty degrees. The glass is dark and calm, and the plants are quiet. Somewhere in there, the Moon Orchid waits for its bud to open." },
       "pages": [
         {
           "wheel": "THRSAC",
-          "text": "I checked the heating {CHART} by the front door, and it said 20 degrees. My apron was stiff with {STARCH}. I carried the {TRASH} of dry leaves outside. Later came a small {CRASH} of clay pots, but it was only a pot that had rolled off a shelf. The orchid had a big pale bud, due to open this week.",
+          "text": "I checked the heating {CHART} by the front door, and it said 20 degrees. It was a sheet of lines and numbers. I had washed my apron with {STARCH}, so it was stiff. I swept the dry leaves into a bag and took the {TRASH} outside. Later I heard a loud {CRASH}, but it was only a clay pot that had rolled off a shelf. The orchid had a big pale bud, due to open this week.",
           "words": {
             "CHART": { "type": "noun", "def": "A sheet with lines, pictures or numbers that shows information.", "ex": "The chart shows the bus times for the week.", "pl": "wykres, tabela" },
             "STARCH": { "type": "noun", "def": "A white powder mixed with water to make cloth stiff.", "ex": "She put a little starch in the sheets.", "pl": "krochmal" },
@@ -49,7 +49,7 @@
         },
         {
           "wheel": "DNAELI",
-          "text": "At midnight I walked through the glasshouse alone. The warm, damp air was {IDEAL} for orchids. The shelves were {LINED} with pots, and every bench was {LADEN} with plants, except the eighth. On the post by that bench, a notice was {NAILED}: \"Moon Orchid, Mr Roe only. Please do not touch.\"",
+          "text": "At midnight I walked through the glasshouse alone. The warm, damp air was perfect and {IDEAL} for orchids. The shelves along both walls were {LINED} with pots. Every bench was so full that it was {LADEN} with plants, except the eighth. On the wooden post by that bench, a notice was {NAILED} up: 'Moon Orchid, Mr Roe only. Please do not touch.'",
           "words": {
             "IDEAL": { "type": "adjective", "def": "The best or perfect for a purpose.", "ex": "Sunny weather is ideal for a picnic.", "pl": "idealny, najlepszy" },
             "LINED": { "type": "verb", "def": "Covered the inside or the edge of something.", "ex": "Tall trees lined the road to the lake.", "pl": "wyłożony, ustawiony wzdłuż" },
@@ -82,7 +82,7 @@
         },
         {
           "wheel": "SARTIT",
-          "text": "A poster by a local {ARTIST} showed the Moon Orchid. I climbed the narrow {STAIR} to the upper floor and looked down. At dawn I will {START} a list of key holders. Mr Roe's best {TRAIT} is his care for plants. The corner door was shut, but it was not locked.",
+          "text": "A poster by a local {ARTIST} showed a painting of the Moon Orchid. I climbed the narrow {STAIR}, step by step, to the upper floor and looked down. At dawn I will {START} with a list of key holders. Mr Roe is patient and kind with every plant, and that is his best {TRAIT}. The corner door was shut, but it was not locked.",
           "words": {
             "ARTIST": { "type": "noun", "def": "A person who makes paintings, drawings or other art.", "ex": "The artist sold three paintings at the fair.", "pl": "artysta, malarz" },
             "STAIR": { "type": "noun", "def": "One step, or a set of steps inside a building.", "ex": "The old stair creaked under my feet.", "pl": "schody, stopień" },
@@ -109,11 +109,11 @@
     {
       "intro": "It is morning in Linden Park, and the glasshouse is warm and quiet. You checked the heating before dawn, and the chart by the front door still says 20 degrees. The Moon Orchid is still missing. The people who care for it will come to talk to you, one by one, and you will listen to each of them with patience. You sit down with your logbook open and a cup of tea beside it. The air smells of wet earth. Nothing is rushed, and the morning light is gentle on the glass.",
       "cliffhanger": "The thermometer at the corner bench shows a cold number.",
-      "plate": {"title":"Stones and a small hut","text":"A pond lies still at the edge of the lawn, with small ripples on its water. A stone path runs past it to a little potting hut. The hut has a plain door and a small dark window. Everything here is tidy, and nothing seems out of place yet."},
+      "plate": { "title": "Stones and a small hut", "text": "A pond lies still at the edge of the lawn, with small ripples on its water. A stone path runs past it to a little potting hut. The hut has a plain door and a small dark window. Everything here is tidy, and nothing seems out of place yet." },
       "pages": [
         {
           "wheel": "LRASTET",
-          "text": "Mr Roe came in at seven. Tomasz usually brings sweet {TREATS} for the staff, but Mr Roe did not touch them, and he said they were not to his {TASTE}. A loose pane in the corner window began to {RATTLE} in the wind. At {LEAST} twenty people saw him sing in the choir until ten last night. His neighbour saw his light on at home until midnight, and his big boots, size twelve, stood by the door.",
+          "text": "Mr Roe came in at seven. Tomasz usually brings sweet {TREATS}, such as cakes and biscuits, for the staff. But Mr Roe did not eat them, because sweet food was not really his {TASTE}. A loose pane in the corner window began to {RATTLE} in the wind. At {LEAST} twenty people saw him sing in the choir until ten last night. His neighbour saw his light on at home until midnight, and his big boots, size twelve, stood by the door.",
           "words": {
             "TREATS": { "type": "noun", "def": "A sweet food or a small gift that you enjoy.", "ex": "The children got a treat after school.", "pl": "przysmak, słodycz" },
             "TASTE": { "type": "noun", "def": "What a person likes or enjoys.", "ex": "This blue jacket is not really to my taste.", "pl": "gust, upodobanie" },
@@ -146,7 +146,7 @@
         },
         {
           "wheel": "NPLATER",
-          "text": "Priya came at nine, in her grey coat, and called the Moon Orchid the {PARENT} plant of her whole study. She said the bud was like a tiny {PLANET}, full of life. The park pavilion is a {RENTAL} place for parties, and Tomasz cooked there on the night the orchid went missing. Tomasz also left a {PLATE} of cakes by the door. The orchid needs a steady 20 degrees; below 16, the bud may drop.",
+          "text": "Priya came at nine, in her grey coat. She called the Moon Orchid the {PARENT} plant of her whole study, because all her new plants came from it. She said the bud was like a tiny {PLANET}, a big round world in space. The park pavilion is a {RENTAL} place that people pay to hire for parties. Tomasz cooked there on the night the orchid went missing, and he left a {PLATE} of cakes by the door. The orchid needs a steady 20 degrees; below 16, the bud may drop.",
           "words": {
             "PARENT": { "type": "noun", "def": "The plant that new plants grow from.", "ex": "The parent plant has three young shoots.", "pl": "roślina macierzysta" },
             "PLANET": { "type": "noun", "def": "A large round object in space that moves around a star.", "ex": "Earth is a planet that moves round the sun.", "pl": "planeta" },
@@ -179,7 +179,7 @@
         },
         {
           "wheel": "HIESGTH",
-          "text": "I walked to the {EIGHTH} bench in the row, the one by the loose corner window. A low trolley stood in the shed, and its handle reached only to my {THIGHS}. Tomasz joked that the whole thing was a {HEIST} from a film, but he did not really smile. The empty bench was a sad {SIGHT}.",
+          "text": "I counted the benches along the row and walked to the {EIGHTH} one, by the loose corner window. A low trolley stood in the shed, its handle reaching only up to my {THIGHS}. Tomasz joked that the whole thing was a {HEIST}, like a film about thieves. The empty bench was a sad {SIGHT} to see.",
           "words": {
             "EIGHTH": { "type": "adjective", "def": "Number eight in a list or order.", "ex": "She finished eighth in the race.", "pl": "ósmy" },
             "THIGHS": { "type": "noun", "def": "The top part of your leg, between your hip and your knee.", "ex": "The water came up to her thighs.", "pl": "uda" },
@@ -213,11 +213,11 @@
     {
       "intro": "You follow the trail through the frosty morning, and the park is still and grey. Behind you, the glasshouse is warm and green, and the heating stands steady at twenty degrees. You take out your notebook and write down what you know so far. The orchid has gone, but its bark still lies in a thin line across the floor. Everyone here cares about the plant, and nobody wants it hurt. You hear the birds and the soft water of the pond. Take one step, then another. Whatever happened in the night, the answer lies somewhere along this path, and you have all the time you need.",
       "cliffhanger": "The marks reach the stone path, and the frost hides them.",
-      "plate": {"title":"The eighth bench","text":"Inside the glasshouse, a long bench holds rows of green plants. Near the end, a pot sits alone, and a pale bud rises from it. Beside it stands a notice on a post, asking people to leave the orchid alone. The eighth bench is the one that matters most."},
+      "plate": { "title": "The eighth bench", "text": "Inside the glasshouse, a long bench holds rows of green plants. Near the end, a pot sits alone, and a pale bud rises from it. Beside it stands a notice on a post, asking people to leave the orchid alone. The eighth bench is the one that matters most." },
       "pages": [
         {
           "wheel": "KNIRABG",
-          "text": "A dog was {BARKING} at the far gate, and my {BRAIN} was tired from the long search. Tomasz came by the glasshouse with a cup of tea and said he would {BRING} me a loaf made with {GRAIN}. He had cooked at the party in the pavilion until after midnight, with thirty guests round him.",
+          "text": "A dog was {BARKING} at the far gate, and my {BRAIN} was tired from thinking all night. Tomasz came by the glasshouse with a cup of tea. He said he would {BRING} me a loaf made from {GRAIN}, the seeds of wheat. He had cooked at the party in the pavilion until after midnight, with thirty guests round him.",
           "words": {
             "BARKING": { "type": "adjective", "def": "Making the short, loud sound that a dog makes.", "ex": "The barking dogs woke the whole street.", "pl": "szczekający, szczekanie" },
             "BRAIN": { "type": "noun", "def": "The organ inside your head that you use to think.", "ex": "Doing puzzles keeps your brain active.", "pl": "mózg" },
@@ -250,7 +250,7 @@
         },
         {
           "wheel": "RTASITN",
-          "text": "A thin line of bark led to the corner, and the marks showed the pot had gone in {TRANSIT} on a low trolley. The cold could {STRAIN} the bud, and that worried me. Priya had come in on the early {TRAIN} that morning. Mr Roe had cared for this plant for nine years, a long {STINT} of work.",
+          "text": "A thin line of bark led to the corner. The marks showed the pot had been moved in {TRANSIT} on a low trolley, away from its bench. The long cold trip could {STRAIN} the bud, putting too much stress on it and weakening it, and that worried me. Priya had come in on the early {TRAIN} that morning. Mr Roe had cared for this plant for nine years, one long {STINT}, a period of work, at the same job.",
           "words": {
             "TRANSIT": { "type": "noun", "def": "The movement of people or goods from one place to another.", "ex": "The parcel was in transit for a week.", "pl": "transport, w drodze" },
             "STRAIN": { "type": "verb", "def": "To make something work too hard, so that it is damaged.", "ex": "Carrying two heavy bags can strain your back.", "pl": "nadwyrężać, obciążać" },
@@ -283,7 +283,7 @@
         },
         {
           "wheel": "SIMSRPE",
-          "text": "The prints were small and flat, made by a shoe of size four, not by Mr Roe's big boots. I did not want to {IMPRESS} anyone; I only wanted to find the plant. The only {SPIES} in the frosty garden were two small birds. Priya had told the local {PRESS} that the bud would open this week. A small glass {PRISM} hung in the window and threw a rainbow across the wall.",
+          "text": "The prints were small and flat, made by a shoe of size four, not by Mr Roe's big boots. I did not want to {IMPRESS} anyone, to make them think well of me. I only wanted to find the plant. No secret {SPIES} were hiding in the frosty garden, watching me, only two small birds. Priya had told the local {PRESS}, the newspapers, that the bud would open this week, and a reporter would write it. A small glass {PRISM} hung in the window and threw a rainbow across the wall.",
           "words": {
             "IMPRESS": { "type": "verb", "def": "To make someone admire you or think well of you.", "ex": "She wanted to impress her teacher with neat work.", "pl": "zaimponować, zrobić wrażenie" },
             "SPIES": { "type": "noun", "def": "People who secretly watch others to find out information.", "ex": "In the film, two spies followed the man across the city.", "pl": "szpiedzy" },
@@ -310,11 +310,11 @@
     {
       "intro": "Morning light falls through the glass, and the glasshouse smells of wet earth and warm leaves. You know now that the orchid left on a low trolley, and that small flat shoes walked beside it. Mr Roe says he has something to show you at the front desk. It is the key book, where every borrowed key is written down. You also want to look at the corner window once more, in better light. You pour a cup of tea and sit with your thoughts. Outside, the frost is melting, and the pond is calm. There is no hurry. You open the logbook.",
       "cliffhanger": "Through the small window of the potting hut, a warm yellow glow shows.",
-      "plate": {"title":"The shed and the pier","text":"At the left of the park, a small wooden shed waits, and a low trolley is kept inside it. A little pier stretches out over the pond. Trees and bushes stand softly along the edge of the lawn. The path is quiet, but the morning has begun to feel careful."},
+      "plate": { "title": "The shed and the pier", "text": "At the left of the park, a small wooden shed waits, and a low trolley is kept inside it. A little pier stretches out over the pond. Trees and bushes stand softly along the edge of the lawn. The path is quiet, but the morning has begun to feel careful." },
       "pages": [
         {
           "wheel": "DEGEARS",
-          "text": "Mr Roe {GREASED} the corner door hinge last week, so it opens without a sound. He {AGREED} to show me the key book. Only Mr Roe and Greta had signed for the hut key, and Greta feeds the seedlings every Thursday. Priya was {EAGER} to help, and she showed me her 8.10 evening train ticket and told me about a video call with her lab until two. Then I wanted to {ERASE} the word MISSING from the whiteboard.",
+          "text": "Mr Roe {GREASED} the corner door hinge with oil last week, so it opens without a sound. When I asked to see the key book, he {AGREED} at once. Only Mr Roe and Greta had signed for the hut key, and Greta feeds the seedlings every Thursday. Priya was {EAGER}, full of wish to help, and she showed me her 8.10 evening train ticket. She also told me about a video call with her lab until two. Then I wanted to {ERASE} the word MISSING from the whiteboard.",
           "words": {
             "GREASED": { "type": "verb", "def": "Put oil or fat on something so that it moves easily.", "ex": "He greased the bicycle chain.", "pl": "nasmarował, naoliwił" },
             "AGREED": { "type": "verb", "def": "Said yes to something that someone asked.", "ex": "She agreed to help us move.", "pl": "zgodził się, zgodziła się" },
@@ -347,7 +347,7 @@
         },
         {
           "wheel": "EAMRLDE",
-          "text": "I found a thread of {EMERALD} green wool on the latch of the corner window. A plant {DEALER} had offered Mr Roe a lot of money for the orchid, but he said no. His only {DREAM} was to see it flower. The whole glasshouse was a quiet {REALM}, a world of warm air and green leaves.",
+          "text": "I found a thread of {EMERALD} green wool on the latch of the corner window. A plant {DEALER} offered to buy the orchid for a lot of money, but Mr Roe said no. His only {DREAM} was to see it flower, and he hoped for it every night. The whole glasshouse was a quiet {REALM} of its own, with warm air and green leaves.",
           "words": {
             "EMERALD": { "type": "adjective", "def": "Bright, deep green, like a jewel.", "ex": "She wore an emerald dress to the party.", "pl": "szmaragdowy, ciemnozielony" },
             "DEALER": { "type": "noun", "def": "A person whose job is to buy and sell things.", "ex": "The dealer sold old clocks and lamps.", "pl": "handlarz, sprzedawca" },
@@ -380,7 +380,7 @@
         },
         {
           "wheel": "NIETNOS",
-          "text": "There was {TENSION} in the staff room, and nobody spoke much. Tomasz, who plays {TENNIS} on Sundays, tried to make a joke, but nobody laughed. The hut boiler burns a {TONNE} of pellets a winter and keeps the hut at 20 degrees. The club keeps its blue blankets, with satin edges, in the office cupboard. I opened the door without any {NOISE}.",
+          "text": "The staff room was full of {TENSION}. Nobody spoke much. Tomasz, who plays {TENNIS} on Sundays, hitting a ball over a net, tried to make a joke, but nobody laughed. The hut boiler burns a {TONNE} of pellets each winter, a weight of a thousand kilos. The club keeps its blue blankets, with satin edges, in the office cupboard. I opened the door very quietly, without any {NOISE}.",
           "words": {
             "TENSION": { "type": "noun", "def": "A nervous feeling between people.", "ex": "There was tension at the table after the argument.", "pl": "napięcie" },
             "TENNIS": { "type": "noun", "def": "A game in which two people hit a ball over a net.", "ex": "They play tennis on Saturday mornings.", "pl": "tenis" },
@@ -416,11 +416,11 @@
     {
       "intro": "It is dawn at Linden Park. The sky is pale and grey, and the grass is still cold and wet. You walk slowly past the pond and along the stone path. You are close to the hut now, and your heart beats a little faster. The Moon Orchid has been missing from its bench since midnight. You have spent the whole night looking for it. Now you can hear someone moving inside the hut. The door is open a crack, and warm light falls on the path. You take a deep breath and walk forward. There is no need to hurry, and the morning feels calm and kind.",
       "cliffhanger": "Footsteps sound on the path, and a green scarf appears round the corner.",
-      "plate": {"title":"Warm light, small footprints","text":"The little hut now shows a warm yellow window in the dawn. Tiny footprints walk along the stone path, all the way to its open door. The pale moon still hangs above the park. Soon you will see who walked there, and why."},
+      "plate": { "title": "Warm light, small footprints", "text": "The little hut now shows a warm yellow window in the dawn. Tiny footprints walk along the stone path, all the way to its open door. The pale moon still hangs above the park. Soon you will see who walked there, and why." },
       "pages": [
         {
           "wheel": "YSALIDP",
-          "text": "In the hut, a small {DISPLAY} of seed trays stood on the shelf. The orchid sat on a warm bench, wrapped in a blue {PLAID} blanket with a satin edge. Beside it lay a cup with a {DAISY} pattern. Mr Roe shook his head {SADLY}, but then he smiled, because the thermometer read twenty degrees.",
+          "text": "In the hut, a neat {DISPLAY} of seed trays stood on the shelf, ready for visitors to see. The orchid sat on a warm bench, wrapped in a blue {PLAID} blanket, with a pattern of crossed lines and a satin edge. Beside it lay a cup printed with white {DAISY} flowers. Mr Roe shook his head {SADLY} at first, but then he smiled, because the thermometer read twenty degrees.",
           "words": {
             "DISPLAY": { "type": "noun", "def": "A set of things arranged so that people can see them.", "ex": "The shop had a display of red apples in the window.", "pl": "ekspozycja, wystawka" },
             "DAISY": { "type": "noun", "def": "A small flower with white petals and a yellow middle.", "ex": "A daisy grew in the middle of the lawn.", "pl": "stokrotka" },
@@ -453,7 +453,7 @@
         },
         {
           "wheel": "APOEPVR",
-          "text": "Only the head gardener may {APPROVE} moving the plant, Mr Roe had always said. Near the club room, someone was humming a tune from an {OPERA}. To {PROVE} who had moved it, we needed some clear evidence. Then I found a small label made of {PAPER}, written in pencil: 'Warm and well. Back at six.'",
+          "text": "Only the head gardener may {APPROVE} moving the plant, Mr Roe had always said. Near the club room, someone was humming a tune from an {OPERA}, a play where people sing. To {PROVE} who had moved it, we needed clear evidence. Then I found a small label of {PAPER}, written in pencil: 'Warm and well. Back at six.'",
           "words": {
             "APPROVE": { "type": "verb", "def": "To say yes to something, because you agree it is right.", "ex": "The teacher will approve your plan if it is safe.", "pl": "zatwierdzić, zaakceptować" },
             "OPERA": { "type": "noun", "def": "A play in which the actors sing most of the words to music.", "ex": "We went to see an opera in the city.", "pl": "opera" },
@@ -478,7 +478,7 @@
         },
         {
           "wheel": "CAORSTN",
-          "text": "Greta arrived at six in an emerald scarf, carrying a flask and {CARTONS} of milk. She also runs a drama group for young {ACTORS}, and she was smiling. Mr Roe gave a short {SNORT} of surprise. She held a lucky {ACORN} in her palm, and her small flat shoes made no sound on the stones.",
+          "text": "Greta arrived at six in an emerald scarf, carrying a flask and {CARTONS} of milk. She also runs a drama group for young {ACTORS}, and she was smiling. Mr Roe gave a short {SNORT} of surprise through his nose. She held a lucky {ACORN}, the small nut of an oak tree, in her palm. Her small flat shoes made no sound on the stones.",
           "words": {
             "CARTONS": { "type": "noun", "def": "Boxes made of thin card, used for food or drink.", "ex": "She bought two cartons of orange juice.", "pl": "kartony, pudełka" },
             "ACTORS": { "type": "noun", "def": "People who perform in plays, films or on television.", "ex": "The actors in the play were very good.", "pl": "aktorzy, aktorki" },

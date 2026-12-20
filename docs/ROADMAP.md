@@ -54,6 +54,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - bookshop (first letter 82% → 88%)
    - canalboat (first letter 83% → 83%; pages 2.2 and 4.1 edited after, not retested)
    - nighttrain (first letter 67% → 82%, weak pages edited after)
+   - greenhouse (first letter 73% → 90%)
    - theatre (first letter 63% → 78%, weak pages edited after)
 
 ## Planned features (specs in DESIGN.md sections 9 and 10)
