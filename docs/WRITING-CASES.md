@@ -12,7 +12,7 @@ The rules for every case: story, language, words, wheels and review. A case is o
 - 4 suspects, each with a motive and an alibi. Exactly one is the answer; `solution.text` explains it and why the other three are cleared.
 - Fair, deducible clues. Every fact needed to solve it must appear in the page text or bonus lines before the end. Do not rely on a surprise fact first stated in the solution.
 - 5 nights, one chapter each (the first case, the short demo, has just 1 night and 3 pages; the checker accepts 1 to 5 nights). Each night has an `intro` (80-120 words, calm, second person, ends with a settled mood) and a `cliffhanger` (one sentence, a small hook, not a scare).
-- Each page's text is 2-4 sentences with exactly 4 `{BLANKS}` that fit the context. The context must make each blank guessable but not obvious.
+- Each page's text is 3-6 short sentences with exactly 4 `{BLANKS}`. **Every blank must be guessable from its own sentence**: a reader who knows the word should be nearly sure of it. Anchor each one with cause and effect ("nobody watered the flowers, so they began to {WITHER}"), its meaning in the same sentence ("a {GALE}, a very strong wind"), a strong fixed pair ("the bus {DRIVER}"), a contrast or its use. No decorative sentences that exist only to hold a blank ("a carved {ANGEL} sat on the door"). Test it with a blind guess test: `node tools/wordkit.mjs blind --first` (first letter shown, close to real play), a Haiku guesser (`.claude/skills/fix-case/_brief-guess.md`), then `score`. Aim for 80% or more and no page with 2+ misses.
 - Night 5 must let the player name the culprit; the reveal comes after.
 - Bedtime tone: slow, sensory, no urgency. The story gets quieter toward the end of each night.
 - **Plain modern English (B1) for all story text**: page text, intros, cliffhangers, bonus lines, suspect lines and the solution. The reader is a non-native speaker who should follow the whole story, not only the blank words. Short sentences (mostly under 20 words), everyday vocabulary, no idioms, no old-fashioned or literary phrasing ("whoever left, left by boat", "took its news"), no inverted word order. The blank words are where the harder vocabulary lives; the words around them should be easy.
@@ -52,7 +52,7 @@ Errors give a non-zero exit code, and CI runs the checker before deploying. It c
 - [ ] Checker passes with no errors; warnings understood. No rare story word is left unglossed; glossary Polish checked.
 - [ ] Story is gentle, solvable, and every clue is stated before the solution.
 - [ ] 4 suspects, culprit not guessable from night 1; others genuinely cleared.
-- [ ] Every blank is deducible from its sentence; wording is natural, no stuffing.
+- [ ] Every blank is deducible from its sentence; blind guess test 80%+; wording is natural, no stuffing.
 - [ ] Definitions are B1 and accurate; examples are natural; British spelling.
 - [ ] Polish checked for sense, diacritics, part of speech.
 - [ ] Extras cover the obvious common words of the wheel.

@@ -11,7 +11,7 @@ Rules in short (the printed WRITING-CASES.md wins):
 - Use exactly the planned wheel, 4 blanks and bonus of each of your 3 pages, and state every clue fact the night plan gives. Leave `extras` empty.
 - Each blank appears exactly once in its page text as `{WORD}` (uppercase). Do not use a blank word, or the bonus word, anywhere else in that page text. The bonus word must be in the bonus `line`.
 - Intro 80-120 words, second person, present tense, calm, ends settled. Cliffhanger one short gentle sentence, new information (not a repeat of a page).
-- Page text 2-5 short sentences, past tense, each blank guessable from context but not obvious. Bonus `line`: one short past-tense sentence with a small clue.
+- Page text 3-6 short sentences, past tense. **Each blank must be guessable from its own sentence**: cause and effect, its meaning said in the sentence, a strong fixed pair ("the bus {DRIVER}"), a contrast. No filler sentences that only hold a blank. See the anchor table in `.claude/skills/fix-case/_brief-rewrite.md`. Bonus `line`: one short past-tense sentence with a small clue.
 - Plain modern B1 English, short sentences, everyday words, no idioms, no literary phrasing. **British spelling** (tyre, colour, grey, centre).
 - Alibis must cover the whole time window of the theft, not just part of it.
 - Each blank and the bonus: `type`, `def` (simple B1, the sense used), `ex` (a new natural sentence, not copied), `pl` (accurate Polish with diacritics; "broda" is a beard, not a chin: check false friends).

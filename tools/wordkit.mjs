@@ -33,6 +33,14 @@
 //        cheap mechanical checks of night-N.json (all nights, or only N) against wheels.json: JSON, wheels/blanks/bonus,
 //        each blank once, bonus in its line and not in the text, intro length, def/ex/pl present, US spellings,
 //        present tense in page texts. Run it before a night agent reports and before the review. Exit 1 on errors.
+//   node tools/wordkit.mjs blind <case.json | draftDir> [--first]
+//        prints every page text with the blanks hidden (length only; --first also shows the first letter, close to
+//        real play where the wheel letters rule out synonyms) for a blind guess test (see fix-case/_brief-guess.md)
+//   node tools/wordkit.mjs score <case.json | draftDir> <guesses.txt>
+//        scores a guess file (lines "1.1 WORD WORD WORD WORD") against the real blanks, lists the weak pages
+//   node tools/wordkit.mjs retext <case.json> <rewrite.json> [--write]
+//        replaces page texts / bonus lines from { "1.1": { "text", "bonus" } }, keeping every blank, word and extra;
+//        checks each blank is used once and no blank or bonus word leaks into the text. Writes nothing on error.
 //   node tools/wordkit.mjs rare <case.json>
 //        lists story words that are neither common, glossed, nor part of the puzzle (the checker fails on these)
 //
@@ -456,6 +464,54 @@ if (cmd === "anchors") {
   }
   console.log(`lint: ${errs} error(s), ${warns} warning(s)`);
   process.exitCode = errs ? 1 : 0;
+} else if (cmd === "blind" && pos[0]) {
+  // Page texts with every blank hidden (only its length shown), for a blind guess test.
+  const c = readDraft(pos[0]);
+  (c.nights || []).forEach((n, ni) => (n.pages || []).forEach((p, pi) => {
+    let k = 0;
+    const t = p.text.replace(/\{([A-Z]+)\}/g, (_, w) => `[${"abcd"[k++] || "?"}: ${w.length} letters${args.includes("--first") ? ", starts with " + w[0] : ""}]`);
+    console.log(`${ni + 1}.${pi + 1}: ${t}\n`);
+  }));
+  console.log("Answer format, one line per page, guesses in order a b c d (use ? if you have no idea):\n1.1 WORD WORD WORD WORD");
+} else if (cmd === "score" && pos[0] && pos[1]) {
+  // Scores a blind guess file (lines "1.1 WORD WORD WORD WORD") against the case blanks.
+  const c = readDraft(pos[0]);
+  const guesses = new Map(readFileSync(pos[1], "utf8").split(/\r?\n/).map(l => l.trim().split(/\s+/)).filter(a => /^\d+\.\d+$/.test(a[0])).map(a => [a[0], a.slice(1).map(w => w.toUpperCase())]));
+  let hit = 0, all = 0; const weak = [];
+  (c.nights || []).forEach((n, ni) => (n.pages || []).forEach((p, pi) => {
+    const key = `${ni + 1}.${pi + 1}`, real = [...p.text.matchAll(/\{([A-Z]+)\}/g)].map(m => m[1]), g = guesses.get(key) || [];
+    const ok = real.filter((w, i) => g[i] === w).length;
+    hit += ok; all += real.length;
+    const miss = real.map((w, i) => g[i] === w ? null : `${w} (guessed ${g[i] || "-"})`).filter(Boolean);
+    console.log(`${key}  ${ok}/${real.length}${miss.length ? "  missed: " + miss.join(", ") : ""}`);
+    if (ok < real.length - 1) weak.push(key);
+  }));
+  console.log(`\nTotal ${hit}/${all} (${Math.round(100 * hit / (all || 1))}%). Pages with 2+ misses: ${weak.join(" ") || "none"}`);
+} else if (cmd === "retext" && pos[0] && pos[1]) {
+  // Replaces page texts (and optionally bonus lines) of a case from { "1.1": { "text": "...", "bonus": "..." } }.
+  // Blanks, wheels, words and extras stay exactly as they are. Nothing is written if any page fails.
+  const c = JSON.parse(readFileSync(pos[0], "utf8"));
+  const rw = JSON.parse(readFileSync(pos[1], "utf8"));
+  let errs = 0; const err = (k, m) => { errs++; console.log(`ERROR ${k}: ${m}`); };
+  for (const [k, v] of Object.entries(rw)) {
+    const [ni, pi] = k.split(".").map(x => +x - 1), p = c.nights?.[ni]?.pages?.[pi];
+    if (!p) { err(k, "no such page"); continue; }
+    const blanks = Object.keys(p.words);
+    if (v.text != null) {
+      const inText = [...v.text.matchAll(/\{([A-Z]+)\}/g)].map(m => m[1]);
+      for (const b of blanks) if (inText.filter(w => w === b).length !== 1) err(k, `{${b}} must appear exactly once`);
+      for (const w of inText) if (!blanks.includes(w)) err(k, `{${w}} is not a blank of this page`);
+      const plain = v.text.replace(/\{[A-Z]+\}/g, " ");
+      for (const w of [...blanks, p.bonus.word]) if (new RegExp(`\\b${w}\\b`, "i").test(plain)) err(k, `${w} must not appear outside its blank`);
+      if (!errs) p.text = v.text;
+    }
+    if (v.bonus != null) {
+      if (!new RegExp(`\\b${p.bonus.word}\\b`, "i").test(v.bonus)) err(k, `bonus line must contain ${p.bonus.word}`);
+      else p.bonus.line = v.bonus;
+    }
+  }
+  if (errs) { console.log(`retext: ${errs} error(s), nothing written`); process.exitCode = 1; }
+  else writeCase(c, pos[0], write);
 } else if (cmd === "story" && pos[0]) {
   console.log(storyText(readDraft(pos[0])));
 } else if (cmd === "clash" && pos.length) {

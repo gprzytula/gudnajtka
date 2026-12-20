@@ -22,15 +22,16 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 1. **New cases** use the `write-case` skill (`.claude/skills/write-case/SKILL.md`): plan, write nights in parallel with cheap agents, assemble, check, add a picture, release. Every case has a picture (`cases/<id>.plate.json` plus a caption per night); the first case, `demo`, is a short one-night case so a new player reaches an ending in one sitting (the checker accepts 1 to 5 nights). **Haiku** (the poem book, `data/haiku.json`) has its own skill, `write-haiku`: real classic poems only.
 2. **Rules for all story text** are in `docs/WRITING-CASES.md`: gentle and non-violent, fair clues, plain modern B1 English, British spelling, accurate Polish with diacritics, rare words simplified or glossed. Read it before writing or editing any story text.
 3. **Case file schema** is in `DESIGN.md` (section "Case file format"). Do not duplicate it elsewhere.
-4. **Fixing wording in an existing case** (`cases/<id>.json`): edit the JSON directly, keep every `{BLANK}`, bonus word and clue, then run the checks below. Never read whole case files just to browse: use `node tools/wordkit.mjs story cases/<id>.json` for the story text only.
-5. **Checks** (all must pass before commit; the checker also validates every picture, caption and `data/haiku.json`):
+4. **Making an existing case easier** (blanks that the text does not point to, hard English): use the `fix-case` skill, one case at a time. Haiku agents rewrite page texts only, and a blind guess test (`wordkit blind` / `score`) measures it.
+5. **Fixing wording in an existing case** (`cases/<id>.json`): edit the JSON directly, keep every `{BLANK}`, bonus word and clue, then run the checks below. Never read whole case files just to browse: use `node tools/wordkit.mjs story cases/<id>.json` for the story text only.
+6. **Checks** (all must pass before commit; the checker also validates every picture, caption and `data/haiku.json`):
    ```
    node tools/check-cases.mjs                      # all cases (or pass one draft path)
    node tools/wordkit.mjs rare cases/<id>.json     # rare story words: simplify or add to glossary
    ```
-6. Word list tooling lives in `tools/wordkit.mjs` (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint). Shared data: `tools/words.txt` (word list), `tools/dict.json` (shared extras definitions), `tools/known-words.txt` (plain B1 words allowed in story text).
-7. **Delegation:** the main agent plans and reviews; Sonnet agents plan; Haiku agents write nights, review them and fill the dictionary (briefs in `.claude/skills/write-case/_brief-*.md`). Keep batches small (a few agents at a time) and verify results before committing.
-8. **Release** (content changes are cache-first, so a version bump is required): add the case to `cases/index.json` (order = play order), bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit, push to `main`.
+7. Word list tooling lives in `tools/wordkit.mjs` (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint, blind, score, retext). Shared data: `tools/words.txt` (word list), `tools/dict.json` (shared extras definitions), `tools/known-words.txt` (plain B1 words allowed in story text).
+8. **Delegation:** the main agent plans and reviews; Sonnet agents plan; Haiku agents write nights, review them and fill the dictionary (briefs in `.claude/skills/write-case/_brief-*.md`). Keep batches small (a few agents at a time) and verify results before committing.
+9. **Release** (content changes are cache-first, so a version bump is required): add the case to `cases/index.json` (order = play order), bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit, push to `main`.
 
 ### B. App work (UI, buttons, animations, economy, storage, offline)
 

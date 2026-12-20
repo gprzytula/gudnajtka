@@ -46,7 +46,8 @@ One general-purpose agent per night, `model: "haiku"`, a few at a time (finish 1
 2. `node tools/wordkit.mjs assemble drafts/<id> --write` (each case).
 3. **Missing extras:** after assembling all cases of the batch, collect the common spellable words `assemble` listed as undefined. One Haiku agent writes a short B1 `def` + accurate Polish `pl` for all of them at once (across all cases) into `tools/dict.json` (`{ "WORD": { "def", "pl" } }`, keep existing entries, valid JSON). Then re-run `extras cases/<id>.json --write` for each case: it fills extras from that shared dictionary. The dictionary grows with each batch, so later cases need fewer new definitions.
 4. `node tools/wordkit.mjs rare cases/<id>.json`: simplify each rare word in the text, or add it to the case `glossary` (night glossaries are merged by `assemble`). Then `node tools/check-cases.mjs cases/<id>.json` until no errors and no difficulty warning.
-5. Collect the uncertain Polish into one short list for the user.
+5. **Blind guess test:** one Haiku agent per case follows `.claude/skills/fix-case/_brief-guess.md` (it sees only `wordkit blind` output), then run `node tools/wordkit.mjs score cases/<id>.json <guesses.txt>`. Below 80%, or a page with 2+ misses: run the `fix-case` skill on it.
+6. Collect the uncertain Polish into one short list for the user.
 
 ## Step 3b: the picture (every case gets one)
 

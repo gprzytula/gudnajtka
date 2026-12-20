@@ -2,26 +2,10 @@
   "id": "demo",
   "title": "The Garden Cup",
   "suspects": [
-    {
-      "id": "hugo",
-      "name": "Hugo Lamb",
-      "line": "A proud grower who wins most of the prizes."
-    },
-    {
-      "id": "nell",
-      "name": "Nell Farrow",
-      "line": "A girl from the village school who helps to set up the hall."
-    },
-    {
-      "id": "sam",
-      "name": "Sam Tully",
-      "line": "The caretaker, who looks after the hall and its keys."
-    },
-    {
-      "id": "edith",
-      "name": "Edith Rudd",
-      "line": "The baker who brings the cakes for the show."
-    }
+    { "id": "hugo", "name": "Hugo Lamb", "line": "A proud grower who wins most of the prizes." },
+    { "id": "nell", "name": "Nell Farrow", "line": "A girl from the village school who helps to set up the hall." },
+    { "id": "sam", "name": "Sam Tully", "line": "The caretaker, who looks after the hall and its keys." },
+    { "id": "edith", "name": "Edith Rudd", "line": "The baker who brings the cakes for the show." }
   ],
   "solution": {
     "suspect": "sam",
@@ -34,296 +18,87 @@
       "pages": [
         {
           "wheel": "VTEOIL",
-          "text": "The village hall was dark and cool. On the front table lay a {VIOLET} cloth, and in the middle of it was a clean round ring where the cup had stood. Mrs Pike, in her {OLIVE} coat, told me that the {VOTE} was at ten the next day. She held a lamp with a nine {VOLT} battery, because the lights had failed at six. She locked the hall at six, and only she and the caretaker, Mr Tully, have a key. At half past five the cup was still there, and at seven it was gone.",
+          "text": "The village hall was dark and cool. On the front table lay a cloth of pale purple, the colour of a {VIOLET} flower. In the middle of it was a clean round ring where the cup had stood. Mrs Pike, in her {OLIVE} green coat, told me that the village would {VOTE} on the winner at ten the next morning. She held a torch with a small nine-{VOLT} battery, because the electric lights had failed at six. She locked the hall at six, and only she and the caretaker, Mr Tully, have a key. At half past five the cup was still there, and at seven it was gone.",
           "words": {
-            "VIOLET": {
-              "type": "adjective",
-              "def": "Having a colour between blue and purple.",
-              "ex": "She wore a violet scarf.",
-              "pl": "fioletowy"
-            },
-            "OLIVE": {
-              "type": "adjective",
-              "def": "Having a dull green colour, like an olive.",
-              "ex": "He has an olive jacket.",
-              "pl": "oliwkowy"
-            },
-            "VOTE": {
-              "type": "noun",
-              "def": "A way for people to choose something, often by raising a hand or writing a name.",
-              "ex": "The vote will be on Friday.",
-              "pl": "głosowanie"
-            },
-            "VOLT": {
-              "type": "noun",
-              "def": "A unit that measures the power of electricity.",
-              "ex": "The little torch uses a nine volt battery.",
-              "pl": "wolt"
-            }
+            "VIOLET": { "type": "adjective", "def": "Having a colour between blue and purple.", "ex": "She wore a violet scarf.", "pl": "fioletowy" },
+            "OLIVE": { "type": "adjective", "def": "Having a dull green colour, like an olive.", "ex": "He has an olive jacket.", "pl": "oliwkowy" },
+            "VOTE": { "type": "noun", "def": "A way for people to choose something, often by raising a hand or writing a name.", "ex": "The vote will be on Friday.", "pl": "głosowanie" },
+            "VOLT": { "type": "noun", "def": "A unit that measures the power of electricity.", "ex": "The little torch uses a nine volt battery.", "pl": "wolt" }
           },
-          "bonus": {
-            "word": "VEIL",
-            "line": "On the table, a thin veil of dust lay all round the clean ring, and nothing had been dragged.",
-            "type": "noun",
-            "def": "A very thin layer of something, like mist or dust, that covers a surface.",
-            "ex": "A veil of mist lay over the field.",
-            "pl": "welon, cienka warstwa"
-          },
+          "bonus": { "word": "VEIL", "line": "On the table, a thin veil of dust lay all round the clean ring, and nothing had been dragged.", "type": "noun", "def": "A very thin layer of something, like mist or dust, that covers a surface.", "ex": "A veil of mist lay over the field.", "pl": "welon, cienka warstwa" },
           "extras": {
-            "LET": {
-              "def": "To allow someone to do something.",
-              "pl": "pozwalać, pozwolić"
-            },
-            "LIE": {
-              "def": "To say something that is not true.",
-              "pl": "kłamać; kłamstwo"
-            },
-            "LOT": {
-              "def": "A large number or amount.",
-              "pl": "dużo"
-            },
-            "OIL": {
-              "def": "A thick liquid used for cooking or for machines.",
-              "pl": "olej"
-            },
-            "TIE": {
-              "def": "A strip of cloth worn round the neck; to fasten with a knot.",
-              "pl": "krawat; wiązać"
-            },
-            "TOE": {
-              "def": "One of the five parts at the end of your foot.",
-              "pl": "palec u nogi"
-            },
-            "EVIL": {
-              "def": "very bad or wicked",
-              "pl": "zły, zło"
-            },
-            "LIVE": {
-              "def": "to be alive; living",
-              "pl": "żyć; żywy"
-            },
-            "TILE": {
-              "def": "A flat piece of baked clay used to cover a roof or floor.",
-              "pl": "dachówka, kafelek"
-            },
-            "TOIL": {
-              "def": "Hard work that takes a lot of time and effort.",
-              "pl": "harówka, trud"
-            },
-            "LIT": {
-              "def": "Past tense of light: made something burn or shine.",
-              "pl": "zapalił, oświetlił"
-            }
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "EVIL": { "def": "very bad or wicked", "pl": "zły, zło" },
+            "LIVE": { "def": "to be alive; living", "pl": "żyć; żywy" },
+            "TILE": { "def": "A flat piece of baked clay used to cover a roof or floor.", "pl": "dachówka, kafelek" },
+            "TOIL": { "def": "Hard work that takes a lot of time and effort.", "pl": "harówka, trud" },
+            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" }
           }
         },
         {
           "wheel": "TTEALB",
-          "text": "Next I asked who had been near the hall. Mr Lamb says the show is no {BATTLE} for him, and he only hopes to {BEAT} last year's marrow. He sat at the committee {TABLE} in the vicarage from five until eight, so he was not {ABLE} to be in the hall. Mrs Rudd left with her cake trays at half past five. Little Nell was at choir until seven.",
+          "text": "Next I asked who had been near the hall. Mr Lamb laughed and said the show was never a fight or a {BATTLE} for him. He only hopes his marrow will be bigger, so he can {BEAT} last year's winner. He sat with the committee at a long wooden {TABLE} in the vicarage from five until eight, so he was not {ABLE} to be in the hall. Mrs Rudd left with her cake trays at half past five. Little Nell was at choir until seven.",
           "words": {
-            "BATTLE": {
-              "type": "noun",
-              "def": "A hard fight between two sides.",
-              "ex": "It was a long battle, but they won.",
-              "pl": "bitwa, walka"
-            },
-            "BEAT": {
-              "type": "verb",
-              "def": "To do better than someone else in a game or a contest.",
-              "ex": "She hopes to beat her brother at chess.",
-              "pl": "pokonać, wygrać z"
-            },
-            "TABLE": {
-              "type": "noun",
-              "def": "A piece of furniture with a flat top and legs.",
-              "ex": "We put the soup on the table.",
-              "pl": "stół"
-            },
-            "ABLE": {
-              "type": "adjective",
-              "def": "Having the power or the chance to do something.",
-              "ex": "He was able to open the door.",
-              "pl": "zdolny, w stanie"
-            }
+            "BATTLE": { "type": "noun", "def": "A hard fight between two sides.", "ex": "It was a long battle, but they won.", "pl": "bitwa, walka" },
+            "BEAT": { "type": "verb", "def": "To do better than someone else in a game or a contest.", "ex": "She hopes to beat her brother at chess.", "pl": "pokonać, wygrać z" },
+            "TABLE": { "type": "noun", "def": "A piece of furniture with a flat top and legs.", "ex": "We put the soup on the table.", "pl": "stół" },
+            "ABLE": { "type": "adjective", "def": "Having the power or the chance to do something.", "ex": "He was able to open the door.", "pl": "zdolny, w stanie" }
           },
-          "bonus": {
-            "word": "TALE",
-            "line": "Nell told me a small tale of her own: last week the cup looked dull, and she said it needed a good rub.",
-            "type": "noun",
-            "def": "A story, often a short one.",
-            "ex": "My grandfather tells a tale about a fox.",
-            "pl": "opowieść, historia"
-          },
+          "bonus": { "word": "TALE", "line": "Nell told me a small tale of her own: last week the cup looked dull, and she said it needed a good rub.", "type": "noun", "def": "A story, often a short one.", "ex": "My grandfather tells a tale about a fox.", "pl": "opowieść, historia" },
           "extras": {
-            "BAT": {
-              "def": "a club for hitting a ball; a flying animal like a mouse",
-              "pl": "kij; nietoperz"
-            },
-            "BET": {
-              "def": "to risk money on the result of something",
-              "pl": "zakład, założyć się"
-            },
-            "EAT": {
-              "def": "To take food into your mouth.",
-              "pl": "jeść"
-            },
-            "LAB": {
-              "def": "a room for scientific work or tests",
-              "pl": "laboratorium"
-            },
-            "LET": {
-              "def": "To allow someone to do something.",
-              "pl": "pozwalać, pozwolić"
-            },
-            "TEA": {
-              "def": "A hot drink made from leaves.",
-              "pl": "herbata"
-            },
-            "BELT": {
-              "def": "a strip of cloth or leather worn around the waist",
-              "pl": "pas"
-            },
-            "LATE": {
-              "def": "After the usual or expected time.",
-              "pl": "późny, spóźniony"
-            },
-            "ATE": {
-              "def": "Past tense of eat.",
-              "pl": "jadł, zjadł"
-            }
+            "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
+            "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LAB": { "def": "a room for scientific work or tests", "pl": "laboratorium" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "BELT": { "def": "a strip of cloth or leather worn around the waist", "pl": "pas" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
+            "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" }
           }
         },
         {
           "wheel": "DEYAMR",
-          "text": "I walked round the hall into the {YARD}. The shed door stood open, and a smell of polish came out of it. On a shelf, wrapped in a soft cloth, stood the cup, shining like new. Mr Tully, who once served in the {ARMY}, came across the yard looking {DREAMY}, and then he turned very pink. 'I {MADE} it shine,' he said. 'I wanted it bright for the show, and I was too shy to say so.'",
+          "text": "I walked round the hall into the back {YARD}, where a shed stood with its door open. A smell of polish came out of it. On a shelf, wrapped in a soft cloth, stood the cup, shining like new. Mr Tully, who once served as a soldier in the {ARMY}, came across the grass with a soft, {DREAMY} look, like a man thinking of something far away, and then he turned very pink. 'I polished it all evening, and I {MADE} it shine,' he said. 'I wanted it bright for the show, and I was too shy to say so.'",
           "words": {
-            "YARD": {
-              "type": "noun",
-              "def": "A small area of ground next to a building.",
-              "ex": "The children play in the yard.",
-              "pl": "podwórko, dziedziniec"
-            },
-            "DREAMY": {
-              "type": "adjective",
-              "def": "Looking as if you are thinking of something far away.",
-              "ex": "He gave her a dreamy smile.",
-              "pl": "rozmarzony, marzycielski"
-            },
-            "MADE": {
-              "type": "verb",
-              "def": "Past tense of make: caused something to be a certain way.",
-              "ex": "The tea made her feel better.",
-              "pl": "sprawił, uczynił"
-            },
-            "ARMY": {
-              "type": "noun",
-              "def": "A large group of soldiers who fight for a country.",
-              "ex": "His brother is in the army.",
-              "pl": "armia, wojsko"
-            }
+            "YARD": { "type": "noun", "def": "A small area of ground next to a building.", "ex": "The children play in the yard.", "pl": "podwórko, dziedziniec" },
+            "DREAMY": { "type": "adjective", "def": "Looking as if you are thinking of something far away.", "ex": "He gave her a dreamy smile.", "pl": "rozmarzony, marzycielski" },
+            "MADE": { "type": "verb", "def": "Past tense of make: caused something to be a certain way.", "ex": "The tea made her feel better.", "pl": "sprawił, uczynił" },
+            "ARMY": { "type": "noun", "def": "A large group of soldiers who fight for a country.", "ex": "His brother is in the army.", "pl": "armia, wojsko" }
           },
-          "bonus": {
-            "word": "DEAR",
-            "line": "The cup is dear to the whole village, he said, and it should never look dull.",
-            "type": "adjective",
-            "def": "Loved very much by someone.",
-            "ex": "She is a dear friend of mine.",
-            "pl": "drogi, ukochany"
-          },
+          "bonus": { "word": "DEAR", "line": "The cup is dear to the whole village, he said, and it should never look dull.", "type": "adjective", "def": "Loved very much by someone.", "ex": "She is a dear friend of mine.", "pl": "drogi, ukochany" },
           "extras": {
-            "ARE": {
-              "def": "The form of 'be' used with you, we and they.",
-              "pl": "jesteś, jesteśmy, są"
-            },
-            "ARM": {
-              "def": "The part of the body between your shoulder and your hand.",
-              "pl": "ręka (ramię)"
-            },
-            "DAY": {
-              "def": "Twenty-four hours; or the time when it is light.",
-              "pl": "dzień"
-            },
-            "DRY": {
-              "def": "Not wet.",
-              "pl": "suchy"
-            },
-            "EAR": {
-              "def": "The part of the body you hear with.",
-              "pl": "ucho"
-            },
-            "ERA": {
-              "def": "A long period of time in history.",
-              "pl": "epoka, era"
-            },
-            "MAD": {
-              "def": "very angry; crazy",
-              "pl": "wściekły, szalony"
-            },
-            "RAY": {
-              "def": "A thin line of light.",
-              "pl": "promień"
-            },
-            "RED": {
-              "def": "The colour of blood.",
-              "pl": "czerwony"
-            },
-            "MARE": {
-              "def": "A female horse.",
-              "pl": "klacz"
-            },
-            "READ": {
-              "def": "To look at words and understand them.",
-              "pl": "czytać"
-            },
-            "YEAR": {
-              "def": "Twelve months.",
-              "pl": "rok"
-            },
-            "READY": {
-              "def": "Prepared and able to do something.",
-              "pl": "gotowy"
-            },
-            "DARE": {
-              "def": "To be brave enough to do something.",
-              "pl": "odważyć się"
-            },
-            "DREAM": {
-              "def": "Something that you hope for very much.",
-              "pl": "marzenie"
-            }
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "DAY": { "def": "Twenty-four hours; or the time when it is light.", "pl": "dzień" },
+            "DRY": { "def": "Not wet.", "pl": "suchy" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "MAD": { "def": "very angry; crazy", "pl": "wściekły, szalony" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "MARE": { "def": "A female horse.", "pl": "klacz" },
+            "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
+            "YEAR": { "def": "Twelve months.", "pl": "rok" },
+            "READY": { "def": "Prepared and able to do something.", "pl": "gotowy" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DREAM": { "def": "Something that you hope for very much.", "pl": "marzenie" }
           }
         }
       ],
-      "plate": {
-        "title": "The hall on the green",
-        "text": "Ashby Green lies quiet in the last blue light. The stone hall stands at its edge, with a lit window at each side. Inside, one table waits with a clean round ring on it. Behind the hall, a small shed stands in the yard, and something in it shines softly in the dark."
-      }
+      "plate": { "title": "The hall on the green", "text": "Ashby Green lies quiet in the last blue light. The stone hall stands at its edge, with a lit window at each side. Inside, one table waits with a clean round ring on it. Behind the hall, a small shed stands in the yard, and something in it shines softly in the dark." }
     }
   ],
   "glossary": {
-    "caretaker": {
-      "type": "noun",
-      "def": "A person who looks after a building.",
-      "pl": "dozorca, woźny"
-    },
-    "committee": {
-      "type": "noun",
-      "def": "A small group of people who plan something together.",
-      "pl": "komitet"
-    },
-    "vicarage": {
-      "type": "noun",
-      "def": "The house of a church minister.",
-      "pl": "plebania"
-    },
-    "choir": {
-      "type": "noun",
-      "def": "A group of people who sing together.",
-      "pl": "chór"
-    },
-    "marrow": {
-      "type": "noun",
-      "def": "A very large green vegetable.",
-      "pl": "kabaczek (duża dynia)"
-    }
+    "caretaker": { "type": "noun", "def": "A person who looks after a building.", "pl": "dozorca, woźny" },
+    "committee": { "type": "noun", "def": "A small group of people who plan something together.", "pl": "komitet" },
+    "vicarage": { "type": "noun", "def": "The house of a church minister.", "pl": "plebania" },
+    "choir": { "type": "noun", "def": "A group of people who sing together.", "pl": "chór" },
+    "marrow": { "type": "noun", "def": "A very large green vegetable.", "pl": "kabaczek (duża dynia)" }
   }
 }
