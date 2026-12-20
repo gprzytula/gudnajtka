@@ -15,11 +15,11 @@
     {
       "intro": "It is early autumn at Willow Reach, a quiet stretch of canal where five boats sleep in a row. You are Nora Pike, a retired teacher, and your home is the narrow boat Wren. Your ginger cat, Biscuit, sleeps on the blanket beside you. Mist lies on the water, and the first leaves float down from the trees. Then someone knocks softly on your door. It is Albert Tench, who is nearly ninety and owns the oldest boat on the canal. His hands are shaking. You pour two cups of tea, and you listen. The logbook is open, and there is no hurry.",
       "cliffhanger": "Late that night, Biscuit comes through the window with something pale in her mouth.",
-      "plate": {"title":"Mist on Willow Reach","text":"Willow Reach lies quiet in the early light. Mist sits on the still water, and the far bank is low and green. Out in the canal, the long hull of the Dolly Gray rests on the water. She is the oldest boat in the row, and her name board is missing. Nothing else moves yet, and the water is calm."},
+      "plate": { "title": "Mist on Willow Reach", "text": "Willow Reach lies quiet in the early light. Mist sits on the still water, and the far bank is low and green. Out in the canal, the long hull of the Dolly Gray rests on the water. She is the oldest boat in the row, and her name board is missing. Nothing else moves yet, and the water is calm." },
       "pages": [
         {
           "wheel": "YPAREL",
-          "text": "The soft, {PEARLY} light of dawn lay on the water when Albert knocked. The name board of the Dolly Gray was gone, and he was very sad. He once brought me soup when I was ill, so I wanted to {REPAY} his kindness. I asked who might have taken it, but he did not {REPLY}. Children from the church sometimes {PLAY} on the bank, but nobody was there that morning.",
+          "text": "The light of dawn was soft and {PEARLY}, like the inside of a shell, when Albert knocked. The name board of the Dolly Gray was gone, and he was very sad. He once brought me soup when I was ill, so I wanted to {REPAY} his kindness. I asked who might have taken it, but he did not {REPLY}. Children from the church often {PLAY} games on the bank, but nobody was there that morning.",
           "words": {
             "PEARLY": { "type": "adjective", "def": "Soft white with a little grey, like the inside of a shell.", "ex": "The pearly clouds slowly turned pink.", "pl": "perłowy, opalizujący" },
             "REPAY": { "type": "verb", "def": "To do something good for a person who was good to you.", "ex": "I will repay you for your help one day.", "pl": "odwdzięczyć się, spłacić" },
@@ -52,7 +52,7 @@
         },
         {
           "wheel": "IEVRDR",
-          "text": "Sam, the lock keeper, helped me look for the board. It was oak, with a carved frame of leaves and gold letters. The canal flows slowly to the {RIVER} below the lock, and Sam, a good {DIVER}, found only mud. The baker's van {DRIVER} had parked at the bridge since six and saw nothing. The towpath was {DRIER} than the bank, with no footprints or marks.",
+          "text": "Sam, the lock keeper, helped me look for the board. It was oak, with a carved frame of leaves and gold letters. Water from the lock flows slowly out of the canal into the {RIVER} below. Sam, a good {DIVER}, swam down to the bottom and found only mud. The {DRIVER} of the baker's van had parked at the bridge since six and saw nothing. The bank was muddy, but the towpath was {DRIER} than the bank, with no footprints or marks.",
           "words": {
             "RIVER": { "type": "noun", "def": "A large natural stream of water that flows to the sea.", "ex": "We walked along the river after lunch.", "pl": "rzeka" },
             "DIVER": { "type": "noun", "def": "A person who swims deep under water.", "ex": "The diver found an old coin in the sea.", "pl": "nurek" },
@@ -70,7 +70,7 @@
         },
         {
           "wheel": "ESAPTL",
-          "text": "I {SLEPT} badly on Sunday night. At about two, I heard one soft {SPLAT} on the water, and no voices. Red rose {PETALS} from Albert's flower pots lay on his roof. Albert made no loud {PLEAS}, but he looked for a long time at the empty place on his cabin.",
+          "text": "I went to bed early on Sunday night, but I {SLEPT} badly. At about two, I heard one soft {SPLAT} on the water, like something dropped in, and there were no voices. Red rose {PETALS} from Albert's flower pots lay all over his roof. Albert did not beg, and he made no loud {PLEAS} for help. He looked for a long time at the empty place on his cabin.",
           "words": {
             "SLEPT": { "type": "verb", "def": "Past tense of sleep: rested with your eyes closed.", "ex": "The baby slept all afternoon.", "pl": "spał, spała" },
             "SPLAT": { "type": "noun", "def": "The sound of something soft or wet hitting a surface.", "ex": "The egg landed on the floor with a splat.", "pl": "plask, chlapnięcie" },
@@ -106,11 +106,11 @@
     {
       "intro": "It is Tuesday, and the morning is grey. A thin fog sits on the water at Willow Reach, and the leaves fall one by one. On your table, Biscuit's pale curl of oak lies in an envelope. It smells sweet, like a new box. You pour tea and think about the empty place on Albert's cabin. Someone took the board in the night, and one of your neighbours may know why. You decide to visit them, one by one, in a polite and quiet way. Biscuit sleeps on the warm bed. You put on your coat and step out onto the towpath.",
       "cliffhanger": "On the far bank, something small shines in the grass.",
-      "plate": {"title":"The cabin with no name","text":"The cabin of the Dolly Gray has two small windows and a pointed roof. On the front, under the roof, there is an empty frame where the name board used to hang. The frame is plain and bare. Nobody has touched the cabin yet, and the windows look out over the quiet canal."},
+      "plate": { "title": "The cabin with no name", "text": "The cabin of the Dolly Gray has two small windows and a pointed roof. On the front, under the roof, there is an empty frame where the name board used to hang. The frame is plain and bare. Nobody has touched the cabin yet, and the windows look out over the quiet canal." },
       "pages": [
         {
           "wheel": "DSLTAEI",
-          "text": "I took the pale curl of oak to Maureen's tea boat. It smells sweet, and I kept it in an envelope. Two {LADIES} from the church sat in the thin {AISLE} between the tables. Biscuit had {TAILED} me along the towpath. Albert {LISTED} four neighbours who passed by, and Maureen was cross because his boat hides her sign.",
+          "text": "I took the pale curl of oak to Maureen's tea boat. It smells sweet, and I kept it in an envelope. Two older {LADIES} from the church sat chatting in the narrow {AISLE} between the tables. Biscuit had {TAILED} me along the towpath, always a few steps behind. Albert {LISTED} four neighbours who passed by, and he wrote each name in his book. Maureen was cross because his boat hides her sign.",
           "words": {
             "LADIES": { "type": "noun", "def": "Women. A polite word for women.", "ex": "The ladies drank tea in the garden.", "pl": "panie, damy" },
             "AISLE": { "type": "noun", "def": "A narrow path between rows of seats or tables.", "ex": "She walked down the aisle to find her seat.", "pl": "przejście, korytarz" },
@@ -143,7 +143,7 @@
         },
         {
           "wheel": "RFEFALU",
-          "text": "Piet sat on his boat, the Aster, and laughed. Last week he gave Albert an {EARFUL} about his loud radio. He said the old board was rotten wood. The Canal Club {RAFFLE} is on Saturday, and Piet has a ticket. A yellow {LEAF} fell on my page, and the wind began to {RUFFLE} the water.",
+          "text": "Piet sat on his boat, the Aster, and laughed. Last week he shouted at Albert about his loud radio, a long, angry {EARFUL}. He said the old board was rotten wood. The Canal Club {RAFFLE} is on Saturday, and Piet has a ticket to win a prize. A yellow {LEAF} fell onto my page. The wind began to {RUFFLE} the water, making small waves.",
           "words": {
             "EARFUL": { "type": "noun", "def": "A long, angry talk to someone about something they did.", "ex": "My neighbour gave me an earful about the noise.", "pl": "burknięcie, połajanka" },
             "RAFFLE": { "type": "noun", "def": "A game where people buy tickets and win a prize if their number is chosen.", "ex": "I won a cake in the school raffle.", "pl": "loteria fantowa, losowanie nagród" },
@@ -168,7 +168,7 @@
         },
         {
           "wheel": "FEMRIAN",
-          "text": "Sunita sat in her van and painted a boat name on a small board. She uses {MARINE} blue and gold, because boat paint must be strong. In winter there is almost no work for her, a real {FAMINE} of jobs. Albert's grandfather was a coal {MINER}, and the old board had a carved {FRAME} of leaves. Once she asked to buy it, but Albert said no.",
+          "text": "Sunita sat in her van and painted a boat sign on a small board. She uses blue and gold {MARINE} paint, the kind made for boats and water. In winter there is almost no work for her, and money for food is short. It is a real {FAMINE} for people like her. Albert's grandfather was a coal {MINER}. The old board had a carved {FRAME} of leaves around its edge. Once she asked to buy it, but Albert said no.",
           "words": {
             "MARINE": { "type": "adjective", "def": "Of the sea or of boats.", "ex": "He studies marine animals like whales.", "pl": "morski, żeglarski" },
             "FAMINE": { "type": "noun", "def": "A time when there is very little of something that people need.", "ex": "Winter brings a famine of customers to the little shop.", "pl": "głód, brak (czegoś)" },
@@ -204,11 +204,11 @@
     {
       "intro": "It is Wednesday, and the morning is cool and bright. The water at Willow Reach is calm, and the last leaves turn gold on the bank. For two days you have asked your neighbours about the missing board. Maureen had a reason to be cross, and Piet had a loud voice. Sunita once wanted the board, but she may not have taken it. Now you hold a warm cup of tea and look at the five boats in their row. Biscuit sits on the roof and watches the water. You still have a few neighbours to ask. You are patient, and you feel calm.",
       "cliffhanger": "A kind, quiet man waves to you from the boat Grace.",
-      "plate": {"title":"Willow and the far shed","text":"A willow tree leans over the bank on the left. Four other narrow boats sleep in the row. On the far bank a small wooden shed stands, half hidden behind a tall garden screen. You can see the roof and one wall, but not much more. The water still reflects the morning sky."},
+      "plate": { "title": "Willow and the far shed", "text": "A willow tree leans over the bank on the left. Four other narrow boats sleep in the row. On the far bank a small wooden shed stands, half hidden behind a tall garden screen. You can see the roof and one wall, but not much more. The water still reflects the morning sky." },
       "pages": [
         {
           "wheel": "ATDETSR",
-          "text": "On Saturday, Piet's engine {STARTED} to cough, so he took the Aster to the boatyard. The boatyard owner phoned Sam to say the Aster was there all weekend. At the boat Grace, Wiktor gave me a ginger biscuit as a {TREAT}, and I {TASTED} it. He sells firewood, and his {TRADE} is carving spoons and signs from oak in a shed across the water. He once offered to mend Albert's cabin windows, but Albert said no.",
+          "text": "On Saturday, Piet's engine {STARTED} to cough, so he took the Aster to the boatyard. The boatyard owner phoned Sam to say the Aster was there all weekend. At the boat Grace, Wiktor gave me a ginger biscuit as a {TREAT}, and I {TASTED} it. It was sweet and warm. He sells firewood, and his {TRADE} is carving spoons and signs from oak in a shed across the water. He once offered to mend Albert's cabin windows, but Albert said no.",
           "words": {
             "STARTED": { "type": "verb", "def": "Began to do something, or began to happen.", "ex": "The film started at seven o'clock.", "pl": "zaczął, zaczęło się" },
             "TASTED": { "type": "verb", "def": "Put a small amount of food or drink in your mouth to find out its flavour.", "ex": "She tasted the soup and added some salt.", "pl": "spróbował, skosztował" },
@@ -241,7 +241,7 @@
         },
         {
           "wheel": "NEEUVRT",
-          "text": "At the lockside field, the Canal Club chairwoman showed me the {VENUE} for the party. The Saturday {EVENT} will celebrate the hundredth birthday of the Dolly Gray. Maureen's tea boat is a new {VENTURE} for her, and she is proud of it. Albert needed great {NERVE} to tell the club that the board was gone. Maureen cannot leave her ovens, and two night nurses bought scones from her at two and at four.",
+          "text": "The Canal Club chairwoman showed me the {VENUE} for the party, a big field at the lockside. The Saturday {EVENT} will celebrate the hundredth birthday of the Dolly Gray. Maureen's tea boat is her new {VENTURE} this year, and she is proud of it. Albert is a proud man who does not like to ask. Still, he needed great {NERVE} to tell the club that the board was gone. Maureen cannot leave her ovens, and two night nurses bought scones from her at two and at four.",
           "words": {
             "VENUE": { "type": "noun", "def": "The place where a party or show is held.", "ex": "The old barn was the venue for the village dance.", "pl": "miejsce (imprezy), lokal" },
             "EVENT": { "type": "noun", "def": "Something that happens, especially a planned party or show.", "ex": "The school sports day is a big event for the children.", "pl": "wydarzenie, impreza" },
@@ -270,7 +270,7 @@
         },
         {
           "wheel": "CIRNESE",
-          "text": "Sam was {SINCERE} and helpful when I showed him the oak curl at the lock. He said it was new oak, with a clean and very fresh cut, not old wood. Biscuit's paws also had sticky pine {RESIN} on them, but every boat burns pine logs. A tall garden {SCREEN} blocks the view of the shed on the far bank. The autumn light was {NICER} that day, and the water shone.",
+          "text": "Sam was {SINCERE} when I showed him the oak curl at the lock. He told me exactly what he thought. He said it was new oak, with a clean and very fresh cut, not old wood. Biscuit's paws also had sticky pine {RESIN} on them, but every boat burns pine logs. A tall garden {SCREEN} blocks the view of the shed on the far bank. The autumn light was {NICER} that day, not grey like the fog on Tuesday, and the water shone.",
           "words": {
             "SINCERE": { "type": "adjective", "def": "Honest and true in what you say and feel. Not pretending.", "ex": "She gave a sincere apology for being late.", "pl": "szczery" },
             "SCREEN": { "type": "noun", "def": "A fence, wall or plants that hide something from view.", "ex": "We sat behind a screen of tall plants.", "pl": "parawan, osłona" },
@@ -300,11 +300,11 @@
     {
       "intro": "It is Thursday, and the rain has stopped at last. You open the window and smell wet leaves and cold water. The Dolly Gray still has no name board, and the party is only two days away. You make a pot of tea and sit by the lamp with your notebook. Biscuit sleeps on the warm bed, her tail curled round her paws. You think about each neighbour and what they told you. Somewhere up the towpath, a van engine coughs and goes quiet. You listen for a moment, then you smile. The canal is calm, and the day feels slow and kind.",
       "cliffhanger": "At the lock, Sam waves you over, because he has something to tell you.",
-      "plate": {"title":"A lamp across the water","text":"A small lamp now glows in the window of the old shed, across the water. Near the bank, a small dinghy floats on the still canal. Its oar holders look freshly oiled, and a tiny spot of gold shines on its seat. The lamp is lit, and the dinghy is still tied up. You do not know the reason yet."},
+      "plate": { "title": "A lamp across the water", "text": "A small lamp now glows in the window of the old shed, across the water. Near the bank, a small dinghy floats on the still canal. Its oar holders look freshly oiled, and a tiny spot of gold shines on its seat. The lamp is lit, and the dinghy is still tied up. You do not know the reason yet." },
       "pages": [
         {
           "wheel": "FASRETI",
-          "text": "Sunita's van came back at noon on Monday, and Sam and Albert both saw it. She drove back {FASTER} than she had planned. Her photos have dates, and they show her {FEATS}: names painted on forty boats. The {FAIREST} way to check her story was to phone the craft fair, so Sam did, and they said she was there. She wants to {RAISE} money for the Canal Club.",
+          "text": "Sunita's van came back at noon on Monday, and Sam and Albert both saw it. She drove back {FASTER} than she had planned, as if she was in a hurry. Her photos show her great {FEATS}: she painted names on forty boats in one season. Some people said she lied. The {FAIREST} way to check her story was to phone the craft show in town, so Sam did. They said she was there. She wants to {RAISE} money for the Canal Club.",
           "words": {
             "FAIREST": { "type": "adjective", "def": "Most fair, so that every person is treated in the same way.", "ex": "The fairest rule is that everyone takes a turn.", "pl": "najuczciwszy, najsprawiedliwszy" },
             "FASTER": { "type": "adverb", "def": "At a higher speed, or in less time than before.", "ex": "She runs faster than her brother.", "pl": "szybciej" },
@@ -337,7 +337,7 @@
         },
         {
           "wheel": "LDBIGOE",
-          "text": "The screws that hold the board had fresh oil on them. Only two boats here have a dinghy, and Piet's is away. Albert felt {OBLIGED} to tell me that Wiktor was chopping logs on the bank by his boat on Sunday. The oar holders on Wiktor's dinghy are {OILED}, so the boat can {GLIDE} without a sound. While I thought, the kettle {BOILED}.",
+          "text": "The screws that hold the board had fresh oil on them. Only two boats here have a dinghy, and Piet's is away. Albert said Wiktor was chopping logs by the bank on Sunday. He felt {OBLIGED} to tell me, because it was the honest thing to do. The oar holders on Wiktor's dinghy are {OILED} with fresh oil, so the boat can {GLIDE} without a sound. While I thought, the kettle {BOILED}, and steam rose out of it.",
           "words": {
             "OBLIGED": { "type": "adjective", "def": "Feeling that you must do something because it is right.", "ex": "I felt obliged to say thank you.", "pl": "zobowiązany, zmuszony" },
             "OILED": { "type": "verb", "def": "Covered with oil, so that something moves smoothly and quietly.", "ex": "He oiled the squeaky gate.", "pl": "naoliwiony, nasmarowany" },
@@ -369,7 +369,7 @@
         },
         {
           "wheel": "LYRWSEA",
-          "text": "Sam watched the lock all night, and he would {SWEAR} he saw a small lamp in the old shed on the far bank at three on Monday. Only Wiktor uses that shed. Piet joked that only {LAWYERS} could solve it. Albert wore three {LAYERS} of clothes against the cold, and I felt {WEARY}.",
+          "text": "Sam watched the lock all night. He saw a small lamp in the old shed on the far bank at three on Monday. He would {SWEAR} that it is true. Only Wiktor uses that shed. Piet joked that only {LAWYERS} could solve it, with all their questions. Albert wore three {LAYERS} of clothes against the cold. After days of asking, I felt {WEARY}.",
           "words": {
             "LAWYERS": { "type": "noun", "def": "People whose job is to give advice about the law.", "ex": "The lawyers read the papers before the meeting.", "pl": "prawnicy, adwokaci" },
             "LAYERS": { "type": "noun", "def": "One of several thin pieces of clothing worn on top of each other.", "ex": "Wear layers when the weather is cold.", "pl": "warstwy" },
@@ -405,11 +405,11 @@
     {
       "intro": "It is Friday, the day before the party, and the light is soft and gold. Yellow leaves drift down onto the towpath. The water at Willow Reach is calm, and five boats sit in a quiet row. You make a pot of tea and sit by the window with Biscuit on your knees. You have listened to your neighbours, and you have thought hard. Albert is still proud, and he still will not take help. Tonight you will cross the water with Sam, and look with care. For now, there is nothing to hurry. The tea is warm, the cat is sleeping, and you feel calm and ready.",
       "cliffhanger": "Saturday morning comes, and Nora knows who to name.",
-      "plate": {"title":"Morning over the canal","text":"Soft light spreads over the water. The old shed on the far bank has leaves carved into its wall, just like the frame of the name board. A faint trail of pale dust runs over the grass from the bank to the shed. The lamp is out now. Tomorrow is the party, and the answer is close."},
+      "plate": { "title": "Morning over the canal", "text": "Soft light spreads over the water. The old shed on the far bank has leaves carved into its wall, just like the frame of the name board. A faint trail of pale dust runs over the grass from the bank to the shed. The lamp is out now. Tomorrow is the party, and the answer is close." },
       "pages": [
         {
           "wheel": "ISFHMEL",
-          "text": "Albert poured me a cup of tea in his cabin. He said he would mend the board {HIMSELF} one day. He had refused help from everyone, Wiktor and Sunita too. When I told Wiktor this, he gave a shy {SMILE}. Albert cut an apple, and I ate the sweet {FLESH}; the last {FLIES} of autumn buzzed by the window.",
+          "text": "Albert poured me a cup of tea in his cabin. He said he would mend the board {HIMSELF} one day, alone. He had refused help from everyone, Wiktor and Sunita too. When I told Wiktor this, he gave a shy {SMILE} and looked at his boots. Albert cut an apple, and I ate the sweet, wet {FLESH} inside. The last {FLIES} of autumn buzzed around the window.",
           "words": {
             "HIMSELF": { "type": "pronoun", "def": "Used to show that a man does something by his own action, without help.", "ex": "He cooked the whole dinner himself.", "pl": "sam, osobiście" },
             "SMILE": { "type": "noun", "def": "A happy or kind look on the face, with the mouth turned up.", "ex": "She gave me a warm smile at the door.", "pl": "uśmiech" },
@@ -437,7 +437,7 @@
         },
         {
           "wheel": "ITRLECA",
-          "text": "Sam runs a small {RETAIL} shop at the lock, with rope and paint on the shelves. His records show that Wiktor bought gold paint and varnish in September. The Canal Club news has an {ARTICLE} about the party, and it hints at a surprise gift. A {TRAIL} of oak dust runs from the far bank to the old shed, and the sky was {CLEAR} that day.",
+          "text": "Sam runs a small {RETAIL} shop at the lock, selling rope and paint to customers. His records show that Wiktor bought gold paint and varnish in September. The Canal Club has a printed news page with an {ARTICLE} about the party, and it hints at a surprise gift. A {TRAIL} of oak dust runs from the far bank to the old shed. The sky was {CLEAR} that day.",
           "words": {
             "RETAIL": { "type": "adjective", "def": "Selling goods to people in shops.", "ex": "She works in retail, selling clothes to customers.", "pl": "detaliczny, sprzedaż detaliczna" },
             "ARTICLE": { "type": "noun", "def": "A piece of writing in a newspaper or magazine.", "ex": "She wrote an article about the old canal.", "pl": "artykuł" },
@@ -470,7 +470,7 @@
         },
         {
           "wheel": "UTEASRP",
-          "text": "That evening, Sam rowed me across to the far bank. The old shed stands at the edge of a {PASTURE}. Through a gap in the wall, I saw a long shape wrapped in cloth on the bench, and leaves cut into the wood, just like the old frame. The air smelled of gold {PASTE} and varnish. The sight did not {UPSET} me. I took a {PAUSE} and just looked.",
+          "text": "That evening, Sam rowed me across to the far bank. The old shed stands at the edge of a green {PASTURE}, where the cows came close to the fence. Through a gap in the wall, I saw a long shape wrapped in cloth on the bench. Leaves were cut into the wood, just like the old frame. The air smelled of varnish and gold {PASTE}, a thick paint that sticks to wood. The sight did not {UPSET} me, though I was ready for bad news. I stopped moving and took a {PAUSE} before I looked.",
           "words": {
             "PASTURE": { "type": "noun", "def": "A grassy field where animals eat.", "ex": "The cows walked slowly across the green pasture.", "pl": "pastwisko, łąka" },
             "PASTE": { "type": "noun", "def": "A thick, soft mixture that sticks things together.", "ex": "Spread a little paste on the back of the label.", "pl": "klej, pasta" },
