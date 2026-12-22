@@ -59,7 +59,7 @@ test('sanitise keeps the story flag on Lexicon entries', () => {
 test('a v1 save migrates to v2 and keeps its progress', () => {
   const old = { v: 1, ink: 33, case: 'a', night: 2, done: ['a'], settings: { pl: true } };
   const s = store.sanitise(old);
-  assert.equal(s.v, 4);
+  assert.equal(s.v, 5);
   assert.deepEqual(s.plates, {});
   assert.deepEqual(s.haiku, { owned: [], lastShown: [] });
   assert.equal(s.ink, 33);
@@ -73,7 +73,7 @@ test('a v1 backup is accepted', () => {
   const b = JSON.stringify({ app: 'gudnajtka', kind: 'backup', v: 1, savedAt: new Date().toISOString(), state: { v: 1, ink: 7 } });
   const r = store.parseBackup(b);
   assert.equal(r.ok, true);
-  assert.equal(r.state.v, 4);
+  assert.equal(r.state.v, 5);
   assert.equal(r.state.ink, 7);
 });
 
@@ -85,7 +85,7 @@ test('damaged cosmetics fall back to safe values', () => {
 
 test('a v2 save migrates to v3 and keeps cosmetics', () => {
   const s = store.sanitise({ v: 2, ink: 50, cosmetics: { owned: ['ink:moon'], ink: 'moon', stamp: 'plain' } });
-  assert.equal(s.v, 4);
+  assert.equal(s.v, 5);
   assert.equal(s.ink, 50);
   assert.equal(s.cosmetics.ink, 'moon');
   assert.deepEqual(s.plates, {});
@@ -105,4 +105,24 @@ test('a v3 backup round-trips plates and haiku', () => {
   const r = store.parseBackup(store.makeBackup(S));
   assert.equal(r.ok, true);
   assert.deepEqual(r.state, S);
+});
+
+test('a v4 save marks its extras, so they leave the review; everything else is kept', () => {
+  const old = store.defaults();
+  old.v = 4;
+  old.lexicon = {
+    LAMP: { case: 'a', night: 0, self: true, t: 1, type: 'noun', def: 'x', ex: 'A lamp.', pl: 'y', rev: 2, due: 5 },
+    TEA: { case: 'a', night: 0, self: true, t: 1, type: '', def: 'x', ex: '', pl: 'y', rev: 1, due: 5 },
+    VICAR: { case: 'a', night: 0, self: false, t: 1, type: '', def: 'x', ex: '', pl: 'y', story: true }
+  };
+  const before = JSON.parse(JSON.stringify(old));
+  const S = store.sanitise(old);
+  assert.equal(S.v, 5);
+  assert.deepEqual(S.lexicon.LAMP, before.lexicon.LAMP);
+  assert.deepEqual(S.lexicon.VICAR, before.lexicon.VICAR);
+  assert.deepEqual(S.lexicon.TEA, { ...before.lexicon.TEA, extra: true });
+  assert.equal(store.parseBackup(store.makeBackup(before)).state.lexicon.TEA.extra, true);
+  // a v5 save is not touched again
+  delete S.lexicon.TEA.extra;
+  assert.equal(store.sanitise(S).lexicon.TEA.extra, undefined);
 });

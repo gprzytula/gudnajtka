@@ -94,8 +94,8 @@ function openGloss(key) {
   const info = glossEntry(glossary(), key);
   if (!info) return;
   const word = key.toUpperCase();
-  const isNew = glossOverride ? false : lex.add(S, word, info, meta(), false, true);   // haiku words stay out of the Lexicon
-  if (isNew) save();
+  const isNew = glossOverride ? false : lex.add(S, word, info, meta(), false, { story: true });   // haiku words stay out of the Lexicon
+  if (!glossOverride) save();
   showCard(word, info, isNew);
 }
 function later(fn, ms) { timers.push(setTimeout(fn, reduce() ? 0 : ms)); }
@@ -683,7 +683,7 @@ function foundExtra(word, ex) {
     earn(S, ECONOMY.earn.extra, key);
     gained = true;
   }
-  isNew = lex.add(S, word, ex, meta(), true);
+  isNew = lex.add(S, word, ex, meta(), true, { extra: true });
   save();
   const from = $('building');
   if (gained) later(() => flyDrop(from), 150);
@@ -744,6 +744,7 @@ function showCard(word, info, isNew) {
   if (isNew) c.append(h('p', 'new', '★ new in your Lexicon'));
   // The card stays until the player closes it, so there is time to read the meaning and the Polish.
   const row = h('div', 'cardbtns', btn('Got it', () => dismissCard(), 'link'));
+  if (!glossOverride) row.append(practiseBtn(word) || '');
   if (!glossOverride && S.lexicon[word] && !S.lexicon[word].hidden) {
     row.append(btn('Too simple, skip Lexicon', () => { lex.hide(S, word); save(); dismissCard(); }, 'link'));
   }
@@ -751,6 +752,18 @@ function showCard(word, info, isNew) {
   $layer.append(c);
   cardEl = c;
   syncBack();
+}
+/** Extra words are reviewed only if the player asks: a switch on the card and in the Lexicon. Null for other words. */
+function practiseBtn(word, cls) {
+  const e = S.lexicon[word];
+  if (!e || !e.extra || e.hidden || e.learned) return null;
+  const b = btn('', () => { lex.setPractise(S, word, !e.practise); save(); draw(); }, 'link ' + (cls || ''));
+  const draw = () => {
+    b.textContent = e.practise ? '✓ In review' : 'Add to review';
+    b.setAttribute('aria-pressed', String(!!e.practise));
+  };
+  draw();
+  return b;
 }
 function dismissCard(instant) {
   const c = cardEl;
@@ -1034,7 +1047,8 @@ function foundTarget(word, revealed) {
   const helped = revealed || wasHelped(word);
   const gain = revealed ? 0 : hunt.reward(helped);
   earn(S, gain, null);
-  const isNew = lex.add(S, word, H.pool[word], { case: H.c.id, night: H.night }, !helped, false, true);
+  const isNew = lex.add(S, word, H.pool[word], { case: H.c.id, night: H.night }, !helped,
+    { hunt: true, extra: !!(H.page.extras && H.page.extras[word]) });
   sel = null;
   const finishing = huntFinished();
   if (finishing) {
@@ -1355,8 +1369,8 @@ function lexItem(r, redraw) {
     r.ex ? h('p', 'ex', '“' + r.ex + '”') : null,
     r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
     h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.story ? 'From the story' : r.hunt ? 'From a word hunt' : r.self ? 'Found yourself' : 'Helped'}.`),
-    mark,
-    btn('Too simple, hide', () => { lex.hide(S, r.word); save(); redraw(); }, 'link lmark'));
+    h('div', 'lexbtns', mark, practiseBtn(r.word, 'lmark'),
+      btn('Too simple, hide', () => { lex.hide(S, r.word); save(); redraw(); }, 'link lmark')));
 }
 
 function lexiconScreen() {
@@ -1425,9 +1439,27 @@ function reviewScreen() {
       btn('Menu', () => go('title'), 'primary'));
     return s;
   }
-  s.append(h('p', 'kicker', 'A quiet look back'), h('h2', 'revword', w));
-  if (!rev.shown) {
-    s.append(h('p', 'sub', 'Think of what it means.'), btn('Show the meaning', () => { rev.shown = true; render(); }, 'primary'));
+  const ask = lex.prompt(w, e);
+  const show = (label) => btn(label, () => { rev.shown = true; render(); }, 'primary');
+  s.append(h('p', 'kicker', 'A quiet look back'));
+  if (rev.shown || ask.kind === 'word') s.append(h('h2', 'revword', w));
+  if (!rev.shown && ask.kind === 'word') {
+    s.append(h('p', 'sub', 'Think of what it means.'), show('Show the meaning'));
+  } else if (!rev.shown) {
+    const q = h('p', 'revask');
+    if (ask.kind === 'pl') { q.lang = 'pl'; q.append(e.pl); }
+    else ask.parts.forEach((t, i) => {
+      if (i) {
+        const gap = h('span', 'revgap');
+        gap.setAttribute('role', 'img');
+        gap.setAttribute('aria-label', 'missing word');
+        q.append(gap);
+      }
+      q.append(t);
+    });
+    s.append(q,
+      h('p', 'sub', `${ask.kind === 'pl' ? 'Think of the English word.' : 'Think of the missing word.'} It starts with ${w[0]}.`),
+      show('Show the word'));
   } else {
     const card = h('div', 'revcard',
       e.type ? h('p', 'pos', e.type) : null,

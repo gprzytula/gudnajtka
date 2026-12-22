@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.36.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.37.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -43,7 +43,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
 
 ## Player experience plan (review of 1.34.0, Dec 2026)
 
-From reading the code and playing the demo as a new player in a phone-size browser (not on a real phone). The aim is less friction, not more content. Releases in order; Releases 1 and 2 are built.
+From reading the code and playing the demo as a new player in a phone-size browser (not on a real phone). The aim is less friction, not more content. Releases in order; Releases 1 to 3 are built.
 
 **Release 1: fix what hurts now (1.35.0)**
 - [x] **Night unlock:** a night finished at 00:20 locked the whole next evening (it opened at the following midnight). The next night now opens at 5:00 (`js/night.js`).
@@ -57,11 +57,10 @@ From reading the code and playing the demo as a new player in a phone-size brows
 - [x] **More room for the story:** on screens up to 700 px high the four buttons sit beside the wheel, and the clue strip is smaller. The wheel keeps its size. At 360x640 with Large text the story area grew from 203 to about 305 px.
 - [x] **Pinch zoom** on the reading screens (not on the page and word hunt, because of the wheel).
 
-**Release 3: learning that sticks**
-- [ ] **Review backlog:** every found word is due at once (13 after the demo), five per review. Make new words due the next day, and keep easy extras out of review unless the player adds them.
-- [ ] **Practise recall:** sometimes show the Polish or a sentence with a gap, instead of always English to meaning.
-- [ ] **Hear a word:** a small button on the word card using the phone's own voice, off by default. Needs a decision first: it bends the "no sounds" rule.
-- [ ] Before this release, watch one or two new players do the demo night without help.
+**Release 3: learning that sticks (1.37.0)**
+- [x] **Review backlog:** every found word was due at once (13 after the demo), five per review. New words are now first due the next day at 5:00, and extras stay out of review unless the player taps "Add to review" (word card or Lexicon). Old saves are upgraded: their extras leave the review (state v5).
+- [x] **Practise recall:** the first review asks for the meaning; after that the Polish and a sentence with a gap take turns, with the first letter given (DESIGN.md section 5). About 5% of example sentences use another form of the word (SEALS: "a red wax seal"), so those words are asked from the Polish.
+- [ ] Still to do, planned for before this release: watch one or two new players do the demo night without help.
 
 **Release 4: a better detective story**
 - [ ] **Reread closed cases:** the case-closed page says "the whole truth is in the logbook", but a closed case cannot be opened.
@@ -145,6 +144,7 @@ Releases A and B shipped together as 1.12.0.
 
 ## To verify on a real Android device
 
+- [ ] 1.37.0, review: the questions from Polish and from a sentence feel calm and not too hard, the first letter is enough help, and "Add to review" on the word card is easy to understand. After the update, an existing save keeps its words and its extras are no longer in the review.
 - [ ] 1.36.0, pinch zoom: works on the intro, solution and Lexicon, is off on the page screen, and a zoomed-in screen goes back to normal size on the next screen.
 - [ ] 1.36.0: tapping outside the word card closes it without surprises, the line for extras is easy to tap, and on a small phone the buttons beside the wheel are not hit while dragging.
 - [ ] 1.35.0, Back button in the installed app: it closes the Help sheet, then the word card, then goes to the menu, and closes the app only from the title screen. Also try it right after opening the app into a half-done page, before touching anything: Chrome may ignore history entries made before the first tap, so Back may close the app there (no progress is lost).

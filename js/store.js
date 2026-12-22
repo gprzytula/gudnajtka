@@ -5,7 +5,7 @@ export function setKey(k) { KEY = k; }
 
 export function defaults() {
   return {
-    v: 4,
+    v: 5,
     ink: ECONOMY.start,
     case: null, night: 0, page: 0,
     screen: 'new',            // new | intro | page | theory | solution | goodnight
@@ -16,7 +16,7 @@ export function defaults() {
     pageDone: {},             // "case/night/page": true
     earned: {},               // "case/night/page" or "case/night": ink earned
     extras: [],               // extra words found, ever
-    lexicon: {},              // WORD: { case, night, self, t, type, def, ex, pl }
+    lexicon: {},              // WORD: { case, night, self, t, type, def, ex, pl, due, rev, ... } (extra/practise added in v5)
     suspects: {},             // "case/night": id
     done: [],                 // finished case ids
     nightClosed: {},          // "case/night": true
@@ -56,10 +56,19 @@ function cleanHunt(h) {
 }
 
 // Shape normalisation shared by load() and parseBackup(). Returns a clean state or null.
-export const VERSION = 4;
+export const VERSION = 5;
+const VERSIONS = [1, 2, 3, 4, 5];
+
+// v4 -> v5: extra words stay out of review unless the player adds them. Older entries do not say
+// what they were, but only extras (and some story words, which are flagged) have no example sentence.
+function markExtras(lexicon) {
+  const out = {};
+  for (const [w, e] of Object.entries(lexicon)) out[w] = isObj(e) && !e.story && !e.ex ? { ...e, extra: true } : e;
+  return out;
+}
 export function sanitise(d) {
   // v1 -> v2 adds `closed` and `cosmetics`; keys missing from an old save take their defaults.
-  if (!d || typeof d !== 'object' || Array.isArray(d) || ![1, 2, 3, 4].includes(d.v)) return null;
+  if (!d || typeof d !== 'object' || Array.isArray(d) || !VERSIONS.includes(d.v)) return null;
   const base = defaults();
   const s = { ...base };
   for (const k of Object.keys(base)) {
@@ -80,6 +89,7 @@ export function sanitise(d) {
   const ids = (a) => Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && x.length < 40))].slice(0, 500) : [];
   s.haiku = { owned: ids(hk.owned), lastShown: ids(hk.lastShown).slice(-7) };
   s.hunt = cleanHunt(d.hunt);
+  if (d.v < 5) s.lexicon = markExtras(s.lexicon);
   return s;
 }
 
@@ -126,7 +136,7 @@ export function parseBackup(text) {
     let b;
     try { b = JSON.parse(t); } catch (e) { return { ok: false, reason: 'That does not look like a backup.' }; }
     if (!b || typeof b !== 'object' || b.app !== 'gudnajtka' || b.kind !== 'backup') return { ok: false, reason: 'This is not a Gudnajtka backup.' };
-    if (![1, 2, 3, 4].includes(b.v)) return { ok: false, reason: 'This backup is from a different version of the app.' };
+    if (!VERSIONS.includes(b.v)) return { ok: false, reason: 'This backup is from a different version of the app.' };
     const state = sanitise(b.state);
     if (!state) return { ok: false, reason: 'The progress inside this backup is damaged.' };
     const savedAt = typeof b.savedAt === 'string' && !isNaN(Date.parse(b.savedAt)) ? b.savedAt : null;

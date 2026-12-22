@@ -185,7 +185,7 @@ button:disabled { opacity: .35; cursor: default; }
 .pos { color: var(--dim); font-style: italic; font-size: .88rem; margin-left: 8px; }
 .card p, .lexitem p { margin-top: .4em; font-size: .96rem; line-height: 1.45; color: var(--amber); }
 .card p.ex { color: var(--dim); font-style: italic; }
-.card .cardbtns { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; }
+.card .cardbtns { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 6px; }
 .card .cardbtns button.link { padding: 10px 6px; min-height: 44px; }
 .hiddenwords { margin-top: 20px; }
 .hidrow { display: flex; justify-content: space-between; align-items: center; color: var(--dim); }
@@ -312,8 +312,11 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .lexgroup { margin: 18px 0 6px; font-size: 1rem; font-weight: normal; font-style: italic; letter-spacing: .08em; color: var(--dim); }
 .lexitem.learned { opacity: .6; }
 .lexitem .lmark { min-height: 44px; padding: 4px 0; font-size: .88rem; }
+.lexbtns { display: flex; flex-wrap: wrap; gap: 0 18px; }
 .lexitem p.ex { color: var(--dim); font-style: italic; }
 .revword { font-size: 2rem; letter-spacing: .14em; text-transform: uppercase; font-weight: normal; margin-bottom: .6em; }
+.revask { max-width: 20em; margin: .6em 0 .8em; font-size: 1.35rem; line-height: 1.6; color: var(--hi); }
+.revgap { display: inline-block; width: 4.5em; height: 1em; margin: 0 .15em; border-bottom: 2px solid var(--amber); vertical-align: baseline; }
 .revcard { width: 100%; max-width: 24em; margin: 0 0 16px; text-align: left; }
 .revcard p { margin-top: .5em; line-height: 1.5; color: var(--amber); }
 .revcard p.ex { color: var(--dim); font-style: italic; }

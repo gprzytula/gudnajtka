@@ -84,7 +84,7 @@ Each reward is soft and short (under 1.5 s). There are no sounds or bright flash
 
 1. The word **writes itself into the blank**, letter by letter in ink (about 60 ms per letter).
 2. A small **ink drop floats** from the blank to the ◆ counter, which ticks up with a gentle glow.
-3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. It stays until the player taps "Got it" or anywhere outside the card (that tap still counts, so a drag on the wheel can start at once), so there is time to read the meaning and the Polish. **Extra words get no card**: one small line above the wheel shows the word, its Polish and a "★" if it is new, until the next letter; tapping the line opens the full card. A second button, "Too simple, skip Lexicon", marks the word as too simple: it leaves the Lexicon list, count and review, and is never added again (the entry stays with `hidden: true`, so no state migration). The Lexicon screen has a "Too simple, hide" button per word and a "Hidden simple words" list with "Bring back".
+3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. It stays until the player taps "Got it" or anywhere outside the card (that tap still counts, so a drag on the wheel can start at once), so there is time to read the meaning and the Polish. **Extra words get no card**: one small line above the wheel shows the word, its Polish and a "★" if it is new, until the next letter; tapping the line opens the full card, with an "Add to review" switch (section 5). A second button, "Too simple, skip Lexicon", marks the word as too simple: it leaves the Lexicon list, count and review, and is never added again (the entry stays with `hidden: true`, so no state migration). The Lexicon screen has a "Too simple, hide" button per word and a "Hidden simple words" list with "Bring back".
 4. Bonus word: the extra clue line fades in under the page, and the logbook gets a "stamped" mark in the corner.
 5. Finished page: the page curls slightly and the summary line reads "Page complete · +9 ◆".
 
@@ -149,7 +149,10 @@ A screen reached from the title screen, listing every word you have found:
 - Word, meaning, Polish translation, the case and night it came from.
 - Sort by newest, A–Z or "By night" (grouped by case and night), with a search field.
 - Marks for "found yourself", "helped" or "From the story" (words tapped in the story text; shown quieter, same review rules), and a "learned" mark (manual, or automatic after 5 correct reviews in a row).
-- **Review words** (title screen, only when words are due): an optional warm-up of up to 5 words. Show the meaning, then "I remembered" or "Not yet". Remembered words return after 1, 3, 7, 14, 30 days; a missed word returns after 6 hours. No scores or streaks. Review data (`rev`, `due`, `learned`) lives on each Lexicon entry.
+- **Review words** (title screen, only when words are due): an optional warm-up of up to 5 words. After the answer: "I remembered" or "Not yet". Remembered words return after 1, 3, 7, 14, 30 days; a missed word returns after 6 hours. No scores or streaks. Review data (`rev`, `due`, `learned`) lives on each Lexicon entry.
+  - **When a word starts:** a new word is first due the next day at 5:00 (`nextOpening()`), never on the evening it was found.
+  - **Extras stay out:** extra words are listed in the Lexicon but not reviewed, unless the player taps "Add to review" on the word card or in the Lexicon (tap again to take it out). An extra that is found later as a blank, a bonus word or a tapped story word joins the review by itself, with the fuller entry.
+  - **What is asked** (`prompt()` in `js/lexicon.js`) depends on how many times in a row the word was remembered: first the English word (think of the meaning), then in turn the Polish translation and the example sentence with a gap (think of the English word, first letter given). After "Not yet" it starts again with the English word. If the sentence does not hold the exact word, or the Polish is the same as the English, the other question is used.
 
 ---
 
@@ -277,7 +280,7 @@ A case has 4 suspects and 5 nights of 3 pages (the first case, `demo` "The Pumpk
 Abridged example; the full shape and defaults are in `defaults()` in `js/store.js`.
 
 ```json
-{ "v": 3, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
+{ "v": 5, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
   "found": { "lighthouse/0/0": ["ALERT"] }, "bought": { "lighthouse/0/0": { "TALE": [0, 2] } },
   "extras": ["RATE"], "lexicon": { "ALERT": { "case": "lighthouse", "night": 0, "self": true } },
   "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 },
@@ -286,7 +289,7 @@ Abridged example; the full shape and defaults are in `defaults()` in `js/store.j
   "plates": { "lighthouse": 6 }, "haiku": { "owned": ["h01"], "lastShown": [] } }
 ```
 
-The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. **v3** (1.12.0) added `plates` and `haiku` (and `settings.haiku`); v1 and v2 saves and backups upgrade the same way. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
+The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. **v3** (1.12.0) added `plates` and `haiku` (and `settings.haiku`); v1 and v2 saves and backups upgrade the same way. **v4** (1.28.0) added `hunt` (section 11). **v5** (1.37.0) added `extra` (an extra word, left out of review) and `practise` (the player added it) to Lexicon entries; for older saves, entries with no example sentence that are not story words are marked `extra`, because only extras have none. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
 
 ### Offline and updates
 
