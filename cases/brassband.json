@@ -1,32 +1,32 @@
 {
   "id": "brassband",
-  "title": "The Silver Mouthpiece of Pennywell Band",
+  "title": "The Silver Mouthpiece",
   "suspects": [
-    { "id": "joyce", "name": "Mrs Joyce Ainsley", "line": "A band player who looks after the band jackets." },
-    { "id": "kofi", "name": "Mr Kofi Mensah", "line": "The youngest trumpet player, who hopes to play the solo." },
-    { "id": "petra", "name": "Ms Petra Havel", "line": "The flute player, who practises outside in the evenings." },
-    { "id": "tariq", "name": "Mr Tariq Selby", "line": "The drummer, who also puts up the stage lights." }
+    { "id": "joyce", "name": "Joyce Ainsley", "line": "She takes care of the band jackets, and she gave you her alibi before you asked." },
+    { "id": "kofi", "name": "Kofi Mensah", "line": "The young trumpet player, who would get the solo if Rennick couldn't play." },
+    { "id": "petra", "name": "Petra Havel", "line": "The flute player, who sits in front of the trumpets and has lost some hearing." },
+    { "id": "tariq", "name": "Tariq Selby", "line": "The drummer, who has a side door key and always wears earplugs." }
   ],
   "solution": {
     "suspect": "tariq",
-    "text": "Mr Tariq Selby took the mouthpiece, and he only wanted to make it shine. At 9.20 on Wednesday night he used his side door key and took it from the pouch on the harmonium. He cycled home and soaked it in vinegar and salt, so the kitchen smelled of vinegar. He planned to give it back before the contest as a surprise for Mr Rennick. Mrs Ainsley left on the 8.50 bus, so she was away at 9.20. Mr Mensah was at the church choir until ten. Ms Havel was playing her flute on the Green, and a neighbour heard her."
+    "text": "Tariq took the mouthpiece. But he wasn't alone. It was everybody.\n\nMr. Rennick has led the band for thirty years, and every year he plays the big solo himself. It is 22 minutes long. He has never hit the right note. In 2019 a man died during it. He was 96, but still.\n\nNobody could tell him. He is a kind man, and he pays for the uniforms. So in September the whole town had a secret meeting, without him. They put $5 each into a hat, and they collected $2,060. Then they asked who was brave enough. Tariq put up his hand.\n\nOn Wednesday at 9:20 he took the silver mouthpiece, and he put it in a jar of vinegar at home, so it would at least come back clean.\n\nJoyce was on a bus. Kofi was at the church. Petra was playing outside, very loudly, so that nobody would hear the door. All of them had their alibis ready before the crime. The baker had printed them.\n\n“I only wanted to polish it,” said Tariq. That was the sentence from the paper. Everybody had learned it.\n\nOn Saturday Kofi played the solo. It was three minutes long, and people cried, because it was beautiful and because it was over. Mr. Rennick cried the most. “I never knew it went like that,” he said.\n\nI wrote “lost and found” in my report. Then I put $5 in the hat."
   },
   "nights": [
     {
-      "intro": "You walk through Pennywell on a bright Thursday morning. The village is busy, and posters for the Band Contest are fixed to every shop window. The contest is on Saturday at 2 pm, in the town hall. You follow the path past the Green, where the grass is still wet with dew, and you see the hall in front of you. Mr Rennick, the band's conductor, is waiting at the door. He has asked for your help, and his voice is quiet and careful. You listen to him and nod. The morning is calm, and the air smells of cut grass. Step by step, you will look at the problem, and that thought settles you.",
-      "cliffhanger": "At the side of the stage, the old harmonium has a blue pouch on its lid, and the pouch is empty.",
-      "plate": {"title":"Pennywell Town Hall","text":"The town hall stands at the edge of the village Green. Behind it, the moor rises in soft brown hills under a pale sky. The hall is long and plain, with its walls up and its roof not yet finished. Nothing looks wrong yet. The band is practising inside, and the contest is on Saturday afternoon."},
+      "intro": "You are a police officer in West Virginia, and you have been sent to a town called Pennywell. The town has 412 people and a brass band. On Saturday is the big state contest, and it will be on TV. But on Wednesday night somebody stole the silver mouthpiece from Mr. Rennick's trumpet. That is the small part you put on your lips. He leads the band, and without it he can't play his famous solo. He is a sweet old man with a bow tie, and he is heartbroken. “Who would do this to me?” he asks. The whole band looks at the floor. They are very sorry. They all say it at the same time.",
+      "cliffhanger": "“Will he be able to play on Saturday?” one woman asked me. I said no. “Oh no,” she said, and she had to leave the room quickly.",
+      "plate": {"title":"The town hall","text":"The hall is at the edge of the green, and soft brown hills are behind it. The band is practicing inside. You are not a music person, but it sounds quite good tonight. You wonder why nobody told you that they are good. Then you remember that one trumpet is missing. The birds have come back to the trees."},
       "pages": [
         {
           "wheel": "ATSPRM",
-          "text": "I walked up the hill into Pennywell with a bag of contest posters. The contest was set for Saturday at 2 pm, and the band had practised every Wednesday for years. I went on many long {TRAMPS}, hard walks over rough land, across the moor as a child, so the hill did not make me tired. A wooden {RAMPS} led up to the hall door, so the chairs could be wheeled in. A thick wooden {SPAR}, a long strong pole, held the big board above the door, and someone had put a red date {STAMP} on every poster.",
+          "text": "To reach the hall, you go up one of the two {RAMPS}. I like long {TRAMPS} through the hills, but not with a suitcase. A big sign was hanging over the door on a long wooden {SPAR}, and it said “WELCOME POLICE.” I hadn't told anyone that I was coming. At the desk a lady put a {STAMP} on my hand, like in a nightclub. “So you can come and go,” she said. “But there's really no hurry.” She offered me a sandwich. It was already on a plate.",
           "words": {
             "TRAMPS": { "type": "noun", "def": "long walks, especially over open country", "ex": "We went on two tramps through the hills last summer.", "pl": "długie wędrówki, marsze" },
             "RAMPS": { "type": "noun", "def": "sloping surfaces that join two different levels", "ex": "The shop has a ramp for people in wheelchairs.", "pl": "rampa, podjazd" },
             "SPAR": { "type": "noun", "def": "a long, strong pole that holds up something such as a sign or a sail", "ex": "The sign hung from a spar above the road.", "pl": "bom, drąg" },
             "STAMP": { "type": "noun", "def": "a small tool that presses a mark, such as a date, onto paper", "ex": "The clerk used a stamp to mark the form with the date.", "pl": "pieczątka, stempel" }
           },
-          "bonus": { "word": "MAST", "line": "A small band flag flew from the mast on the hall roof.", "type": "noun", "def": "a tall pole on a ship or building that holds flags or sails", "ex": "The flag rose slowly up the mast.", "pl": "maszt" },
+          "bonus": { "word": "MAST", "line": "The flag on the mast was only halfway up, for the mouthpiece, but it looked as if it was having a party.", "type": "noun", "def": "a tall pole on a ship or building that holds flags or sails", "ex": "The flag rose slowly up the mast.", "pl": "maszt" },
           "extras": {
             "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -46,14 +46,14 @@
         },
         {
           "wheel": "HNOTRE",
-          "text": "Mr Rennick stood at the hall door with his hands in his pockets and told me the news. He had left his old mouthpiece in the blue pouch on the harmonium after Wednesday rehearsal, but at 7.30 am the pouch was empty. A loud {HORNET}, a big yellow and black flying insect, buzzed in the porch, and Mr Rennick waved it away without looking. The band had always called him their {HERO}, but he looked small that morning. I checked the window on the {NORTH} wall, and one corner of a contest poster by the door was {TORN}.",
+          "text": "The trumpet was in its box, on the {NORTH} side of the hall. “I'm no {HERO},” said Mr. Rennick, “but I've played through everything. Once I had a {HORNET} on my nose. I didn't stop.” “We remember,” said the band. The mouthpiece was in a blue bag on the old organ. The bag wasn't {TORN}, and somebody had tied it up again with a nice bow. He played me the solo with his mouth, without the trumpet. I asked him to stop after a while.",
           "words": {
             "HORNET": { "type": "noun", "def": "a large wasp-like insect with a painful sting", "ex": "A hornet landed on the window and then flew away.", "pl": "szerszeń" },
             "HERO": { "type": "noun", "def": "a person who is admired for great courage or great skill", "ex": "The firefighter was a hero in our town.", "pl": "bohater" },
             "NORTH": { "type": "adjective", "def": "on the side of a place that faces the north", "ex": "The north side of the house gets very little sun.", "pl": "północny" },
             "TORN": { "type": "adjective", "def": "pulled or ripped apart so that it has a split or hole", "ex": "The map was torn along one edge.", "pl": "podarty, rozdarty" }
           },
-          "bonus": { "word": "THEN", "line": "Then he sat down slowly on a chair.", "type": "adverb", "def": "at that time, or after something else has happened", "ex": "I finished my tea, and then I went home.", "pl": "wtedy, potem" },
+          "bonus": { "word": "THEN", "line": "First he locked the front door at nine, and then he went home to brush his bow ties.", "type": "adverb", "def": "at that time, or after something else has happened", "ex": "I finished my tea, and then I went home.", "pl": "wtedy, potem" },
           "extras": {
             "HEN": { "def": "A female chicken.", "pl": "kura" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
@@ -71,7 +71,7 @@
             "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
             "TONE": { "def": "The quality of a sound, for example warm or sharp.", "pl": "barwa, ton" },
             "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
-            "HERON": { "def": "A tall grey bird with long legs that lives near water.", "pl": "czapla" },
+            "HERON": { "def": "A tall gray bird with long legs that lives near water.", "pl": "czapla" },
             "OTHER": { "def": "not this one; the rest of a group", "pl": "inny, pozostały" },
             "TENOR": { "def": "A man's singing voice that is fairly high.", "pl": "tenor" },
             "THORN": { "def": "a sharp point on the stem of a plant", "pl": "cierń, kolec" }
@@ -79,14 +79,14 @@
         },
         {
           "wheel": "REAKNT",
-          "text": "Mr Penhale, the caretaker, lived in the cottage next to the hall. He locked the hall at 9.00 on Wednesday, and the pouch was still on the harmonium. The side door was locked in the morning, so the mouthpiece must have been {TAKEN} after he left. A large {TANKER}, a lorry that carries oil or milk, had stood by the Green that evening, so I looked there first. At the back of the stage, a heavy {TEAK}, brown hard wood, table and a neat {RANK}, a straight row, of chairs stood in the dark.",
+          "text": "Nothing else was {TAKEN}. There was $200 in a box on the {TEAK} table, and the thief had put a clean cup on top of it. The musicians were sitting in a {RANK}, one next to the other, with their hands on their knees. A big {TANKER} full of milk went by outside. “That's a nice sound,” said Petra. I asked what she meant. “Compared to other things,” she said. Kofi coughed, and she looked at her shoes.",
           "words": {
             "TAKEN": { "type": "adjective", "def": "removed from a place by someone, without asking", "ex": "The bike was taken from the shed during the night.", "pl": "zabrany, zabrana" },
-            "TANKER": { "type": "noun", "def": "a large lorry or ship that carries liquid", "ex": "A tanker was filled with oil at the port.", "pl": "cysterna, ciężarówka cysterna" },
+            "TANKER": { "type": "noun", "def": "a large truck or ship that carries liquid", "ex": "A tanker was filled with oil at the port.", "pl": "cysterna, ciężarówka cysterna" },
             "TEAK": { "type": "noun", "def": "a hard, strong wood from a tropical tree, often used for furniture", "ex": "The old garden table was made of teak.", "pl": "drewno tekowe, tek" },
             "RANK": { "type": "noun", "def": "a straight row of people or things", "ex": "A rank of cars waited at the traffic lights.", "pl": "szereg, rząd" }
           },
-          "bonus": { "word": "EARN", "line": "The old mouthpiece was worth so little that no one could earn a penny from it.", "type": "verb", "def": "to get money in return for work or a service", "ex": "She wanted to earn enough money for a new bicycle.", "pl": "zarabiać, zarobić" },
+          "bonus": { "word": "EARN", "line": "The winner will earn $25,000 on Saturday, and the band has never come higher than last.", "type": "verb", "def": "to get money in return for work or a service", "ex": "She wanted to earn enough money for a new bicycle.", "pl": "zarabiać, zarobić" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -112,20 +112,20 @@
       ]
     },
     {
-      "intro": "It is Thursday afternoon, and the hall is warm and quiet. You sit in the small kitchen behind the stage, with a cup of tea. Mrs Ainsley sorts the band jackets by the sink. Mr Mensah eats a biscuit and talks about the solo. Ms Havel comes in with her flute case and gives you a smile. Everyone is worried about Mr Rennick's missing mouthpiece, but nobody is angry. You listen, you drink your tea and you write a few notes in your logbook. Nothing bad is happening here, and there is no hurry. For now, you sit back, breathe slowly and feel calm and settled.",
-      "cliffhanger": "Outside, someone is sweeping the shrubs and thinking.",
-      "plate": {"title":"A flag and a ramp","text":"The roof is finished now, with a small band flag on a tall mast. A wooden ramp rises to the main door, so chairs can be wheeled inside. The door is shut. The hall is busy with the band and its jackets, and everyone is thinking about the contest. Something small has gone missing, and it is still a puzzle."},
+      "intro": "It is the second evening. This is the friendliest town you have ever worked in. Everybody wants to help you, and everybody already knows exactly where they were on Wednesday at 9:20. Usually people have to think about that. Here, even the dog's owner told you where the dog was. You have a room at the hotel, and somebody has put a basket of fruit in it. There is a card: “Take your time! No hurry!” You are a police officer. People always want you to hurry. You eat a pear, sit down on the bed and look at the card for a while.",
+      "cliffhanger": "The baker's list was very neat: 412 names, and where each person was at 9:20. The paper was dated last Monday. The crime was on Wednesday.",
+      "plate": {"title":"The ramp","text":"A small flag is flying on the roof, and a wooden ramp goes up to the main door. It's shut. You can hear the band laughing in there. When you open the door, they stop and look sad. One man forgets it, and somebody kicks him. Now he looks sad, too. You write in your notebook: “Strange people. Good cake.”"},
       "pages": [
         {
           "wheel": "TEPSRIA",
-          "text": "I went into the hall and found Mrs Ainsley. She had a bag of band jackets on her lap. Mr Rennick gave the band {PRAISE} on Wednesday, and everyone was proud. She said the old mouthpiece looked dull and grey. In her sewing box I saw a long, thin {STRIP} of red ribbon, a {PAIR} of white gloves and a tiny painted {SPRITE} with little wings.",
+          "text": "Joyce has the band jackets in her care, and every {PAIR} of white gloves, too. She was sewing a gold {STRIP} on a sleeve. “I left on the 8:50 bus,” she said, before I sat down. “I have the ticket, a photo of the bus and a letter from the driver.” On her shelf danced a little glass {SPRITE} with one broken wing. “That was the high note in 2016,” she said. I wanted to {PRAISE} the jackets. She has put very thick cotton in all the hats, over the ears.",
           "words": {
             "PRAISE": { "type": "noun", "def": "kind words that say someone did something well", "ex": "The teacher gave the class praise for their hard work.", "pl": "pochwała, uznanie" },
             "STRIP": { "type": "noun", "def": "a long, thin piece of something", "ex": "She tore a strip of cloth for the bandage.", "pl": "pasek, wąski kawałek" },
             "PAIR": { "type": "noun", "def": "two things of the same kind that you use together", "ex": "I need a new pair of shoes for the wedding.", "pl": "para" },
             "SPRITE": { "type": "noun", "def": "a tiny magic creature with wings, like a small fairy", "ex": "A sprite danced over the flowers in the moonlight.", "pl": "skrzat, duszek" }
           },
-          "bonus": { "word": "TIPS", "line": "Mrs Ainsley gave me two tips about sewing a button.", "type": "noun", "def": "useful pieces of advice", "ex": "The teacher gave us tips for better handwriting.", "pl": "wskazówki, porady" },
+          "bonus": { "word": "TIPS", "line": "“The bus driver got good tips that night,” she said, and then she looked as if she wanted to take it back.", "type": "noun", "def": "useful pieces of advice", "ex": "The teacher gave us tips for better handwriting.", "pl": "wskazówki, porady" },
           "extras": {
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -151,14 +151,14 @@
         },
         {
           "wheel": "ERNAULT",
-          "text": "Mr Mensah, the youngest trumpet player, hopes to play the solo. He said he had his own mouthpiece, so he did not need the old one. Ms Havel said she loves {NATURE}, and she sat on the Green. On Wednesday the evening sky looked {UNREAL}, with a huge {LUNAR} light like the moon. Mrs Ainsley had to {ALTER} a jacket for the contest.",
+          "text": "“It's {UNREAL} how quiet it is here,” I said. “Yes!” said four people. I love {NATURE}, so I walked around the pond. Petra plays her flute there in the evenings, and she did it on Wednesday, too, under a big {LUNAR} light. The neighbor heard her. “She was so loud,” he said. “She's usually so soft.” I asked Joyce if she could {ALTER} my uniform, since the cake has been very good. She did it at once, for free. She asked if I could stay until Sunday.",
           "words": {
             "NATURE": { "type": "noun", "def": "plants, animals and other living things, and the land and sky", "ex": "We walked in the woods to enjoy nature.", "pl": "natura, przyroda" },
             "UNREAL": { "type": "adjective", "def": "very strange, like a dream", "ex": "The silent snow made the street look unreal.", "pl": "nierealny, dziwny" },
             "LUNAR": { "type": "adjective", "def": "of or about the moon", "ex": "The astronauts studied the lunar surface.", "pl": "księżycowy" },
             "ALTER": { "type": "verb", "def": "to change clothes so that they fit you better", "ex": "The tailor will alter my coat before winter.", "pl": "przerobić, poprawić krawiecko" }
           },
-          "bonus": { "word": "TUNA", "line": "Someone ate the last tuna sandwich after rehearsal on Wednesday.", "type": "noun", "def": "a large sea fish, often eaten from a tin", "ex": "We had tuna and rice for dinner.", "pl": "tuńczyk" },
+          "bonus": { "word": "TUNA", "line": "There was tuna salad on the band's table, and they didn't let me pay for that, either.", "type": "noun", "def": "a large sea fish, often eaten from a tin", "ex": "We had tuna and rice for dinner.", "pl": "tuńczyk" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -184,14 +184,14 @@
         },
         {
           "wheel": "REBUSSH",
-          "text": "On Wednesday night Mr Mensah was one of the {USHERS} at the church choir. He stayed there until ten o'clock, and the choir leader remembered it clearly. Ms Havel practised her flute outside, behind the {BUSHES}. There were round, green {SHRUBS}, small garden plants, by the hall door. I used a soft {BRUSH} to sweep the step.",
+          "text": "I crawled through the {BUSHES} behind the hall with a flashlight. An old man was cleaning the steps with a {BRUSH}, and he pretended not to see me. The two {USHERS} for Saturday were practicing how to help people to their seats. “And where are the exits?” I asked. “Everybody knows the exits,” they said. All the {SHRUBS} under the window have fallen to one side, away from the trumpet corner. The gardener says it's the wind. But there isn't any.",
           "words": {
-            "USHERS": { "type": "noun", "def": "people who show others to their seats at a church, theatre or concert", "ex": "The usher showed us to our seats at the theatre.", "pl": "bileter, osoba prowadząca do miejsc" },
+            "USHERS": { "type": "noun", "def": "people who show others to their seats at a church, theater or concert", "ex": "The usher showed us to our seats at the theater.", "pl": "bileter, osoba prowadząca do miejsc" },
             "SHRUBS": { "type": "noun", "def": "a plant with many branches that is smaller than a tree", "ex": "Roses and lavender are shrubs in our garden.", "pl": "krzew" },
             "BUSHES": { "type": "noun", "def": "plants with many branches growing close to the ground", "ex": "The cat hid in the bushes by the wall.", "pl": "krzaki, krzewy" },
             "BRUSH": { "type": "noun", "def": "a tool with stiff hairs, used for cleaning", "ex": "Use a soft brush to clean the dust off the shelf.", "pl": "szczotka" }
           },
-          "bonus": { "word": "HERB", "line": "A small pot of herb sat on the kitchen windowsill.", "type": "noun", "def": "a plant whose leaves you use in cooking", "ex": "Basil is my favourite herb for pasta.", "pl": "zioło, ziele" },
+          "bonus": { "word": "HERB", "line": "He gave me an herb for my tea, against headaches, and he said that I'd need it.", "type": "noun", "def": "a plant whose leaves you use in cooking", "ex": "Basil is my favorite herb for pasta.", "pl": "zioło, ziele" },
           "extras": {
             "BUS": { "def": "a large vehicle that carries many passengers on roads", "pl": "autobus" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
@@ -206,20 +206,20 @@
       ]
     },
     {
-      "intro": "It is Thursday evening, and the hall is quiet. You sit on a wooden chair in the corner, next to Mr Penhale, the caretaker. He has made a pot of tea, and the steam rises in the cool air. Outside, the Green is dark, and the duck pond is still. The silver mouthpiece is still missing, and the contest is on Saturday at two. Mr Rennick is at home, tired and sad, but he trusts you. You take a deep breath. There is nothing to do but wait, listen and think. Little by little the room feels warm, and your shoulders drop. Whatever happened on Wednesday night, you will find the answer, one step at a time.",
-      "cliffhanger": "Outside the window, a small light appears on the path again.",
-      "plate": {"title":"Windows and posters","text":"Two windows look out over the Green, and round vent sits high in the roof. Contest posters are fixed to the wall beside the door. A tall lamp post stands near the grass, with a small lamp ready at its top. On Wednesday night, a light was seen moving past the hall. That is the first clue you noticed."},
+      "intro": "It is the third evening, and you asked to hear the solo. You only wanted to understand why it's so important. There was a long silence. “You can't,” said Joyce. “There's a recording,” said Mr. Rennick happily, “from 2019!” The people around him became very pale. He gave you the tape with both hands, like a baby. Now you are sitting in your car, and the tape is in the player. You have a cup of coffee, the window is open, and it is a nice quiet evening. In a minute you will press the button. An old man with a dog sees it, and he begins to run.",
+      "cliffhanger": "I turned it off after four minutes. There were eighteen more. The light on my dashboard had come on: “CHECK ENGINE.”",
+      "plate": {"title":"The posters","text":"Two windows look out on the green, and there are contest posters by the door. Somebody has changed them this week. In small letters it used to say “with a solo by R. Rennick.” Now there is a sticker over it: “Free parking.” A lamp post stands by the grass. On Wednesday night somebody saw a light there, moving around the hall."},
       "pages": [
         {
           "wheel": "RSTEGAN",
-          "text": "Mr Penhale told me about the light. At 9.20 on Wednesday, he saw a bicycle lamp move past his window. There was no face behind it, which he found a {STRANGE} sight. The council {GRANTS} paid for the new lights over the {STAGE}, where the band plays. Mr Penhale was a {GREAT} help to me.",
+          "text": "Something {STRANGE} is going on. The town gets {GRANTS} for music every year, and in the big book I found what they bought: 400 cushions, 60 blankets and 900 pairs of earplugs. “It's for the {STAGE},” said the man at the desk. I asked who sits up there with a blanket on his head. He was thinking hard. “It's a modern piece,” he said. It was a {GREAT} answer, and he knew it. I heard him tell it to somebody on the phone.",
           "words": {
             "STRANGE": { "type": "adjective", "def": "unusual; not what you expect", "ex": "The dog made a strange noise in the night.", "pl": "dziwny, osobliwy" },
             "GRANTS": { "type": "noun", "def": "money given to a group by an official body for a special purpose", "ex": "The school got a grant to buy new books.", "pl": "dotacje, granty" },
             "STAGE": { "type": "noun", "def": "the raised floor where actors or musicians perform", "ex": "The singer walked onto the stage.", "pl": "scena, estrada" },
             "GREAT": { "type": "adjective", "def": "very good, or very large", "ex": "We had a great time at the beach.", "pl": "wspaniały, wielki" }
           },
-          "bonus": { "word": "NEAT", "line": "Mr Penhale said the blue pouch was always kept neat.", "type": "adjective", "def": "tidy and in good order", "ex": "She keeps her desk neat and clean.", "pl": "schludny, porządny" },
+          "bonus": { "word": "NEAT", "line": "His desk was very neat, and there was only one paper on it, with the words: “We only wanted to polish it.”", "type": "adjective", "def": "tidy and in good order", "ex": "She keeps her desk neat and clean.", "pl": "schludny, porządny" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
@@ -245,14 +245,14 @@
         },
         {
           "wheel": "EBLSLOW",
-          "text": "I checked the harmonium next. Its {BELLOWS} were old, and they wheezed when I pressed the keys. There was no dust on the lid where the pouch had been. I sat on a low chair {BELOW} the window and listened. Mr Penhale said the players squeeze their {ELBOWS} together, so the sound seemed to {SWELL}, grow bigger and louder, in that small room.",
+          "text": "The old organ in the hall has {BELLOWS} that breathe like a sleeping cow. I put my {ELBOWS} on it and listened to the band. The music began to {SWELL}, and the hair on my arms stood up. They are wonderful. “Why do you always come last?” I asked Kofi. He looked at the room {BELOW} us, where Mr. Rennick was cleaning his empty trumpet. “We have one small problem,” he said. “It's 22 minutes long.” On Wednesday Kofi was singing in church until ten.",
           "words": {
             "BELLOWS": { "type": "noun", "def": "a part that pushes air in and out of an organ or a fire", "ex": "He pumped the bellows to make the fire hot.", "pl": "miech, miechy" },
             "ELBOWS": { "type": "noun", "def": "the joints in the middle of your arm", "ex": "She rested her elbows on the table.", "pl": "łokcie" },
             "SWELL": { "type": "verb", "def": "to grow bigger or louder", "ex": "The river began to swell after the rain.", "pl": "narastać, wzbierać" },
             "BELOW": { "type": "preposition", "def": "in a lower place than something", "ex": "The cat hid below the bed.", "pl": "poniżej, pod" }
           },
-          "bonus": { "word": "SLOW", "line": "The lamp went past at a slow pace.", "type": "adjective", "def": "not fast", "ex": "The old bus is very slow on the hill.", "pl": "wolny, powolny" },
+          "bonus": { "word": "SLOW", "line": "“It starts slow,” he told me, “and you think it will get better, and that's the cruel part.”", "type": "adjective", "def": "not fast", "ex": "The old bus is very slow on the hill.", "pl": "wolny, powolny" },
           "extras": {
             "LOW": { "def": "not high; near the ground", "pl": "niski" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
@@ -270,14 +270,14 @@
         },
         {
           "wheel": "FGLIUTN",
-          "text": "Mr Penhale's neighbour heard someone {FLUTING} on the Green at 9.20. She {FLUNG} open her window to listen. The music went on {UNTIL} a quarter to ten. She knew the player at once: Ms Havel, who likes to {FLING} her long scarf over one shoulder.",
+          "text": "In 2014 a woman took off her shoe and {FLUNG} it at the trumpet. It was in the newspaper. “We don't {FLING} things anymore,” said Petra. She was {FLUTING} by the pond when I came with the tape in my hand. “You listened to it,” she said, and she made me sit down. “How long?” I asked. “How long has this been going on?” “Thirty years,” she said. “We waited and waited {UNTIL} he would stop. He practices more now.”",
           "words": {
             "FLUTING": { "type": "verb", "def": "playing a flute", "ex": "He spent the evening fluting softly by the lake.", "pl": "grać na flecie" },
             "FLUNG": { "type": "verb", "def": "threw something quickly and with force", "ex": "He flung the ball across the field.", "pl": "rzucił, cisnął" },
             "UNTIL": { "type": "conjunction", "def": "up to the time when something stops or changes", "ex": "We waited until the rain stopped.", "pl": "dopóki, aż do" },
             "FLING": { "type": "verb", "def": "to throw something loosely or quickly", "ex": "She will fling the coat onto the bed.", "pl": "rzucać, cisnąć" }
           },
-          "bonus": { "word": "LIFT", "line": "Mr Rennick's spirits did not lift that week.", "type": "verb", "def": "to move something up to a higher place", "ex": "He can lift the heavy box with ease.", "pl": "podnosić, unosić" },
+          "bonus": { "word": "LIFT", "line": "She gave me a lift back to the hotel, because I couldn't find my own car.", "type": "verb", "def": "to move something up to a higher place", "ex": "He can lift the heavy box with ease.", "pl": "podnosić, unosić" },
           "extras": {
             "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
             "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
@@ -285,13 +285,13 @@
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "GUN": { "def": "a weapon that shoots bullets", "pl": "pistolet, broń palna" },
             "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "TUG": { "def": "To pull something hard.", "pl": "szarpnąć, ciągnąć" },
             "GIFT": { "def": "Something you give to someone as a present.", "pl": "prezent, dar" },
             "GULF": { "def": "A large area of sea that goes into the land.", "pl": "zatoka" },
             "LUNG": { "def": "The part of the body you breathe with.", "pl": "płuco" },
             "UNIT": { "def": "one single thing used as a measure", "pl": "jednostka" },
-            "FLINT": { "def": "A hard grey stone that makes sparks.", "pl": "krzemień" },
+            "FLINT": { "def": "A hard gray stone that makes sparks.", "pl": "krzemień" },
             "FUNGI": { "def": "Plants like mushrooms that grow in damp places.", "pl": "grzyby" },
             "GLINT": { "def": "A small flash of light.", "pl": "błysk, iskra" },
             "GUILT": { "def": "The bad feeling you have when you know you did something wrong.", "pl": "poczucie winy" },
@@ -302,25 +302,25 @@
       ]
     },
     {
-      "intro": "It is Friday morning, and the hall is quiet. The sun is low over the Green, and the duck pond is grey with mist. You make a cup of tea and open the logbook on the kitchen table. Mr Rennick's silver mouthpiece is still missing, and the contest is tomorrow afternoon. You know the answer is somewhere in the band. You do not need to rush. You take a slow breath and read your notes. Each small fact sits neatly in its place, like pieces laid out on a cloth. The morning is calm, and you feel steady. Whatever happened on Wednesday, the truth is closer now. You close your eyes for a moment and smile.",
-      "cliffhanger": "There is one band jacket left to check, and its pocket is buttoned shut.",
-      "plate": {"title":"The pond and the hedge","text":"The Green lies in front of the hall. A duck pond sits in the grass, with two ducks on the cool water. A green hedge runs along the far side, and a worn path crosses the grass towards the hall. Many people walk this way each day, so footprints here are hard to trust."},
+      "intro": "It is the fourth evening, and you still have a ringing in your left ear. You have done this job for nineteen years. You have met liars, thieves and one man who stole a bridge. But you have never had a whole town look at you with so much hope. They don't want you to find it. You can see that now. The question is only which one of them did it. Four people were close enough. You go over your notes, and you find that three of them used the same sentence, word for word. The fourth one had it written on his hand.",
+      "cliffhanger": "“If I find it before Saturday,” I said to the band, “he can still play.” Somebody dropped a tuba.",
+      "plate": {"title":"The pond","text":"In front of the hall is a pond with two ducks on it. There used to be thirty, Mr. Rennick told you, but they left in September, when he started to practice outside. He thinks it was the cold. A path goes across the grass to the hall. Hundreds of people walk there. You can't find one footprint in all that."},
       "pages": [
         {
           "wheel": "TIALLSN",
-          "text": "Only two keys opened the side door: Mr Penhale's and Mr Selby's. Mr Selby had to {INSTALL} a new stage lamp on Monday, so he had a key. Mrs Ainsley's key opened only the jacket cupboard. The blue pouch had a white {STAIN} on one corner, and the stage lamp hung at a {SLANT}. The hall was quiet and {STILL} on Wednesday night.",
+          "text": "On Wednesday Tariq stayed late to {INSTALL} the stage lights. He's the drummer, and he has a key for the side door. There was a wet {STAIN} on his bag, and it smelled sour. His ladder was standing at a {SLANT}, right next to the organ. “I went home at nine,” he said. The lamp by the side door has a clock in it, and it says 9:20. He was standing very {STILL}. For a drummer, that's difficult. One of his fingers was playing on his leg.",
           "words": {
             "INSTALL": { "type": "verb", "def": "to put equipment in place so that it is ready to use", "ex": "The electrician will install a new light in the kitchen.", "pl": "zainstalować, zamontować" },
             "STAIN": { "type": "noun", "def": "a dirty mark that is hard to remove", "ex": "There was a red stain on the tablecloth.", "pl": "plama" },
             "SLANT": { "type": "noun", "def": "a position that is sloping, not straight or level", "ex": "The old shelf has a slant to the left.", "pl": "skos, pochylenie" },
             "STILL": { "type": "adjective", "def": "not moving, or very quiet", "ex": "The lake was still and smooth in the early morning.", "pl": "nieruchomy, spokojny" }
           },
-          "bonus": { "word": "STALL", "line": "Mrs Ainsley had set up a cake stall in the corner of the hall.", "type": "noun", "def": "a small table or stand where things are sold", "ex": "She bought a jar of jam from the stall.", "pl": "stoisko, kramik" },
+          "bonus": { "word": "STALL", "line": "He bought two bottles at the market stall on Thursday, and it wasn't wine.", "type": "noun", "def": "a small table or stand where things are sold", "ex": "She bought a jar of jam from the stall.", "pl": "stoisko, kramik" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "LAST": { "def": "The one just before this one in time.", "pl": "ostatni, zeszły" },
             "LIST": { "def": "A series of names or things written one under another.", "pl": "lista, spis" },
             "NAIL": { "def": "a small pointed piece of metal; the hard part at the end of a finger", "pl": "gwóźdź, paznokieć" },
@@ -340,14 +340,14 @@
         },
         {
           "wheel": "REFVERO",
-          "text": "Mr Rennick said he would keep the old mouthpiece {FOREVER}. I had to {REFER}, look again, to the list of keys again. Mr Penhale's dog, {ROVER}, barked at the side door at twenty past nine. Ms Havel sneezed on the Green, and she blamed her hay {FEVER}. Mr Selby cycled everywhere with a small red lamp on his bike.",
+          "text": "The hotel dog is called {ROVER}, and he hides under my bed when he sees a trumpet. “I had a {FEVER} in 2017,” said the baker, “and I was so happy, because I couldn't go.” I still {REFER} to my notes when I tell this story, because nobody believes it. “Do you want him to play {FOREVER}?” I asked the band. It was very quiet. Then Joyce said, “He's 74, and his mother is 101.” She said it like a doctor.",
           "words": {
             "FOREVER": { "type": "adverb", "def": "for all time, without an end", "ex": "I will remember this day forever.", "pl": "na zawsze" },
             "REFER": { "type": "verb", "def": "to look at something to find information", "ex": "Please refer to page five of the manual.", "pl": "zajrzeć (do czegoś), odwołać się" },
             "ROVER": { "type": "noun", "def": "a dog that roams about freely; also a common name for a dog", "ex": "Our old dog is called Rover.", "pl": "wędrowiec; także imię psa" },
             "FEVER": { "type": "noun", "def": "a state where your body is hotter than normal because you are ill", "ex": "Hay fever makes my eyes itch in June.", "pl": "gorączka (w 'hay fever': katar sienny)" }
           },
-          "bonus": { "word": "REEF", "line": "Mr Selby showed me how to tie a reef knot.", "type": "noun", "def": "a line of rock or coral near the surface of the sea", "ex": "Divers swim above the coral reef.", "pl": "rafa" },
+          "bonus": { "word": "REEF", "line": "His father played on a ship, they told me, and it hit a reef on a clear day.", "type": "noun", "def": "a line of rock or coral near the surface of the sea", "ex": "Divers swim above the coral reef.", "pl": "rafa" },
           "extras": {
             "FEE": { "def": "Money you pay for a service.", "pl": "opłata" },
             "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
@@ -359,14 +359,14 @@
         },
         {
           "wheel": "JTCSAEK",
-          "text": "Mrs Ainsley took the band {JACKETS} to wash at her daughter's house. She took the 8.50 bus on Wednesday, and her ticket was in one of the pockets. A {STACK} of folded chairs stood by the door, and a bag of {JACKS}, small toys for a children's game, lay on the shelf. Two boys said they wanted to {SKATE} at the park.",
+          "text": "I found a {STACK} of papers behind the {JACKETS}. It was the same alibi, 412 times, with a line for the name. The children were playing {JACKS} on the steps with a little rubber ball. “My mom paid five dollars,” said one of them. “For what?” I asked. The girl next to him stood on his foot. Then they all began to {SKATE} away, very fast, in different directions. I was alone with the ball. In nineteen years I have never felt so stupid and so welcome.",
           "words": {
             "JACKETS": { "type": "noun", "def": "short coats with sleeves, often worn for warmth or by a band", "ex": "Bring a warm jacket, because it is cold outside.", "pl": "kurtki, marynarki" },
             "STACK": { "type": "noun", "def": "a neat pile of things, one on top of another", "ex": "A stack of plates stood on the counter.", "pl": "stos, sterta" },
             "JACKS": { "type": "noun", "def": "a children's game where you pick up small metal pieces with a ball", "ex": "The children played jacks on the carpet.", "pl": "gra w gwiazdki" },
             "SKATE": { "type": "verb", "def": "to move on wheels or blades for fun or sport", "ex": "We like to skate on the lake in winter.", "pl": "jeździć na rolkach, jeździć na łyżwach" }
           },
-          "bonus": { "word": "JEST", "line": "At rehearsal, Mr Selby made a gentle jest about the cold weather.", "type": "noun", "def": "something said to be funny, not serious", "ex": "He made a jest about the rain, and we all laughed.", "pl": "żart" },
+          "bonus": { "word": "JEST", "line": "“It started as a jest,” a man told me later, “and then somebody passed around a hat.”", "type": "noun", "def": "something said to be funny, not serious", "ex": "He made a jest about the rain, and we all laughed.", "pl": "żart" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
@@ -392,20 +392,20 @@
       ]
     },
     {
-      "intro": "It is Friday afternoon, and the sun lies low over the Green. You sit in the quiet hall with a cup of tea. In the next room, the band is rehearsing softly. Mr Rennick has been kind all week, but he is tired and anxious about tomorrow's contest. Your notes from the week are spread across the table. You read them slowly, one page at a time. Outside, a bird sings from the hedge, and the light turns gold on the floor. The mouthpiece is still missing, but you feel close to the answer. Take a breath. The pieces are almost in place, and there is no need to hurry.",
-      "cliffhanger": "You know it all now, and the blue pouch on the harmonium is still empty.",
-      "plate": {"title":"The lit cottage","text":"At the end of the hall is a small side door with a plain lock. Next to it stands a little cottage, and one window is lit. This is the caretaker's home. A path with a small lamp glow runs down from the cottage. The blue pouch on the harmonium is still empty, and the quiet hall is waiting for an answer."},
+      "intro": "It is Friday evening, and the contest is tomorrow at two. The TV people are putting up their cameras. Mr. Rennick came to your hotel tonight in his bow tie. “Don't worry if you can't find it,” he said, and he patted your arm. “Maybe it's time for somebody younger.” Then he told you about his wife, who is dead now. She always said that his solo was special. “She was a very honest woman,” he said. “She used to go out and stand in the garden, so she could enjoy it alone.” You looked out the window. You had something in your eye, and you couldn't tell if you were laughing.",
+      "cliffhanger": "There was a hat on the counter of the bakery, and it was full of five-dollar bills. “For what?” I asked. “For peace,” said the baker.",
+      "plate": {"title":"The side door","text":"At the end of the hall is a small side door with a simple lock. Next to it stands a little house, and one window is lit. The blue bag on the old organ is still empty. Tomorrow the whole state will be listening. You have a name now. You also have a headache, and you know where it comes from."},
       "pages": [
         {
           "wheel": "MSLEETH",
-          "text": "Cycle {HELMETS} hung on hooks by the kitchen door. Mr Selby's yellow helmet was still wet, with a white salt mark on one glove. A {SHEET} of music lay by the sink, next to a shiny {STEEL} bowl. I could still hear the band's {THEME} tune in my head.",
+          "text": "The men who carry the drums wear bicycle {HELMETS} on Saturdays, and I didn't ask why. The {STEEL} doors of the hall were open for the TV cars. On the music stand lay a new {SHEET} of paper: “Solo: Kofi Mensah, three minutes.” The date on it was last month. Kofi was playing the {THEME} in the empty hall, very softly, and the TV man had stopped working. So had I. It's a lovely piece. I had heard it before, and I hadn't recognized it.",
           "words": {
             "HELMETS": { "type": "noun", "def": "a hard hat that you wear to protect your head when you ride a bike", "ex": "All the children wear helmets when they ride their bikes.", "pl": "kaski (rowerowe)" },
             "SHEET": { "type": "noun", "def": "a flat piece of paper", "ex": "She wrote a short note on a sheet of paper.", "pl": "arkusz, kartka" },
             "STEEL": { "type": "noun", "def": "a hard, strong metal, often used for tools and bowls", "ex": "The bridge is made of steel.", "pl": "stal" },
             "THEME": { "type": "noun", "def": "the main tune of a piece of music or a show", "ex": "The film has a happy theme tune.", "pl": "motyw przewodni, melodia przewodnia" }
           },
-          "bonus": { "word": "MELT", "line": "The salt on the glove did not melt in the warm kitchen.", "type": "verb", "def": "to change from solid to liquid because of heat", "ex": "Ice will melt in the sun.", "pl": "topnieć, rozpuszczać się" },
+          "bonus": { "word": "MELT", "line": "It could melt a stone, that music, if somebody played the right notes.", "type": "verb", "def": "to change from solid to liquid because of heat", "ex": "Ice will melt in the sun.", "pl": "topnieć, rozpuszczać się" },
           "extras": {
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
             "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
@@ -428,14 +428,14 @@
         },
         {
           "wheel": "TTRPEMU",
-          "text": "Mr Rennick played his old spare {TRUMPET} on the stage, and it sounded flat. Beside the harmonium, I found a clean cloth and a card: the mouthpiece would be back before Saturday. Mr Selby gave a low {MUTTER}, a quiet grumble, and moved a little closer. Mr Penhale carried his golf {PUTTER} past the stage. The biscuits in the kitchen did not {TEMPT} me.",
+          "text": "Mr. Rennick held his silent {TRUMPET} on his knees. “I didn't want to {TEMPT} anybody with silver,” he said. “I should have used a cheap one.” I heard him {MUTTER} something about his wife. He's a good man. He taught half the town to read music, and he gave them their first instruments. That's why nobody could say it. In the corner stood a golf {PUTTER}, a present from the band, for his 60th, his 65th and his 70th birthday. “They really want me to play golf,” he said. “I don't know why.”",
           "words": {
             "TRUMPET": { "type": "noun", "def": "a brass instrument that you play by blowing into it", "ex": "He learned to play the trumpet at school.", "pl": "trąbka" },
             "MUTTER": { "type": "noun", "def": "a low, quiet sound of words that someone says to themselves", "ex": "He gave a mutter and walked away.", "pl": "mamrotanie, pomruk" },
             "PUTTER": { "type": "noun", "def": "a golf club with a flat head, used for short shots on the grass", "ex": "He used a putter to hit the ball into the hole.", "pl": "putter (kij golfowy do krótkich uderzeń)" },
             "TEMPT": { "type": "verb", "def": "to make someone want to have or do something", "ex": "The smell of fresh bread can tempt me.", "pl": "kusić, nakłaniać" }
           },
-          "bonus": { "word": "MUTE", "line": "Mr Rennick used a mute to soften the sound.", "type": "noun", "def": "a small device that makes a musical instrument quieter", "ex": "The player put a mute in the bell of the trumpet.", "pl": "tłumik" },
+          "bonus": { "word": "MUTE", "line": "You can put a mute in a trumpet to make it quieter, and the band has given him eleven of them.", "type": "noun", "def": "a small device that makes a musical instrument quieter", "ex": "The player put a mute in the bell of the trumpet.", "pl": "tłumik" },
           "extras": {
             "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
             "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
@@ -449,14 +449,14 @@
         },
         {
           "wheel": "RGEIVNA",
-          "text": "The kitchen smelled of {VINEGAR}, and a bowl of salt sat on the table. The bottle in the cupboard was almost empty. Mr Selby had been {RAVING} about silver all week. He had a {NAIVE}, simple and trusting, plan to surprise Mr Rennick, and I had seen his bicycle near the steep {RAVINE} behind the Green.",
+          "text": "I'm not {NAIVE}. I know what {VINEGAR} is for. My grandmother cleaned her spoons in it, for a day or two, until they looked like new. There was a jar of it in a kitchen on Hill Street, and something small was lying on the bottom. The newspapers are already {RAVING} about tomorrow. I walked to the edge of the {RAVINE}, where nobody can hear you, and I played the last minute of the tape once more. Something down there answered. I threw the tape in.",
           "words": {
             "VINEGAR": { "type": "noun", "def": "a sour liquid made from wine or apples, used in cooking and for cleaning", "ex": "Put a little vinegar on the chips.", "pl": "ocet" },
             "RAVING": { "type": "verb", "def": "talking about something with great excitement, often too much", "ex": "She was raving about the new film.", "pl": "rozpisywać się z zachwytem, szaleć" },
             "RAVINE": { "type": "noun", "def": "a deep, narrow valley with steep sides", "ex": "We walked along the ravine to the river.", "pl": "wąwóz" },
             "NAIVE": { "type": "adjective", "def": "too trusting, and not thinking about the risks", "ex": "It was naive of him to believe the story.", "pl": "naiwny" }
           },
-          "bonus": { "word": "RANG", "line": "At five, the church bell rang across the Green.", "type": "verb", "def": "made the sound of a bell (past tense of ring)", "ex": "The phone rang twice before she answered.", "pl": "zadzwonił, rozbrzmiał" },
+          "bonus": { "word": "RANG", "line": "The church bell rang ten, clear and clean, and the whole town was sitting outside to listen.", "type": "verb", "def": "made the sound of a bell (past tense of ring)", "ex": "The phone rang twice before she answered.", "pl": "zadzwonił, rozbrzmiał" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
@@ -483,15 +483,15 @@
     }
   ],
   "glossary": {
-    "harmonium": { "type": "noun", "def": "a small old musical instrument like an organ, played with the feet and hands", "pl": "harmonium (mały, staroświecki organ)" },
-    "mouthpiece": { "type": "noun", "def": "the part of a trumpet or similar instrument that you put to your lips", "pl": "ustnik" },
-    "pouch": { "type": "noun", "def": "a small bag, often made of cloth or leather", "pl": "sakiewka, woreczek" },
-    "conductor": { "type": "noun", "def": "a person who leads a band or an orchestra", "pl": "dyrygent" },
-    "caretaker": { "type": "noun", "def": "a person whose job is to look after a building", "pl": "dozorca, konserwator" },
-    "rehearsal": { "type": "noun", "def": "a practice before a show or a performance", "pl": "próba" },
-    "lorry": { "type": "noun", "def": "a big road vehicle that carries goods", "pl": "ciężarówka" },
-    "moor": { "type": "noun", "def": "a wide area of open land with heather and rough grass", "pl": "wrzosowisko" },
-    "porch": { "type": "noun", "def": "a covered space outside the front door of a building", "pl": "ganek, weranda" },
-    "cottage": { "type": "noun", "def": "a small house, often in the country", "pl": "domek, chata" }
+    "mouthpiece": { "type": "noun", "def": "The part of a trumpet that you put on your lips.", "pl": "ustnik" },
+    "solo": { "type": "noun", "def": "A piece of music for one player.", "pl": "solo, solówka" },
+    "brass band": { "type": "noun", "def": "A group of people who play trumpets and other metal instruments.", "pl": "orkiestra dęta" },
+    "alibi": { "type": "noun", "def": "Proof that you were in another place when a crime happened.", "pl": "alibi" },
+    "alibis": { "type": "noun", "def": "More than one alibi, proof that you were in another place.", "pl": "alibi (l. mn.)" },
+    "earplugs": { "type": "noun", "def": "Small soft things you put in your ears against noise.", "pl": "zatyczki do uszu" },
+    "dashboard": { "type": "noun", "def": "The part of a car in front of the driver, with lights and numbers.", "pl": "deska rozdzielcza" },
+    "tuba": { "type": "noun", "def": "A very big, deep brass instrument.", "pl": "tuba" },
+    "bow tie": { "type": "noun", "def": "A short tie with the shape of a butterfly.", "pl": "muszka" },
+    "polish": { "type": "verb", "def": "To rub something until it shines.", "pl": "wypolerować" }
   }
 }

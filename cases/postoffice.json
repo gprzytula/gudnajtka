@@ -2,31 +2,31 @@
   "id": "postoffice",
   "title": "The Silent Post Office Bell",
   "suspects": [
-    { "id": "wilf", "name": "Wilf Ashby", "line": "The postman, who starts his round before sunrise." },
-    { "id": "barnaby", "name": "Barnaby Cross", "line": "A stamp collector who loves old brass and paper." },
-    { "id": "odile", "name": "Odile Fenn", "line": "The owner of the tea room across the green." },
-    { "id": "kasia", "name": "Kasia Zielinska", "line": "The young helper who sorts parcels after school." }
+    { "id": "wilf", "name": "Wilf Ashby", "line": "The mailman, who hates the bell because it wakes him up." },
+    { "id": "barnaby", "name": "Barnaby Cross", "line": "A stamp collector, who once offered Agnes $900 for the bell and a kiss." },
+    { "id": "odile", "name": "Odile Fenn", "line": "The owner of the tea room, who thinks the post office steals her customers." },
+    { "id": "kasia", "name": "Kasia Zielinska", "line": "The new assistant, who is 22, very fast and always in a good mood." }
   ],
   "solution": {
     "suspect": "kasia",
-    "text": "Kasia Zielinska took the brass bell, and she meant only to give it back better. Agnes Thorne was going to retire on Wednesday, and Kasia wanted the bell to say thank you. She used the spare key from the hook on Thursday night. She left a green smear of polish on the counter. She caught the early bus to Darrow, and the engraver wrote a thank-you on the bell. Wilf was at the garage with his flat tyre until nine. Barnaby gave his stamp talk to thirty people. Odile baked mince pies in her lit window until midnight. Kasia put the bell back on the counter before the party."
+    "text": "Kasia took the bell, but she didn't want the bell. She wanted the silence.\n\nThe bell hung over the door of the back room, where the packages are. Every time somebody opened that door, it rang, and Agnes looked up. For forty years nobody could steal as much as a stamp.\n\nSo on Thursday night Kasia took the bell off its hook. The next day packages began to disappear. Nobody saw the connection. Everybody was looking for an old bell, and nobody was counting boxes.\n\nShe sold the things on the internet. Her shop was called “Kasia's Surprise Boxes,” $30 each, and people loved it. Odile bought back her own coffee machine. Barnaby paid $30 for the stamps that he had lost on Monday, and he gave the shop five stars.\n\nWilf was at the garage until nine with a flat tire. Barnaby was giving a talk to thirty people, and some of them were awake. Odile was baking in a bright window.\n\n“I only wanted to clean it for Agnes,” said Kasia. She did clean it. She put it back on Wednesday, before the big goodbye party, because she had enough money for a car.\n\nThen Agnes walked to the back room to get the cake, and the bell rang. She looked up, like always. Kasia was standing there with a box in her arms."
   },
   "nights": [
     {
-      "intro": "It is a frosty Friday morning in Linnet Green, a small village with one post office. You are the relief clerk today, so you walk across the cold grass to help. Agnes Thorne, the postmistress, has run this office for forty years, and she retires on Wednesday. This morning she looks worried. The brass bell that always sits on her counter is gone, and nobody knows where it went. Agnes asks you to keep a careful record of everything you see. Take your time. The logbook is open, the kettle is warm, and the morning is quiet.",
-      "cliffhanger": "In the sorting room, the hook for the spare key looks strange to you.",
-      "plate": {"title":"A frosty morning","text":"The green is white with frost, and a pale moon hangs over the village. The post office stands quietly at the middle of the picture. Two windows glow warm and yellow, and the door is closed. Inside, someone is already awake. It is a calm start, and there is no hurry at all."},
+      "intro": "You are a postal inspector. Yes, that is a real job, and yes, you have a gun. You have used it once, on a printer. It is December, and your boss sent you to a small town in Minnesota. The old brass bell of the post office is gone. It is a hundred years old, and it isn't worth much. But on Wednesday Agnes will retire after forty years, and the whole town is upset. “Go there, be nice, find the bell,” said your boss. It sounded like a vacation. It is minus ten degrees, and your car has already died in front of a church.",
+      "cliffhanger": "There was a green spot on the counter, still a little wet. It was metal cleaner. So the thief had cleaned the bell first.",
+      "plate": {"title":"The post office","text":"The grass is white with frost, and a pale moon is over the town. In the middle stands the post office, with two yellow windows. It's six in the morning, and somebody in there is already working. You can hear boxes, a radio and a happy voice. What you can't hear is a bell."},
       "pages": [
         {
           "wheel": "HEWRTI",
-          "text": "The frost lay thick over Linnet Green, and the grass looked {WHITER} than the grey sky. I opened the logbook and promised myself I would {WRITE} down everything I saw. Agnes {THREW} open the shutters, smiling a little. Along the lane, the villagers stood at {THEIR} doors, waiting for the post.",
+          "text": "The snow was {WHITER} than my shirt, and I fell twice before I reached the door. “I had to {WRITE} to your boss three times,” said Agnes. She is 65, and she looks like everybody's grandmother, but there was a stamp on her elbow. Some boys {THREW} a snowball at my hat, and she went out and told them off. She knew all {THEIR} names, the size of each shoe, and who was bad at math. They said sorry. Then they carried my bag.",
           "words": {
-            "WHITER": { "type": "adjective", "def": "Lighter and paler, closer to white in colour.", "ex": "The new snow looked whiter than the clouds.", "pl": "bielszy, jaśniejszy" },
+            "WHITER": { "type": "adjective", "def": "Lighter and paler, closer to white in color.", "ex": "The new snow looked whiter than the clouds.", "pl": "bielszy, jaśniejszy" },
             "WRITE": { "type": "verb", "def": "To put words on paper with a pen or pencil.", "ex": "Please write your name at the top of the page.", "pl": "pisać, napisać" },
             "THREW": { "type": "verb", "def": "Past tense of throw: moved something quickly and with force.", "ex": "She threw the window open to let in some air.", "pl": "rzuciła, otworzyła gwałtownie" },
             "THEIR": { "type": "determiner", "def": "Belonging to them.", "ex": "The children carried their bags up the hill.", "pl": "ich, swoje" }
           },
-          "bonus": { "word": "WITH", "line": "Wilf was with Ivor at the garage on Thursday evening.", "type": "preposition", "def": "Together or in the same place as someone.", "ex": "She walked to the shop with her sister.", "pl": "z, razem z" },
+          "bonus": { "word": "WITH", "line": "“That bell has been with me for forty years,” she said, “and that's longer than my husband.”", "type": "preposition", "def": "Together or in the same place as someone.", "ex": "She walked to the shop with her sister.", "pl": "z, razem z" },
           "extras": {
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
             "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
@@ -43,14 +43,14 @@
         },
         {
           "wheel": "RSEOTH",
-          "text": "Agnes rang the bell at half past five on Thursday, and nobody has heard it since. She checked the parcel {STORE}, the room where parcels are kept, twice and looked under every sack. The {OTHERS} in the village think she has simply lost it. Only keys hang on {THOSE} hooks, the ones on the wall by the door, and the wooden {HORSE} on the shelf is untouched.",
+          "text": "The packages are in the back, in the big {STORE} room. Some are waiting for a day, {OTHERS} for a week. “{THOSE} over there are for the school,” said Agnes, and she pointed at a mountain of boxes. A wooden {HORSE} with one ear was standing on top of it, a toy for some lucky child. Kasia, her new assistant, was carrying three boxes at once and singing. “She's an angel,” said Agnes. “She even comes in before me.”",
           "words": {
             "STORE": { "type": "noun", "def": "A room or place where things are kept until they are needed.", "ex": "The shop keeps spare paper in a store at the back.", "pl": "magazyn, skład" },
             "OTHERS": { "type": "pronoun", "def": "The other people in a group, or the people who are not you.", "ex": "Some children played, and the others watched.", "pl": "inni, pozostali" },
             "THOSE": { "type": "determiner", "def": "The things or people that you are pointing to.", "ex": "Those apples look very ripe.", "pl": "te, tamte" },
             "HORSE": { "type": "noun", "def": "A large animal with four legs that people ride. A toy can be a horse too.", "ex": "The little girl rode her wooden horse across the floor.", "pl": "koń" }
           },
-          "bonus": { "word": "SHOT", "line": "A shot of sunlight showed a green smear on the counter.", "type": "noun", "def": "A quick flash or beam of light.", "ex": "A shot of cold air came under the door.", "pl": "błysk, promień" },
+          "bonus": { "word": "SHOT", "line": "The bell rang for the last time on Thursday at five, loud as a shot, when Wilf came to get his coat.", "type": "noun", "def": "A quick flash or beam of light.", "ex": "A shot of cold air came under the door.", "pl": "błysk, promień" },
           "extras": {
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
             "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
@@ -75,14 +75,14 @@
         },
         {
           "wheel": "SREATM",
-          "text": "Agnes is a {MASTER} at keeping everything tidy, so the green {SMEAR} on the counter is odd. The kettle sent up {STEAM} while she made tea for me. She wore a {SMART} blue cardigan and said nothing about the bell. Four people had reasons to be near the counter: Wilf, Barnaby, Odile and Kasia.",
+          "text": "Agnes made tea, and the windows turned white with {STEAM}. On the counter I found a green {SMEAR}. It wasn't there on Thursday, she said. I have a badge, so I'm a {MASTER} of looking serious, and I looked at it for a long time. A man in a {SMART} black coat and a tie came in. It was Barnaby, the stamp man. “If you find that bell,” he said quietly, “I will pay you double.” I wrote down his name, with a line under it.",
           "words": {
             "MASTER": { "type": "noun", "def": "A person who is very good at doing something.", "ex": "She is a master of the piano.", "pl": "mistrz, mistrzyni" },
             "SMEAR": { "type": "noun", "def": "A mark left when something wet or sticky is spread over a surface.", "ex": "There was a smear of jam on the plate.", "pl": "smuga, plama" },
             "STEAM": { "type": "noun", "def": "The hot mist that comes from boiling water.", "ex": "Steam rose from the hot soup.", "pl": "para" },
             "SMART": { "type": "adjective", "def": "Neat, clean and well dressed.", "ex": "He wore a smart suit to the wedding.", "pl": "elegancki, schludny" }
           },
-          "bonus": { "word": "MARE", "line": "A toy mare stood on the parcel shelf, ready for the village fair.", "type": "noun", "def": "A female horse.", "ex": "The farmer's mare pulled the cart up the hill.", "pl": "klacz" },
+          "bonus": { "word": "MARE", "line": "An old gray mare still pulls the mail through the snow here when the truck won't start.", "type": "noun", "def": "A female horse.", "ex": "The farmer's mare pulled the cart up the hill.", "pl": "klacz" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
@@ -109,20 +109,20 @@
       ]
     },
     {
-      "intro": "It is Saturday morning in Linnet Green, and the post office is busy. Letters and parcels come in through the door, and people talk quietly while they wait their turn. You stand at the counter, where the brass bell used to sit, and you keep your hands busy with stamps and forms. Agnes has asked you to watch the shop while she checks the back room. Nobody is rushing, and nobody is shouting. The bell is still missing, but the room feels calm and steady. You take a deep breath, pick up your pen, and open the logbook. Today you will ask your questions slowly, one person at a time.",
-      "cliffhanger": "Outside, Wilf's van rolls onto the green, much later than usual.",
-      "plate": {"title":"The flag and the tree","text":"A small flag rises from the roof, and a chimney sits at the side. On the left, a round tree stands by the wall. On the right, a postbox waits for letters. Everything is still and ordinary. The village is busy in its own quiet way, and the post keeps moving."},
+      "intro": "It is the second evening. You are sleeping in the room over the tea room, and everything in it is pink. The bell was there on Thursday when Agnes closed. On Friday morning it was gone. She noticed it at once, because for the first time in forty years somebody could walk behind her. “I feel like a cat without ears,” she said. She has made you soup, she has fixed your scarf, and she has asked if you are married. You are supposed to be the one who asks the questions. You sit on the pink bed, eat a pink cookie and make a list.",
+      "cliffhanger": "A man came in and asked for his package. Agnes looked for it for an hour. It was the third one that day that nobody could find.",
+      "plate": {"title":"The flag","text":"A small flag is moving on the roof, and a round tree stands by the wall. On the right there is a blue mailbox with snow on its head. Everything looks normal. People are bringing letters, and trucks are bringing boxes. It's the busiest week of the year, and everybody is far too busy to count."},
       "pages": [
         {
           "wheel": "ALGREMB",
-          "text": "I went for a short {RAMBLE} across the green to clear my head. Near the lane I saw a {GLEAM} of brass, but it was only a lamp. The green smear on the counter was shiny, like brass polish. Agnes would not {BLAME} anyone, and I agree with her. I will not {GAMBLE} on a guess, so I will ask each person one simple question.",
+          "text": "I went for a {RAMBLE} around the town, without a plan, to see who would talk to me. Everybody did. “Don't {BLAME} the mailman,” they said, “he's too lazy to steal.” I saw a {GLEAM} of yellow metal in a window and ran to it. It was a cooking pot. Barnaby likes to {GAMBLE}, a lady told me, mostly on snails. Last month he lost a whole stamp collection. But on Thursday evening he was giving a talk, and thirty people were there. Four were asleep.",
           "words": {
             "RAMBLE": { "type": "noun", "def": "A slow walk for pleasure, with no set route.", "ex": "We took a long ramble through the hills on Sunday.", "pl": "spacer, wędrówka" },
             "GLEAM": { "type": "noun", "def": "A small, soft light that shines for a moment.", "ex": "A gleam of sunlight showed through the clouds.", "pl": "błysk, połysk" },
             "BLAME": { "type": "verb", "def": "To say that someone caused something bad.", "ex": "Please do not blame the dog for the mess.", "pl": "obwiniać, winić" },
             "GAMBLE": { "type": "verb", "def": "To take a risk on something uncertain, hoping to win.", "ex": "He likes to gamble on horse races.", "pl": "ryzykować, hazardować" }
           },
-          "bonus": { "word": "BEAR", "line": "A small teddy bear sat in the lost-parcel box by the door.", "type": "noun", "def": "A large, furry animal; also a soft toy shaped like one.", "ex": "The toy bear sat on the bed all night.", "pl": "niedźwiedź, miś" },
+          "bonus": { "word": "BEAR", "line": "“He can't bear that sound,” they said about Wilf, “because he lives right next to the bell.”", "type": "noun", "def": "A large, furry animal; also a soft toy shaped like one.", "ex": "The toy bear sat on the bed all night.", "pl": "niedźwiedź, miś" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -148,18 +148,18 @@
         },
         {
           "wheel": "SETAFRH",
-          "text": "Agnes found the spare key missing from its hook in the sorting room. That hook was put up by Agnes's {FATHER} many years ago, and only a few people knew the spare key hung there. A {SHAFT} of light came in through the window, and the air from the back door was {FRESH}. On the sill, a row of small pots held dark {EARTHS}.",
+          "text": "Agnes learned the job from her {FATHER}, and he learned it from his. A {SHAFT} of sunlight came through the window and fell on the empty hook. She opened the door, and {FRESH} cold air came in, and also a dog. “Kasia, dear, did the box for the Miller family come?” she called. “No, not yet!” Kasia called back. She was planting a small Christmas tree in a pot, and she had two kinds of {EARTHS} on her hands, black and brown.",
           "words": {
             "FATHER": { "type": "noun", "def": "The man who is a child's parent.", "ex": "My father taught me to ride a bike.", "pl": "ojciec" },
             "SHAFT": { "type": "noun", "def": "A narrow beam of light, or a long thin line of it.", "ex": "A shaft of sun came through the gap in the curtains.", "pl": "promień, snop" },
             "FRESH": { "type": "adjective", "def": "Clean and cool; not stale or old.", "ex": "She opened the window for some fresh air.", "pl": "świeży" },
             "EARTHS": { "type": "noun", "def": "Soil; the dark ground that plants grow in.", "ex": "Plants grow well in rich, dark earth.", "pl": "ziemia, gleba" }
           },
-          "bonus": { "word": "FEAST", "line": "Agnes had planned a feast of cakes for the party on Wednesday.", "type": "noun", "def": "A large meal, often for a special day.", "ex": "We had a feast on Christmas Day.", "pl": "uczta" },
+          "bonus": { "word": "FEAST", "line": "On Wednesday there will be a feast for the whole town, and I'm bringing napkins.", "type": "noun", "def": "A large meal, often for a special day.", "ex": "We had a feast on Christmas Day.", "pl": "uczta" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
@@ -181,14 +181,14 @@
         },
         {
           "wheel": "ATESLRP",
-          "text": "Wilf came in with his hat in his hands and told me his van had a flat tyre on Thursday. He stayed at Ivor's garage until nine, and he and Ivor walked home together {LATER}. Ivor says Wilf stayed at home all night. A {STAPLE} held the corner of one form, bent a little. Agnes touched the {PEARLS} at her neck, as she does when she is worried. The {SPARE} key was still missing from its hook.",
+          "text": "I came back an hour {LATER}, when it was dark. Agnes has a {SPARE} key, and it hangs on a nail by the front door, under a small sign: “KEY.” So anybody could come in at night. She was wearing her {PEARLS}, because an inspector was in town. Her report was long, and she held the pages together with one tiny {STAPLE}. “Nothing else was taken,” it said. “Only the bell.” I believed it then. So did she.",
           "words": {
             "LATER": { "type": "adverb", "def": "At a time after the one already mentioned.", "ex": "I will call you later today.", "pl": "później" },
             "STAPLE": { "type": "noun", "def": "A small piece of thin metal that holds sheets of paper together.", "ex": "Please put a staple in the corner of the form.", "pl": "zszywka" },
-            "PEARLS": { "type": "noun", "def": "Small, round, shiny white balls used in jewellery.", "ex": "She wore a string of pearls at the wedding.", "pl": "perły" },
+            "PEARLS": { "type": "noun", "def": "Small, round, shiny white balls used in jewelry.", "ex": "She wore a string of pearls at the wedding.", "pl": "perły" },
             "SPARE": { "type": "adjective", "def": "Extra, kept ready in case it is needed.", "ex": "Keep a spare battery in your bag.", "pl": "zapasowy, zapasowa" }
           },
-          "bonus": { "word": "SLAP", "line": "Rain made a gentle slap against the window.", "type": "noun", "def": "A soft, flat sound, like a hand hitting something.", "ex": "There was a slap as the wet towel hit the floor.", "pl": "klaps, plaśnięcie" },
+          "bonus": { "word": "SLAP", "line": "I heard a slap from the back room, but it was only a box, said Kasia, and she laughed.", "type": "noun", "def": "A soft, flat sound, like a hand hitting something.", "ex": "There was a slap as the wet towel hit the floor.", "pl": "klaps, plaśnięcie" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -214,20 +214,20 @@
       ]
     },
     {
-      "intro": "It is Monday, and the sky over Linnet Green is grey and quiet. You unlock the post office and switch on the small lamp by the counter. The brass bell is still gone from its hook, so the counter looks empty. Agnes hums a little as she sorts the letters, and she seems calm today. Soon the room is warm, and the smell of tea fills the air. At ten o'clock Barnaby Cross comes in, rubbing his hands against the cold. He is a kind man who loves old things, and he talks slowly about his stamps. You listen, write the morning post into your logbook, and the day settles into a steady, gentle pace.",
-      "cliffhanger": "As you leave, you read the notice on the hall board: 'Secret gift for Agnes.'",
-      "plate": {"title":"Lamp, bench and crates","text":"A lamp post now lights the path by the door, and a wooden bench sits on the grass. Two wooden crates are stacked near the entrance. Faint footprints in the frost lead towards the door. Inside, a counter line and a small shelf show where the work is done. You notice these things carefully."},
+      "intro": "It is the third evening, and you have a small problem. You came here for a bell. But since this morning eleven people have asked you about their Christmas packages. You told them that you are only here for the bell. They didn't like that. A lady hit you with her handbag. “In December things always get lost,” said Agnes. She looked tired. She has never lost a letter in her life, and she says it as if she were talking about her own children. You drink a hot chocolate and look at the snow. It is falling on the bus stop, the bench and your dead car.",
+      "cliffhanger": "I looked in the big book. In forty years, four packages got lost. Since Friday, nineteen.",
+      "plate": {"title":"Prints in the snow","text":"A lamp shines on the path to the door, and there is a bench with snow on it. Two wooden boxes are standing by the entrance. There are footprints in the frost, and they go in and out, in and out. Somebody has been walking here very early, before the first customer. It's probably the mailman. Probably."},
       "pages": [
         {
           "wheel": "SUOPCOT",
-          "text": "On Monday, Barnaby Cross came in with a box of old stamps. He shows me one with a bright red {OCTOPUS}, a sea animal with eight arms, on it. He gives a stamp talk at the hall every Thursday, and a local {SCOUT} group helps him with the displays. Agnes pours tea, and a drop runs down the side of the teapot by the {SPOUT}. She puts one {SCOOP}, a spoonful, of sugar in his cup, and he thanks her.",
+          "text": "Wilf's truck had a flat tire on Thursday, and he was in the garage until nine. The mechanic has a tattoo of an {OCTOPUS}, all eight arms, so I believed him at once. Wilf poured me coffee from an old pot, and the {SPOUT} was broken, so most of it went on my pants. A little {SCOUT} in a green uniform sold me a {SCOOP} of ice cream. In December. “My cookies got lost in the mail,” she said. “All forty boxes.” I gave her five dollars.",
           "words": {
             "OCTOPUS": { "type": "noun", "def": "a sea animal with a soft body and eight arms", "ex": "The children drew a smiling octopus on the beach.", "pl": "ośmiornica" },
             "SCOUT": { "type": "noun", "def": "a young member of a group that learns outdoor skills and helps others", "ex": "My nephew is a scout and goes camping every summer.", "pl": "harcerz, harcerka" },
             "SPOUT": { "type": "noun", "def": "the part of a teapot or jug that the liquid comes out of", "ex": "Pour slowly, so the milk does not spill from the spout.", "pl": "dziobek, wylewka" },
             "SCOOP": { "type": "noun", "def": "an amount of something lifted with a small spoon-shaped tool", "ex": "Add one scoop of flour to the bowl.", "pl": "łyżka, porcja" }
           },
-          "bonus": { "word": "TOPS", "line": "He also has a box of old wooden tops, the toys that spin.", "type": "noun", "def": "toys that spin round on one point when you turn them", "ex": "The boy spun his top on the kitchen floor.", "pl": "bączki" },
+          "bonus": { "word": "TOPS", "line": "The tops of the boxes in the back room were very clean, and only the ones in front had dust.", "type": "noun", "def": "toys that spin round on one point when you turn them", "ex": "The boy spun his top on the kitchen floor.", "pl": "bączki" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "CUP": { "def": "a small container with a handle, used for drinking", "pl": "filiżanka, kubek" },
@@ -245,14 +245,14 @@
         },
         {
           "wheel": "ONGEARS",
-          "text": "On Thursday, Barnaby gave his stamp talk at the hall until nine. Thirty people were there, and he stayed to tidy the hall until midnight, so he could not have taken the bell. He brought a box of {ORANGES} to share with everyone. He has a wide {RANGE} of stamps, and he says he has no {REASON} to take anything from the post office. When I tell him the bell is gone, he gives a small {GROAN} and sits down.",
+          "text": "Odile has the widest {RANGE} of teas in the state, and I tried nine of them. “I hate that post office,” she said, “but I love Agnes.” She let out a long {GROAN} when I asked about Thursday. She was peeling a hundred {ORANGES} until midnight, in her bright window, and the whole street watched her. “Give me one {REASON} to steal a bell,” she said. “I have my own problems. I ordered a new coffee machine, and it never came.”",
           "words": {
             "ORANGES": { "type": "noun", "def": "round, sweet fruits with thick orange skin", "ex": "She peeled the oranges and put them on a plate.", "pl": "pomarańcze" },
             "RANGE": { "type": "noun", "def": "a set of different things of the same kind", "ex": "The shop sells a large range of teas.", "pl": "asortyment, zakres" },
             "REASON": { "type": "noun", "def": "the fact or idea that explains why someone does something", "ex": "There was no reason to worry about the train.", "pl": "powód" },
             "GROAN": { "type": "noun", "def": "a low, sad sound you make when you are unhappy or tired", "ex": "He let out a groan when he saw the long queue.", "pl": "jęk, stęknięcie" }
           },
-          "bonus": { "word": "SAGE", "line": "Agnes says the green smear was the soft colour of sage.", "type": "noun", "def": "a plant with grey-green leaves used in cooking; also a soft grey-green colour", "ex": "The soup tasted better with a little sage in it.", "pl": "szałwia, szałwiowy" },
+          "bonus": { "word": "SAGE", "line": "She put some sage in my tea, against stress, and it tasted like a pillow.", "type": "noun", "def": "a plant with gray-green leaves used in cooking; also a soft gray-green color", "ex": "The soup tasted better with a little sage in it.", "pl": "szałwia, szałwiowy" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
@@ -278,14 +278,14 @@
         },
         {
           "wheel": "TEICONS",
-          "text": "On the village hall board, I saw a {NOTICE} asking everyone to sign a card for Agnes. One {SECTION} of the board is for parties, and the card is pinned there. The card has little {ICONS} of cakes and cups, and it asks people to keep the gift secret. A note in the corner says the party needs {TONIC} water for the toast.",
+          "text": "There's a {NOTICE} on the wall in big red letters: “LOST PACKAGE? BE PATIENT!” Next to it are little {ICONS}: a box, a clock and a sad face. Kasia made it herself, on Friday. She was in the {SECTION} for big packages, on her phone, smiling. “My little shop is going so well,” she said. She offered me a {TONIC} water with ice. I said yes, because I'm always thirsty when somebody is that nice to me.",
           "words": {
             "NOTICE": { "type": "noun", "def": "a sign or paper that tells people about something", "ex": "A notice on the door said the shop was closed on Sunday.", "pl": "ogłoszenie, zawiadomienie" },
             "SECTION": { "type": "noun", "def": "one part of a larger thing or space", "ex": "Please sit in the back section of the bus.", "pl": "część, sekcja" },
             "ICONS": { "type": "noun", "def": "small pictures that stand for a thing or an idea", "ex": "The phone screen has icons for every app.", "pl": "ikony" },
             "TONIC": { "type": "noun", "def": "a clear fizzy drink with a slightly bitter taste", "ex": "He poured tonic into his glass of lemon juice.", "pl": "woda tonikowa, tonik" }
           },
-          "bonus": { "word": "CONE", "line": "A small paper cone of sweets is left on the counter, with no name on it.", "type": "noun", "def": "a shape that is round at the bottom and pointed at the top", "ex": "The ice cream came in a cone.", "pl": "stożek, rożek" },
+          "bonus": { "word": "CONE", "line": "There was an orange plastic cone in front of the back room, and the sign on it said “Wet floor,” but it was dry.", "type": "noun", "def": "a shape that is round at the bottom and pointed at the top", "ex": "The ice cream came in a cone.", "pl": "stożek, rożek" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
@@ -297,7 +297,7 @@
             "SON": { "def": "A person's male child.", "pl": "syn" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
             "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
             "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
@@ -311,20 +311,20 @@
       ]
     },
     {
-      "intro": "It is Tuesday, and the light over Linnet Green is pale and soft. You walk to the post office across the green, past the tea room. The smell of baking drifts across the grass, and the bus stop is quiet. Agnes is still thinking about the bell, but she smiles when she sees you. You open the logbook, check the post, and sort the letters on the counter. Nothing new has happened today, and that feels good. You sit by the window, let your tea cool, and wait for the first customer. The village feels slow and kind, and you feel calm too.",
-      "cliffhanger": "Then I notice a heavy bag by the door.",
-      "plate": {"title":"An empty hook","text":"On the wall, a small hook hangs with nothing on it. Above the door, a little wooden sign shows the words of the office. A wide lane runs from the door down to the bottom of the picture. Two small houses sit far away on the edges of the green. The village feels slow and kind."},
+      "intro": "It is the fourth evening. The town is getting ready for the big party, and somebody has hung a banner over the street: “GOODBYE AGNES.” It sounds a little like a threat. You have checked the stories of the four people, and three of them are very good. Now you are standing in front of the door to the back room. You open it. You close it. You open it again. Nothing happens. There is an empty hook over the door, and you look at it for a long time. Kasia walks past with a big box and a smile. You didn't hear her come.",
+      "cliffhanger": "I bought a “surprise box” on the internet, from a shop in this town. In it was a sweater, with a card: “Merry Christmas, Wilf! Love, Mom.”",
+      "plate": {"title":"The empty hook","text":"A little hook is sticking out of the wall, and there is nothing on it. A wide lane goes from the door down to the road, where two small houses are sleeping. It's a quiet town. You used to think that was a good thing. Now you think about all the small sounds that nobody hears anymore."},
       "pages": [
         {
           "wheel": "MHNICAE",
-          "text": "I sat with Odile in her tea room this morning. Years ago she and Agnes argued about the noise of the bell, and Odile never said sorry. Now she is baking {MINCE} pies for Agnes's party, to show that she is sorry. Her window stayed lit until midnight on Thursday, and the vicar saw her from the green. Beside the old coffee {MACHINE} hung a {CINEMA} ticket and a {CHAIN} of paper stars.",
+          "text": "The old {CINEMA} shows one film a week, and on Thursday it was about a bank robbery. Odile made me a {MINCE} pie, sweet and warm, from an English recipe. Then I helped Agnes with the stamp {MACHINE}, which bites. The keys of the post office are on a long {CHAIN} around her neck. “When the bell was here, I never needed to look,” she said. “I had my back to that door for forty years.” She turned around as she said it. She does that a lot now.",
           "words": {
             "MINCE": { "type": "noun", "def": "a sweet filling of dried fruit and spices, used in pies", "ex": "Grandma always made mince pies at Christmas.", "pl": "bakalie z przyprawami (nadzienie do ciast)" },
             "MACHINE": { "type": "noun", "def": "a thing with parts that works with power to do a job", "ex": "The washing machine is loud, so I close the door.", "pl": "maszyna, urządzenie" },
             "CINEMA": { "type": "noun", "def": "a place where you go to watch films", "ex": "We went to the cinema on Saturday night.", "pl": "kino" },
             "CHAIN": { "type": "noun", "def": "a row of things joined together", "ex": "A chain of flowers hung over the door.", "pl": "łańcuch, łańcuszek" }
           },
-          "bonus": { "word": "CHIN", "line": "She rubbed her chin, tired after the late baking.", "type": "noun", "def": "the lower part of your face, under your mouth", "ex": "He put his hand under his chin and thought.", "pl": "podbródek" },
+          "bonus": { "word": "CHIN", "line": "She had some flour on her chin, and nobody had told her all day.", "type": "noun", "def": "the lower part of your face, under your mouth", "ex": "He put his hand under his chin and thought.", "pl": "podbródek" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "AIM": { "def": "What you want to do or get.", "pl": "cel" },
@@ -339,7 +339,7 @@
             "CAME": { "def": "past of come", "pl": "przyszedł, przyszła" },
             "CANE": { "def": "A stick that helps a person to walk.", "pl": "laska" },
             "EACH": { "def": "every one of two or more things", "pl": "każdy, każda" },
-            "INCH": { "def": "a unit of length, about 2.5 centimetres", "pl": "cal" },
+            "INCH": { "def": "a unit of length, about 2.5 centimeters", "pl": "cal" },
             "MAIN": { "def": "Most important.", "pl": "główny" },
             "MEAN": { "def": "To have a meaning; or not kind.", "pl": "znaczyć, złośliwy" },
             "MICE": { "def": "small animals with long tails (more than one mouse)", "pl": "myszy" },
@@ -350,14 +350,14 @@
         },
         {
           "wheel": "DNPSPIE",
-          "text": "The bus driver came in for stamps and chatted with me for a while. He said a girl with a heavy bag caught the 7.10 to Darrow on Friday. He did not know her name, but she told him she wanted to {SPEND} her money on a gift. While he spoke, Odile {SNIPPED} a thread from her apron, and I {SIPPED} my tea. The {SPINE} of an old book on the shelf was broken.",
+          "text": "Barnaby {SIPPED} his tea with his little finger in the air. “I have found a wonderful shop on the internet,” he told me. “You {SPEND} thirty dollars, and you get a surprise!” Yesterday he got a box with old stamps. “It's the best collection I've ever seen,” he said. “It's almost the same as the one I lost.” He showed me a stamp book with a red {SPINE}. Somebody had {SNIPPED} the name off the first page with scissors. He hadn't noticed.",
           "words": {
             "SNIPPED": { "type": "verb", "def": "cut off a small piece with scissors", "ex": "She snipped the string with her scissors.", "pl": "odcięła, przecięła (nożyczkami)" },
             "SIPPED": { "type": "verb", "def": "drank a little at a time", "ex": "He sipped his soup slowly.", "pl": "popijała, sączyła" },
             "SPEND": { "type": "verb", "def": "use money to buy things", "ex": "I want to spend less money this month.", "pl": "wydać, wydawać" },
             "SPINE": { "type": "noun", "def": "the long back edge of a book, where the pages are held", "ex": "The spine of my notebook is torn.", "pl": "grzbiet (książki)" }
           },
-          "bonus": { "word": "PIPE", "line": "His pipe smelled of apples.", "type": "noun", "def": "a tube for smoking tobacco, with a small bowl at one end", "ex": "My grandfather cleaned his pipe after dinner.", "pl": "fajka" },
+          "bonus": { "word": "PIPE", "line": "He was smoking a pipe with nothing in it, because he only likes how it looks.", "type": "noun", "def": "a tube for smoking tobacco, with a small bowl at one end", "ex": "My grandfather cleaned his pipe after dinner.", "pl": "fajka" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
@@ -377,14 +377,14 @@
         },
         {
           "wheel": "ERIGTFH",
-          "text": "Kasia came after school, and she helped me carry the boxes from the morning van. The van had brought {FREIGHT}, the goods sent by road or rail, for the back room. I asked about the bell, and her voice was calm, with no {FIGHT}, no anger or shouting, in it. A faint green mark was on her sleeve, and her face showed no {FRIGHT}, no sudden fear, only a quiet worry. She said, 'You are {RIGHT}, and you are not wrong, to ask. Agnes deserves a true answer.'",
+          "text": "The {FREIGHT} truck brings 200 boxes every morning at six. Kasia signs for all of them. The driver and I had a small {FIGHT} about a parking place, and I lost. When I came back into the store room, a voice behind me said, “Hello!” I got the {FRIGHT} of my life. It was Kasia again. “You have to make more noise,” I told her. “You're {RIGHT},” she said, and she gave me a cookie. It was a scout cookie.",
           "words": {
             "FREIGHT": { "type": "noun", "def": "goods carried in large amounts by van, train or ship", "ex": "The freight arrived by train on Monday.", "pl": "ładunek, przesyłka towarowa" },
             "FIGHT": { "type": "noun", "def": "an angry argument, or a struggle between people", "ex": "The two boys had a fight about the ball.", "pl": "kłótnia, bójka" },
             "FRIGHT": { "type": "noun", "def": "a sudden feeling of fear", "ex": "The loud bang gave me a fright.", "pl": "strach, przestrach" },
             "RIGHT": { "type": "adjective", "def": "correct, or true and fair", "ex": "You are right, the shop is closed today.", "pl": "słuszny, mieć rację" }
           },
-          "bonus": { "word": "FIRE", "line": "A small fire in the stove warmed the room.", "type": "noun", "def": "hot flames that burn to give heat", "ex": "We sat near the fire to get warm.", "pl": "ogień, palenisko" },
+          "bonus": { "word": "FIRE", "line": "In case of fire, the sign says, ring the bell, and I had to read that twice.", "type": "noun", "def": "hot flames that burn to give heat", "ex": "We sat near the fire to get warm.", "pl": "ogień, palenisko" },
           "extras": {
             "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
             "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
@@ -408,20 +408,20 @@
       ]
     },
     {
-      "intro": "It is Wednesday morning, and the post office at Linnet Green is full of soft light. You can smell fresh bread from the tea room across the green. Today Agnes Thorne is leaving her job after forty years, and the whole village knows it. The counter is clean and the stamps are in neat rows. The little hook for the brass bell is still empty, though. Tonight there is a party at the village hall, starting at six o'clock. You open your logbook and read the notes from the last few days. The frost has melted, and the cold morning feels far away now. You take a slow breath. Today, everything will find its place again, slowly and kindly.",
-      "cliffhanger": "On the counter, the brass bell is back, shining as if it were new.",
-      "plate": {"title":"The bell comes home","text":"The brass bell is back on the counter, and it shines softly in the light. Around it, a gentle glow spreads like a warm halo. Beside the green, a bus stop waits by the road. The lamp is lit, the office is ready, and the story is finally at rest. Goodnight."},
+      "intro": "It is Wednesday, the day of the party. The cake is in the back room, and it is as big as a dog. And guess what? The bell is back! It was on the counter this morning, bright and clean, with a red ribbon on it. Agnes cried, and then everybody cried, even Wilf. Your boss called and said, “Good job, come home.” You didn't do anything. You are sitting at the back of the hall with a paper hat on your head. You are happy for Agnes. But you also have a list of thirty-one lost packages in your pocket, and nobody has cried about those.",
+      "cliffhanger": "“Where did this bell hang, exactly?” I asked Agnes. “Over the back room door,” she said. “So I always know when somebody goes in.”",
+      "plate": {"title":"The bell is back","text":"The brass bell is on the counter again, and it shines like a little sun. A bus stop is waiting by the road, and the lamp is lit. Everybody is on the way to the party. For the first time in days, the post office is empty. Agnes takes the bell and looks for her ladder."},
       "pages": [
         {
           "wheel": "LGUREAR",
-          "text": "Kasia came in before nine, before school started. She is a {REGULAR} helper, so nobody was surprised to see her. Her coat hung heavy, and her bag looked {LARGER} than usual. Under a {REGAL} gold ribbon, I found a receipt from Mr Pike, an engraver in Darrow. A {RULER} lay on the counter, next to her pencil.",
+          "text": "I was already a {REGULAR} guest at the tea room, and they gave me my own cup. Agnes looked almost {REGAL} in her blue party dress, like the queen of a small cold country. I took a {RULER} and measured the hook over the back room door. It fits the bell exactly. Then I measured the pile of packages. It should be much {LARGER} on the last Wednesday before Christmas. I wrote both numbers next to each other.",
           "words": {
             "REGULAR": { "type": "adjective", "def": "coming often, again and again", "ex": "She is a regular visitor at the library.", "pl": "stały, regularny" },
             "LARGER": { "type": "adjective", "def": "bigger than something else", "ex": "The bigger box is heavy, so take the larger one.", "pl": "większy" },
             "REGAL": { "type": "adjective", "def": "grand, like a king or queen", "ex": "The cat sat in a regal way on the cushion.", "pl": "królewski, dostojny" },
             "RULER": { "type": "noun", "def": "a flat strip you use to measure lines", "ex": "Use a ruler to draw a straight line.", "pl": "linijka" }
           },
-          "bonus": { "word": "LURE", "line": "The smell of tea from the tea room is a lure.", "type": "noun", "def": "something that pulls you towards it", "ex": "The bright shop window was a lure for children.", "pl": "przynęta, wabik" },
+          "bonus": { "word": "LURE", "line": "Somebody had put the bell on the counter, not on its hook, like a lure for people who only look at shiny things.", "type": "noun", "def": "something that pulls you towards it", "ex": "The bright shop window was a lure for children.", "pl": "przynęta, wabik" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -444,16 +444,16 @@
         },
         {
           "wheel": "CHNSAPI",
-          "text": "Paper {CHAINS}, strips of coloured paper joined together, hung above the table, and Kasia sat under them with a plate of green leaves, {SPINACH}, from the garden. She told me the truth, slowly, and her voice did not shake or {PANIC}. She took the bell on Thursday with the spare key and polished it with a {PINCH} of paste. Then she hung the spare key back on its hook. On Friday she took the early bus to Darrow, where Mr Pike engraved the words.",
+          "text": "The children had made long paper {CHAINS} in red and green, and they hung them on everything, including me. Odile brought a green pie with {SPINACH}. It needed a {PINCH} of salt, or a different cook. Suddenly there was {PANIC}, because nobody could find the candles for the cake. “I ordered them,” said Agnes. “They got lost, too.” Then Kasia said, “I have some at home!” Everybody clapped. She had exactly sixty-five.",
           "words": {
             "CHAINS": { "type": "noun", "def": "rings of paper or metal joined in a line", "ex": "We made a chain of paper stars for the window.", "pl": "łańcuchy, łańcuch" },
             "SPINACH": { "type": "noun", "def": "a green leafy vegetable", "ex": "Spinach is good in soup.", "pl": "szpinak" },
             "PANIC": { "type": "noun", "def": "a sudden strong fear that makes you act fast", "ex": "Nobody felt panic when the power went off for a minute.", "pl": "panika" },
             "PINCH": { "type": "noun", "def": "a very small amount you take between finger and thumb", "ex": "Add a pinch of salt to the water.", "pl": "szczypta" }
           },
-          "bonus": { "word": "CHIP", "line": "There is a small chip on the rim of her cup.", "type": "noun", "def": "a small piece broken off an edge", "ex": "There is a chip in my plate.", "pl": "odprysk, wyszczerbienie" },
+          "bonus": { "word": "CHIP", "line": "There was a small chip in the old bell, and Agnes touched it as if it were a face.", "type": "noun", "def": "a small piece broken off an edge", "ex": "There is a chip in my plate.", "pl": "odprysk, wyszczerbienie" },
           "extras": {
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "CAN": { "def": "to be able to do something; a metal container for food", "pl": "móc; puszka" },
             "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
             "HIP": { "def": "the side of the body below the waist", "pl": "biodro" },
@@ -464,7 +464,7 @@
             "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
             "CASH": { "def": "Money in notes and coins.", "pl": "gotówka" },
             "CHIN": { "def": "the part of the face below the mouth", "pl": "podbródek" },
-            "INCH": { "def": "a unit of length, about 2.5 centimetres", "pl": "cal" },
+            "INCH": { "def": "a unit of length, about 2.5 centimeters", "pl": "cal" },
             "PAIN": { "def": "an unpleasant hurt feeling in the body", "pl": "ból" },
             "SCAN": { "def": "to look over quickly; to copy an image into a computer", "pl": "przejrzeć; skanować" },
             "SHIN": { "def": "the front part of your leg below the knee", "pl": "goleń" },
@@ -476,14 +476,14 @@
         },
         {
           "wheel": "ARYGLLE",
-          "text": "Kasia wrapped the bell in a thin {LAYER} of tissue paper, very carefully. The bell had new words on it: Thank you, Agnes, forty years. From the upstairs {GALLERY}, I could see the tables for the party. Odile's tiny {GALLEY} smelled of warm mince pies, and nobody looked up. Before we left, I signed a {LEGAL} form to say the bell was returned.",
+          "text": "I stood upstairs in the {GALLERY} and watched the party from above. The cake had one {LAYER} for every ten years. In the tiny {GALLEY} next to the hall, Odile was washing cups and looking at her new coffee machine. “I bought it on the internet, and it's the same one that I lost,” she said. “Isn't that lucky?” Selling a box is {LEGAL}, I thought. It depends on whose box it is.",
           "words": {
             "LAYER": { "type": "noun", "def": "one flat thickness of something on top of another", "ex": "Put a layer of cream on the cake.", "pl": "warstwa" },
             "GALLERY": { "type": "noun", "def": "a raised upstairs area in a hall, with seats", "ex": "The choir sang from the gallery above the stage.", "pl": "galeria, balkon" },
             "GALLEY": { "type": "noun", "def": "a small, narrow kitchen", "ex": "The cook worked in a tiny galley on the boat.", "pl": "wąska kuchnia, kambuz" },
             "LEGAL": { "type": "adjective", "def": "about the law, or allowed by the law", "ex": "You need a legal form to buy a house.", "pl": "prawny, legalny" }
           },
-          "bonus": { "word": "YELL", "line": "Nobody has to yell, because the room is soft and quiet.", "type": "verb", "def": "to shout very loudly", "ex": "Please do not yell in the library.", "pl": "krzyczeć, wrzeszczeć" },
+          "bonus": { "word": "YELL", "line": "I wanted to yell something, but I had cake in my mouth, so I waited.", "type": "verb", "def": "to shout very loudly", "ex": "Please do not yell in the library.", "pl": "krzyczeć, wrzeszczeć" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -511,19 +511,13 @@
     }
   ],
   "glossary": {
-    "postmistress": { "type": "noun", "def": "A woman who runs a post office.", "pl": "kierowniczka urzędu pocztowego" },
-    "relief clerk": { "type": "noun", "def": "A person who works in place of the usual worker for a short time.", "pl": "pracownik zastępczy" },
-    "brass": { "type": "noun", "def": "A bright gold-coloured metal, made from copper and zinc.", "pl": "mosiądz" },
-    "shutter": { "type": "noun", "def": "A wooden or metal cover that closes over a window.", "pl": "okiennica" },
-    "sorting room": { "type": "noun", "def": "The back room of a post office where letters and parcels are sorted.", "pl": "sortownia, pokój sortowania" },
+    "brass": { "type": "noun", "def": "A yellow metal.", "pl": "mosiądz" },
     "garage": { "type": "noun", "def": "A place where cars are repaired.", "pl": "warsztat samochodowy, garaż" },
-    "polish": { "type": "noun", "def": "A paste or liquid that makes metal or wood shine.", "pl": "pasta do czyszczenia, pasta polerska" },
-    "vicar": { "type": "noun", "def": "a priest who looks after a local church", "pl": "proboszcz (duchowny anglikański)" },
-    "engraver": { "type": "noun", "def": "a person who cuts words or pictures into metal", "pl": "grawer, rytownik" },
-    "receipt": { "type": "noun", "def": "a paper that shows you have paid for something", "pl": "paragon, kwit" },
-    "ribbon": { "type": "noun", "def": "a thin strip of cloth for tying or decoration", "pl": "wstążka" },
-    "paste": { "type": "noun", "def": "a soft, thick cream you rub on a surface", "pl": "pasta" },
-    "rim": { "type": "noun", "def": "the top edge of a cup or bowl", "pl": "brzeg, krawędź" },
-    "tissue": { "type": "noun", "def": "very thin, soft paper", "pl": "bibuła" }
+    "ribbon": { "type": "noun", "def": "A thin strip of colored cloth used on presents.", "pl": "wstążka" },
+    "retire": { "type": "verb", "def": "To stop working because you are old enough.", "pl": "przejść na emeryturę" },
+    "inspector": { "type": "noun", "def": "A person whose job is to check things for the government.", "pl": "inspektor" },
+    "package": { "type": "noun", "def": "A box with something in it, sent by mail.", "pl": "paczka" },
+    "banner": { "type": "noun", "def": "A long piece of cloth with words on it.", "pl": "transparent" },
+    "customers": { "type": "noun", "def": "People who buy something in a shop.", "pl": "klienci" }
   }
 }

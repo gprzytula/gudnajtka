@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.30.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.31.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -17,11 +17,11 @@ Status as of 2026-12-22: **v1.30.0**, thirty-five cases live (including three wi
 12. The Apples of Old Bess (orchard)
 13. The Silent Post Office Bell (village post office)
 14. The Moon Jug (village pottery studio)
-15. The Quilt Square at Meadowby Hall (village quilt show)
+15. The Bird Quilt (village quilt show)
 16. The Otter of Saltwick Pier (seaside pier)
-17. The Treble Rope of Larkwell Tower (village bell tower)
-18. The Hall Cupboard at Thistleby School (village school)
-19. The Silver Mouthpiece of Pennywell Band (village brass band)
+17. The Last Bell of Larkwell (village bell tower)
+18. The Badger of Thistleby School (village school)
+19. The Silver Mouthpiece (village brass band)
 20. The Bell of Tram Nine at Pennerby Depot (heritage tram depot)
 21. The Missing Sack of Heron Mill (windmill)
 22. The Missing Wheel of Hollin Farm (farm dairy)
@@ -43,10 +43,11 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
 
 ## Next up
 
+0. [x] **1.31.0**: ten more cases retold (bakery to brass band). Fifteen are left.
 0. [x] **1.30.0**: the first ten cases retold in modern American English, with real crimes and twists (`fix-case` skill, "Retell a case"). The rest follow in releases of ten. Polish of the new glossary words is still to check by a native speaker.
 0. [x] **1.29.0**: word meanings are always shown (no "Show the meaning" button, no Meaning option in Help), and a typed variation of a listed word counts as that word (`js/family.js`).
 1. [x] **Native-speaker Polish check** done (Dec 2026): the full "Polish to check" list was reviewed by the player, no changes needed. The haiku (Japanese, romaji, Polish) check is separate (see the haiku section).
-2. **Next cases (14+).** Case 15, The Quilt Square at Meadowby Hall, shipped in 1.17.0 (Polish to check: SLAVE "harować", AGED, PLOVER, POLAR). Case 16, The Otter of Saltwick Pier, shipped in 1.18.0. Case 17, The Treble Rope of Larkwell Tower, shipped in 1.19.0 (Polish to check: TREBLE, SCORES, RIOTS, SENATE, TUFT, BLIND, PLEASE). Case 18, The Hall Cupboard at Thistleby School, shipped in 1.20.0 (word pool is thin: avg core length 5.53, so the difficulty WARN is expected; longer-word plans may need a lower --avg or fewer reuse gaps). Cases 19 and 20 shipped in 1.21.0, cases 21 to 25 in 1.22.0 (planned at --avg 5.3, so avg core length is 5.37 to 5.47 and the difficulty WARN is expected; written as five cases in parallel with Haiku agents). The wheel planner ran out of words after case 20, so about 380 more common words were added to tools/words.txt (plans work again at --avg 5.3 to 5.4). Expect to add words again after a few more cases. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
+2. **Next cases (14+).** Case 15, The Bird Quilt, shipped in 1.17.0 (Polish to check: SLAVE "harować", AGED, PLOVER, POLAR). Case 16, The Otter of Saltwick Pier, shipped in 1.18.0. Case 17, The Last Bell of Larkwell, shipped in 1.19.0 (Polish to check: TREBLE, SCORES, RIOTS, SENATE, TUFT, BLIND, PLEASE). Case 18, The Badger of Thistleby School, shipped in 1.20.0 (word pool is thin: avg core length 5.53, so the difficulty WARN is expected; longer-word plans may need a lower --avg or fewer reuse gaps). Cases 19 and 20 shipped in 1.21.0, cases 21 to 25 in 1.22.0 (planned at --avg 5.3, so avg core length is 5.37 to 5.47 and the difficulty WARN is expected; written as five cases in parallel with Haiku agents). The wheel planner ran out of words after case 20, so about 380 more common words were added to tools/words.txt (plans work again at --avg 5.3 to 5.4). Expect to add words again after a few more cases. Target is about 30 cases (roughly six months of nights). Use the `write-case` skill and run `node tools/wordkit.mjs plan` for fresh wheel plans. Cost: use Haiku night agents, a few cases at a time (details in the skill). The word pool is no longer a limit: a planning test produced 40 cases in a row at full difficulty. Core and bonus words may return 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`).
 3. [x] **Bedtime playthrough** done (Dec 2026). Finding: the words are a little hard to guess, so 1.26.0 adds the "Light the letters" setting. Still to check on the phone: does it help?
 
 4. **Guessability fix, case by case** (from the Dec 2026 playthrough: the text often does not point to the blank word, and the English is too literary). Blind guess test (word length only) on four cases before the fix: demo 50%, lighthouse 48%, boatyard 25%, xmasmarket 25%. The skill measures with the first letter shown (`blind --first`, close to real play). Use the `fix-case` skill: Haiku agents rewrite the page texts only (blanks, wheels and saved progress unchanged), a fresh Haiku guesser re-tests, target 80%+. Rules now in `docs/WRITING-CASES.md` and the night brief, so new cases are written this way. Done (before → after):
@@ -55,21 +56,21 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - lighthouse (first letter 85% → 85%, page 5.1 repaired; already good, 3 sentences edited); **retold**, Dec 2026 (85%)
    - bookshop (first letter 82% → 88%); **retold**, Dec 2026 (not blind-tested)
    - canalboat (first letter 83% → 83%; pages 2.2 and 4.1 edited after, not retested); **retold**, Dec 2026
-   - nighttrain (first letter 67% → 82%, weak pages edited after); **retold** in the new American voice with a new twist, Dec 2026 (85%; 3.1 edited after). The other 25 cases are still to retell (`fix-case` skill, "Retell a case")
+   - nighttrain (first letter 67% → 82%, weak pages edited after); **retold** in the new American voice with a new twist, Dec 2026 (85%; 3.1 edited after). The other 15 cases are still to retell (`fix-case` skill, "Retell a case")
    - greenhouse (first letter 73% → 90%); **retold**, Dec 2026
    - museum (first letter 62% → 83%); **retold**, Dec 2026
    - ferry (first letter 75% → 90%); **retold**, Dec 2026
    - mountainhut (first letter 78% → 82%); **retold**, Dec 2026
-   - bakery (first letter 60% → 80%)
-   - observatory (first letter 68% → 87%)
-   - orchard (first letter 80% → 90%)
-   - postoffice (first letter 77% → 80%)
-   - pottery (first letter 73% → 78%)
-   - quilt (first letter 68% → 82%)
-   - pier (first letter 72% → 87%)
-   - chimes (first letter 73% → 87%)
-   - badger (first letter 73% → 92%)
-   - brassband (first letter 77% → 87%)
+   - bakery (first letter 60% → 80%); **retold**, Dec 2026
+   - observatory (first letter 68% → 87%); **retold**, Dec 2026
+   - orchard (first letter 80% → 90%); **retold**, Dec 2026
+   - postoffice (first letter 77% → 80%); **retold**, Dec 2026
+   - pottery (first letter 73% → 78%); **retold**, Dec 2026
+   - quilt (first letter 68% → 82%); **retold**, Dec 2026
+   - pier (first letter 72% → 87%); **retold**, Dec 2026
+   - chimes (first letter 73% → 87%); **retold**, Dec 2026
+   - badger (first letter 73% → 92%); **retold**, Dec 2026
+   - brassband (first letter 77% → 87%); **retold**, Dec 2026
    - tramdepot (first letter 70% → 90%)
    - windmill (first letter 75% → 87%)
    - dairy (first letter 68% → 87%)

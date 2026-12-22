@@ -2,31 +2,31 @@
   "id": "bakery",
   "title": "The Harvest Loaf Card",
   "suspects": [
-    { "id": "evan", "name": "Pastor Evan Reed", "line": "The village pastor, who leads the festival committee and a small music group." },
-    { "id": "dora", "name": "Dora Lund", "line": "A baker from the next town, who hopes to win the festival prize." },
-    { "id": "marek", "name": "Marek Wolski", "line": "The baker's nephew, who drives the bread van and dreams of his own bakery." },
-    { "id": "hazel", "name": "Hazel Frost", "line": "The village florist, who paints the festival signs and decorates every table." }
+    { "id": "evan", "name": "Evan Reed", "line": "The pastor, who runs the festival and has bet money on the winner." },
+    { "id": "dora", "name": "Dora Lund", "line": "A baker from the next town, who has come second for nineteen years." },
+    { "id": "marek", "name": "Marek Wolski", "line": "Leon's nephew, who drives the van at night and won't say where." },
+    { "id": "hazel", "name": "Hazel Frost", "line": "The florist, who smiles at everybody in town except Leon." }
   ],
   "solution": {
     "suspect": "hazel",
-    "text": "Hazel Frost took the recipe card, and she did it out of love. On Monday she heard Leon say that the old ink was almost gone and he could hardly read the card. Hazel knew about the spare key under the blue flowerpot, because the pot was her own gift to him. At about nine on Tuesday, Mr Dunn saw her at the bakery's back gate. She copied the card in big, clear letters on a sign, with pink chalk and paint, as a surprise for the festival table. The pink dust on the shelf and the small flat shoe print came from her. The others are cleared. Pastor Reed led a rehearsal in the church hall until half past nine, and the caretaker's book shows it. Dora Lund ate with two judges at the Fox and Pear until nearly ten, and the bill is timed. Marek drove to Brindle at 5.30 and came back at 10.30, and Dev the skater saw the van. On Sunday morning Hazel brought the card back with her sign, and Leon read it with a smile."
+    "text": "Hazel took the card. She has been angry with Leon for forty-one years.\n\nIn 1985 Hazel and Leon were going to get married. On the morning of the wedding he left a note on her door. It said: “Sorry. I have to bake.” She became a florist, and she waited.\n\nOn Tuesday night she opened the back door with the key from the flowerpot and stole his famous secret recipe. She wanted to write it on a big sign, in pink letters, so the whole festival could read it. Then she read it herself.\n\nThe card said: “1. Drive to the supermarket in Brindle. 2. Buy 200 frozen loaves, $1.99 each. 3. Take off the plastic.”\n\nThat is why the ovens were always cold. That is why Marek drove away in an empty van every evening and came back with a full one. The Harvest Loaf has won first prize for nineteen years, and it comes from a factory in New Jersey.\n\nReed was in the church with his band. Dora was at dinner with two judges. Marek was on the road, and a skater saw him.\n\n“I only wanted to help him read it,” said Hazel. On Sunday she pulled the cloth off the sign herself.\n\nLeon lost his prize. The supermarket in Brindle sold 3,000 loaves that week. They now call it the Harvest Loaf."
   },
   "nights": [
     {
-      "intro": "It is Tuesday evening in Little Hallow, and the air is cold and clear. The village is getting ready for the Harvest Festival on Sunday. Lights glow in the windows, and the sound of hammers drifts across the green. You pull your coat tight and walk briskly towards Wolski's Bakery. Your shift starts at ten o'clock, so you have a little time to enjoy the quiet streets. Soon the smell of fresh bread wraps around you. Everything here is calm and familiar, and nothing is in a hurry. Take a slow breath and let the evening settle around you.",
-      "cliffhanger": "In the soft light of the lamp, a thin line of pink dust shines on the shelf.",
-      "plate": { "title": "The bakery on the green", "text": "Wolski's Bakery stands on the village green. Its roof is dark against the cold evening sky. A warm lamp glows in one window, so someone is still working inside. Paper stalls wait on the grass for Sunday's festival. Nothing else is out here yet, and the green is quiet." },
+      "intro": "You are a food inspector in Iowa. You look into refrigerators, and people offer you free cheese. It is Wednesday evening, and you came to a small town called Millbrook for a normal check. On Sunday they have their big Harvest Festival, and Leon's bakery will win the bread contest again. It has won for nineteen years. But Leon can't open his door today. He is lying on the kitchen floor, and he is crying. Somebody stole the card with his secret recipe. You are not a police officer. But you have a badge, a flashlight and a free evening, and he is lying on your foot.",
+      "cliffhanger": "The card had been in a metal box on the top shelf. Next to the empty box there was some fine pink dust.",
+      "plate": {"title":"Wolski's Bakery","text":"The bakery stands by the town green, with a dark roof and one warm window. The tables for Sunday's festival are already on the grass. It is a very pretty bakery. It is on the postcards. There is only one strange thing about it, and you notice it from the street. It doesn't smell of bread."},
       "pages": [
         {
           "wheel": "ACSFRT",
-          "text": "It was Tuesday evening, and the air was cold. My shift starts at ten, so I walked {FAST} to work. Wolski's Bakery bakes the Harvest Loaf for the Sunday festival. On the green, people were setting up stalls to sell their {CRAFTS}, things made by hand. Men tied logs together to make {RAFTS} for the river race. I pulled my {SCARF} up to my chin against the wind.",
+          "text": "“Come {FAST}!” somebody shouted, so I ran across the green with my little case. Ladies were selling {CRAFTS} there, like wooden ducks and ugly pots. Two men were building {RAFTS} for the big race on the lake, and one of them was already sinking. I found Leon on his kitchen floor, with a wool {SCARF} around his neck and tears on his face. “My recipe,” he said. “It's been in my family for a hundred years.” His card box was empty.",
           "words": {
             "FAST": { "type": "adverb", "def": "At a high speed; quickly.", "ex": "She runs very fast when it rains.", "pl": "szybko" },
             "CRAFTS": { "type": "noun", "def": "Things that people make by hand, such as pots or toys.", "ex": "The shop sells local crafts made by women in the village.", "pl": "rękodzieło, wyroby rzemieślnicze" },
             "RAFTS": { "type": "noun", "def": "Flat boats made of wood or logs tied together.", "ex": "They paddled across the lake on a home-made raft.", "pl": "tratwy" },
             "SCARF": { "type": "noun", "def": "A long piece of cloth worn round the neck to keep warm.", "ex": "She knitted a red scarf for her brother.", "pl": "szalik, szal" }
           },
-          "bonus": { "word": "FACT", "line": "It was a fact that the Harvest Loaf was baked from one old recipe card.", "type": "noun", "def": "Something that is true and can be checked.", "ex": "It is a fact that water boils at one hundred degrees.", "pl": "fakt" },
+          "bonus": { "word": "FACT", "line": "It's a fact that his bread has won nineteen times, and it's on the town sign.", "type": "noun", "def": "Something that is true and can be checked.", "ex": "It is a fact that water boils at one hundred degrees.", "pl": "fakt" },
           "extras": {
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -44,14 +44,14 @@
         },
         {
           "wheel": "RWHSTO",
-          "text": "Leon met me at the door, and he gave me a {SHORT} answer. His voice was tired. 'The card is gone from the green tin,' he said. 'This is the {WORST} news of my year.' When he is upset, he {THROWS} his cap on the bench. The back door was locked, and nothing was broken. He had left at six for the committee meeting, so the bakery was empty until ten. To him, the old card is {WORTH} far more than any money in the shop.",
+          "text": "Leon's answers were very {SHORT}: yes, no, go away. “This is the {WORST} day of my life,” he said. When he is angry, he {THROWS} spoons, so I stood behind the refrigerator. “How much is the recipe {WORTH}?” I asked. “A big company offered me $50,000,” he said. “I said no.” I asked why. He threw another spoon. Most bakers I know would sell their own mother for that.",
           "words": {
             "SHORT": { "type": "adjective", "def": "Using few words, often in an unfriendly way.", "ex": "He gave a short answer and then walked away.", "pl": "krótki, szorstki" },
             "WORST": { "type": "adjective", "def": "The most bad; the least good.", "ex": "This is the worst weather we have had this year.", "pl": "najgorszy" },
             "THROWS": { "type": "verb", "def": "Sends something through the air with the hand.", "ex": "She throws the ball to the dog.", "pl": "rzuca, rzucił" },
             "WORTH": { "type": "adjective", "def": "Having a value of a certain amount; important to someone.", "ex": "This old watch is worth a lot of money.", "pl": "wart, wart więcej niż" }
           },
-          "bonus": { "word": "SORT", "line": "The only sort of thing missing was the card; nothing else was gone.", "type": "noun", "def": "A kind or type of thing.", "ex": "What sort of cake is this?", "pl": "rodzaj, gatunek" },
+          "bonus": { "word": "SORT", "line": "He is the sort of man who locks the bathroom, even when he lives alone.", "type": "noun", "def": "A kind or type of thing.", "ex": "What sort of cake is this?", "pl": "rodzaj, gatunek" },
           "extras": {
             "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
             "HOW": { "def": "in what way or to what degree", "pl": "jak" },
@@ -66,16 +66,16 @@
         },
         {
           "wheel": "LAKHCS",
-          "text": "I checked the back kitchen. Leon writes the menu on a board with white {CHALKS}. On the shelf edge, a thin line of pink dust caught the lamplight. When I touched the shelf, a tin fell and gave a loud {CLASH}, like a crash of metal. The back lock was tight, not {SLACK}, so the door had not been forced. Outside, the spare key was still under the blue flowerpot, by the small wooden garden {SHACK}, where Leon keeps his tools. But the pot looked moved.",
+          "text": "“I was home in bed,” said Leon. He heard a {CLASH} of metal in the kitchen on Tuesday, about nine, but he thought it was the cat. The rope on the back gate was {SLACK}, so anybody could open it. Behind the garden there is a little wooden {SHACK}, where the school keeps paint, brushes and boxes of colored {CHALKS} for the festival. The door of it was open, too. I looked at the pink dust on the shelf again.",
           "words": {
             "CHALKS": { "type": "noun", "def": "Soft sticks used for writing or drawing on a board.", "ex": "The teacher wrote the date with yellow chalks.", "pl": "kreda, kredki" },
             "CLASH": { "type": "noun", "def": "A loud sound of two hard things hitting each other.", "ex": "There was a clash of pans from the kitchen.", "pl": "brzęk, zgrzyt" },
             "SLACK": { "type": "adjective", "def": "Not tight; loose.", "ex": "The rope was slack, so the boat moved on the water.", "pl": "luźny, nienapięty" },
             "SHACK": { "type": "noun", "def": "A small, simple building made of wood.", "ex": "We kept the bicycles in a shack by the fence.", "pl": "szopa, drewniana buda" }
           },
-          "bonus": { "word": "CASH", "line": "All the cash was still there, every note and every coin.", "type": "noun", "def": "Money in notes and coins.", "ex": "I paid for the bread in cash.", "pl": "gotówka" },
+          "bonus": { "word": "CASH", "line": "There was $300 in cash next to the box, and the thief didn't touch it.", "type": "noun", "def": "Money in notes and coins.", "ex": "I paid for the bread in cash.", "pl": "gotówka" },
           "extras": {
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "ASK": { "def": "To say something to get an answer.", "pl": "pytać, prosić" },
             "LACK": { "def": "not having enough of something", "pl": "brak" },
             "SACK": { "def": "a large bag made of cloth or paper", "pl": "worek" },
@@ -85,31 +85,31 @@
       ]
     },
     {
-      "intro": "It is Wednesday, and Little Hallow is quiet under a soft grey mist. You sleep through the afternoon, then wake with the smell of bread still in your hair. Leon is waiting in the kitchen with a pot of tea. His eyes are tired, but his voice is kind. Today he wants to talk about the card, and about the people who knew where it was kept. You pour the tea and open the logbook. Four names come up, and you write each one down with care. Each of these people is known to Leon, and none of them has spoken against him. Every name has a reason to be on the list.",
-      "cliffhanger": "By the back door, the blue flowerpot sits a little crooked on its step.",
-      "plate": { "title": "Smoke and a blue step", "text": "A small church tower rises on the left, and a little smoke leaves the bakery chimney. The front door is shut. Beside the back step, a flowerpot sits slightly crooked. Nothing else seems changed. The church is quiet at this hour, and the village is almost asleep." },
+      "intro": "It is the second evening, and you are staying in the room over the bakery. You thought you would wake up at four, with noise and hot bread, like in a movie. You woke up at nine. It was as quiet as a library. Leon says he didn't bake last night, because he was too sad. You wrote that down. The card disappeared on Tuesday evening, between six and ten. Four people knew where it was. Everybody in town knew that it existed, because Leon talks about it at weddings, at funerals and once on the radio. You eat a dry cookie and open your notebook.",
+      "cliffhanger": "“What was on the card?” I asked Leon. He turned white. “Nobody can ever read it,” he said. “Nobody. Please.”",
+      "plate": {"title":"The flowerpot","text":"There is a church tower on the left, and thin smoke comes from the chimney of the bakery. The front door is shut. By the back step there is a blue flowerpot, and it isn't standing straight. Everybody in town keeps a key under a flowerpot. It's easy to remember, and the thieves like it, too."},
       "pages": [
         {
           "wheel": "EHDSRAT",
-          "text": "Leon and I sat in the kitchen and drank tea. He had {SHARED} the old story of the card with four people he trusted. They were Pastor Evan Reed, Dora Lund, his nephew Marek and Hazel Frost, the florist. Nobody felt any anger or {HATRED} for him. Leon said all four have kind {HEARTS}. I could not find a single {SHRED} of proof against any of them.",
+          "text": "I {SHARED} a table with four old men at the diner, and they told me everything. “This town is full of good {HEARTS},” said one. “And {HATRED},” said another, “but we're polite.” Nobody has ever seen the recipe. There isn't a {SHRED} of proof that it exists. “Once I asked Leon if he uses butter,” said the third man. “He said: probably.” They all laughed. I didn't. A baker should know that.",
           "words": {
             "SHARED": { "type": "verb", "def": "Told something to others, or gave part of something to them.", "ex": "She shared her lunch with her brother.", "pl": "podzielił się, podzieliła się" },
             "HATRED": { "type": "noun", "def": "A very strong feeling of dislike or anger against someone.", "ex": "He felt no hatred for his old teacher.", "pl": "nienawiść" },
-            "HEARTS": { "type": "noun", "def": "The centre of love and feeling inside a person.", "ex": "Children often have warm hearts.", "pl": "serca" },
+            "HEARTS": { "type": "noun", "def": "The center of love and feeling inside a person.", "ex": "Children often have warm hearts.", "pl": "serca" },
             "SHRED": { "type": "noun", "def": "A very small piece of something.", "ex": "He tore the letter into small shreds.", "pl": "skrawek, odrobina" }
           },
-          "bonus": { "word": "HASTE", "line": "Leon spoke in haste at first, and then he said sorry.", "type": "noun", "def": "Doing something very fast, often without enough care.", "ex": "He packed his bag in haste.", "pl": "pośpiech" },
+          "bonus": { "word": "HASTE", "line": "In his haste, the thief left the box open, but he put the lid on the floor very neatly.", "type": "noun", "def": "Doing something very fast, often without enough care.", "ex": "He packed his bag in haste.", "pl": "pośpiech" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
@@ -124,14 +124,14 @@
         },
         {
           "wheel": "EERLDCA",
-          "text": "Pastor Reed came in for his festival order. He is the {LEADER} of the festival committee, and he also leads a small trio of musicians. He ordered forty loaves, and a box of oat {CEREAL} for his breakfast. He said he was at a rehearsal in the church hall on Tuesday evening, beside an old wooden baby {CRADLE} from last year's play. Before he left, he sat down and {LACED} up his boots.",
+          "text": "The pastor is the {LEADER} of the church, the festival and a very bad jazz band. He was eating {CEREAL} for dinner, with chocolate milk. On Tuesday the band practiced until 9:30, and the whole street can prove it, because nobody could sleep. His shoes were {LACED} up wrong. He has a new baby, and he was pushing the {CRADLE} with one foot while we talked. “If Leon wins again,” he said, “I can pay for the church roof.” I didn't ask how. He's a pastor.",
           "words": {
             "LEADER": { "type": "noun", "def": "A person who guides or runs a group.", "ex": "Our team needs a strong leader.", "pl": "przywódca, lider" },
             "CEREAL": { "type": "noun", "def": "A food made from grain, often eaten at breakfast with milk.", "ex": "I eat cereal with milk every morning.", "pl": "płatki zbożowe, płatki śniadaniowe" },
             "CRADLE": { "type": "noun", "def": "A small bed for a baby, which can rock.", "ex": "The baby slept in a wooden cradle.", "pl": "kołyska" },
             "LACED": { "type": "verb", "def": "Tied with a string that goes through holes, as shoes are tied.", "ex": "She laced her trainers and went out for a run.", "pl": "zawiązał, zawiązała" }
           },
-          "bonus": { "word": "DEER", "line": "A painted wooden deer stood by the door, ready for the festival.", "type": "noun", "def": "A wild animal with long legs, often with antlers.", "ex": "A deer stood still at the edge of the wood.", "pl": "jeleń, sarna" },
+          "bonus": { "word": "DEER", "line": "A deer looked in through the church window, and it left when the band started again.", "type": "noun", "def": "A wild animal with long legs, often with antlers.", "ex": "A deer stood still at the edge of the wood.", "pl": "jeleń, sarna" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -140,7 +140,7 @@
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "LAD": { "def": "a boy or young man", "pl": "chłopak" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
             "CARD": { "def": "A flat piece of plastic or paper that opens a door or gate.", "pl": "karta, przepustka" },
             "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
@@ -155,14 +155,14 @@
         },
         {
           "wheel": "RCTEASP",
-          "text": "I went to the church hall to check the pastor's story. The caretaker's book shows a rehearsal from 6 to 9.30. I heard the {SCRAPE} of chairs as Mrs Pike and two others stacked them. The caretaker walked out with the pastor at 9.30, and they talked at the church gate until ten. So the pastor could not have been at the bakery. I checked each {ASPECT} of his story, and the time was the clearest. There were no {TRACES} of flour on his coat. The hall had plenty of {SPACE} for the musicians to set up their instruments.",
+          "text": "I measured the {SPACE} on the shelf where the box had been. There were {TRACES} of pink on the wood, but nowhere else in the kitchen. Then I heard the {SCRAPE} of a chair on the floor. It was Marek, the nephew. He is big and shy. “I drive the van,” he said. “That's all I do.” “For flour?” I asked. “For... yes,” he said. One {ASPECT} of this story began to worry me. I hadn't seen one bag of flour.",
           "words": {
             "SCRAPE": { "type": "noun", "def": "A short, rough sound of something moving over a hard surface.", "ex": "I heard a scrape as the box slid across the floor.", "pl": "zgrzyt, szuranie" },
             "ASPECT": { "type": "noun", "def": "One part or side of a thing or a situation.", "ex": "The best aspect of summer is the long evenings.", "pl": "aspekt, element" },
             "TRACES": { "type": "noun", "def": "Small marks or signs that show something was there.", "ex": "We found traces of paint on the table.", "pl": "ślady" },
             "SPACE": { "type": "noun", "def": "An empty area where there is room for things or people.", "ex": "There is space for three chairs by the window.", "pl": "miejsce, przestrzeń" }
           },
-          "bonus": { "word": "PEAS", "line": "Mrs Pike had made a pot of soup with green peas for the musicians.", "type": "noun", "def": "Small round green seeds that you can cook and eat.", "ex": "We ate peas with the fish.", "pl": "groszek" },
+          "bonus": { "word": "PEAS", "line": "He was eating peas from a can, because there was no bread in the house.", "type": "noun", "def": "Small round green seeds that you can cook and eat.", "ex": "We ate peas with the fish.", "pl": "groszek" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
@@ -189,20 +189,20 @@
       ]
     },
     {
-      "intro": "It is Thursday, and the festival is only three days away. This morning the green is full of noise and bright colour. Helpers carry poles and boxes across the grass, and paper parrots turn slowly on their strings above the stalls. The children run between the tables, laughing. You walk to Wolski's Bakery for your night shift, and you feel the cold air on your face. Leon has been quiet, and the lost card is still on his mind. You have a few small clues now, and you will write them down carefully. Nothing needs to be rushed. Tonight the lamps are warm, the lane is calm, and you are ready to listen.",
-      "cliffhanger": "Outside the bakery, a long grey van waits by the lane with its engine cold.",
-      "plate": { "title": "Paper parrots on strings", "text": "Tall poles stand on the green, and paper parrots hang from a long string. The strings sway a little in the cold wind. A grey van is parked in the lane beside the bakery, with its engine cold. The festival is only three days away, and the village is busy with preparations." },
+      "intro": "It is the third evening, and you have now checked the kitchen. It is the cleanest kitchen of your career. There isn't a burn on the table or a crumb on the floor. The ovens shine like new cars. You should be happy, because clean kitchens are your job. But a kitchen where people bake 200 loaves a week usually looks like a battlefield. You ate dinner with the pastor, who told you about the contest. The first prize is $10,000. That is a lot of money for bread. You are tired, and you still have a small piece of that famous loaf in your bag.",
+      "cliffhanger": "I put my hand into the big oven. There was a birthday card in it, from 2016.",
+      "plate": {"title":"The gray van","text":"Colored paper birds hang on a long string over the green, and they move in the cold wind. A gray van is parked next to the bakery. The festival is in three days. Marek is washing the van for the second time today. It must be a very dirty road to wherever he goes."},
       "pages": [
         {
           "wheel": "RORTAPS",
-          "text": "I walked across the green on Thursday morning. Helpers were hanging bright paper {PARROTS}, shaped like colourful birds, from the poles, and they turned slowly on their strings. The {PASTOR}, Evan Reed, tied the last one with care. He said he still wished the card could be found. Dora Lund came in early to enter the prize. On Monday she had heard Leon say the card was kept in the green tin. A raft race is a kind of {SPORT}, so the men checked every rope and leather {STRAP} on the rafts.",
+          "text": "“We need more {PARROTS}!” the {PASTOR} shouted, and the children cut birds out of red and green paper. He was carrying a big drum, and the {STRAP} was around his neck. Here, bread is a {SPORT}, he told me. People train for it. There are fans, T-shirts and a song. “And Dora from Lakeville always comes second,” he said. “Nineteen years. Imagine that. Last year she ate Leon's loaf in front of me, very slowly, and she said: I know this taste.”",
           "words": {
-            "PARROTS": { "type": "noun", "def": "Brightly coloured birds with a curved beak.", "ex": "A parrot can learn to say simple words.", "pl": "papugi" },
+            "PARROTS": { "type": "noun", "def": "Brightly colored birds with a curved beak.", "ex": "A parrot can learn to say simple words.", "pl": "papugi" },
             "PASTOR": { "type": "noun", "def": "A church leader who looks after the people in a church.", "ex": "Our pastor visits the sick every week.", "pl": "pastor, duchowny" },
-            "SPORT": { "type": "noun", "def": "An activity or game that people play for fun or exercise.", "ex": "Swimming is my favourite sport.", "pl": "sport" },
+            "SPORT": { "type": "noun", "def": "An activity or game that people play for fun or exercise.", "ex": "Swimming is my favorite sport.", "pl": "sport" },
             "STRAP": { "type": "noun", "def": "A long, narrow band of leather or cloth that holds something.", "ex": "The strap of my watch broke.", "pl": "pasek" }
           },
-          "bonus": { "word": "POST", "line": "One string was tied tight to a wooden post.", "type": "noun", "def": "A strong piece of wood or metal set upright in the ground.", "ex": "The fence hangs from a stone post.", "pl": "słup, słupek" },
+          "bonus": { "word": "POST", "line": "There was a poster on every post in town with Leon's face on it, and on one of them somebody had drawn a beard.", "type": "noun", "def": "A strong piece of wood or metal set upright in the ground.", "ex": "The fence hangs from a stone post.", "pl": "słup, słupek" },
           "extras": {
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
             "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
@@ -228,14 +228,14 @@
         },
         {
           "wheel": "ARMEHBC",
-          "text": "I visited Dora at the Fox and Pear. Mrs Hale brought a jug of {CREAM} and two warm buns to our table. Dora has a small {CHAMBER} upstairs, which is her bedroom. She is kind and warm, and she has a lot of {CHARM}. Her stall sign is written in pink chalk. She comes from Brindle, a town by the sea, near the {BEACH}. On Tuesday she ate dinner with two judges from six until nearly ten. Mrs Hale's bill is timed at 9.50, so Dora could not have been at the bakery.",
+          "text": "Dora has a soft voice and a lot of {CHARM}, and she gave me a bun with so much {CREAM} that I lost my pen in it. On the wall of her private {CHAMBER} hang nineteen silver medals. “I dream about a holiday on the {BEACH},” she said, “but first I want to beat that man.” On Tuesday she had dinner with two judges until ten, and she has the bill. The judges remember it well. She paid.",
           "words": {
             "CREAM": { "type": "noun", "def": "A thick, rich liquid made from milk, often put on cakes.", "ex": "She poured cream over the warm pudding.", "pl": "śmietana, krem" },
             "CHAMBER": { "type": "noun", "def": "A room, especially a private room in a building.", "ex": "The old chamber had a tall window.", "pl": "pokój, komnata" },
             "CHARM": { "type": "noun", "def": "A pleasant quality that makes people like you.", "ex": "The little village has a lot of charm.", "pl": "urok, wdzięk" },
             "BEACH": { "type": "noun", "def": "The sandy or stony land beside the sea.", "ex": "We walked along the beach at sunset.", "pl": "plaża" }
           },
-          "bonus": { "word": "BARE", "line": "The dining room had one bare wooden table by the window.", "type": "adjective", "def": "Empty, with nothing covering it.", "ex": "The bare trees looked grey in the cold.", "pl": "goły, nagi" },
+          "bonus": { "word": "BARE", "line": "“His hands are too soft,” Dora said, “and his arms are bare, without one burn, and I've never met a baker like that.”", "type": "adjective", "def": "Empty, with nothing covering it.", "ex": "The bare trees looked gray in the cold.", "pl": "goły, nagi" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -254,27 +254,27 @@
             "HARE": { "def": "An animal like a large rabbit, with long ears and long back legs.", "pl": "zając" },
             "HARM": { "def": "Damage or pain to a person or thing.", "pl": "szkoda, krzywda" },
             "HEAR": { "def": "To notice sounds with your ears.", "pl": "słyszeć" },
-            "HERB": { "def": "a plant used to flavour food or make medicine", "pl": "zioło" },
+            "HERB": { "def": "a plant used to flavor food or make medicine", "pl": "zioło" },
             "MARE": { "def": "A female horse.", "pl": "klacz" },
             "RACE": { "def": "To run or move fast to see who is first.", "pl": "ścigać się" }
           }
         },
         {
           "wheel": "ISREDCN",
-          "text": "I found Marek sweeping grey ash and {CINDERS} from the oven. When I came in, he looked up and {CRIED} out, 'Hello!' in surprise. He dreams of his own bakery one day. He said he wished for the card to be found. Leon has been worried {SINCE} Monday afternoon, when he held the card to the window and said the ink was almost gone. Dora, Hazel and Marek were all in the shop then. On Saturday Marek will lead the pony cart, holding the {REINS} in both hands.",
+          "text": "Leon has lived alone {SINCE} his wedding day, in 1985. There was no wedding, he told me, because he had to bake. He {CRIED} out in his sleep again last night: “Take off the plastic!” I went down and looked for {CINDERS} or ash under the old stone oven, but it was as clean as a plate. A farmer with two horses stopped at the window and pulled the {REINS}. “When will he bake?” he asked me. I said that I was asking myself the same thing.",
           "words": {
             "CINDERS": { "type": "noun", "def": "Small burnt bits of wood or coal left after a fire.", "ex": "The cinders in the grate were still warm.", "pl": "popiół, żar" },
             "CRIED": { "type": "verb", "def": "Called out loudly; past tense of cry.", "ex": "The boy cried out when he saw the dog.", "pl": "krzyknął, zawołał" },
             "SINCE": { "type": "preposition", "def": "From a time in the past until now.", "ex": "She has lived here since May.", "pl": "od, odkąd" },
             "REINS": { "type": "noun", "def": "Long straps held in the hands to guide a horse.", "ex": "He pulled gently on the reins.", "pl": "lejce" }
           },
-          "bonus": { "word": "NICE", "line": "It was warm and nice inside the shop on Monday.", "type": "adjective", "def": "Pleasant, kind, or good to be with.", "ex": "The tea was nice and hot.", "pl": "miły, przyjemny" },
+          "bonus": { "word": "NICE", "line": "“He was a nice boy once,” said an old lady, and she looked at the flower shop.", "type": "adjective", "def": "Pleasant, kind, or good to be with.", "ex": "The tea was nice and hot.", "pl": "miły, przyjemny" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "DICE": { "def": "small cubes with numbers, used in games", "pl": "kostki do gry" },
             "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
@@ -292,20 +292,20 @@
       ]
     },
     {
-      "intro": "It is Friday evening, and the air is cold and clear. Little Hallow is almost ready for Sunday. The stalls stand on the village green, and paper parrots hang on their strings above them. You walk to Wolski's Bakery with your hands in your pockets. Leon has gone home to rest, and the ovens are still warm. The card is still missing, but you know a little more now. Tonight you will look again at the back path, the lane, and the people who knew about the card. Take your time. There is no hurry, and the village is calm.",
-      "cliffhanger": "Behind brown paper in the florist's window, a lamp is still burning.",
-      "plate": { "title": "Small prints in the dust", "text": "A narrow path runs behind the bakery, and it has been raked smooth. Small prints now mark the pink dust near the stones. They are too small for a big boot. Across the lane, a florist's window glows with lamplight, and thin frost has formed on the roofs." },
+      "intro": "It is the fourth evening. You have started to like this town, and that is dangerous for an inspector. A lady gave you a pumpkin. A man gave you a smaller pumpkin. Everybody wants Leon to win on Sunday, because the bread is on their road sign. You haven't told anybody about the oven. First you want to know who came through that back door on Tuesday. There are prints in the pink dust by the step, and they are small. Big Marek didn't make them. You put on your warm coat, take your ruler and go out. It is cold, and the roofs are white.",
+      "cliffhanger": "On Hazel's wall there was an old photo of a young couple. Somebody had cut out the man's face, very carefully, with small scissors.",
+      "plate": {"title":"The lane","text":"A narrow path goes behind the bakery, and somebody has cleaned it with a rake. Who rakes a path at night? A few small prints are still there, in the pink dust by the stones. Across the lane, the window of the flower shop is bright. Hazel works late this week. She says it's the pumpkins."},
       "pages": [
         {
           "wheel": "MSOWEOH",
-          "text": "I searched the back path with my torch. Leon had raked it smooth at six on Tuesday. Nobody had been seen on it, yet {SOMEHOW}, in some way, someone had crossed it since, and a small print lay in the pink dust. I asked myself, {WHOSE} small print was it, who owns such a shoe? It was far too small for Marek's or Dora's big boots. Lights were off in the {HOMES} along the lane. On the sill, a gingerbread {MOOSE}, a big animal of the forests, sat in the dark.",
+          "text": "I asked people {WHOSE} shoes made the small prints by the back step. They all looked at their own feet. They were a woman's, size six, flat. {SOMEHOW} the news had already gone around town, and in all the {HOMES} the curtains were moving. On the main road stood a big {MOOSE} with a paper bird on its antler. Traffic waited for twenty minutes. This was the most exciting day here since the last one.",
           "words": {
             "SOMEHOW": { "type": "adverb", "def": "In a way that is not known or not clear.", "ex": "The lost key was found somehow, but nobody knew how.", "pl": "jakoś, jakimś sposobem" },
             "WHOSE": { "type": "pronoun", "def": "Of which person. Used to ask who something belongs to.", "ex": "Whose umbrella is this by the door?", "pl": "czyj, czyja, czyje" },
             "HOMES": { "type": "noun", "def": "Houses where people live.", "ex": "Many homes in the village have small gardens.", "pl": "domy, mieszkania" },
             "MOOSE": { "type": "noun", "def": "A very large deer with wide, flat antlers.", "ex": "A moose once walked across our road in the forest.", "pl": "łoś, figurka łosia" }
           },
-          "bonus": { "word": "SHOE", "line": "The mark was a small, flat shoe print, not a boot.", "type": "noun", "def": "A covering you wear on your foot, usually with a hard sole.", "ex": "She bought a pair of black leather shoes.", "pl": "but, pantofel" },
+          "bonus": { "word": "SHOE", "line": "There was a little green leaf stuck in the shoe print, the kind that you find in a flower shop.", "type": "noun", "def": "A covering you wear on your foot, usually with a hard sole.", "ex": "She bought a pair of black leather shoes.", "pl": "but, pantofel" },
           "extras": {
             "HOW": { "def": "in what way or to what degree", "pl": "jak" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
@@ -320,14 +320,14 @@
         },
         {
           "wheel": "DETSKRA",
-          "text": "Dev, a teenage {SKATER}, was still in the back lane with his board. He stood in the {DARKEST} part of the lane, where the lamp does not reach. On Tuesday evening he was here, and he saw Marek's van leave for Brindle at 5.30 pm and come back at 10.30 pm. He told me to {TREAD} softly on the stones. The lamp cast a {STARK}, hard light on them.",
+          "text": "A boy called Dev is a {SKATER}, and he practices behind the bank every evening, even in the {DARKEST} corner. On Tuesday he saw Marek's van go out at 5:30 and come back at 10:30. “It bounces when it leaves,” he said. “But when it comes back, it's heavy.” I had to {TREAD} very carefully in Marek's room, because there were toy trains everywhere. The walls were {STARK} white, with only one paper on them: a shopping card from a supermarket in Brindle. He has two million points.",
           "words": {
             "SKATER": { "type": "noun", "def": "A person who rides on skates or a skateboard.", "ex": "The skater spun twice on the smooth ice.", "pl": "łyżwiarz, deskorolkarz" },
             "DARKEST": { "type": "adjective", "def": "Most dark, with the least light.", "ex": "The darkest room in our flat has no window.", "pl": "najciemniejszy, najciemniejsza" },
             "TREAD": { "type": "verb", "def": "To walk with careful steps, putting your feet down gently.", "ex": "Please tread carefully on the wet steps.", "pl": "stąpać, iść ostrożnie" },
             "STARK": { "type": "adjective", "def": "Very plain, bare, or harsh, with no soft edges.", "ex": "The stark white walls made the room feel cold.", "pl": "surowy, jaskrawy (o świetle)" }
           },
-          "bonus": { "word": "RAKE", "line": "Leon raked the back path smooth at six, so any print came later.", "type": "verb", "def": "To smooth or clean soil or leaves with a tool that has metal teeth.", "ex": "We will rake the leaves into a big pile.", "pl": "grabić, wygrabiać" },
+          "bonus": { "word": "RAKE", "line": "Hazel raked the lane on Wednesday morning, a neighbor said, and it was the first time anyone had seen her with a rake.", "type": "verb", "def": "To smooth or clean soil or leaves with a tool that has metal teeth.", "ex": "We will rake the leaves into a big pile.", "pl": "grabić, wygrabiać" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -336,7 +336,7 @@
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
@@ -353,14 +353,14 @@
         },
         {
           "wheel": "FSOIRTL",
-          "text": "Hazel, the village {FLORIST}, set flowers out in {TRIOS} on the festival tables, three in each pot. She told me she had once given Leon the blue flowerpot. She knew about the spare key under it. She said she had been in her shop all Tuesday evening, behind brown paper. A thin white {FROST} had formed on the roofs outside. Above the shops, the {LOFTS}, the rooms under the roofs, were dark. Her small, flat shoes were by the door.",
+          "text": "Hazel is the {FLORIST}, and her shop is the prettiest in town. There was {FROST} on her windows, white and thin. She keeps dry flowers in the {LOFTS} above the shop, and she sells them in {TRIOS}: one for love, one for luck, one for revenge. I thought the last one was a joke. “I paint all the festival signs,” she said. “This year I'm making a special one, for Leon.” There was pink on her sleeve, and she was smiling.",
           "words": {
             "FLORIST": { "type": "noun", "def": "A person who sells flowers or arranges them.", "ex": "The florist made a beautiful bunch for my mother.", "pl": "kwiaciarka, florystka" },
             "TRIOS": { "type": "noun", "def": "A group of three people or things together.", "ex": "They sang in trios at the school concert.", "pl": "trójka, trio" },
             "FROST": { "type": "noun", "def": "A thin white layer of ice that forms on cold things.", "ex": "The grass was white with frost this morning.", "pl": "szron, przymrozek" },
             "LOFTS": { "type": "noun", "def": "Rooms or spaces at the top of a building, under the roof.", "ex": "We kept the old chairs in the loft.", "pl": "poddasza, strychy" }
           },
-          "bonus": { "word": "FIRST", "line": "She was the first to ask whether the card had been found.", "type": "adjective", "def": "Coming before all others in order or time.", "ex": "She was the first person to arrive at the party.", "pl": "pierwszy, pierwsza" },
+          "bonus": { "word": "FIRST", "line": "“He was my first love,” said Hazel, “and I'm sure he remembers it.”", "type": "adjective", "def": "Coming before all others in order or time.", "ex": "She was the first person to arrive at the party.", "pl": "pierwszy, pierwsza" },
           "extras": {
             "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
             "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
@@ -386,22 +386,22 @@
       ]
     },
     {
-      "intro": "It is Saturday night, and the festival begins tomorrow morning. The village green is ready, and the stalls are full of bread and flowers. You sit in the warm bakery kitchen with your notebook and a cup of tea. Leon has gone to bed early, because his eyes are tired. Tonight you read your notes again, one page at a time. Four people knew about the card, and three of them have been cleared. You think about each clue slowly, and nobody is waiting for you. When you are ready, you will decide whom to name. The ovens are cooling down, and the kitchen is quiet and safe.",
-      "cliffhanger": "Outside the back door, something tall waits under a white cloth.",
-      "plate": { "title": "Something under a cloth", "text": "A tall sign stands by the back door, covered with a white cloth. Pink chalk marks stain its edge, and a small note is pinned to it. Letters show faintly under the cloth, but the words stay hidden. Above the rooftops, the sun is beginning to rise, and the first light touches the green." },
+      "intro": "It is Saturday, and the festival is tomorrow. You have a full stomach, two pumpkins and a big problem. You came here to look for old milk. Now you have a stolen recipe, a cold oven and a baker who doesn't sleep. You also did something that you do in every case. You sent a small piece of that famous loaf to your lab. They called you back in an hour, and they were laughing. You haven't told anybody. You are sitting on the back step with a cup of coffee, and you are looking at a big sign with a white cloth over it.",
+      "cliffhanger": "There was a small note on the cloth: “For Leon. With all my heart. Everybody will finally know your secret.”",
+      "plate": {"title":"Under the cloth","text":"A tall sign stands by the back door of the bakery, and a white cloth covers it. There are pink marks along the edge. You can almost see big letters under the cloth, and a number, and a dollar sign. The sun is coming up over the roofs. In two hours the whole town will be here."},
       "pages": [
         {
           "wheel": "HELESAS",
-          "text": "Mr Dunn was walking his two dogs on their {LEASHES} when I met him in the lane. He said it was no {HASSLE} at all to remember the time. At about nine on Tuesday, he saw Hazel at the bakery's back gate, standing on the grey {SHALE}, a flat stone on the ground. Later, he saw her big {EASEL} through her back window, where she paints the festival signs.",
+          "text": "Three dogs on long {LEASHES} pulled their owner through the pumpkins, and it took half an hour to find him. A festival is a big {HASSLE}. By the back door stood a wooden {EASEL} with a very large sign on it, and a cloth over that. The path was made of {SHALE}, thin gray stones, and it was full of pink spots. Leon came out and saw the sign. “What's that?” he asked. “A surprise,” I said. He went back in and locked the door.",
           "words": {
             "LEASHES": { "type": "noun", "def": "A strap or cord that you fix to a dog's collar to walk it.", "ex": "She clipped the leash to her dog's collar.", "pl": "smycze" },
             "HASSLE": { "type": "noun", "def": "Trouble or effort that makes something harder to do.", "ex": "Getting to the station was a hassle in the snow.", "pl": "kłopot, utrudnienie" },
-            "SHALE": { "type": "noun", "def": "A soft grey rock that breaks into thin flat layers.", "ex": "We walked on a path of loose shale.", "pl": "łupek" },
+            "SHALE": { "type": "noun", "def": "A soft gray rock that breaks into thin flat layers.", "ex": "We walked on a path of loose shale.", "pl": "łupek" },
             "EASEL": { "type": "noun", "def": "A wooden stand that holds a board or painting while an artist works.", "ex": "The painter set her easel by the window.", "pl": "sztaluga, statyw malarski" }
           },
-          "bonus": { "word": "SLASH", "line": "He also saw a slash of pink paint on her sleeve.", "type": "noun", "def": "A long, thin mark made by a quick movement.", "ex": "A slash of red paint covered the wall.", "pl": "smuga, pręga" },
+          "bonus": { "word": "SLASH", "line": "There was a slash in the last bag from Marek's van, and inside I saw something square, white and frozen.", "type": "noun", "def": "A long, thin mark made by a quick movement.", "ex": "A slash of red paint covered the wall.", "pl": "smuga, pręga" },
           "extras": {
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
             "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
@@ -418,14 +418,14 @@
         },
         {
           "wheel": "LENSICE",
-          "text": "Lila was sitting on the step of her aunt's shop with a {SLICE} of cake. She is Hazel's {NIECE}, and she was very proud of her aunt's work. 'Auntie is making a surprise for the baker,' she told me, 'with pretty letters and a painted {SCENE} of the village green.' The committee must {LICENSE} every new sign, she added, so Auntie asked first for permission.",
+          "text": "The mayor's little {NIECE} gave me a {SLICE} of last year's loaf. She had kept it in a drawer for a year, and it was still soft. Real bread doesn't do that. It was a strange {SCENE}: a child, an inspector and an old piece of bread, in the rain. “Is it good for people?” she asked. My lab had an answer to that. The company that makes it has to {LICENSE} it in New Jersey. It has 31 ingredients, and one of them is also in paint.",
           "words": {
             "SLICE": { "type": "noun", "def": "A thin, flat piece cut from something.", "ex": "He ate a slice of toast for breakfast.", "pl": "kawałek, plaster" },
             "NIECE": { "type": "noun", "def": "The daughter of your brother or sister.", "ex": "My niece is learning to swim this summer.", "pl": "bratanica, siostrzenica" },
             "SCENE": { "type": "noun", "def": "A picture or view of a place or an event.", "ex": "The painter drew a farm scene with cows.", "pl": "scena, obraz, widok" },
             "LICENSE": { "type": "verb", "def": "To give official permission to do or sell something.", "ex": "The town hall will license the new café next month.", "pl": "udzielić zezwolenia, licencjonować" }
           },
-          "bonus": { "word": "LENS", "line": "Leon's glasses had a thick lens, and his eyes were getting weak.", "type": "noun", "def": "A curved piece of clear glass in glasses or a camera.", "ex": "The camera lens was covered in dust.", "pl": "soczewka" },
+          "bonus": { "word": "LENS", "line": "I cleaned the lens of my little camera and took a photo of the bread from every side.", "type": "noun", "def": "A curved piece of clear glass in glasses or a camera.", "ex": "The camera lens was covered in dust.", "pl": "soczewka" },
           "extras": {
             "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
@@ -441,20 +441,20 @@
         },
         {
           "wheel": "VLEEIDR",
-          "text": "Before dawn I found a tall sign by the back door. It was {VEILED} under a white cloth. Pink chalk marks stained the edge of the cloth, and a note was pinned to it: 'Back by dawn.' It had no name on it. Mrs Pike, an old and respected village {ELDER}, had passed by and seen nothing. Hazel had promised to {DELIVER} flowers to the green at dawn. Down the lane, Mr Dunn was frying {LIVER} and onions for his supper.",
+          "text": "The sign stood there all night, {VEILED} in white like a bride. An {ELDER} of the church blessed it by mistake. At six in the morning Marek came to {DELIVER} the bread for the festival, 200 loaves in brown paper, and he didn't look at me. The diner opened early for the workers. I ordered eggs, and they gave me {LIVER} and onions. I ate it. I needed something that somebody had really cooked.",
           "words": {
             "VEILED": { "type": "adjective", "def": "Covered with a thin cloth, so you cannot see it clearly.", "ex": "The statue was veiled until the opening ceremony.", "pl": "zasłonięty, przykryty" },
             "ELDER": { "type": "noun", "def": "An older person who is respected in a village or group.", "ex": "The elder of the village gave a short speech.", "pl": "starszy wsi, starsza osoba" },
             "DELIVER": { "type": "verb", "def": "To take goods or letters to a place or person.", "ex": "The post office will deliver the parcel tomorrow.", "pl": "dostarczyć" },
-            "LIVER": { "type": "noun", "def": "An organ inside an animal's body, which some people cook and eat.", "ex": "Mum fried some liver and onions for dinner.", "pl": "wątróbka" }
+            "LIVER": { "type": "noun", "def": "An organ inside an animal's body, which some people cook and eat.", "ex": "Mom fried some liver and onions for dinner.", "pl": "wątróbka" }
           },
-          "bonus": { "word": "DRIVE", "line": "Marek will drive the loaves to the green at six.", "type": "verb", "def": "To control a car, van or other vehicle and move it along.", "ex": "She drives her van to the market every Sunday.", "pl": "prowadzić (pojazd)" },
+          "bonus": { "word": "DRIVE", "line": "It's a two-hour drive to Brindle and back, plus the time you need to pay for 200 of anything.", "type": "verb", "def": "To control a car, van or other vehicle and move it along.", "ex": "She drives her van to the market every Sunday.", "pl": "prowadzić (pojazd)" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
             "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "DEER": { "def": "A wild animal with long legs, often with antlers.", "pl": "jeleń, sarna" },
             "DIVE": { "def": "To jump into water head first.", "pl": "nurkować, skakać do wody" },
             "EVER": { "def": "At any time.", "pl": "kiedykolwiek" },
@@ -473,20 +473,23 @@
   ],
   "glossary": {
     "festival": { "type": "noun", "def": "A day or days of fun and special events for a village or town.", "pl": "festyn, święto" },
-    "committee": { "type": "noun", "def": "A small group of people chosen to organise something.", "pl": "komitet" },
-    "recipe": { "type": "noun", "def": "Written instructions for how to make a food.", "pl": "przepis" },
-    "harvest": { "type": "noun", "def": "The time of year when crops are gathered from the fields.", "pl": "żniwa, zbiory" },
-    "loaf": { "type": "noun", "def": "One whole loaf of bread, baked in one shape.", "pl": "bochenek" },
+    "recipe": { "type": "noun", "def": "A text that tells you how to cook something.", "pl": "przepis" },
+    "harvest": { "type": "noun", "def": "The time when people collect food from the fields.", "pl": "żniwa, zbiory" },
+    "loaf": { "type": "noun", "def": "One whole bread.", "pl": "bochenek" },
     "bakery": { "type": "noun", "def": "A shop or place where bread and cakes are made.", "pl": "piekarnia" },
     "flowerpot": { "type": "noun", "def": "A container that holds soil and plants.", "pl": "doniczka" },
     "trio": { "type": "noun", "def": "A group of three people who play or sing together.", "pl": "trio" },
-    "rehearsal": { "type": "noun", "def": "Practice before a show or an event.", "pl": "próba" },
-    "caretaker": { "type": "noun", "def": "A person who looks after a building.", "pl": "dozorca, konserwator" },
     "judge": { "type": "noun", "def": "A person who decides who wins a contest.", "pl": "sędzia" },
     "raft": { "type": "noun", "def": "A flat boat made of logs or other things tied together.", "pl": "tratwa" },
-    "torch": { "type": "noun", "def": "A small light you hold in your hand, with batteries.", "pl": "latarka" },
     "lane": { "type": "noun", "def": "A narrow road, often in a village.", "pl": "wąska uliczka, zaułek" },
-    "gingerbread": { "type": "noun", "def": "A sweet brown biscuit flavoured with ginger.", "pl": "piernik, pierniczek" },
-    "sill": { "type": "noun", "def": "The flat ledge at the bottom of a window.", "pl": "parapet" }
+    "loaves": { "type": "noun", "def": "More than one loaf of bread.", "pl": "bochenki" },
+    "inspector": { "type": "noun", "def": "A person whose job is to check if everything follows the rules.", "pl": "inspektor" },
+    "crumb": { "type": "noun", "def": "A very small piece of bread or cake.", "pl": "okruszek" },
+    "pumpkin": { "type": "noun", "def": "A very big, round, orange vegetable.", "pl": "dynia" },
+    "bet": { "type": "verb", "def": "Risked money on the result of a game or contest.", "pl": "postawił (pieniądze)" },
+    "antler": { "type": "noun", "def": "One of the big horns on the head of a deer.", "pl": "poroże" },
+    "revenge": { "type": "noun", "def": "Doing something bad to a person who was bad to you.", "pl": "zemsta" },
+    "bride": { "type": "noun", "def": "A woman on her wedding day.", "pl": "panna młoda" },
+    "ingredients": { "type": "noun", "def": "The things you use to make food.", "pl": "składniki" }
   }
 }

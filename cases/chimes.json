@@ -1,32 +1,32 @@
 {
   "id": "chimes",
-  "title": "The Treble Rope of Larkwell Tower",
+  "title": "The Last Bell of Larkwell",
   "suspects": [
-    { "id": "agnes", "name": "Mrs Agnes Thorne", "line": "A retired teacher who makes the tea at ringing practice." },
-    { "id": "noah", "name": "Noah Pearce", "line": "A shy boy of fifteen who rings the treble bell." },
-    { "id": "basil", "name": "Mr Basil Ogden", "line": "He looks after the church garden and the building." },
-    { "id": "lorna", "name": "Lorna Finlay", "line": "A visitor from Canada who came to see the tower." }
+    { "id": "agnes", "name": "Agnes Thorne", "line": "A retired teacher, who makes the tea and lost her husband last Christmas." },
+    { "id": "noah", "name": "Noah Pearce", "line": "A shy boy of fifteen, who is terrified of ringing on Christmas Eve." },
+    { "id": "basil", "name": "Basil Ogden", "line": "The gardener, who lives next to the tower and hasn't slept well since 1991." },
+    { "id": "lorna", "name": "Lorna Finlay", "line": "A visitor from Canada, who collects pieces of old bells and doesn't always ask." }
   ],
   "solution": {
     "suspect": "agnes",
-    "text": "Mrs Agnes Thorne took the old woollen grip, and she meant only to give the tower a gift. She had rung the treble for fifty years, and she knew the grip was worn as thin as paper. On Wednesday she stayed to wash the cups, and she locked the door at nine, the last person in the tower. She untied the grip neatly and took it home. The tuft of speckled cream wool on the tenth step came from her knitting bag, and her nephew sends that wool from Canada. Her neighbour saw her kitchen light and heard her needles late into the night. She wanted a new grip ready for Christmas Eve, and she was too shy to say so. The others are cleared. Noah slept at his grandmother's house all night. Lorna was in the Plough Inn, and the landlady locked the door at ten. Basil called the steps at the village dance until midnight, and his muddy boots never went past the porch. On Christmas Eve, Agnes put the new red and cream grip on the treble rope, and Mr Ellis was happy to see it."
+    "text": "Agnes took the grip, because she had killed her husband with it.\n\nHoward always rang the smallest bell. Last winter Agnes made him a new grip for the rope, in soft red wool. Inside the wool she put a thin copper wire. The wire went up the rope, and at the top she joined it to the Christmas lights of the tower.\n\nMost of the year it was only a warm, soft grip. But once a year, on Christmas Eve at midnight, somebody turns on the lights. Howard was standing on a wet stone floor, in wet socks. “His heart,” said the doctor. The lights went out for a second, and people thought it was romantic.\n\nAgnes wanted to take the grip off in January, but then her knee was bad, and there are 61 steps. She forgot about it.\n\nThen the band of ringers gave Howard's bell to Noah. He is fifteen. She taught him to read.\n\nAgnes killed one man, but she had her rules. She cut the grip off the rope on Wednesday, and she sat up all night and made a new one. Only wool, this time.\n\nBasil was at the dance. Lorna was locked in at the inn. Noah was at his grandmother's house, asleep.\n\n“I only wanted the boy to have something new,” said Agnes. And that was true. At midnight Noah rang the bell, and nothing happened to him at all."
   },
   "nights": [
     {
-      "intro": "You walk to Larkwell on a frosty morning, and your breath hangs in the cold air. The village is quiet. The church tower stands above the green, and its bells wait in silence. A week from now the whole village will hear them ring for Christmas Eve. Mr Godfrey Ellis, the ringing master, is waiting for you by the porch. He is usually tidy and cheerful, but today his hands are not steady. You take off your gloves and step into the stone porch. Whatever has gone wrong, you will look at it slowly, one clue at a time. The answer will come in its own good time.",
-      "cliffhanger": "On the tenth step of the stair, a little bit of cream wool lies in the dust.",
-      "plate": {"title":"The tower on the green","text":"Larkwell Tower stands alone on the frosty green. Its grey stone body rises straight up, and a steep roof sits on top. The grass is white with frost, and the path is quiet. Nothing has been touched yet. The bells wait in the dark tower, silent until Christmas Eve."},
+      "intro": "You fix clocks and bells in small towns in Vermont. It isn't a job for rich people, but you get a lot of free pie. Three days before Christmas Eve, the pastor of Larkwell called you. The town has a stone tower with six bells, and at midnight on Christmas Eve they all ring together. People come from other states to hear it. But on Thursday morning something was missing. On each rope there is a thick wool grip, to protect the ringer's hands. Somebody had cut the red grip off the rope of the smallest bell. “Who would steal that?” asked the pastor. You said that you had no idea. That was the truth.",
+      "cliffhanger": "I looked at the end of the rope with my lamp. There was a little black burn on it.",
+      "plate": {"title":"Larkwell Tower","text":"The tower stands alone on the white grass, gray and tall, with a steep roof. There are 61 steps inside, and you have counted them all, twice, with a toolbox. The bells are hanging up there in the dark. In three days they have to ring. One of them killed a man last year, the children say. Children say a lot of things."},
       "pages": [
         {
           "wheel": "YLRANE",
-          "text": "I came to Larkwell {EARLY} on Thursday morning. Christmas Eve ringing was {NEARLY} a week away, and Mr Ellis looked worried. The soft grip on the treble rope, called the sally, was gone. Young ringers had to {LEARN} on the treble, and Mr Ellis did {YEARN} to ring all eight bells.",
+          "text": "I came a day {EARLY}, and {NEARLY} fell over a sleeping dog on the stairs. “It takes a year to {LEARN} to ring a bell,” said the pastor, “and a lifetime to do it well.” He showed me the six ropes. Five of them had thick wool grips in different colors, and one was bare. I'm not romantic, but I {YEARN} for a warm bed when I see a stone tower in December. It was colder inside than outside.",
           "words": {
             "NEARLY": { "type": "adverb", "def": "almost, but not quite", "ex": "The bread is nearly ready.", "pl": "prawie, niemal" },
             "LEARN": { "type": "verb", "def": "to get new knowledge or skills", "ex": "I want to learn to swim.", "pl": "uczyć się, nauczyć się" },
             "YEARN": { "type": "verb", "def": "to want something very much", "ex": "She yearns for the sea in winter.", "pl": "tęsknić, bardzo pragnąć" },
             "EARLY": { "type": "adverb", "def": "before the usual or expected time", "ex": "We left early to catch the bus.", "pl": "wcześnie" }
           },
-          "bonus": { "word": "YARN", "line": "The old grip was knitted from thick red and cream yarn.", "type": "noun", "def": "thread made from wool, used for knitting", "ex": "She bought a ball of blue yarn.", "pl": "włóczka, przędza" },
+          "bonus": { "word": "YARN", "line": "The missing grip was made of red yarn, and Howard's wife had made it herself.", "type": "noun", "def": "thread made from wool, used for knitting", "ex": "She bought a ball of blue yarn.", "pl": "włóczka, przędza" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
@@ -46,14 +46,14 @@
         },
         {
           "wheel": "TLREOW",
-          "text": "On the porch step lay a {TROWEL} with fresh mud on it, from Mr Ogden's bulb beds. A tea {TOWEL} hung on the stair rail, still damp from the cups. Mr Ellis {WROTE} down the names of everyone who was near on Wednesday: Mrs Thorne, Noah, Mr Ogden and Lorna Finlay. Noah had the {ROLE}, the special job, of ringing the treble, the smallest bell.",
+          "text": "Basil keeps his garden tools under the stairs, and I sat down on a {TROWEL}. It hurt. He gave me a wet {TOWEL} and told me not to make a noise. On the wall hangs a list of the ringers, and every person has a {ROLE}. The first name used to be Howard. Last week the pastor {WROTE} “Noah” over it, in new ink. “Good,” said Basil. “The boy is quieter. He hits it like he's sorry.”",
           "words": {
             "TROWEL": { "type": "noun", "def": "a small tool for digging soil in a garden", "ex": "He dug a hole with a trowel.", "pl": "szpadelek ogrodowy, łopatka" },
             "TOWEL": { "type": "noun", "def": "a cloth for drying things, such as hands or dishes", "ex": "Please hang the towel on the hook.", "pl": "ręcznik, ścierka" },
             "WROTE": { "type": "verb", "def": "past of write: put words on paper", "ex": "She wrote a letter to her aunt.", "pl": "napisał, napisała" },
             "ROLE": { "type": "noun", "def": "the job or part that a person has", "ex": "Her role in the play was small.", "pl": "rola, funkcja" }
           },
-          "bonus": { "word": "TORE", "line": "Last month the old grip tore a little at one edge.", "type": "verb", "def": "past of tear: pulled apart or split", "ex": "The wind tore the flag.", "pl": "rozdarł, rozdarła" },
+          "bonus": { "word": "TORE", "line": "Nobody tore the grip off, because the cut in the wool was as clean as a doctor's.", "type": "verb", "def": "past of tear: pulled apart or split", "ex": "The wind tore the flag.", "pl": "rozdarł, rozdarła" },
           "extras": {
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
             "LOT": { "def": "A large number or amount.", "pl": "dużo" },
@@ -72,14 +72,14 @@
         },
         {
           "wheel": "LASYFE",
-          "text": "In the ringing chamber, the other seven ropes were tied up {SAFELY} against the wall. Mr Ellis looked behind the cupboard, but it was a {FALSE} hope, a wrong one, because the grip was not there. It was {EASY} to come in, since the door key was kept on a nail in the porch and everyone knows it. The lane outside was still {LEAFY} with the last brown leaves.",
+          "text": "“You can go up {SAFELY},” said the pastor, “if you don't touch anything.” That's not {EASY} in a room full of ropes. On the walls somebody had painted a {LEAFY} pattern, green and gold, a hundred years ago. The alarm in the tower is {FALSE}. It's only a box with a red light, from a toy store. “We trust people here,” he said. I asked him if he still did. He looked at the bare rope and didn't answer.",
           "words": {
             "SAFELY": { "type": "adverb", "def": "without harm or danger", "ex": "Please get home safely.", "pl": "bezpiecznie" },
             "FALSE": { "type": "adjective", "def": "not true, or not right", "ex": "It was a false alarm.", "pl": "fałszywy, błędny" },
             "EASY": { "type": "adjective", "def": "not hard to do", "ex": "The test was easy.", "pl": "łatwy" },
             "LEAFY": { "type": "adjective", "def": "covered with leaves", "ex": "The park is leafy in summer.", "pl": "liściasty, pełen liści" }
           },
-          "bonus": { "word": "SELF", "line": "Mr Ellis tried to hide his worry, but his cheerful old self was gone.", "type": "noun", "def": "the person you are, with your character and feelings", "ex": "She felt like her old self again.", "pl": "dawne ja, osobowość" },
+          "bonus": { "word": "SELF", "line": "“I'm not my old self this week,” he said, “and I haven't sung in the shower since Thursday.”", "type": "noun", "def": "the person you are, with your character and feelings", "ex": "She felt like her old self again.", "pl": "dawne ja, osobowość" },
           "extras": {
             "FLY": { "def": "To move through the air with wings.", "pl": "latać" },
             "LAY": { "def": "To put something down gently.", "pl": "położyć" },
@@ -94,20 +94,20 @@
       ]
     },
     {
-      "intro": "You wake to a clear, cold morning. You wrap your scarf twice around your neck and walk across the frosty green to Larkwell Tower. The stone steps are slippery, so you hold the rail and climb slowly. At the top, in the ringing chamber, Mr Ellis sits by the window with both hands around a mug of tea. He looks tired, but he smiles when he sees the hot cup you have brought for him. The treble rope, by the window, looks very thin without its grip. Mr Ellis tells you about Wednesday evening, and you listen carefully with your hands warm around your own cup. The room is quiet, and the tower feels safe around you.",
-      "cliffhanger": "Down in the church, the visitors' book has a new name in it.",
-      "plate": {"title":"Windows, door and clock","text":"Two narrow windows sit high in the bell room, so the sound can leave the tower. Below them a wide band of stone runs across the wall. The wooden door is shut tight, and the church clock shows its small hands. A tall cross stands on top. The tower is calm and ready for the ringers."},
+      "intro": "It is the second evening, and the town is worried. The smallest bell always starts, and the other five follow it. Without the first one, there is no Christmas. On Wednesday there was a practice, and after it Agnes washed the cups. She was the last one, and she locked the door at nine. In the morning the grip was gone. You are staying at the inn, in a bed that is too short. The lady from Canada has the room next to yours, and she sings. You drink a hot cider, and then you drink another one. It has a lot of rum in it. That helps with the bed.",
+      "cliffhanger": "“That was Howard's bell,” said the pastor. “Agnes's husband. He died last Christmas Eve, at midnight, with the rope in his hands.”",
+      "plate": {"title":"The clock","text":"There are two narrow windows at the top, so the sound can get out. The wooden door is shut, and the small hands of the clock are moving. It is four minutes late. You could fix that, but nobody has asked you. In a small town you shouldn't change the time without permission."},
       "pages": [
         {
           "wheel": "PEEDSLA",
-          "text": "I found Noah's bicycle by the porch, and its {PEDALS} were white with frost. Mr Ellis looked at me and said, \"{PLEASE} do not blame the boy.\" On the shelf stood Mrs Thorne's tin of biscuits, still {SEALED}. When Mr Ellis spoke about the grip, Noah's heart {LEAPED} with fright. Noah had left at half past eight for his grandmother's house in Fenley.",
+          "text": "The floor of the tower is wet all winter, because the snow comes in under the door. “{PLEASE} take off your shoes!” says a sign, so the ringers stand there in their socks. An old bicycle without {PEDALS} was hanging from the roof, and nobody knows why. I {LEAPED} up when the clock hit nine right above my head. The windows are {SEALED} with paint, so the thief must have used the door. And only three people have a key.",
           "words": {
             "PEDALS": { "type": "noun", "def": "the parts you push with your feet to make a bicycle go", "ex": "She pushed the pedals hard to climb the hill.", "pl": "pedały" },
             "PLEASE": { "type": "interjection", "def": "a polite word you say when you ask for something or tell someone to do something", "ex": "Please sit down, the tea is ready.", "pl": "proszę" },
             "SEALED": { "type": "adjective", "def": "closed so that nobody can open it without breaking it", "ex": "The letter was sealed with red wax.", "pl": "zapieczętowany, szczelnie zamknięty" },
             "LEAPED": { "type": "verb", "def": "jumped up or forward quickly (past tense of leap)", "ex": "The cat leaped onto the garden wall.", "pl": "skoczył, podskoczył" }
           },
-          "bonus": { "word": "PALED", "line": "Noah paled when he heard the grip was gone.", "type": "verb", "def": "became less red in the face, often from shock or fear", "ex": "She paled when she saw the broken window.", "pl": "zbladł, zbladła" },
+          "bonus": { "word": "PALED", "line": "The pastor paled a little when I said the name of the third one, and it was the lady who makes the tea.", "type": "verb", "def": "became less red in the face, often from shock or fear", "ex": "She paled when she saw the broken window.", "pl": "zbladł, zbladła" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "LAD": { "def": "a boy or young man", "pl": "chłopak" },
@@ -120,7 +120,7 @@
             "DEEP": { "def": "going far down or far in", "pl": "głęboki" },
             "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
             "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
-            "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
             "PEEL": { "def": "to take the skin off fruit", "pl": "obierać" },
             "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
             "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
@@ -129,14 +129,14 @@
         },
         {
           "wheel": "CDNASRE",
-          "text": "Mrs Dilys Pearce, Noah's grandmother, had once been a {DANCER}. She still dances at every village event, and she laughed about it. Noah was {SCARED} that people would blame him for the missing grip. While we talked, he folded a paper {CRANE}, a long-legged bird, for her Christmas tree. That evening they played {CARDS} until nine. Noah slept in her spare room all night, and she was awake until late.",
+          "text": "Basil is a very good {DANCER}, and nobody expected that. On Wednesday he danced at the town hall until midnight, and forty people were watching. “I hate those bells,” he said, “but I hate them from my own house.” Noah was playing {CARDS} with his grandmother, and he lost nine dollars. He had made me a paper {CRANE} with long wings. “I'm {SCARED} of the rope,” he said. “Howard died there. What if it's bad luck?” I told him that ropes don't kill people.",
           "words": {
             "DANCER": { "type": "noun", "def": "a person whose job or hobby is dancing", "ex": "The dancer smiled at the crowd before the music began.", "pl": "tancerz, tancerka" },
             "CARDS": { "type": "noun", "def": "Small pieces of stiff paper used for games.", "ex": "We played cards by the fire.", "pl": "karty (do gry)" },
             "SCARED": { "type": "adjective", "def": "feeling afraid that something bad will happen", "ex": "The child was scared of the dark.", "pl": "przestraszony, przestraszona" },
             "CRANE": { "type": "noun", "def": "a tall bird with long legs, or a bird shape made by folding paper", "ex": "She made a crane out of an old letter.", "pl": "żuraw" }
           },
-          "bonus": { "word": "CARE", "line": "She said Noah had taken great care of the treble rope.", "type": "noun", "def": "attention and effort used to keep something safe and well", "ex": "She handled the old glass with great care.", "pl": "troska, staranność" },
+          "bonus": { "word": "CARE", "line": "“Take care of your hands,” his old teacher, Agnes, tells him before every practice.", "type": "noun", "def": "attention and effort used to keep something safe and well", "ex": "She handled the old glass with great care.", "pl": "troska, staranność" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -147,7 +147,7 @@
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
             "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
@@ -161,21 +161,21 @@
         },
         {
           "wheel": "RINGDEN",
-          "text": "Practice finished at half past eight, and Mr Ellis went home for his {DINNER}. Mrs Thorne stayed behind to wash the cups, which was the usual {ENDING} of every practice. She locked the {INNER} door and hung the key on its nail, as she always did. Outside, the moon hung low over the {RIDGE}, the long high line of the hills.",
+          "text": "I had {DINNER} at the inn with Lorna. She's from Canada, and she has a suitcase full of little pieces of bells. “I only take what is already loose,” she said. On Wednesday the door of the inn was locked at ten, and she was in the {INNER} room with the owner, drinking rum. She was reading a mystery, and she told me the {ENDING}. It was the wife. From the window we could see the {RIDGE} of the church roof, with its long line of lamps.",
           "words": {
             "DINNER": { "type": "noun", "def": "the main meal of the day, often eaten in the evening", "ex": "We had soup and bread for dinner.", "pl": "obiad, kolacja" },
             "ENDING": { "type": "noun", "def": "the last part of something; the end", "ex": "The film had a happy ending.", "pl": "zakończenie, koniec" },
             "INNER": { "type": "adjective", "def": "inside something, or closer to its middle", "ex": "He kept the letters in an inner pocket.", "pl": "wewnętrzny" },
             "RIDGE": { "type": "noun", "def": "the long top edge of a hill or a roof", "ex": "We walked along the ridge of the hill.", "pl": "grzbiet, kalenica" }
           },
-          "bonus": { "word": "NINE", "line": "The door was locked at nine.", "type": "number", "def": "the number 9", "ex": "There were nine chairs in the small room.", "pl": "dziewięć" },
+          "bonus": { "word": "NINE", "line": "At nine exactly, she said, she saw somebody come out of the tower with a very full bag.", "type": "number", "def": "the number 9", "ex": "There were nine chairs in the small room.", "pl": "dziewięć" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DIG": { "def": "to make a hole in the ground", "pl": "kopać" },
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "INN": { "def": "a small old hotel with a pub", "pl": "gospoda, zajazd" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
             "GRID": { "def": "A pattern of straight lines that cross each other, like squares.", "pl": "siatka, kratka" },
             "GRIN": { "def": "a wide smile", "pl": "szeroki uśmiech" },
@@ -188,20 +188,20 @@
       ]
     },
     {
-      "intro": "You sit at the kitchen table with a cup of tea and the logbook open in front of you. The rain has stopped, and the church bells are quiet for once. Tonight you read about a visitor from Canada called Lorna Finlay. Every fact in the logbook is a small step, and the puzzle is becoming clearer. The wind moves softly at the window. Outside, the village lights go out one by one. You turn the page slowly and let your shoulders drop. The night is cool and calm, and there is no need to hurry. Whatever happened to the treble grip can wait until morning. For now, you are safe in your warm chair.",
-      "cliffhanger": "Mr Ogden's boots stand by the porch, still wet.",
-      "plate": {"title":"Moon, trees and wall","text":"The moon rises over the village, and a few stars shine above the tower. Two bare trees stand near the tower, their thin branches black against the sky. A low stone wall runs along the church grounds, with a short gate post at one end. Everything in the village is quiet and cold."},
+      "intro": "It is the third evening. You are asking questions, and people are giving you cookies. You like that system. Everybody tells you about Howard. He was a loud man with a big stomach, and he rang that bell for thirty years. Nobody says that he was nice. They say “loud,” and then they look at their shoes. Agnes was married to him for forty-one years. After the funeral she painted the kitchen yellow, and she bought a red car. You think that's a good way to be sad. You button your coat and go back up the 61 steps, because something about that burn is bothering you.",
+      "cliffhanger": "“The lights on the tower went out for a second when he fell,” Basil remembered. “We all said: how beautiful. Even the lights are sad.”",
+      "plate": {"title":"Winter stars","text":"The moon is up, and there are a few stars over the tower. Two bare trees stand next to it, thin and black. A long line of Christmas lights goes around the roof and down the wall. They are off tonight. They only turn them on once a year, on Christmas Eve, exactly at midnight."},
       "pages": [
         {
           "wheel": "OUISTTR",
-          "text": "On Wednesday, a woman called Lorna Finlay came to look at the tower. She was a {TOURIST} from Canada, and she was very interested in old bells. Her two old {TUTORS} from college had told her about our ringing. She stood by the thick, strong, {STOUT} oak door and admired the bulb beds, which she said would be full of {RIOTS}, wild bursts, of colour in spring. At five o'clock she left, and the treble grip was still on its rope.",
+          "text": "On Saturday I was a {TOURIST}, and I took photos of the gardens. In summer there are {RIOTS} of red and yellow here. Now there were two brown sticks. Noah has two {TUTORS}, one for math and one for bells, and the second is Agnes. “She changed this week,” he said. “On Tuesday I told her that I'm getting Howard's rope. She dropped the teapot.” The teapot was a {STOUT} old thing. It had survived two wars, but not that sentence.",
           "words": {
             "TOURIST": { "type": "noun", "def": "a person who travels to see a place for fun", "ex": "The tourist took a photo of the old castle.", "pl": "turysta, turystka" },
             "TUTORS": { "type": "noun", "def": "teachers who help one person or a small group to learn", "ex": "Her tutors helped her with her English essays.", "pl": "korepetytorzy, nauczyciele" },
-            "RIOTS": { "type": "noun", "def": "large, bright groups of colour or plants", "ex": "The lake was full of riots of blue flowers.", "pl": "feerie, feeria barw" },
+            "RIOTS": { "type": "noun", "def": "large, bright groups of color or plants", "ex": "The lake was full of riots of blue flowers.", "pl": "feerie, feeria barw" },
             "STOUT": { "type": "adjective", "def": "thick, strong and solid", "ex": "He carried a stout wooden box up the stairs.", "pl": "masywny, krzepki" }
           },
-          "bonus": { "word": "TOUR", "line": "Mr Ellis gave her a TOUR of the bell chamber at four o'clock.", "type": "noun", "def": "a visit around a place, with someone showing you things", "ex": "We took a tour of the old factory.", "pl": "wycieczka, zwiedzanie" },
+          "bonus": { "word": "TOUR", "line": "The church gives a tour of the tower every Friday, and since last Christmas Agnes has never gone on it.", "type": "noun", "def": "a visit around a place, with someone showing you things", "ex": "We took a tour of the old factory.", "pl": "wycieczka, zwiedzanie" },
           "extras": {
             "OUR": { "def": "belonging to us", "pl": "nasz" },
             "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
@@ -212,7 +212,7 @@
             "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
             "SOUR": { "def": "having a sharp taste, like a lemon", "pl": "kwaśny" },
             "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
-            "SUIT": { "def": "A jacket and trousers or a skirt made from the same cloth.", "pl": "garnitur, kostium" },
+            "SUIT": { "def": "A jacket and pants or a skirt made from the same cloth.", "pl": "garnitur, kostium" },
             "TRIO": { "def": "A group of three.", "pl": "trójka, trio" },
             "TROT": { "def": "to run slowly with short steps, like a horse", "pl": "truchtać" },
             "TROUT": { "def": "A fish that lives in rivers and lakes.", "pl": "pstrąg" },
@@ -222,16 +222,16 @@
         },
         {
           "wheel": "EROCSPS",
-          "text": "Lorna booked her room at the Plough Inn, and the {PROCESS}, the steps of signing in, took only a minute. She had taken {SCORES} of photographs of the tower with her small camera, which had a wide {SCOPE}. She did not {CROSS} the green after supper, because it was dark. Mrs Dix locked the front door at ten, and she heard Lorna upstairs all night.",
+          "text": "There are {SCORES} of old wires in the tower, and most of them go nowhere. To find the right one is a slow {PROCESS}. I had to {CROSS} the bell room on one wooden beam, with my eyes closed, and that wasn't smart. “Is this in the {SCOPE} of your job?” the pastor called from below. “I'm only paying for a clock man!” I called back that it was free. I had just seen that one wire was much newer than the rest.",
           "words": {
             "PROCESS": { "type": "noun", "def": "a series of steps done to reach a result", "ex": "The process of applying for a passport takes a few weeks.", "pl": "proces, przebieg" },
             "SCORES": { "type": "noun", "def": "groups of twenty, or a very large number of things", "ex": "Scores of people came to the summer fair.", "pl": "dwudziestki, mnóstwo" },
             "SCOPE": { "type": "noun", "def": "the range of what something can cover or include", "ex": "The job is outside the scope of my work.", "pl": "zasięg, zakres" },
             "CROSS": { "type": "verb", "def": "to go from one side of a space to the other", "ex": "We crossed the road carefully at the lights.", "pl": "przejść, przeciąć" }
           },
-          "bonus": { "word": "COPE", "line": "Mr Ellis said the ringers could COPE without a new rope, but he looked sad.", "type": "verb", "def": "to deal with a difficult situation and manage", "ex": "She can cope with the noise in the flat.", "pl": "dać sobie radę, poradzić sobie" },
+          "bonus": { "word": "COPE", "line": "“How does she cope without Howard?” I asked, and he said: “Wonderfully. It's a miracle.”", "type": "verb", "def": "to deal with a difficult situation and manage", "ex": "She can cope with the noise in the flat.", "pl": "dać sobie radę, poradzić sobie" },
           "extras": {
-            "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CROP": { "def": "A plant that a farmer grows, or the amount picked at one time.", "pl": "plon, zbiory" },
             "POSE": { "def": "To stand or sit in a certain way so that someone can take your photo.", "pl": "pozować" },
             "ROPE": { "def": "thick strong string used for pulling or tying", "pl": "lina, sznur" },
@@ -240,20 +240,20 @@
             "PORES": { "def": "Very small holes in skin or in paper.", "pl": "pory" },
             "PRESS": { "def": "Newspapers, and the people who write them.", "pl": "prasa, dziennikarze" },
             "PROSE": { "def": "ordinary written language, not poetry", "pl": "proza" },
-            "SPORE": { "def": "A tiny cell that grows into a new mould or fungus.", "pl": "zarodnik" },
+            "SPORE": { "def": "A tiny cell that grows into a new mold or fungus.", "pl": "zarodnik" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
           }
         },
         {
           "wheel": "EIPALCS",
-          "text": "Mr Ellis said that Christmas Eve was a very {SPECIAL} night for the ringers. He showed me the rope, which had a neat {SPLICE} near the end, and the grip had been untied neatly, not cut. On Wednesday, Mrs Thorne brought {SPICE} biscuits, with ginger, for the ringers and made the tea. The rope still hung in its {PLACE} by the window, and someone had swept the stair.",
+          "text": "Near the top of the small rope there's a {SPLICE}, where someone has joined two pieces together. It was a neat job, by a person who is good with thread. I took a photo of the {PLACE}. In the kitchen Agnes was baking, and the air was full of {SPICE}: cinnamon, ginger, and something hot. “Howard always wanted a {SPECIAL} cake,” she said. “With raisins. I hate raisins.” She gave me a big piece without any. She was humming a song from the church.",
           "words": {
             "SPECIAL": { "type": "adjective", "def": "different from normal, and important or loved", "ex": "Her birthday is a special day for the whole family.", "pl": "wyjątkowy, specjalny" },
             "SPLICE": { "type": "noun", "def": "a join made by weaving the strands of two ropes together", "ex": "The sailor made a neat splice in the rope.", "pl": "splot, połączenie lin" },
             "SPICE": { "type": "noun", "def": "a powder or seed from a plant, used to give food a strong taste", "ex": "Cinnamon is a sweet spice that I like in cakes.", "pl": "przyprawa" },
             "PLACE": { "type": "noun", "def": "a particular point, position or location", "ex": "Please put the cup back in its place.", "pl": "miejsce" }
           },
-          "bonus": { "word": "PAIL", "line": "Mr Ogden's PAIL of bulbs stood by the door.", "type": "noun", "def": "a round metal or plastic bucket with a handle", "ex": "She filled the pail with warm water.", "pl": "wiadro" },
+          "bonus": { "word": "PAIL", "line": "In a pail behind the church were the ashes of something that had once been red, and they still smelled of wool.", "type": "noun", "def": "a round metal or plastic bucket with a handle", "ex": "She filled the pail with warm water.", "pl": "wiadro" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -272,26 +272,26 @@
             "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
             "LEAP": { "def": "To jump high or far.", "pl": "skakać, skok" },
             "PACE": { "def": "the speed at which someone walks or moves", "pl": "tempo, krok" },
-            "PALE": { "def": "Light in colour; without much colour.", "pl": "blady, jasny" }
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" }
           }
         }
       ]
     },
     {
-      "intro": "You walk up to Larkwell Tower on a cold evening, and the church garden is quiet. Mr Ellis has asked you to help him, so you carry a logbook and a pencil. Mr Ogden is working by the bulb beds, and he looks up with a friendly smile. You ask him where he was on Wednesday night. He tells you about the village dance, where he called the steps until midnight. You believe him, and you write it down. Then you climb the stair, where the air smells of old wood and wool. Christmas Eve is almost here. You take a slow breath and feel your shoulders drop. The tower is calm again.",
-      "cliffhanger": "Christmas Eve is tomorrow, and a light burns in a cottage window across the green.",
-      "plate": {"title":"Stones, flowers and a lamp","text":"Two old stones stand just above the wall, with tops worn smooth by the wind. Beside the path, a flower bed lies under the frost, and a small bucket waits by the wall. A lamp post stands on the green, its light glowing softly in the cold dusk. Christmas Eve is close now."},
+      "intro": "It is the fourth evening, and it's snowing. You know a lot about bells, but you know a little about power, too, because old towers are full of bad wires. In the last few hours you have been on the roof, under the roof and once almost off the roof. You found something up there, where the ropes come out. It was a short piece of thin copper wire. It doesn't belong to a bell. It doesn't belong to a clock. You put it in an envelope and went down for some soup. Agnes made it. She asked you if you were always so thorough.",
+      "cliffhanger": "“I saw Howard's hands at the funeral,” said Lorna's landlady. “There was a black line across both of them. I thought it was from the work.”",
+      "plate": {"title":"Two stones","text":"Two old gravestones stand by the wall, and there is a newer one that you can't see from here. A bucket is waiting next to the flower bed. The lamp is shining on the snow. Agnes comes here every Sunday, people say. She doesn't bring flowers. She just looks at it, to make sure."},
       "pages": [
         {
           "wheel": "NREHATO",
-          "text": "Mr Ogden sat on a carved stone seat in the church garden, as proud as a king on his {THRONE}. A rose {THORN} caught his glove, and he laughed and pulled it free. He showed me one bed of bulbs, then {ANOTHER}, and he said spring was on its way. Mrs Maud Ellis told me he called the steps at the village dance until midnight, and his muddy boots never went past the porch. Every {OTHER} person at the dance agreed with her.",
+          "text": "Howard's old chair stands in the corner of the ringing room like a {THRONE}, and nobody sits in it. I did. It's a good chair. I picked a {THORN} out of my finger, from Basil's roses, and I looked at the wall. There was a plug there, brown and old, right behind the ropes. {ANOTHER} plug, a new one, was hidden behind the chair. One was for the lamp. The {OTHER} one had no job at all. I followed its wire up with my eyes.",
           "words": {
             "THRONE": { "type": "noun", "def": "a special chair for a king or queen", "ex": "The old king sat on his throne during the feast.", "pl": "tron" },
             "THORN": { "type": "noun", "def": "a sharp point on the stem of a plant", "ex": "The rose bush had sharp thorns along its stems.", "pl": "cierń, kolec" },
             "ANOTHER": { "type": "determiner", "def": "one more of the same kind", "ex": "Would you like another cup of tea?", "pl": "kolejny, jeszcze jeden" },
             "OTHER": { "type": "adjective", "def": "not this one; the rest of a group", "ex": "The other children waited outside the school gate.", "pl": "inny, pozostały" }
           },
-          "bonus": { "word": "HATE", "line": "Mr Ogden admitted that he would HATE a silent tower on Christmas Eve.", "type": "verb", "def": "to dislike something very much", "ex": "I hate waiting in the cold rain.", "pl": "nienawidzić, nie cierpieć" },
+          "bonus": { "word": "HATE", "line": "“Nobody could hate Howard,” said the pastor, “although several people tried very hard.”", "type": "verb", "def": "to dislike something very much", "ex": "I hate waiting in the cold rain.", "pl": "nienawidzić, nie cierpieć" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -317,14 +317,14 @@
         },
         {
           "wheel": "ESNRAET",
-          "text": "Mr Ellis asked me to look at the stair, so I climbed slowly to {ENTER} the ringing chamber. On the tenth step I found a small tuft of speckled cream wool, caught on the rough wall. The {NEAREST} wool shop was in the town, and it did not sell wool like this. Mrs Thorne's nephew works at the {SENATE}, a big house where leaders make laws, in Ottawa, far away in Canada, and he posts her wool every year. A stone carving with a {STERN}, hard and unsmiling, face watched me from the wall.",
+          "text": "To {ENTER} the {NEAREST} shop, you have to push the door with your hip. The owner is a {STERN} old man who used to work for a politician in the {SENATE}, and he remembers everything. “Last December somebody bought thirty feet of copper wire here,” he said. “I asked what it was for. The answer was: for a present.” “Who was it?” I asked. He looked at me over his glasses. “I don't say names,” he said. “It's bad for business.”",
           "words": {
             "ENTER": { "type": "verb", "def": "to go into a place", "ex": "Please knock before you enter the office.", "pl": "wejść" },
             "NEAREST": { "type": "adjective", "def": "closest in distance", "ex": "The nearest bus stop is by the bridge.", "pl": "najbliższy" },
             "SENATE": { "type": "noun", "def": "a group of people who make laws in some countries", "ex": "The senate voted on the new law in the spring.", "pl": "senat" },
             "STERN": { "type": "adjective", "def": "serious and strict, not smiling", "ex": "The teacher gave the class a stern look.", "pl": "surowy, srogi" }
           },
-          "bonus": { "word": "EAST", "line": "Mr Ellis counted the steps, and the tenth one was close to the top of the stair, on the east side.", "type": "noun", "def": "The direction where the sun comes up.", "ex": "The sun rises in the east.", "pl": "wschód" },
+          "bonus": { "word": "EAST", "line": "The wind came from the east, and it brought more snow and the smell of somebody's dinner.", "type": "noun", "def": "The direction where the sun comes up.", "ex": "The sun rises in the east.", "pl": "wschód" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -349,14 +349,14 @@
         },
         {
           "wheel": "BKIELDN",
-          "text": "I met Mr Ellis on the green at dusk, and he {BLINKED}, closing and opening his eyes quickly, in the cold wind. The speckled cream wool was {LINKED} to Mrs Thorne, because her knitting bag held the same wool. Her kitchen {BLIND} was down, but a light shone behind it, and her neighbour heard her needles clicking late on Wednesday. Everyone in the village knew that Mrs Thorne {LIKED}, really enjoyed, to knit by the window.",
+          "text": "Agnes {BLINKED} at the lamp and poured me some more tea. “I {LIKED} Howard's hands,” she said. “They were never cold. He had the bell, and I had the dishes, for forty-one years.” She pulled down the {BLIND} in the kitchen window. I drew a little picture on my napkin. I drew the rope, the lights on the roof and the plug, and then I {LINKED} them with a line. “How pretty, dear,” she said, and she put my cup on it.",
           "words": {
             "BLINKED": { "type": "verb", "def": "opened and closed the eyes quickly", "ex": "The light was so bright that he blinked twice.", "pl": "mrugać, mrugnąć" },
             "LINKED": { "type": "verb", "def": "connected one thing to another", "ex": "The two villages are linked by an old bridge.", "pl": "połączyć, powiązać" },
             "BLIND": { "type": "noun", "def": "a cover for a window that you pull down", "ex": "She pulled the blind down before she went to bed.", "pl": "roleta, żaluzja" },
             "LIKED": { "type": "verb", "def": "enjoyed something or found it pleasant", "ex": "I liked the warm soup very much.", "pl": "lubić, podobać się" }
           },
-          "bonus": { "word": "BLEND", "line": "Mr Ellis said that a soft cream grip would BLEND well with the rope.", "type": "verb", "def": "mix together so that the parts are hard to see", "ex": "The new paint will blend with the old wall.", "pl": "zlewać się, pasować" },
+          "bonus": { "word": "BLEND", "line": "She makes her own blend of tea, very strong, and nobody in town is brave enough to leave any.", "type": "verb", "def": "mix together so that the parts are hard to see", "ex": "The new paint will blend with the old wall.", "pl": "zlewać się, pasować" },
           "extras": {
             "BED": { "def": "A piece of furniture you sleep on.", "pl": "łóżko" },
             "BID": { "def": "To offer money for something.", "pl": "licytować, oferować" },
@@ -364,7 +364,7 @@
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
-            "INK": { "def": "coloured liquid used for writing or printing", "pl": "atrament, tusz" },
+            "INK": { "def": "colored liquid used for writing or printing", "pl": "atrament, tusz" },
             "KID": { "def": "A child.", "pl": "dzieciak, dziecko" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
             "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
@@ -381,20 +381,20 @@
       ]
     },
     {
-      "intro": "It is Christmas Eve, and the afternoon is already growing grey. You walk across the green to Mrs Thorne's cottage, where a warm light shines in the kitchen window. Mrs Thorne greets you with a smile and points you to a chair near the stove. You sit down and let your cold hands soften in the warmth. Through the window you can see the tower, tall and quiet above the roofs. Soon the ringers will gather in the porch, and the bells will fill the village with sound. For now there is no hurry. Whatever comes next, you feel calm and ready. The evening is settled, and the night will be gentle.",
-      "cliffhanger": "The bells are waiting, and I think I know who took the grip.",
-      "plate": {"title":"Rope, wool and a light","text":"A rope hangs down below the lit window of the tower, its end near the ground. On the steps by the door, a small bunch of cream wool has caught on the stone. Across the green, a cottage shows one warm lamp in its window. The night is growing calm. Christmas Eve is nearly here, and the bells wait."},
+      "intro": "It is Christmas Eve, a few hours before midnight. There are 300 people in town, and all of them want to hear six bells. This morning a paper bag was hanging on the door of the tower. In it was a new grip, soft and thick, red and white. “For Noah,” it said. The pastor said it was an angel. Noah put his hands around it, and for the first time this week he smiled. You asked if you could check it first. You took it apart, thread by thread, and then you had to say sorry and put it together again. There was only wool in it. You sat down on the steps.",
+      "cliffhanger": "“So it's only wool this time?” somebody asked behind me, very quietly. When I turned around, all four of them were standing there.",
+      "plate": {"title":"The yellow window","text":"A rope hangs down under the lit window of the tower. On the steps by the door, a small piece of wool has caught on the stone. Across the green there is a little house with one warm lamp. Somebody in there has been knitting all night. It's a very nice picture for a card. Merry Christmas."},
       "pages": [
         {
           "wheel": "GRELICA",
-          "text": "In Mrs Thorne's kitchen, a pot of {GARLIC} soup was bubbling on the stove. A photo of a {GLACIER} hung by the door, sent from her nephew. She told me, with {GRACE}, a calm and gentle manner, that fifty years of ringing had worn the grip thin as paper. The low sun threw a sharp, bright {GLARE} of light across the window.",
+          "text": "It's cold here, but there's no {GLACIER}, whatever Basil says. The kitchen smelled of {GARLIC} and wet coats. Agnes was serving soup to 60 people with the {GRACE} of a queen. I looked for a long time at the {GLARE} of the lamps on the tower, because they were testing them, one row after the other. Every time the new row came on, my little tool in the ringing room made a click. The end of that bare rope was still alive.",
           "words": {
-            "GARLIC": { "type": "noun", "def": "a plant with a strong smell, used to flavour food", "ex": "She added a clove of garlic to the pan.", "pl": "czosnek" },
+            "GARLIC": { "type": "noun", "def": "a plant with a strong smell, used to flavor food", "ex": "She added a clove of garlic to the pan.", "pl": "czosnek" },
             "GLACIER": { "type": "noun", "def": "a very large, slow river of ice on land", "ex": "The glacier moved slowly down the mountain valley.", "pl": "lodowiec" },
             "GRACE": { "type": "noun", "def": "a calm, kind and smooth way of moving or behaving", "ex": "She danced across the floor with grace.", "pl": "wdzięk, gracja" },
             "GLARE": { "type": "noun", "def": "strong, bright light that hurts the eyes", "ex": "The glare from the snow made me squint.", "pl": "blask, oślepiające światło" }
           },
-          "bonus": { "word": "GALE", "line": "A strong GALE had shaken the tower back in November.", "type": "noun", "def": "a very strong wind", "ex": "A gale blew the leaves off every tree.", "pl": "wichura, silny wiatr" },
+          "bonus": { "word": "GALE", "line": "There was a gale last Christmas Eve, so everybody came in with wet shoes and wet socks.", "type": "noun", "def": "a very strong wind", "ex": "A gale blew the leaves off every tree.", "pl": "wichura, silny wiatr" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
@@ -420,14 +420,14 @@
         },
         {
           "wheel": "ETLREBM",
-          "text": "Mr Ellis's voice began to {TREMBLE} when he spoke about the lost grip. Noah grinned and said the {TREBLE}, the smallest bell, was a little {REBEL}, a bell that would not obey, that day. The electric {METER} in the porch hummed in the cold air.",
+          "text": "Noah will ring the {TREBLE} tonight. That's the smallest bell, and it goes first. His hands began to {TREMBLE} when he saw the crowd. “I'm not a {REBEL},” he said, “but I'd rather be at home.” I went down to the basement and read the old power {METER}. The church writes down the numbers every day. On last Christmas Eve, at midnight, there was one big jump. It was much too big for some lamps. I pulled out the plug behind Howard's chair and put it in my pocket.",
           "words": {
             "TREMBLE": { "type": "verb", "def": "to shake a little, often because you are nervous or cold", "ex": "My hands began to tremble when I spoke.", "pl": "drżeć" },
             "TREBLE": { "type": "noun", "def": "the highest bell in a set of bells", "ex": "The treble rang out clearly above the others.", "pl": "najwyższy dzwon (dyszkant)" },
             "REBEL": { "type": "noun", "def": "a person who refuses to obey rules or people in charge", "ex": "The rebel ignored every rule of the school.", "pl": "buntownik" },
             "METER": { "type": "noun", "def": "a machine that measures how much electricity or gas you use", "ex": "The meter showed that we had used a lot of power.", "pl": "licznik" }
           },
-          "bonus": { "word": "BEER", "line": "The ringers had left a bottle of ginger BEER cold in the porch.", "type": "noun", "def": "a drink made from grain, often fizzy", "ex": "They drank a cold beer after the match.", "pl": "piwo" },
+          "bonus": { "word": "BEER", "line": "Basil brought beer for all the ringers, and nobody told him that it wasn't allowed in church.", "type": "noun", "def": "a drink made from grain, often fizzy", "ex": "They drank a cold beer after the match.", "pl": "piwo" },
           "extras": {
             "BEE": { "def": "A small flying insect that makes honey.", "pl": "pszczoła" },
             "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
@@ -444,22 +444,22 @@
         },
         {
           "wheel": "THIKNSG",
-          "text": "Inside the church, the stone {KNIGHTS} on the old wall were covered in dust. I went over the facts once more, and all the {THINGS} seemed to point one way. The quiet helped me {THINK} clearly for the first time all week. Outside, the early {NIGHT} crept over the green.",
+          "text": "Two stone {KNIGHTS} are lying in the church with their hands on their swords. They look like they {THINK} too much. It was a clear {NIGHT}, and people were standing in the snow with candles. I thought about all the {THINGS} in my pocket: a plug, a wire, a photo of a burn. It isn't my job. My job is clocks. But a clock is simple. If something happens at midnight, there's a reason, and you only have to open the back and look.",
           "words": {
-            "KNIGHTS": { "type": "noun", "def": "men in old stories who fought for a king and wore armour", "ex": "The knights rode out to fight the dragon.", "pl": "rycerze" },
+            "KNIGHTS": { "type": "noun", "def": "men in old stories who fought for a king and wore armor", "ex": "The knights rode out to fight the dragon.", "pl": "rycerze" },
             "THINGS": { "type": "noun", "def": "objects, facts or ideas; any kind of thing", "ex": "We packed all our things for the trip.", "pl": "rzeczy" },
             "THINK": { "type": "verb", "def": "to use your mind to form ideas or decide something", "ex": "I need some time to think before I answer.", "pl": "myśleć" },
             "NIGHT": { "type": "noun", "def": "the dark time between evening and morning", "ex": "The stars were bright in the clear night.", "pl": "noc" }
           },
-          "bonus": { "word": "SKIN", "line": "The old wool I touched had been soft as SKIN.", "type": "noun", "def": "the outer layer that covers the body", "ex": "Cold air made my skin feel tight.", "pl": "skóra" },
+          "bonus": { "word": "SKIN", "line": "A dry skin doesn't carry power very well, my old boss used to say, but a wet one is perfect.", "type": "noun", "def": "the outer layer that covers the body", "ex": "Cold air made my skin feel tight.", "pl": "skóra" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "HIS": { "def": "Belonging to him.", "pl": "jego" },
             "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
-            "INK": { "def": "coloured liquid used for writing or printing", "pl": "atrament, tusz" },
+            "INK": { "def": "colored liquid used for writing or printing", "pl": "atrament, tusz" },
             "KIT": { "def": "a set of tools or equipment for a job", "pl": "zestaw, komplet" },
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "HINT": { "def": "A small piece of help or a clue.", "pl": "wskazówka, podpowiedź" },
             "KING": { "def": "the male ruler of a country", "pl": "król" },
             "KNIT": { "def": "to make clothes from wool with two needles", "pl": "robić na drutach" },
@@ -479,11 +479,18 @@
     }
   ],
   "glossary": {
-    "sally": { "type": "noun", "def": "the soft grip on a bell rope", "pl": "miękki uchwyt na linie dzwonu" },
-    "ringing chamber": { "type": "noun", "def": "the room in a church tower where the bell ropes hang", "pl": "pomieszczenie na wieży, gdzie wiszą liny dzwonów" },
-    "ringing master": { "type": "noun", "def": "the leader of the people who ring the bells", "pl": "kierownik zespołu dzwonników" },
-    "riot": { "type": "noun", "def": "a large, bright group of colour or plants", "pl": "feeria barw" },
+    "riot": { "type": "noun", "def": "a large, bright group of color or plants", "pl": "feeria barw" },
     "tutor": { "type": "noun", "def": "a teacher who helps one person or a small group to learn", "pl": "korepetytor" },
-    "tuft": { "type": "noun", "def": "a small bunch of wool or hair", "pl": "kępka, pęczek" }
+    "grip": { "type": "noun", "def": "The part of a rope or tool that you hold in your hand.", "pl": "uchwyt" },
+    "copper": { "type": "noun", "def": "A red-brown metal used for electric wires.", "pl": "miedź" },
+    "wire": { "type": "noun", "def": "A long thin piece of metal that carries power.", "pl": "drut, przewód" },
+    "wires": { "type": "noun", "def": "Long thin pieces of metal that carry power.", "pl": "druty, przewody" },
+    "inn": { "type": "noun", "def": "A small hotel with a restaurant.", "pl": "zajazd" },
+    "landlady": { "type": "noun", "def": "A woman who rents rooms to people.", "pl": "gospodyni" },
+    "cider": { "type": "noun", "def": "A drink made from apples.", "pl": "cydr" },
+    "thorough": { "type": "adjective", "def": "Careful to check every detail.", "pl": "dokładny" },
+    "rum": { "type": "noun", "def": "A strong alcohol made from sugar.", "pl": "rum" },
+    "plug": { "type": "noun", "def": "The part at the end of a wire that you put into the wall for power.", "pl": "wtyczka" },
+    "raisins": { "type": "noun", "def": "Small dried grapes.", "pl": "rodzynki" }
   }
 }

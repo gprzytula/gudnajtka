@@ -2,37 +2,37 @@
   "id": "pier",
   "title": "The Otter of Saltwick Pier",
   "suspects": [
-    { "id": "mabel", "name": "Mabel Pryce", "line": "She runs the tea kiosk, and she thinks the wooden animal blocks her queue." },
-    { "id": "yusuf", "name": "Yusuf Demir", "line": "A young painter who is finishing a big painting on the shelter wall." },
-    { "id": "ingrid", "name": "Ingrid Salo", "line": "She looks after the guest house at the end of the pier, and she is shy." },
-    { "id": "alfie", "name": "Alfie Dunmore", "line": "The pier mechanic, who is grumpy before his first tea." }
+    { "id": "mabel", "name": "Mabel Pryce", "line": "She sells tea, and she says the otter takes away her customers." },
+    { "id": "yusuf", "name": "Yusuf Demir", "line": "A young painter, who called the otter “a crime against art.”" },
+    { "id": "ingrid", "name": "Ingrid Salo", "line": "The owner of the guest house, who is shy, clean and very polite." },
+    { "id": "alfie", "name": "Alfie Dunmore", "line": "The mechanic, who hates mornings, children and wood." }
   ],
   "solution": {
     "suspect": "ingrid",
-    "text": "Ingrid Salo took Otto, and she wanted only to help him. On Sunday night the storm broke the iron bracket under Otto's stand, and he fell and cracked his tail. Ingrid knew the children love him, but she was too shy to ask Mr Ware for help, because she is new in town. So she wheeled Otto along the pier on the grey canvas laundry trolley from the guest house. Its stiff front wheel left the short scratches and the creak that Mr Ware heard, and a few grey threads stayed on the stand. She mended, painted and varnished him in the warm drying room, and her light burned all night. The sharp smell of varnish and the wood dust on her slippers show it, and she wrote the kind note in the same round blue letters as her soup board. The others are cleared. Mabel was at her sister's all night, and her bus ticket is stamped. Alfie ran the carousel engines in his shed until dawn, and his log sheet is signed. Yusuf stood by his wet painting and held the cover down in the wind, and Mr Ware saw him twice. On Saturday morning, Ingrid wheeled Otto back to the gate, strong and shining. Mr Ware smiled, and the pier opened on time."
+    "text": "Ingrid took the otter. She wanted everybody to look for an otter, so that nobody would look for Leo Pike.\n\nLeo came to her guest house on Sunday with a sports bag. He had won $64,000 at a casino, and he told the whole breakfast room about it. On Sunday night he fell down the stairs. Ingrid helped him a little. Then she had a problem that weighed 200 pounds.\n\nShe put Leo on the laundry cart, and she tied the heavy iron bracket from Otto's stand to his feet. The cart has one bad wheel. It screamed all the way down the pier, and it left long marks in the wood. People would ask questions.\n\nSo Ingrid gave them an answer. She stole the otter, too. Now everybody knew what the noise was, and what the marks were. On Saturday she brought him back, with fresh paint and a sweet little note. The whole town laughed. Case closed.\n\nBut Leo's car was still in the parking lot. And nobody had found the iron bracket.\n\nMabel was at her sister's house. Alfie was with his engines. Yusuf was holding his painting in the wind.\n\n“I only wanted to fix Otto,” said Ingrid.\n\nThe divers needed twenty minutes. The money was in the kitchen, under the eggs."
   },
   "nights": [
     {
-      "intro": "You take the early bus to Saltwick, a small seaside town in the quiet weeks before spring. The sky is pale, and the air smells of salt and cold wood. Mr Ware has asked you to come, because Otto, the big wooden animal at the pier gate, has gone missing. You walk slowly along the long wooden pier, a long way out over the sea. The waves are calm and grey beyond the railings. The kiosk windows are dark, and only a few birds move on the boards. Nothing here is loud or hurried. The town is still asleep, and you have all the time you need. The puzzle can wait until you reach the gate.",
-      "cliffhanger": "On the iron stand, a few grey threads move in the wind.",
-      "plate": {"title":"The long pier","text":"A long wooden pier runs out over the sea. The sky is pale, and the water is calm and grey. Near the land, a wooden gate marks the start of the walk. The boards are wet, and no one is in sight. Only the gate and the sea are here to greet you."},
+      "intro": "You are the summer sheriff of Saltwick, a small beach town in Maine. It isn't summer anymore, but nobody has told you to stop. On the town's old pier there is a wooden otter. His name is Otto, he is four feet tall, and children rub his nose for luck. There are Otto cups, Otto socks and an Otto beer. On Monday morning you got forty-one phone calls. Otto is gone. The mayor called it “an attack on our way of life.” You put on your hat, and you walk down to the sea. It's a gray day, and the storm is over.",
+      "cliffhanger": "There were long, fresh scratches in the wood of the pier. Something heavy had rolled over it in the night.",
+      "plate": {"title":"Saltwick Pier","text":"The long wooden pier runs out over the gray sea. The boards are wet from the storm, and nobody is here except you and one gull. At the gate, there is usually an otter to say hello. Today there isn't. You rub your own nose for luck. The gull thinks it's the funniest thing he has seen all week."},
       "pages": [
         {
           "wheel": "PSMLEI",
-          "text": "Mr Ware met me at the gate. Otto, the big wooden animal, had been gone since Sunday night. Mr Ware said the case would not be {SIMPLE}, not easy to solve. I nearly slipped on green {SLIME}, a soft slippery layer, on the wet steps. A {PILE} of wet leaves lay around the empty stand, and the bench by the gate was painted {LIME} green.",
+          "text": "It looked like a {SIMPLE} case: one wooden animal, one pier, one night. The legs of the pier were covered with green {SLIME}, and I almost fell into the sea. Next to the stand was a {PILE} of flowers, letters and one can of fish. Mabel from the tea stand was wearing a {LIME} green raincoat, so bright that my eyes hurt. “Good,” she said. “Now people will finally look at my tea.” I wrote that down, slowly, so she could see it.",
           "words": {
             "SIMPLE": { "type": "adjective", "def": "easy; not hard or complicated", "ex": "The map is simple to read.", "pl": "prosty, łatwy" },
             "SLIME": { "type": "noun", "def": "a soft, wet, slippery substance", "ex": "The bottom of the boat was covered in green slime.", "pl": "śluz, szlam" },
-            "LIME": { "type": "adjective", "def": "a bright, yellowish-green colour", "ex": "She wore a lime-green hat to the market.", "pl": "limonkowy" },
+            "LIME": { "type": "adjective", "def": "a bright, yellowish-green color", "ex": "She wore a lime-green hat to the market.", "pl": "limonkowy" },
             "PILE": { "type": "noun", "def": "a number of things put one on top of another", "ex": "There was a pile of books on the desk.", "pl": "stos, kupa" }
           },
-          "bonus": { "word": "LIPS", "line": "Mr Ware pressed his lips together and said the pier opens on Saturday.", "type": "noun", "def": "the two soft parts around your mouth", "ex": "She put cream on her lips to keep them soft.", "pl": "usta, wargi" },
+          "bonus": { "word": "LIPS", "line": "She had the word on her lips all morning, and then she said it: “Firewood.”", "type": "noun", "def": "the two soft parts around your mouth", "ex": "She put cream on her lips to keep them soft.", "pl": "usta, wargi" },
           "extras": {
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
             "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
             "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
             "ISLE": { "def": "An island.", "pl": "wyspa" },
-            "MILE": { "def": "A distance of about 1.6 kilometres.", "pl": "mila" },
+            "MILE": { "def": "A distance of about 1.6 kilometers.", "pl": "mila" },
             "SLIM": { "def": "Thin in a nice way.", "pl": "szczupły" },
             "SLIP": { "def": "to slide by accident; a small mistake", "pl": "poślizgnąć się; pomyłka" },
             "SMILE": { "def": "A happy or kind look on the face, with the mouth turned up.", "pl": "uśmiech" }
@@ -40,14 +40,14 @@
         },
         {
           "wheel": "DRAPEY",
-          "text": "Mr Ware said he had {PRAYED}, asking God for help, for a dry Saturday. The town council was the main {PAYER}, the one that gives the money, for the spring repairs, and it wanted Otto in the photo. Someone had hung a {DRAPE} over the empty stand. The pier had to be {READY} by Saturday.",
+          "text": "“I {PRAYED} for good weather, and I got this,” said the mayor. The town is the {PAYER} for everything here, he explained, so Otto belongs to every citizen. He had put a black {DRAPE} over the empty stand, like at a funeral. “We are {READY} to pay for information,” he told the TV people. “Any information.” He got a lot of it. By noon Otto had been seen in Canada, in a church and in somebody's soup.",
           "words": {
             "PRAYED": { "type": "verb", "def": "asked for help from God, or hoped very strongly", "ex": "She prayed for good weather before her journey.", "pl": "modlić się, modlił się" },
             "PAYER": { "type": "noun", "def": "a person or group that pays money for something", "ex": "The school was the payer for the new roof.", "pl": "płatnik" },
             "DRAPE": { "type": "noun", "def": "a heavy cloth that hangs in folds to cover something", "ex": "Thick red drapes covered the window.", "pl": "zasłona" },
             "READY": { "type": "adjective", "def": "prepared, and able to be used or done now", "ex": "Dinner is ready, so please come to the table.", "pl": "gotowy" }
           },
-          "bonus": { "word": "YARD", "line": "The stand was a yard wide, and Otto weighed more than two grown men.", "type": "noun", "def": "a unit of length, about 90 centimetres", "ex": "The fabric was two yards long.", "pl": "jard" },
+          "bonus": { "word": "YARD", "line": "The laundry was still hanging in the yard of the guest house, and that's strange after a storm.", "type": "noun", "def": "a unit of length, about 90 centimeters", "ex": "The fabric was two yards long.", "pl": "jard" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -57,7 +57,7 @@
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
             "RAY": { "def": "A thin line of light.", "pl": "promień" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
             "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
@@ -70,14 +70,14 @@
         },
         {
           "wheel": "YSULRE",
-          "text": "On Sea Street I met the others. Mabel ran the tea kiosk, and the smell of fried bread was one of her {LURES}, things that call people in to her kiosk. Alfie looked after the motors in the shed, and he was a little {SURLY}, grumpy and rude, before his tea. Yusuf was a daily {USER} of the shelter wall, and Ingrid kept the guest house at the pier end. Mr Ware said that {SURELY} nobody would want a heavy wooden animal.",
+          "text": "“{SURELY} it was children,” I said to Alfie, the mechanic. He was very {SURLY}, but he's always like that before his first coffee. “Children sleep at night,” he said. “That's the only good thing about them.” Otto is one of the {LURES} that bring tourists here, together with the fried clams. Every {USER} of the pier has to pay one dollar at the gate, and a machine counts them. On Sunday it counted five in and four out. I thought that the machine was broken, because of the rain.",
           "words": {
             "SURELY": { "type": "adverb", "def": "used when you think something is probably true, or to show you expect it", "ex": "Surely you know the way to the beach?", "pl": "przecież, chyba" },
             "SURLY": { "type": "adjective", "def": "rude and bad-tempered", "ex": "He gave a surly answer and walked away.", "pl": "nieuprzejmy, zrzędliwy" },
             "LURES": { "type": "noun", "def": "things that attract people or tempt them", "ex": "The bright shop windows were lures for tourists.", "pl": "przynęty, wabiki" },
             "USER": { "type": "noun", "def": "a person who uses something", "ex": "She is a regular user of the town library.", "pl": "użytkownik" }
           },
-          "bonus": { "word": "RELY", "line": "Mr Ware said we could rely on the tide table: the sea was high at 2 on Sunday night.", "type": "verb", "def": "to trust someone or something to do what you need", "ex": "You can rely on the bus to come on time.", "pl": "polegać (na kimś, na czymś)" },
+          "bonus": { "word": "RELY", "line": "“You can rely on me,” Alfie said, “but not before nine.”", "type": "verb", "def": "to trust someone or something to do what you need", "ex": "You can rely on the bus to come on time.", "pl": "polegać (na kimś, na czymś)" },
           "extras": {
             "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
             "YES": { "def": "A word you use to agree.", "pl": "tak" },
@@ -89,20 +89,20 @@
       ]
     },
     {
-      "intro": "The evening comes softly over the pier. Lamps are lit along the wooden walk, and the sea breathes slowly beneath your feet. Mr Ware has asked for your help again, so you open your logbook to a clean page. The air smells of salt and fried bread, and the birds have gone quiet for the night. Mabel's kiosk is still open, so you walk over and buy a warm drink. You hold the cup with both hands and feel the heat soak into your fingers. Nothing is solved yet, but there is time. Slowly you sit down on the bench, and the quiet of the evening wraps around you.",
-      "cliffhanger": "Two lights burn late at the far end of the pier.",
-      "plate": {"title":"The empty stand","text":"Beside the gate sits an iron stand, and it is empty. Its top plate is bare, with nothing to hold. Behind it, the pilings stand in the water like tall grey legs. A small tea kiosk has its shutters down, with its roof dark against the sky. Someone has taken Otto, and the stand is still waiting for him."},
+      "intro": "It is Monday evening, and the town is crazy. Someone has put candles by the gate. A child gave you a drawing of Otto with wings. The bakery is selling sad cookies. In the storm on Sunday night, nobody was outside, or that's what they all say. You have four people who were on the pier after dark: the tea lady, the painter, the mechanic and the woman from the guest house. You have a good flashlight and a bad feeling. You tell yourself that it's only a wooden animal. You eat a sad cookie, and you begin to write.",
+      "cliffhanger": "“Around one I heard a wheel,” said the old guard. “It was screaming like a pig. It went out to the end of the pier. And then it came back.”",
+      "plate": {"title":"The empty stand","text":"An iron stand is waiting by the gate, and there is nothing on it. Even the big iron bracket under it is missing. Behind the stand, the old legs of the pier are standing in the dark water. It's deep there, deeper than you would think. The tea stand is closed, and the wind is playing with a paper cup."},
       "pages": [
         {
           "wheel": "TESRTEL",
-          "text": "On Monday evening, I found a short {LETTER} pushed under the office door. It was written in blue pen, with careful round writing: \"Otto is safe. Please do not worry. He will be back for Saturday.\" Mr Ware wants to {SETTLE} the matter before the pier reopens. On Sunday night, the storm brought wind and {SLEET}, a cold mix of rain and snow, along Sea {STREET}, the wide wooden walk.",
+          "text": "Mabel once wrote an angry {LETTER} to the mayor about Otto, and it had eleven pages. She wanted to {SETTLE} the matter in court. But on Sunday, in all that rain and {SLEET}, she took the last bus and slept at her sister's place, on Pine {STREET}. The driver remembers her, because she told him how to drive. “I wouldn't steal that thing,” she said. “I would burn it. And I'd do it at noon, with music.”",
           "words": {
             "LETTER": { "type": "noun", "def": "a written message that one person sends to another", "ex": "She wrote a long letter to her sister.", "pl": "list" },
             "SETTLE": { "type": "verb", "def": "to end an argument or problem so that everyone agrees", "ex": "The two friends settled their quarrel over tea.", "pl": "załatwić, rozstrzygnąć" },
             "SLEET": { "type": "noun", "def": "a cold mix of rain and snow that falls as small bits of ice", "ex": "Sleet hit the windows all afternoon.", "pl": "deszcz ze śniegiem" },
             "STREET": { "type": "noun", "def": "a road in a town, with houses or shops along it", "ex": "We walked down the quiet street after dinner.", "pl": "ulica" }
           },
-          "bonus": { "word": "ELSE", "line": "Nobody else saw who brought the note.", "type": "adverb", "def": "in addition to, or besides, the person or thing already named", "ex": "Would you like something else to drink?", "pl": "inny, poza tym" },
+          "bonus": { "word": "ELSE", "line": "“Who else was on the pier that night?” I asked, and she counted on her fingers and stopped at the guest.", "type": "adverb", "def": "in addition to, or besides, the person or thing already named", "ex": "Would you like something else to drink?", "pl": "inny, poza tym" },
           "extras": {
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
@@ -121,14 +121,14 @@
         },
         {
           "wheel": "RNTPAIE",
-          "text": "At the shelter, Yusuf's big painting shows a {PIRATE} on a ship, with sea flowers all around. Yusuf asked to copy Otto for the last part, but Mr Ware said no. Otto's brown {PAINT} had faded, because the old wood could not {RETAIN} its colour. Mabel said Otto blocked her queue at the kiosk, and she wanted him moved. On her sill, a bowl of green fruit would soon {RIPEN}.",
+          "text": "Yusuf is a real artist, with blue {PAINT} in his hair and no money. He's working on a wall, and he can't {RETAIN} any respect for the otter. “It looks like a potato with teeth,” he said. In the storm on Sunday he stood in front of his wet picture until three, like a {PIRATE} on a ship, and he held the cover with both hands. The guard saw him twice. He gave me a green banana. “It has to {RIPEN},” he said, “like talent.”",
           "words": {
             "PIRATE": { "type": "noun", "def": "a sailor who attacks other ships and steals from them", "ex": "The children dressed up as a pirate for the party.", "pl": "pirat" },
-            "PAINT": { "type": "noun", "def": "a coloured liquid that you spread on walls or wood to decorate them", "ex": "She bought a tin of white paint for the kitchen.", "pl": "farba" },
+            "PAINT": { "type": "noun", "def": "a colored liquid that you spread on walls or wood to decorate them", "ex": "She bought a tin of white paint for the kitchen.", "pl": "farba" },
             "RETAIN": { "type": "verb", "def": "to keep something and not lose it", "ex": "Good wood can retain its shine for many years.", "pl": "zachować, utrzymać" },
             "RIPEN": { "type": "verb", "def": "to become soft and sweet and ready to eat, like fruit", "ex": "The pears will ripen in a warm room.", "pl": "dojrzewać" }
           },
-          "bonus": { "word": "PANE", "line": "The storm cracked one pane of the kiosk window.", "type": "noun", "def": "one sheet of glass in a window or door", "ex": "A bird hit the pane and fell to the ground.", "pl": "szyba (w oknie)" },
+          "bonus": { "word": "PANE", "line": "The wind broke one pane of glass in the shelter, and he put his own shoe in the hole.", "type": "noun", "def": "one sheet of glass in a window or door", "ex": "A bird hit the pane and fell to the ground.", "pl": "szyba (w oknie)" },
           "extras": {
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
@@ -154,14 +154,14 @@
         },
         {
           "wheel": "CLTDSEO",
-          "text": "The guest house at the pier end was {CLOSED} for the winter, and only Ingrid stayed inside. Otto was the {OLDEST} thing on the pier, carved a hundred years ago. Mr Ware kept the spare keys in a small {CLOSET}, a cupboard with a door, in the office. Mabel said she would {SCOLD}, speak angrily to, the thief, if she ever found one.",
+          "text": "The pier is {CLOSED} after ten, but there's a hole in the fence, the {OLDEST} hole in Maine. The guard showed it to me with pride. He sleeps in a {CLOSET} with a chair in it, and he calls it his office. “Don't {SCOLD} me,” he said. “I heard the noise, and I didn't go out. I'm seventy-nine.” I asked him how heavy it sounded. He thought about it. “Heavier on the way out,” he said, “than on the way back.”",
           "words": {
             "CLOSED": { "type": "adjective", "def": "not open, shut for a time", "ex": "The shop is closed on Sundays.", "pl": "zamknięty" },
             "OLDEST": { "type": "adjective", "def": "the one that has existed for the longest time", "ex": "This is the oldest church in the town.", "pl": "najstarszy" },
             "CLOSET": { "type": "noun", "def": "a small cupboard, often built into a wall", "ex": "The towels are kept in the bathroom closet.", "pl": "schowek, szafa wnękowa" },
             "SCOLD": { "type": "verb", "def": "to speak angrily to someone because they did something wrong", "ex": "The teacher will scold the boys for running in the corridor.", "pl": "besztać, łajać" }
           },
-          "bonus": { "word": "CODE", "line": "Only Mr Ware and Mabel knew the four-number code of the office door.", "type": "noun", "def": "a set of numbers or letters that opens a lock", "ex": "She forgot the code for the gate.", "pl": "kod" },
+          "bonus": { "word": "CODE", "line": "There's a code on the gate, and it's 1-2-3-4, because the mayor wanted it to be safe.", "type": "noun", "def": "a set of numbers or letters that opens a lock", "ex": "She forgot the code for the gate.", "pl": "kod" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "DOT": { "def": "A very small round mark.", "pl": "kropka" },
@@ -185,20 +185,20 @@
       ]
     },
     {
-      "intro": "The morning is grey and soft, and a thin mist sits on the water. You stand at the pier gate with a cup of tea and look at the clear patch where Otto used to stand. Mr Ware has asked you to find out what happened, and you have promised to try. Today you take the early bus over the hill to the next town. The road is wet, and the bus is warm. Somewhere on the way the mist lifts. By dusk you are back at the pier. The lamp in the tea kiosk is on, and its warm light falls across the wet boards. You sit down with your notebook and feel settled.",
-      "cliffhanger": "That night a soft knocking sound comes from somewhere far along the pier.",
-      "plate": {"title":"The shelter and the wall","text":"The tea kiosk has its hatch open now, and a small flag flutters on its roof. Further along, a shelter stands on tall posts, with a painting on its back wall. The painting shows waves and a ship in soft blue. Paint is still drying on the wood. Nothing looks wrong yet, and the morning is calm."},
+      "intro": "It is the third evening. A TV team came from Portland, and they interviewed the gull. The mayor has promised $500 to the person who finds Otto. Now people are bringing you wooden animals from the whole county. You have two bears, a beaver and something with a hat. In all this noise it's hard to think. A lady from Boston called, too. She was looking for her brother, who doesn't answer his phone. You wrote down his name, and you told her that you're very busy at the moment. She asked with what. You didn't know how to explain it.",
+      "cliffhanger": "“One guest left early,” said Ingrid. “A Mr. Pike, on Monday morning, before breakfast. It's a pity. I make very good eggs.”",
+      "plate": {"title":"The painting","text":"The tea stand is open again, and a little flag is moving on its roof. Farther along is the shelter, with a big new painting on its back wall. It shows waves and a blue ship. The paint is still wet. It's a nice picture. In one corner somebody has added a very small otter, and Yusuf says that it wasn't him."},
       "pages": [
         {
           "wheel": "PPSROEU",
-          "text": "I took the bus to the next town to visit Mabel's sister. Mabel had gone there on Sunday evening with a clear {PURPOSE}: her small kitchen gadget needed mending. She stayed for {SUPPER} and slept in the {UPPER} room. The storm closed the road, so she took the first bus back on Monday at 7:10. The note under the office door was written in plain {PROSE}, ordinary words, not a poem, with no jokes, which was not like Mabel at all.",
+          "text": "I had {SUPPER} at the guest house: fish, potatoes and a very quiet owner. “I don't understand the {PURPOSE} of all this,” said Ingrid. “Who would steal an otter?” There were wet sheets on all the {UPPER} windows, although it was raining. In the hall lay a book where the guests write something nice. It isn't exactly great {PROSE}. “Nice eggs,” says one. The last page was missing. “Somebody spilled coffee on it,” said Ingrid, and she gave me more potatoes.",
           "words": {
             "PURPOSE": { "type": "noun", "def": "the reason you do something, or what you want to achieve", "ex": "Her purpose in coming to the shop was to buy a new lamp.", "pl": "cel, zamiar" },
             "SUPPER": { "type": "noun", "def": "a meal you eat in the evening", "ex": "We had soup and bread for supper.", "pl": "kolacja" },
             "UPPER": { "type": "adjective", "def": "higher up, or on a higher floor of a building", "ex": "The upper shelf is too high for the children.", "pl": "górny, wyższy" },
             "PROSE": { "type": "noun", "def": "ordinary written words, not poems or songs", "ex": "The story was written in simple prose that was easy to follow.", "pl": "proza" }
           },
-          "bonus": { "word": "SOUR", "line": "Her bus ticket was stamped at 6:40 pm on Sunday, and a pot of sour cherry jam was in her bag.", "type": "adjective", "def": "having a sharp taste, like a lemon", "ex": "The apple was sour, so I added sugar to it.", "pl": "kwaśny" },
+          "bonus": { "word": "SOUR", "line": "The milk in my tea was sour, but she was so nice about everything that I drank it.", "type": "adjective", "def": "having a sharp taste, like a lemon", "ex": "The apple was sour, so I added sugar to it.", "pl": "kwaśny" },
           "extras": {
             "OUR": { "def": "belonging to us", "pl": "nasz" },
             "POP": { "def": "to make a short, sharp sound", "pl": "strzelić, trzasnąć" },
@@ -215,7 +215,7 @@
             "PORES": { "def": "Very small holes in skin or in paper.", "pl": "pory" },
             "PROPS": { "def": "Objects that actors use on a stage.", "pl": "rekwizyty" },
             "ROUSE": { "def": "To wake someone up.", "pl": "obudzić, budzić" },
-            "SPORE": { "def": "A tiny cell that grows into a new mould or fungus.", "pl": "zarodnik" },
+            "SPORE": { "def": "A tiny cell that grows into a new mold or fungus.", "pl": "zarodnik" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
             "PUP": { "def": "a young dog", "pl": "szczeniak" },
             "SPUR": { "def": "a sharp point on a rider's boot", "pl": "ostroga" },
@@ -224,14 +224,14 @@
         },
         {
           "wheel": "TOTRSEA",
-          "text": "Back at the gate, Mr Ware and I looked at the clear patch where Otto used to stand. Mr Ware told me that Otto was an {OTTER} carved from wood about a hundred years ago. The marks on the deck came from a cart with a stiff front wheel that would not {ROTATE} smoothly, and it left a short scratch at each turn. Mabel's mended {TOASTER} was back on her counter, and she gave us hot {ROAST} chestnuts to cheer us up.",
+          "text": "Outside, children were making a new {OTTER} out of sand, and a dog sat down on it. The horses of Alfie's carousel {ROTATE} all night when he's testing the engines, and he was with them on Sunday until dawn. He has a list with the times, and the baker heard the music. At Mabel's stand I got {ROAST} beef on bread, from an old {TOASTER} that throws the bread at you. I caught it with my hat. She gave me a second one for that.",
           "words": {
             "TOASTER": { "type": "noun", "def": "a machine that makes bread hot and brown", "ex": "The toaster made a loud click when the bread was ready.", "pl": "toster" },
-            "ROTATE": { "type": "verb", "def": "to turn round and round, around a centre point", "ex": "The fan blades rotate slowly when the machine is on.", "pl": "obracać się" },
+            "ROTATE": { "type": "verb", "def": "to turn round and round, around a center point", "ex": "The fan blades rotate slowly when the machine is on.", "pl": "obracać się" },
             "ROAST": { "type": "adjective", "def": "cooked in an oven or over a fire until it is brown", "ex": "We ate roast potatoes with our dinner.", "pl": "pieczony" },
             "OTTER": { "type": "noun", "def": "a small brown animal that lives in water and eats fish", "ex": "A young otter swam under the bridge.", "pl": "wydra" }
           },
-          "bonus": { "word": "TROT", "line": "Biscuit, Mr Ware's small dog, began to trot along Sea Street towards the far end and would not come back.", "type": "verb", "def": "to run slowly with short steps, like a horse", "ex": "The pony began to trot across the field.", "pl": "truchtać" },
+          "bonus": { "word": "TROT", "line": "A dog came at a slow trot, smelled the wheel marks for a long time, and began to cry.", "type": "verb", "def": "to run slowly with short steps, like a horse", "ex": "The pony began to trot across the field.", "pl": "truchtać" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -257,14 +257,14 @@
         },
         {
           "wheel": "NTGESAI",
-          "text": "At the guest house, Ingrid let me into the hall, and a sharp smell hung in the air. Alfie was {TEASING} me about my cold nose, and Yusuf was {EATING} chips on a bench. A {TINGE} of pink lay in the sky above the marshes. Mabel called Ingrid a {SAINT} for her hot soup, and Ingrid, who had come to town last autumn, was very shy. She said she was oiling the stair rail for spring.",
+          "text": "The other police officers are {TEASING} me. They put a fish on my desk, and a badge on the fish. I was {EATING} lunch when Yusuf came in. “That woman is a {SAINT},” he said. “Ingrid. She washes the whole pier with a brush, at five in the morning, and she never asks for thanks.” “Which morning?” I asked. “Monday,” he said. The water had a {TINGE} of red in it. He thought it was from his paint, and he said sorry to her.",
           "words": {
             "TEASING": { "type": "verb", "def": "to make fun of someone in a gentle, joking way", "ex": "My sister likes teasing me about my singing.", "pl": "dokuczać żartobliwie" },
             "EATING": { "type": "verb", "def": "putting food into your mouth and swallowing it", "ex": "The children were eating apples under the tree.", "pl": "jedzenie, jeść" },
-            "TINGE": { "type": "noun", "def": "a small amount of a colour", "ex": "There was a tinge of red in the leaves.", "pl": "lekki odcień" },
+            "TINGE": { "type": "noun", "def": "a small amount of a color", "ex": "There was a tinge of red in the leaves.", "pl": "lekki odcień" },
             "SAINT": { "type": "noun", "def": "a person who is very good and kind", "ex": "The nurse was a saint to all of her patients.", "pl": "święty, anioł" }
           },
-          "bonus": { "word": "STAG", "line": "A stag head hung on the wall of the hall, and a tin of varnish stood under it.", "type": "noun", "def": "a male deer with large horns", "ex": "We saw a stag standing in the forest.", "pl": "jeleń" },
+          "bonus": { "word": "STAG", "line": "One of the wooden animals people brought me was a stag with a clock in its stomach.", "type": "noun", "def": "a male deer with large horns", "ex": "We saw a stag standing in the forest.", "pl": "jeleń" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
@@ -279,7 +279,7 @@
             "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
             "GAIN": { "def": "To get more of something.", "pl": "zyskać" },
             "GATE": { "def": "A door in a fence or wall outside.", "pl": "brama, furtka" },
@@ -290,20 +290,20 @@
       ]
     },
     {
-      "intro": "The morning is cold and clear, and the pier smells of salt and wet wood. You walk slowly along Sea Street while the sea lies calm and grey beside you. Three days are left before the pier reopens, and Mr Ware hopes every part of it will be ready. You have your notebook in your coat pocket and a short list of questions. Today you will visit the carousel shed, the guest house and the shelter. At the tea kiosk the steam rises slowly from the kettle, and the birds wait patiently by the bins. When the light fades, you sit by the lamp, read your notes once more and feel quiet and settled.",
-      "cliffhanger": "Late that night, a second note slides under the office door.",
-      "plate": {"title":"Carousel and guest house","text":"A carousel shed stands by the water with a small window and a door at its side. At the far end of the pier, a guest house rises tall, with a chimney and a sloping roof. Its windows are dark, and its door is shut. The pier is quiet, and the tide is high. Each building waits, patient and still, for the night to end."},
+      "intro": "It is the fourth evening. The guest house stands at the very end of the pier, and Ingrid has invited you for soup. It's the cleanest place in Saltwick. You could eat from the floor, but she gives you a plate. She is worried about Otto, and she asks if you have any news. Then she asks again. You like it there. It's warm, and it smells of soap, fish and fresh paint. All the rooms are empty now. You sleep in one of them, because the rain is too strong. It is room 6. The bed is very comfortable, and something is making a small noise under it.",
+      "cliffhanger": "Under the bed in room 6 there was a phone. It had one percent of power and nineteen missed calls from “Sis, Boston.”",
+      "plate": {"title":"The guest house","text":"By the water is the shed with the old carousel, and at the end of the pier stands the tall guest house. Its windows are dark, and its door is shut. The sea goes up and down under the floor. From there it's only four steps to the end of the wood. And after that, there is nothing but water."},
       "pages": [
         {
           "wheel": "GEISNNE",
-          "text": "Alfie showed me the carousel shed this morning. He had run the carousel {ENGINES} all Sunday night to test them before Saturday. Mr Ware, who kept {SEEING}, noticing again and again, the shed light through his window, heard a low hum at midnight, at 3 and at 5. Alfie said that a love of machines was in his {GENES}, and his family had always fixed motors. While we talked, a crowd of birds made a {SIEGE}, a long attack, round my bag of chips.",
+          "text": "Alfie turned off the {ENGINES} so we could talk. “It's in my {GENES},” he said. “My father hated people, too.” The guest house was under {SIEGE} by reporters, and Ingrid gave all of them soup. “I keep {SEEING} her with that laundry cart,” said Alfie. “It has a bad front wheel. I've offered to fix it for years.” On Monday she finally came to him, and she asked him for oil. He thought that it was a very good beginning.",
           "words": {
             "ENGINES": { "type": "noun", "def": "a machine that gives the power to make something move", "ex": "The old engines of the ferry are still working well.", "pl": "silnik, maszyna" },
             "SEEING": { "type": "verb", "def": "looking at something with your eyes, or noticing it", "ex": "She kept seeing the same bird on the wall.", "pl": "widząc, zauważając" },
             "GENES": { "type": "noun", "def": "small parts inside a body that you get from your parents", "ex": "She has her grandfather's genes for music.", "pl": "geny" },
             "SIEGE": { "type": "noun", "def": "when many people or animals surround a place and will not leave", "ex": "The gulls kept up a siege of the picnic table all afternoon.", "pl": "oblężenie" }
           },
-          "bonus": { "word": "SIGN", "line": "Alfie's name was on the shed log sheet at 2:05 and 4:10, a clear sign that he was there.", "type": "noun", "def": "something that shows that a thing is true or exists", "ex": "Wet footprints are a sign that someone came in.", "pl": "znak, ślad" },
+          "bonus": { "word": "SIGN", "line": "There's a sign at the end of the pier: “DEEP WATER. NO SWIMMING. NO DIVING. NO LOOKING.”", "type": "noun", "def": "something that shows that a thing is true or exists", "ex": "Wet footprints are a sign that someone came in.", "pl": "znak, ślad" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "SING": { "def": "To make music with your voice.", "pl": "śpiewać" },
@@ -314,20 +314,20 @@
         },
         {
           "wheel": "SFDRNEI",
-          "text": "I went to the guest house kitchen to see Ingrid. She and Mabel were {FRIENDS}, and Ingrid said she was new in town and shy about asking for things. Biscuit, Mr Ware's little dog, was a good {FINDER} of lost things. Ingrid served me {FRIED} bread, cooked in hot oil, and I could {RINSE} my cold hands at her sink. On the wall, the soup of the day was written on a board in round blue letters.",
+          "text": "I told Ingrid that we could be {FRIENDS}. She smiled, and she went to {RINSE} the plates. We had {FRIED} fish, and it was wonderful. “Will the {FINDER} really get $500?” she asked. “Yes,” I said. “And what happens to the thief?” I told her that nobody would be angry, if Otto came back safe. She looked very happy about that. She wrote something on the board for tomorrow's soup, in round blue letters. There was a small wood chip on her slipper.",
           "words": {
             "FRIENDS": { "type": "noun", "def": "people you know well and like a lot", "ex": "My friends came round to help me move the table.", "pl": "przyjaciele" },
             "FINDER": { "type": "noun", "def": "a person or animal that finds something that was lost", "ex": "The dog was a clever finder of lost keys.", "pl": "znalazca" },
             "FRIED": { "type": "adjective", "def": "cooked in hot oil or fat in a pan", "ex": "We had fried eggs and beans for breakfast.", "pl": "smażony" },
             "RINSE": { "type": "verb", "def": "to wash something with clean water to take off soap or dirt", "ex": "Please rinse the cup before you put it away.", "pl": "płukać, spłukać" }
           },
-          "bonus": { "word": "FINE", "line": "A fine layer of wood dust lay on her slippers.", "type": "adjective", "def": "very small or thin", "ex": "She has fine hair that is very soft.", "pl": "drobny, cienki" },
+          "bonus": { "word": "FINE", "line": "“Everything is fine here,” Ingrid said, “I've only had one bad guest in ten years.”", "type": "adjective", "def": "very small or thin", "ex": "She has fine hair that is very soft.", "pl": "drobny, cienki" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
             "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
@@ -343,14 +343,14 @@
         },
         {
           "wheel": "FRLUMOA",
-          "text": "Yusuf had written the {FORMULA} for his sea-blue paint in his notebook. The {MURAL} shows a big ship and the {FLORA}, the wild flowers and plants, of the shore. Mr Ware wore a {FORMAL} jacket for the reopening meeting. On Sunday night, cold rain blew onto the wet paint, so Yusuf held a cover down until six. Mr Ware saw him through the window at 1 and at 5:30.",
+          "text": "Yusuf's {MURAL} covers the whole wall now, and it shows all the {FLORA} and fish of the coast. He makes his own colors, and the {FORMULA} is secret. “But the clear, shiny stuff on top is easy to buy,” he said. “I had three cans. On Tuesday Ingrid asked me for one.” In the evening the mayor invited us to a {FORMAL} dinner for Otto, with ties and candles. There was an empty chair for him. I sat next to it, and I felt stupid.",
           "words": {
             "FORMULA": { "type": "noun", "def": "a list of the things you mix to make something, with the amounts", "ex": "The chemist wrote the formula on a small card.", "pl": "receptura, przepis" },
-            "MURAL": { "type": "noun", "def": "a large painting made directly on a wall", "ex": "The school has a colourful mural in its hall.", "pl": "malowidło ścienne, mural" },
+            "MURAL": { "type": "noun", "def": "a large painting made directly on a wall", "ex": "The school has a colorful mural in its hall.", "pl": "malowidło ścienne, mural" },
             "FLORA": { "type": "noun", "def": "all the plants that grow in one place", "ex": "The island's flora includes many small wild flowers.", "pl": "roślinność, flora" },
             "FORMAL": { "type": "adjective", "def": "serious and correct, worn for an important event", "ex": "The invitation asked us to wear formal dress.", "pl": "wyjściowy, oficjalny" }
           },
-          "bonus": { "word": "ROAM", "line": "Birds could roam the pier that night, but the wet paint had no mark of any hand or foot.", "type": "verb", "def": "to walk or move about with no fixed route", "ex": "Goats roam across the hills in summer.", "pl": "wędrować, włóczyć się" },
+          "bonus": { "word": "ROAM", "line": "Mr. Pike liked to roam around the pier in a white suit, said Mabel, and he tipped her a hundred dollars.", "type": "verb", "def": "to walk or move about with no fixed route", "ex": "Goats roam across the hills in summer.", "pl": "wędrować, włóczyć się" },
           "extras": {
             "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
             "FAR": { "def": "A long way away.", "pl": "daleko" },
@@ -373,20 +373,20 @@
       ]
     },
     {
-      "intro": "It is Friday evening, and the sea is soft and silver. You have the whole story now, all four nights of it, and you feel calm. You walk down Sea Street one last time, slowly, with your coat buttoned up. The lamps are on, and the old boards are warm under your feet. The birds have gone quiet, and the tide is low. Mr Ware's light is still on in the pier office. Tomorrow the pier opens for spring, and Otto will stand at the gate again. Tonight you only need to walk, breathe and think. The pieces fit together now, and you are not in a hurry. Your mind is quiet and ready.",
-      "cliffhanger": "Somewhere inside, a radio plays a slow old tune, and someone is humming along.",
-      "plate": {"title":"The light and the otter","text":"A warm light glows in one window of the guest house, and a faint shine falls on the wall below it. By the guest house wall stands a small grey canvas trolley with one stiff front wheel. Then, at the gate, Otto is back. He stands on his iron stand, sound and shining again, with his tail mended. The pier is ready for the morning."},
+      "intro": "It is Saturday morning, and the whole town is on the pier with balloons. Otto is back! He is standing at the gate with a new tail and a fresh coat of paint, and there is a note around his neck. “I'm sorry! He was broken, and I wanted to make him pretty again. Please forgive me.” There is a little heart on it. The mayor cried into his microphone. Nobody even wants to know who did it. “It's such a sweet story,” they say, and they take photos. You're standing at the back with a cup of tea and a phone that doesn't belong to you.",
+      "cliffhanger": "There is one car in the parking lot that nobody has moved since Sunday. It has a sticker on it: “I LOVE MY SISTER IN BOSTON.”",
+      "plate": {"title":"Otto is back","text":"Otto is on his stand again, and he shines like a wet stone. His tail is new, and his nose is clean. By the wall of the guest house stands a gray laundry cart with one bad wheel. One window there is lit. Everybody is looking at the otter. That is what he's for."},
       "pages": [
         {
           "wheel": "RBATKEC",
-          "text": "I went back to the gate in the grey daylight. The iron {BRACKET} under Otto's stand had snapped in the storm, so he had fallen and cracked his tail. The storm had made a loud, noisy {RACKET} on the office roof all Sunday night. Mr Ware heard a {CREAK}, the sound of old wood moving, and a rattle at about half past one, but he thought it was only the wind. The scratches came from a wheel with a stuck {BRAKE}.",
+          "text": "The new brass plate under Otto is nice. But where is the old {BRACKET}? It was iron, and it weighed sixty pounds. “Who cares!” shouted the mayor over the {RACKET} of forty children with whistles. I pushed the gray cart by the wall of the guest house, just to see. The wheel gave a long, high {CREAK}, and the old guard turned around like a dog. “That's it!” he said. I put my foot on the {BRAKE}. Everybody was laughing and singing.",
           "words": {
             "BRACKET": { "type": "noun", "def": "a piece of metal that holds a shelf or a stand in place", "ex": "Two metal brackets hold the wooden shelf to the wall.", "pl": "wspornik, uchwyt" },
             "RACKET": { "type": "noun", "def": "a loud and unpleasant noise", "ex": "The children made a racket with their drums all afternoon.", "pl": "hałas, harmider" },
             "CREAK": { "type": "noun", "def": "a long, high sound that old wood or metal makes when it moves", "ex": "The old stairs gave a creak under my feet.", "pl": "skrzypienie, skrzyp" },
             "BRAKE": { "type": "noun", "def": "a part on a wheel or vehicle that slows it down or stops it", "ex": "The bike brake squeaked when I pressed it.", "pl": "hamulec" }
           },
-          "bonus": { "word": "TREK", "line": "The scratches ran along Sea Street, a long trek toward the far end of the pier.", "type": "noun", "def": "a long and hard walk", "ex": "We went on a long trek through the hills last summer.", "pl": "długa wędrówka" },
+          "bonus": { "word": "TREK", "line": "It was only a short trek from the guest house to the gate, so why did the wheel first go the other way?", "type": "noun", "def": "a long and hard walk", "ex": "We went on a long trek through the hills last summer.", "pl": "długa wędrówka" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
@@ -412,18 +412,18 @@
         },
         {
           "wheel": "EHASMSR",
-          "text": "At the far end of the pier, the flat {MARSHES} stretched out grey behind the rail. Mabel told me, \"Ingrid {SHARES} her soup with every walker, and she never asks for thanks.\" Mabel also said there was no {SHAME} in asking for help, even for someone who had only just arrived. I heard the waves {SMASH} against the wooden posts below me.",
+          "text": "The lady from Boston called me again, from the bus. She was crossing the {MARSHES}, she said, and she would be here at noon. “Leo {SHARES} everything with me,” she said. “He sent me a photo on Sunday, with all that money on his bed. $64,000! He's so stupid.” I felt a hot wave of {SHAME}. She had called me on Wednesday, and I was looking for an otter. I wanted to {SMASH} my own hat. I looked at the photo. It was room 6.",
           "words": {
             "MARSHES": { "type": "noun", "def": "low, wet land that is often covered with water", "ex": "Birds nest in the marshes near the river.", "pl": "bagna, moczary" },
             "SHARES": { "type": "verb", "def": "gives part of something to other people so they can have some too", "ex": "My sister shares her books with me.", "pl": "dzieli się, dzieli" },
             "SHAME": { "type": "noun", "def": "a bad feeling you have when you are embarrassed or think you did something wrong", "ex": "She felt no shame about her new glasses.", "pl": "wstyd" },
             "SMASH": { "type": "verb", "def": "to hit something hard so that it breaks into pieces", "ex": "The glass will smash if you drop it.", "pl": "rozbijać się z hukiem, rozbić" }
           },
-          "bonus": { "word": "MESS", "line": "A brown mess of paint and wood dust lay in one corner of the back garden.", "type": "noun", "def": "a dirty or untidy state, with things everywhere", "ex": "My room was a mess after the party.", "pl": "bałagan, nieporządek" },
+          "bonus": { "word": "MESS", "line": "“What a mess,” I said, and Ingrid came at once with a cloth.", "type": "noun", "def": "a dirty or untidy state, with things everywhere", "ex": "My room was a mess after the party.", "pl": "bałagan, nieporządek" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "HAM": { "def": "meat from the back leg of a pig, often smoked", "pl": "szynka" },
@@ -443,14 +443,14 @@
         },
         {
           "wheel": "HSOECLT",
-          "text": "The guest house was really a {HOSTEL} for young walkers, and its sign showed a sleepy {SLOTH} hanging from a branch. A grey canvas trolley for the guests' {CLOTHES} stood by the wall, with one stiff front wheel. I came {CLOSE} to the drying-room door, which was locked from inside. A warm light shone under it, and the sharp smell of varnish came through the gap. Ingrid had seen Otto lying on the wet deck at half past one, during her late walk.",
+          "text": "Mr. Pike could have gone to the youth {HOSTEL} for twelve dollars. But he liked nice sheets. In the lost and found box of the guest house were a man's {CLOTHES}: a white suit, size XL, and two shoes. A man doesn't leave without his shoes. Otto was standing there and smiling, slow and happy, like a {SLOTH} in the sun. I went very {CLOSE} and smelled the fresh paint. It was a lot of paint for one small broken tail.",
           "words": {
             "HOSTEL": { "type": "noun", "def": "a cheap place to stay, where you share rooms with other people", "ex": "We stayed in a cheap hostel near the station.", "pl": "hostel, schronisko młodzieżowe" },
             "SLOTH": { "type": "noun", "def": "a slow animal that lives in trees and sleeps a lot", "ex": "A sloth moves very slowly through the trees.", "pl": "leniwiec" },
-            "CLOTHES": { "type": "noun", "def": "things you wear, like shirts, trousers and coats", "ex": "She folded her clothes and put them in the case.", "pl": "ubranie, ubrania" },
+            "CLOTHES": { "type": "noun", "def": "things you wear, like shirts, pants and coats", "ex": "She folded her clothes and put them in the case.", "pl": "ubranie, ubrania" },
             "CLOSE": { "type": "adverb", "def": "near to something, not far away", "ex": "Please sit close to the fire, because it is cold.", "pl": "blisko" }
           },
-          "bonus": { "word": "LOSE", "line": "Ingrid told me she did not want to lose the children's smiles.", "type": "verb", "def": "to stop having something, or to be unable to keep it", "ex": "Do not lose your keys in the snow.", "pl": "stracić, zgubić" },
+          "bonus": { "word": "LOSE", "line": "“You didn't lose anything,” said the mayor, “so why do you look so sad?”", "type": "verb", "def": "to stop having something, or to be unable to keep it", "ex": "Do not lose your keys in the snow.", "pl": "stracić, zgubić" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
@@ -477,15 +477,16 @@
     }
   ],
   "glossary": {
-    "kiosk": { "type": "noun", "def": "a very small shop with a window where you buy things", "pl": "budka, kiosk" },
-    "pier": { "type": "noun", "def": "a long wooden walk built out over the sea", "pl": "molo" },
+    "pier": { "type": "noun", "def": "A long wooden platform that goes from the beach out over the sea.", "pl": "molo" },
     "shelter": { "type": "noun", "def": "a roofed place with walls that protects people from weather", "pl": "schronienie, wiata" },
-    "varnish": { "type": "noun", "def": "a clear liquid you paint on wood to make it shiny and strong", "pl": "lakier" },
-    "carousel": { "type": "noun", "def": "a fairground ride with wooden animals that goes round and round", "pl": "karuzela" },
-    "canvas": { "type": "noun", "def": "strong thick cloth", "pl": "płótno, gruba tkanina" },
-    "chestnut": { "type": "noun", "def": "a brown nut you can roast and eat", "pl": "kasztan (jadalny)" },
-    "gadget": { "type": "noun", "def": "a small useful machine or tool", "pl": "urządzenie, gadżet" },
+    "carousel": { "type": "noun", "def": "A big round machine with wooden horses that children ride on.", "pl": "karuzela" },
     "mechanic": { "type": "noun", "def": "a person who repairs machines", "pl": "mechanik" },
-    "trolley": { "type": "noun", "def": "a small cart with wheels", "pl": "wózek" }
+    "gull": { "type": "noun", "def": "A large white bird that lives near the sea.", "pl": "mewa" },
+    "casino": { "type": "noun", "def": "A place where people play games for money.", "pl": "kasyno" },
+    "laundry": { "type": "noun", "def": "Clothes and sheets that need washing.", "pl": "pranie" },
+    "sheriff": { "type": "noun", "def": "The main police officer in a small area.", "pl": "szeryf" },
+    "divers": { "type": "noun", "def": "People who work or swim under water.", "pl": "nurkowie" },
+    "guest house": { "type": "noun", "def": "A small, simple hotel.", "pl": "pensjonat" },
+    "beaver": { "type": "noun", "def": "An animal with a flat tail that cuts trees with its teeth.", "pl": "bóbr" }
   }
 }

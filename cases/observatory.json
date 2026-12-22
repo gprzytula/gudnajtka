@@ -2,31 +2,31 @@
   "id": "observatory",
   "title": "The Brass Eyepiece",
   "suspects": [
-    { "id": "peter", "name": "Peter Marsh", "line": "The tour guide, who loves a big crowd and a good story." },
-    { "id": "sofia", "name": "Sofia Duarte", "line": "A shy student who studies radio waves from space." },
-    { "id": "maja", "name": "Maja Finch", "line": "She sells hot tea from a small van in the car park." },
-    { "id": "bruno", "name": "Bruno Keller", "line": "A retired lens maker who helps at the observatory." }
+    { "id": "peter", "name": "Peter Marsh", "line": "The tour guide, who sold 500 tickets and has already spent the money." },
+    { "id": "sofia", "name": "Sofia Duarte", "line": "A student, who says something is wrong with the comet, but nobody listens." },
+    { "id": "maja", "name": "Maja Finch", "line": "She sells tea from a van and hates it when the show ends early." },
+    { "id": "bruno", "name": "Bruno Keller", "line": "The retired lens maker, who discovered the comet and has a new boat." }
   ],
   "solution": {
     "suspect": "bruno",
-    "text": "Bruno Keller took the brass eyepiece, and he did it out of pride. On Tuesday he cleaned the eyepiece and made a tiny mark on the glass while he cleaned it. In forty years he had never made a mark on a lens, and he was too proud to say it. He knew the spare key in the clock drawer, and the side door was open. He took the eyepiece after the last check at 9.05, and his card left the gate at 9.12. He worked at home all night with his lamp on, and his neighbour, Mrs Pym, saw his lamp burn until dawn. The yellow silk thread on the latch and the red-brown rouge in the case both came from his polishing kit. The others are cleared. Peter was with the guests in the court until 9.35, and the brides' video shows him there. Maja sold tea to a long queue until 9.25 and could not leave her van. Sofia gave an online talk from 9.00 to 9.40, and the camera shows her at her desk. On Saturday evening Bruno came to the dome with the eyepiece, clean and perfect, and asked Dr Hale to forgive him. She did, and the comet show went ahead."
+    "text": "Bruno took the eyepiece, because he didn't want anybody to clean it.\n\nTwo months ago Bruno discovered a green comet. He became famous. The town sold comet cookies and comet beer. A science club gave him $200,000, and the comet got his name.\n\nBut there is no comet. There never was one. One night Bruno cleaned the eyepiece with his red powder, and he made a tiny scratch on the glass. When light comes through it, the scratch shines green, with a little tail. He looked up, and he screamed with joy. A week later he understood his mistake. By then he had already bought a boat.\n\nOn Friday Dr. Hale told everyone that she would clean the eyepiece before the big show. So Bruno walked in through the side door and took it.\n\nThe best detective was six years old. She looked at the moon and saw a comet on it. She looked at a tree and saw a comet there, too. A real comet doesn't follow you.\n\nPeter was with the brides. Maja was selling tea to forty people. Sofia was on camera.\n\n“I only wanted to polish it,” said Bruno. He tried to put it back on Saturday, nice and clean, without the scratch. So 500 people looked at the sky, and there was nothing there.\n\nMaja sold a lot of tea that night."
   },
   "nights": [
     {
-      "intro": "The night is clear and cold on Hartley Hill. You walk up the narrow road with your coat buttoned up, and the white dome of the observatory shines above the trees. Nell, the night assistant, is waiting by the hall door. She keeps the logbook and watches the sky for the people who work here. On Saturday a rare green comet will shine in the sky, and two hundred guests are coming to see it. Tonight the stars are bright above the court, and the hill is quiet. Nell wants your help with a small question. Take your time. Nothing needs to be solved in a hurry, and the night is calm.",
-      "cliffhanger": "Under the old clock, a small drawer is not quite shut.",
-      "plate": { "title": "The hill at night", "text": "Hartley Hill is quiet and dark under the stars. The grass is wet, and a low road runs along the bottom of the slope. In the middle stands the observatory hall, low and plain, with its door waiting. The night is cold, but the air is still and calm." },
+      "intro": "You write for a small newspaper in Nebraska. Usually you write about corn. But this week you have a big story, because your town has a comet. It is green, it is new, and it is called Comet Keller, after the old man who found it. On Saturday 500 people will come to the observatory on the hill to see it. The mayor has painted his car green. And now, on Friday night, somebody has stolen the eyepiece. That is the small brass part with the glass in it, the part you look through. Without it, the big telescope is only a very expensive pipe. You sharpen your pencil.",
+      "cliffhanger": "On the side door I found a short yellow thread. It was silk, very soft, the kind that people use to clean glass.",
+      "plate": {"title":"Hartley Hill","text":"The hill is quiet under the stars, and the grass is wet. A small road goes along the bottom. In the middle is the observatory, low and plain, with its door open. Up there, somewhere, is a green comet. Everybody in town has bought the T-shirt. Almost nobody has actually seen it."},
       "pages": [
         {
           "wheel": "EARHDT",
-          "text": "At 9.05 I checked the brass eyepiece, and it was safe in the locked cabinet. Dr Hale {RATED} it as the best one for the comet, with five stars out of five. At 9.30 the cabinet was empty, and a fine yellow {THREAD} of silk hung from the latch. After the rain, the air smelled of wet {EARTH}. Dr Hale loved the comet, but she {HATED} the thought of telling our guests.",
+          "text": "On Friday the {EARTH} on the hill was wet, and my new shoes were brown in a minute. Dr. Hale showed me the shelf where the eyepiece should be. A yellow {THREAD} hung on the side door, so somebody had gone in or out that way. She {HATED} that door, she said, because the lock had been broken since May. On the internet, people had {RATED} the observatory with two stars. “That's funny,” said Dr. Hale. “We have millions.”",
           "words": {
             "THREAD": { "type": "noun", "def": "A long thin line of cotton, silk or wool, used for sewing.", "ex": "She pulled a red thread through the needle.", "pl": "nić" },
             "EARTH": { "type": "noun", "def": "The soft brown soil on the ground, where plants grow.", "ex": "The gardener filled the pot with dark earth.", "pl": "ziemia, gleba" },
             "RATED": { "type": "verb", "def": "Past tense of rate: judged how good something is.", "ex": "The judges rated her cake the best.", "pl": "ocenił, oceniła" },
             "HATED": { "type": "verb", "def": "Past tense of hate: did not like something at all.", "ex": "He hated the cold rain in April.", "pl": "nie znosił, nie znosiła" }
           },
-          "bonus": { "word": "HERD", "line": "A herd of deer by the gate stayed calm all evening, so no one ran past.", "type": "noun", "def": "A large group of animals, such as cows or deer, that live together.", "ex": "A herd of sheep walked slowly across the hill.", "pl": "stado" },
+          "bonus": { "word": "HERD", "line": "A herd of tourists in green hats was standing in the dark and asking where the toilets were.", "type": "noun", "def": "A large group of animals, such as cows or deer, that live together.", "ex": "A herd of sheep walked slowly across the hill.", "pl": "stado" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -36,7 +36,7 @@
             "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
             "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
@@ -51,14 +51,14 @@
         },
         {
           "wheel": "LEAMID",
-          "text": "Dr Hale spoke about the plan in a calm voice. On Saturday a rare green comet will shine, and two hundred guests will come up the hill. The news {MEDIA} will come too, with reporters, cameras and notebooks. Inside the eyepiece box there is an old {MEDAL} on a red ribbon, a prize from years ago. Then I {MAILED} the list of everyone here to Dr Hale, sent by post. The village is one {MILE} down the hill. It is a long walk, and no buses run at night.",
+          "text": "The {MEDIA} loved the story: two radio stations, one TV van, and me. Bruno, the man who found the comet, was wearing his gold {MEDAL} on his sweater. Every reporter got a free cookie. “I {MAILED} the news about my comet to forty newspapers,” he told me, “with a stamp, like a gentleman.” The next house is a {MILE} away, down the road, and it's his. He walks up here every evening, slowly, with a little bag.",
           "words": {
             "MEDIA": { "type": "noun", "def": "Newspapers, radio and television, which tell people the news.", "ex": "The media reported the match on the front page.", "pl": "media, środki przekazu" },
-            "MEDAL": { "type": "noun", "def": "A small flat piece of metal given as a prize or an honour.", "ex": "She won a gold medal at the school race.", "pl": "medal" },
+            "MEDAL": { "type": "noun", "def": "A small flat piece of metal given as a prize or an honor.", "ex": "She won a gold medal at the school race.", "pl": "medal" },
             "MAILED": { "type": "verb", "def": "Past tense of mail: sent something by post or by email.", "ex": "He mailed the letter on Monday.", "pl": "wysłał (pocztą lub e-mailem)" },
-            "MILE": { "type": "noun", "def": "A unit of distance; about 1.6 kilometres.", "ex": "The station is one mile from our house.", "pl": "mila" }
+            "MILE": { "type": "noun", "def": "A unit of distance; about 1.6 kilometers.", "ex": "The station is one mile from our house.", "pl": "mila" }
           },
-          "bonus": { "word": "MILD", "line": "The evening was mild, and the side door stood open, so people came and went.", "type": "adjective", "def": "Not very cold, strong or harsh; gentle.", "ex": "The tea was mild, with no bitter taste.", "pl": "łagodny" },
+          "bonus": { "word": "MILD", "line": "The night was mild, but Bruno was sweating, and he said it was the sweater.", "type": "adjective", "def": "Not very cold, strong or harsh; gentle.", "ex": "The tea was mild, with no bitter taste.", "pl": "łagodny" },
           "extras": {
             "AID": { "def": "Help.", "pl": "pomoc" },
             "AIM": { "def": "What you want to do or get.", "pl": "cel" },
@@ -74,7 +74,7 @@
             "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
             "LAID": { "def": "Put something down carefully on a surface. It is the past of lay.", "pl": "położyć, położony" },
             "LAME": { "def": "unable to walk well; weak or poor", "pl": "kulawy, słaby" },
-            "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
             "LIME": { "def": "A small green fruit like a lemon.", "pl": "limonka" },
             "MADE": { "def": "built or created; past of make", "pl": "zrobił; wykonany" },
             "MALE": { "def": "a man or boy; of the sex that does not give birth", "pl": "mężczyzna, samiec; męski" },
@@ -84,17 +84,17 @@
         },
         {
           "wheel": "ELRUCD",
-          "text": "The cabinet lock was not broken, so someone used a key, and Dr Hale {RULED} out a break-in. The spare key hangs in the clock drawer, and Bruno, Peter, Dr Hale and I all know it. Peter, Sofia, Maja and Bruno were on the hill, and Peter had drawn a {CRUDE} map of the tour, in pencil, with no details. A dry leaf on the step had {CURLED} up at both ends. Inside the hall it was warm, but the wind outside was {CRUEL}, cold and hard on the face.",
+          "text": "Dr. Hale {RULED} out a stranger. “A stranger would take the computers,” she said. A cat was {CURLED} up on the warm printer, like a gray donut. Next to the empty shelf there was a {CRUDE} drawing on a yellow note. It showed a comet with a smile. Somebody had written under it: “Do not touch the glass!!!” I thought it was a joke. Life can be {CRUEL} to people who laugh too early.",
           "words": {
             "RULED": { "type": "verb", "def": "Past tense of rule out: decided that something is not possible.", "ex": "The doctor ruled out a serious illness.", "pl": "wykluczył, wykluczyła" },
             "CRUDE": { "type": "adjective", "def": "Simple and rough, not neat or finished.", "ex": "He drew a crude picture of a boat.", "pl": "prosty, niedbały" },
             "CURLED": { "type": "verb", "def": "Past tense of curl: bent into a round or twisted shape.", "ex": "The paper curled at the edges in the sun.", "pl": "zwinął się, zwinęła się" },
             "CRUEL": { "type": "adjective", "def": "Very harsh and unkind; causing pain or cold.", "ex": "The cruel winter took many birds.", "pl": "okrutny, srogi" }
           },
-          "bonus": { "word": "CLUE", "line": "The only clue was the thread, and the spare key lay back in its drawer.", "type": "noun", "def": "A small piece of information that helps you solve a mystery.", "ex": "The muddy boot print was a clue.", "pl": "wskazówka, ślad" },
+          "bonus": { "word": "CLUE", "line": "The real clue was right there in front of me, and I ate my cookie and didn't see it.", "type": "noun", "def": "A small piece of information that helps you solve a mystery.", "ex": "The muddy boot print was a clue.", "pl": "wskazówka, ślad" },
           "extras": {
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
             "LURE": { "def": "To make someone come by offering something nice.", "pl": "zwabić" },
             "RUDE": { "def": "not polite; impolite", "pl": "niegrzeczny" }
@@ -103,27 +103,27 @@
       ]
     },
     {
-      "intro": "You climb the hill with Nell on a grey, quiet morning. Mist lies low over the wet grass, and the white dome shines faintly above you. Nell carries her logbook and walks a little faster than you. Yesterday a brass eyepiece disappeared from its locked cabinet, and nobody can say how. The comet is coming on Saturday, and many guests are expected. You feel a little worried, but Nell smiles and says she is not alone in this. You walk past the car park, where the tea van waits by the stream. Inside the hall, you both stop and listen. The old clock ticks softly. You take a slow breath, and the questions begin to feel smaller.",
-      "cliffhanger": "On Sofia's bench, a thin line of red-brown dust shines in the lamp.",
-      "plate": { "title": "The white dome", "text": "Above the hall rises the white dome, with a narrow slit in its side. A brass telescope points up through the opening. The first stars light the sky, and the green comet is only a promise for Saturday. Everything looks calm and still. The questions start to feel smaller." },
+      "intro": "It is Saturday morning, and you slept in your car. The boss of the observatory, Dr. Hale, has drunk nine cups of coffee and is talking very fast. The eyepiece was in its place at 9:05 on Friday. At 9:40 it was gone. That is thirty-five minutes. She moved the show to next Saturday, and she told the guests that it was because of clouds. There were no clouds. Now you have one week, four people and a free comet hat. You put on the hat. You look terrible. But it keeps your ears warm, and it is cold on this hill at night.",
+      "cliffhanger": "“I wanted to clean the eyepiece on Friday night,” said Dr. Hale. “I told everybody at dinner. Half an hour later it was gone.”",
+      "plate": {"title":"The dome","text":"A white dome sits on the roof, with an opening on one side. The big brass telescope is pointing up through it, like a finger. It's looking at the place where the comet should be. Tonight nobody can look through it. The stars don't care. They are doing the same thing as yesterday."},
       "pages": [
         {
           "wheel": "DISBERG",
-          "text": "Maja's van stood at the end of the {BRIDGE} over the stream all evening. Two {BRIDES} in long white dresses and their friends came for tea and photos. The queue at her van was long until 9.25. Maja was alone with the van, and she could not leave it until 9.30. Above the long, narrow {RIDGES} of the hill, a small {BIRD} sang in the mist.",
+          "text": "To get to the hill, you go over a small {BRIDGE}, and then you see the long {RIDGES} of dark hills on both sides. On Friday two {BRIDES} in white dresses were in the yard. They had just married each other, and they wanted a photo with a comet. Peter, the guide, was with them until 9:35. He is on every video, and he is singing. A {BIRD} sat on the telescope and sang better.",
           "words": {
             "BRIDGE": { "type": "noun", "def": "A structure that lets people cross water or a valley.", "ex": "We walked across the bridge over the river.", "pl": "most" },
             "BRIDES": { "type": "noun", "def": "A woman who is getting married, or has just got married.", "ex": "The bride wore a long white dress.", "pl": "panna młoda" },
             "RIDGES": { "type": "noun", "def": "Long, high lines along the top of hills or mountains.", "ex": "We walked along the ridge in the morning.", "pl": "grzbiety, grzbiet" },
             "BIRD": { "type": "noun", "def": "An animal with feathers and wings that can usually fly.", "ex": "A small bird sat on the fence.", "pl": "ptak" }
           },
-          "bonus": { "word": "GRID", "line": "Maja's sales sheet was a neat grid, with the last sale at 9.25.", "type": "noun", "def": "A pattern of straight lines that cross each other, like squares.", "ex": "The paper had a grid of small boxes.", "pl": "siatka, kratka" },
+          "bonus": { "word": "GRID", "line": "The whole town was on the power grid that night, because everybody had bought green lamps.", "type": "noun", "def": "A pattern of straight lines that cross each other, like squares.", "ex": "The paper had a grid of small boxes.", "pl": "siatka, kratka" },
           "extras": {
             "BED": { "def": "A piece of furniture you sleep on.", "pl": "łóżko" },
             "BID": { "def": "To offer money for something.", "pl": "licytować, oferować" },
             "BIG": { "def": "Large.", "pl": "duży" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DIG": { "def": "to make a hole in the ground", "pl": "kopać" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "RIB": { "def": "one of the curved bones around your chest", "pl": "żebro" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
@@ -135,14 +135,14 @@
         },
         {
           "wheel": "AGNIYLP",
-          "text": "Peter Marsh was {LAYING} out rows of chairs in the court before the tour. At the gate, the guests were {PAYING} cash for their tickets. He spoke in {PLAIN} words, not hard ones, and said that everyone knew about the spare key. Later I found him {LYING} flat on his back on the grass, with his binoculars. His scarf is thick yellow wool, but the thread on the latch was thin, yellow and silky.",
+          "text": "Peter was {LAYING} out 500 chairs in the grass, one by one. “I sold all the tickets,” he said. “People are {PAYING} forty dollars! For a green spot!” Then he made his voice very quiet. “The {PLAIN} truth is that I've already spent the money. I have a hot tub now.” Dr. Hale was {LYING} flat on the floor of her office with a wet towel on her face. She said it helps her think. If there's no show, the observatory has to close.",
           "words": {
             "LAYING": { "type": "verb", "def": "Putting something down flat, in order, such as chairs or a table.", "ex": "She is laying the table for dinner.", "pl": "układając" },
             "PAYING": { "type": "verb", "def": "Giving money for something you buy or use.", "ex": "He is paying for the bread at the counter.", "pl": "płacąc" },
             "PLAIN": { "type": "adjective", "def": "Simple and easy to understand, not fancy.", "ex": "She gave a plain answer to my question.", "pl": "prosty, zwykły" },
             "LYING": { "type": "verb", "def": "Resting with your body flat on something, such as the ground.", "ex": "The dog is lying in the sun.", "pl": "leżąc" }
           },
-          "bonus": { "word": "PAIN", "line": "Peter's back was in pain from carrying sixty chairs.", "type": "noun", "def": "An unpleasant feeling in part of your body that hurts.", "ex": "I had a pain in my knee after the walk.", "pl": "ból" },
+          "bonus": { "word": "PAIN", "line": "“That comet is a pain in the neck,” said Peter, “but it's a very profitable pain.”", "type": "noun", "def": "An unpleasant feeling in part of your body that hurts.", "ex": "I had a pain in my knee after the walk.", "pl": "ból" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "LIP": { "def": "one of the two soft parts around your mouth", "pl": "warga" },
@@ -160,14 +160,14 @@
         },
         {
           "wheel": "RLEBTUS",
-          "text": "Inside the case, I found red-brown dust on the lining. It was so faint and {SUBTLE} that I almost missed it. Dr Hale said only people who polish glass use rouge. In the hall, an old photo showed the first owner and his {BUTLER}, the man who ran the house. Old paper gave a soft {RUSTLE} when I turned the pages. Then a {BURST} of laughter came from the old video on the screen.",
+          "text": "The observatory was once the house of a rich man, and there is still an old {BUTLER}, who came with the building. He opens doors and says nothing. On Friday he heard the {RUSTLE} of a paper bag near the side door, at about ten after nine. “It was a {SUBTLE} sound, sir,” he said. “Somebody was trying hard to be quiet.” Then there was a {BURST} of laughter from the yard, and he heard nothing more. He asked me to take off my hat.",
           "words": {
             "SUBTLE": { "type": "adjective", "def": "Small and not easy to see or notice.", "ex": "There was a subtle smell of lemon in the room.", "pl": "subtelny, delikatny" },
             "BUTLER": { "type": "noun", "def": "A male servant who works in a large house and looks after it.", "ex": "The butler opened the big front door.", "pl": "kamerdyner, lokaj" },
             "RUSTLE": { "type": "noun", "def": "A soft sound, like paper or leaves moving.", "ex": "I heard the rustle of leaves outside.", "pl": "szelest" },
             "BURST": { "type": "noun", "def": "A sudden short rush of something, such as laughter.", "ex": "A burst of rain hit the window.", "pl": "wybuch, nagły wybuch" }
           },
-          "bonus": { "word": "TUBE", "line": "Polishers keep their rouge in a small tube.", "type": "noun", "def": "A long, thin container, often soft and made to squeeze.", "ex": "She squeezed a little cream from the tube.", "pl": "tubka, tuba" },
+          "bonus": { "word": "TUBE", "line": "He showed me the long brass tube of the telescope, and he cleans it, but he never touches the glass.", "type": "noun", "def": "A long, thin container, often soft and made to squeeze.", "ex": "She squeezed a little cream from the tube.", "pl": "tubka, tuba" },
           "extras": {
             "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
             "BUS": { "def": "a large vehicle that carries many passengers on roads", "pl": "autobus" },
@@ -186,7 +186,7 @@
             "USER": { "def": "a person who uses something", "pl": "użytkownik" },
             "BUT": { "def": "used to show a difference or contrast", "pl": "ale, lecz" },
             "TUB": { "def": "a round container; a bath", "pl": "wanienka, pojemnik" },
-            "BLUE": { "def": "the colour of the sky or the sea", "pl": "niebieski" },
+            "BLUE": { "def": "the color of the sky or the sea", "pl": "niebieski" },
             "STUB": { "def": "a short end left after something is cut off", "pl": "odcinek, ogryzek" },
             "RESULT": { "def": "what happens because of something else", "pl": "wynik, rezultat" }
           }
@@ -194,20 +194,20 @@
       ]
     },
     {
-      "intro": "It is Friday evening, and the control room is warm and quiet. You sit beside Nell at the big desk. One lamp is on, and the screen shows the photos the guests took on Thursday night. Nell moves slowly from picture to picture, and you look at each face and each clock time with her. Outside, the wind moves softly around the dome, and the hill is dark. The eyepiece is still missing, but every clue so far fits together a little more. Nobody is in danger. You take your time now, and you feel settled.",
-      "cliffhanger": "Sofia looks up from her screen and says she had an online talk to give at nine.",
-      "plate": { "title": "Lights in the hall", "text": "A small tea van waits in the car park, with a lamp glowing softly. Tall trees stand near the path, and the hall windows shine warm and yellow. A pale path winds up the hill to the gate. Some people came and went this evening, but the night still feels gentle and quiet." },
+      "intro": "It is the third evening of your investigation, and your boss called. He wants a photo of the comet for the first page. You told him about the eyepiece. “Then get a photo from another observatory,” he said. That was a good idea. So you called Arizona, and you called Chile. You spoke to a very nice man in Hawaii. They were all polite, and they all said the same strange thing: they had looked, but they couldn't find it. “Maybe it's the clouds,” said the man in Hawaii. You know that he can see your state's stars, too. You drink some tea and think about that.",
+      "cliffhanger": "“I have pointed my radio dish at that comet for six weeks,” said Sofia. “It isn't cold. It isn't hot. It isn't anything.”",
+      "plate": {"title":"The tea van","text":"A small tea van stands in the parking lot, with a lamp in its window. Behind it are tall trees and the yellow windows of the hall. Maja sees everybody who goes up and everybody who comes down. She remembers them by their drinks. Two sugars left early on Friday. She just can't remember who two sugars is."},
       "pages": [
         {
           "wheel": "CTRNUEO",
-          "text": "Nell shows me the brides' photos from Thursday night. In every picture, Peter stands in the {COURT}, a paved yard open to the sky, by the dome, with the guests. At nine, a man from the village choir sings, with a high, warm {TENOR} voice. The video shows Peter there until 9.35. Sofia's radio sits on the hall {COUNTER}, the long flat table where visitors sign in, and its {TUNER} is still set to one station.",
+          "text": "The guests were waiting in the {COURT}, the open yard behind the hall. A big {TENOR} from the city opera was singing a song about the comet, and he had written it himself. Maja stood behind the {COUNTER} of her tea van and turned the {TUNER} of her radio, to find something louder. She had a line of forty people until 9:25. “I didn't even have time to breathe,” she said. “Ask them. Ask the man who wanted soup.”",
           "words": {
             "COURT": { "type": "noun", "def": "An open space between or near buildings, with no roof.", "ex": "The children played ball in the school court.", "pl": "dziedziniec" },
             "TENOR": { "type": "noun", "def": "A man with a high singing voice.", "ex": "My brother sings as a tenor in a small band.", "pl": "tenor" },
             "TUNER": { "type": "noun", "def": "The part of a radio that you turn to find a station.", "ex": "Turn the tuner slowly until the music is clear.", "pl": "tuner, odbiornik radiowy" },
             "COUNTER": { "type": "noun", "def": "A long, flat table in a shop or hall where people pay or get served.", "ex": "Please wait at the counter for your ticket.", "pl": "lada, kontuar" }
           },
-          "bonus": { "word": "TONE", "line": "The singer's last note had a warm tone, and Peter stood still to hear it.", "type": "noun", "def": "The quality of a sound, for example warm or sharp.", "ex": "Her voice has a soft tone.", "pl": "barwa, ton" },
+          "bonus": { "word": "TONE", "line": "She spoke in a tone that meant: buy something or leave.", "type": "noun", "def": "The quality of a sound, for example warm or sharp.", "ex": "Her voice has a soft tone.", "pl": "barwa, ton" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
@@ -222,7 +222,7 @@
             "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
-            "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CORN": { "def": "a tall plant with yellow seeds that grow on a cob", "pl": "kukurydza" },
             "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
             "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
@@ -233,14 +233,14 @@
         },
         {
           "wheel": "TAERECD",
-          "text": "The gate computer has {CREATED} a printed list of every staff pass that was used. I {TRACED} the list with my finger, from top to bottom. Only Bruno's pass left between 9.05 and 9.30, at 9.12; Peter's left at 9.40. Some children {RACED} past the gate, running as fast as they could, and the side door stood open, so the list is not complete. When I showed Dr Hale, she did not {REACT} to the news. She just said, 'Let us wait.'",
+          "text": "I {CREATED} a big list of times on the back of a poster, and I {TRACED} every person with my finger from nine to 9:40. Sofia, the student, was giving a talk online, and 80 people saw her. When I said the word “comet,” she didn't {REACT} like the others. She didn't smile. “Can I show you something?” she asked. We {RACED} up the stairs to her office. On her screen was a flat line, like on a sick person's heart machine.",
           "words": {
             "CREATED": { "type": "verb", "def": "Made something new, for example a list or a picture.", "ex": "The teacher created a quiz for the class.", "pl": "stworzyć, utworzyć" },
             "TRACED": { "type": "verb", "def": "Followed a line or a list slowly with a finger or a pen.", "ex": "She traced the path on the map with her finger.", "pl": "prześledzić, sprawdzić" },
             "REACT": { "type": "verb", "def": "To do or say something because of what has happened.", "ex": "He reacted quickly when the phone rang.", "pl": "reagować, zareagować" },
             "RACED": { "type": "verb", "def": "Ran very fast, or ran in a race.", "ex": "The dogs raced across the field after the ball.", "pl": "pędzić, ścigać się" }
           },
-          "bonus": { "word": "CARD", "line": "Bruno's card was the only one used to leave the gate between nine and half past.", "type": "noun", "def": "A flat piece of plastic or paper that opens a door or gate.", "ex": "Show your card at the gate.", "pl": "karta, przepustka" },
+          "bonus": { "word": "CARD", "line": "Every card at the gate leaves a time, and one person went home at 9:12, before the show even started.", "type": "noun", "def": "A flat piece of plastic or paper that opens a door or gate.", "ex": "Show your card at the gate.", "pl": "karta, przepustka" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
@@ -252,7 +252,7 @@
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
             "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
             "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
@@ -265,14 +265,14 @@
         },
         {
           "wheel": "CHEYRRA",
-          "text": "Bruno smiles and offers Nell a slice of {CHERRY} cake, with sweet red fruit on top. 'In forty years I have never made a mark on a lens,' he says. He is glad to {CARRY} the heavy boxes up to the dome for us. He never misses his {ARCHERY} club on Thursday, where he shoots at a target with a bow, but this week he stayed home. Nell tries to {REACH} Mrs Pym by phone, and at last she gets through. Mrs Pym says his workshop lamp burned until dawn.",
+          "text": "I tried to {REACH} the science club that gave Bruno the $200,000. They do {ARCHERY} on Mondays, so nobody answered the phone. Dr. Hale was eating a {CHERRY} pie, alone, with a big spoon. “We were so happy,” she said. “We had no visitors for years, and then he found it.” I helped her {CARRY} the old books to the car, in case they have to sell the place. In all those books, she said, nobody ever found a comet with that eyepiece except him.",
           "words": {
             "CHERRY": { "type": "noun", "def": "A small, round, red fruit with a stone inside.", "ex": "She put a cherry on top of the cake.", "pl": "wiśnia, czereśnia" },
             "CARRY": { "type": "verb", "def": "To hold something and move it to another place.", "ex": "Can you carry this bag for me?", "pl": "nieść, nosić" },
             "ARCHERY": { "type": "noun", "def": "The sport of shooting arrows at a target.", "ex": "She won a medal in archery last summer.", "pl": "łucznictwo" },
             "REACH": { "type": "verb", "def": "To get in touch with someone, for example by phone.", "ex": "I could not reach my brother, so I left a message.", "pl": "dodzwonić się, skontaktować się" }
           },
-          "bonus": { "word": "ACRE", "line": "Sofia's radio dish stood alone in a field of one acre.", "type": "noun", "def": "A measure of land, about 4,000 square metres.", "ex": "The farm has ten acres of green fields.", "pl": "akr" },
+          "bonus": { "word": "ACRE", "line": "The observatory sits on one acre of grass, and the town now rents it out for weddings.", "type": "noun", "def": "A measure of land, about 4,000 square meters.", "ex": "The farm has ten acres of green fields.", "pl": "akr" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -298,23 +298,23 @@
       ]
     },
     {
-      "intro": "It is Saturday morning, and the sky over Hartley Hill is bright and clear. You climb up to the observatory with a warm cup of tea in your hands. Nell is already in the control room, and her logbook lies open on the desk. Tonight, two hundred guests will come to see the green comet, so there is a lot to do. Dr Hale wants the missing eyepiece found before the evening. Nell asks you to help her check the clues, one by one. You sit down beside her and read each note slowly. Nothing is rushed. Birds sing in the trees, and the path is wet with dew. Step by step, the picture gets clearer, and you feel calm.",
-      "cliffhanger": "In the workshop window, something yellow lies on a clean bench.",
-      "plate": { "title": "The court and cottage", "text": "A low fence runs along the court, where a wooden bench waits for guests. Beyond the trees stands a small cottage with a steep roof. Its window is dark and its door is shut. The bench is cold and empty. Everything is ready for Saturday, and nothing else has changed." },
+      "intro": "It is the fourth evening. The town is nervous. The hotel is full, the baker has made 900 green cookies, and somebody has already married somebody “under the comet.” You are the only person who is asking questions, so people have stopped saying hello. Tonight you visited Bruno, the man who found it. He was very friendly. He showed you his medals, his new boat and his old workshop. He asked if you were going to write something nice. You said you were going to write something true. He offered you a cookie, and his hand was shaking a little. It was a green one.",
+      "cliffhanger": "There was fine red dust on the shelf where the eyepiece used to be. It wasn't rust. It smelled like a workshop.",
+      "plate": {"title":"The empty bench","text":"A low fence goes around the yard, and there is a bench for the guests. Behind the trees is a small house with a steep roof. Its window is dark tonight, and its door is shut. The old man who lives there said that he always works until dawn. He likes to be alone with his glass."},
       "pages": [
         {
           "wheel": "WRCODDE",
-          "text": "Sofia's table was {CROWDED} with papers and cables, with too many things in too little space. Her online talk ran from nine until twenty to ten. The camera video was {CODED}, marked with number codes: every frame has the exact time on it, and it shows her at her desk. Her note on the desk was carefully {WORDED}, every sentence checked twice. The lab walls had dull {DECOR}: no pictures, no plants, just grey paint. The red dust on her bench came from a small mirror she polished weeks ago.",
+          "text": "The shelves were {CROWDED} with small parts, and each of them was {CODED} with a number, so nobody could mix them up. The eyepiece is number 7. The {DECOR} in the hall was new: green lamps, green curtains, a green carpet. On the wall there was a strangely {WORDED} sign by Bruno: “The eyepiece is old and shy. Please do not clean it. Ever.” I asked the butler how long it had been there. “About two months, sir,” he said.",
           "words": {
             "CROWDED": { "type": "adjective", "def": "Full of people or things, with very little space.", "ex": "The bus was crowded after the football game.", "pl": "zatłoczony, pełny" },
-            "CODED": { "type": "adjective", "def": "Marked with a number or code, so that each part can be found.", "ex": "The boxes were coded with colours, so we could sort them.", "pl": "oznaczony kodem, zakodowany" },
+            "CODED": { "type": "adjective", "def": "Marked with a number or code, so that each part can be found.", "ex": "The boxes were coded with colors, so we could sort them.", "pl": "oznaczony kodem, zakodowany" },
             "WORDED": { "type": "adjective", "def": "Said or written in a certain way.", "ex": "The letter was worded in a very polite way.", "pl": "sformułowany, ujęty" },
             "DECOR": { "type": "noun", "def": "The style and the things used to decorate a room.", "ex": "The hotel has modern decor in every room.", "pl": "wystrój, dekoracja" }
           },
-          "bonus": { "word": "CORE", "line": "Sofia's talk was about the core of a distant galaxy.", "type": "noun", "def": "The hard, central part of something, such as an apple.", "ex": "She ate the apple and left the core.", "pl": "jądro, rdzeń" },
+          "bonus": { "word": "CORE", "line": "At the core of this story was one small piece of glass, and I hadn't thought about it enough.", "type": "noun", "def": "The hard, central part of something, such as an apple.", "ex": "She ate the apple and left the core.", "pl": "jądro, rdzeń" },
           "extras": {
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
             "CORD": { "def": "a long thin rope or string", "pl": "sznur, przewód" },
@@ -331,14 +331,14 @@
         },
         {
           "wheel": "VLEEARS",
-          "text": "On Tuesday, Bruno cleaned the eyepiece for a long time. He left a tiny mark on the glass, and then he went very quiet. The logbook {REVEALS} the truth: his name is written on that cleaning line. He pulled a metal {LEVER} to slide open the dome, and he still keeps a small workshop in a house he rents, on a {LEASE} he pays each month. Outside, the autumn {LEAVES} blow across the path.",
+          "text": "You have to pull a long {LEVER}, and then the roof opens and {REVEALS} the sky. A few dry {LEAVES} fell on my head. “The {LEASE} on this hill ends in June,” said Dr. Hale. “Without the comet, we lose everything.” I looked through the telescope anyway, without the eyepiece. I saw a gray circle and my own eye. “Who used it on the night the comet was found?” I asked. “Only Bruno,” she said. “He was cleaning it.”",
           "words": {
             "REVEALS": { "type": "verb", "def": "Shows something that was hidden before.", "ex": "The photo reveals the truth about the trip.", "pl": "ujawnia, odsłania" },
             "LEVER": { "type": "noun", "def": "A bar that you push or pull to move or open something.", "ex": "Push the lever down to start the machine.", "pl": "dźwignia" },
             "LEASE": { "type": "noun", "def": "A written agreement to rent a building or land for a set time.", "ex": "They signed a lease for the small flat.", "pl": "umowa najmu, dzierżawa" },
             "LEAVES": { "type": "noun", "def": "The flat green or brown parts that grow on a tree.", "ex": "The leaves turned gold in October.", "pl": "liście" }
           },
-          "bonus": { "word": "REEL", "line": "Bruno kept a reel of thin yellow silk for his polishing.", "type": "noun", "def": "A round holder that thread, tape or cloth is wound around.", "ex": "I need a new reel of white thread.", "pl": "szpula, zwój" },
+          "bonus": { "word": "REEL", "line": "There was an old film on a reel in the corner, about a man who sold tickets to the moon.", "type": "noun", "def": "A round holder that thread, tape or cloth is wound around.", "ex": "I need a new reel of white thread.", "pl": "szpula, zwój" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
@@ -363,14 +363,14 @@
         },
         {
           "wheel": "NABDIEG",
-          "text": "We walked down the lane past Bruno's house in the early light. Small drops of dew were {BEADING} on the workshop window, and the door was locked. On the window ledge there was red-brown dust, and through the glass I saw yellow cloth on the bench. On the shelf sat his old factory {BADGE}, with his name on it, next to the prizes he {GAINED} for his skill with lenses. We did not know the truth before. Now we {BEGIN} to understand.",
+          "text": "Water was {BEADING} on the cold windows of Bruno's workshop. He has {GAINED} twenty pounds since he became famous, he told me, and it's all from cookies. His old {BADGE} still says “Lens Maker, 40 Years, No Mistakes.” There was a box with yellow silk cloths on the table, and a small jar of red powder. “When did you {BEGIN} to look for comets?” I asked. He thought about it. “I didn't,” he said. “It just came.”",
           "words": {
             "BEADING": { "type": "verb", "def": "Forming small round drops of water on a surface.", "ex": "Water was beading on the cold glass of the car.", "pl": "pokrywający się kroplami" },
             "GAINED": { "type": "verb", "def": "Got something, especially after work or effort.", "ex": "She gained a lot of experience at the hospital.", "pl": "zdobył, zdobyła" },
             "BEGIN": { "type": "verb", "def": "To start to do something.", "ex": "The class will begin at nine o'clock.", "pl": "zaczynać, zacząć" },
             "BADGE": { "type": "noun", "def": "A small piece of metal or plastic that shows who you are or where you work.", "ex": "Please wear your badge at the gate.", "pl": "identyfikator, plakietka" }
           },
-          "bonus": { "word": "DINE", "line": "Dr Hale asked Peter, Sofia, Maja and Bruno to dine in the hall before the comet show.", "type": "verb", "def": "To eat a formal evening meal.", "ex": "We dine together on Sunday evenings.", "pl": "jeść kolację, ucztować" },
+          "bonus": { "word": "DINE", "line": "He invited me to dine on his boat, which is parked in the garden, because there's no lake in this town.", "type": "verb", "def": "To eat a formal evening meal.", "ex": "We dine together on Sunday evenings.", "pl": "jeść kolację, ucztować" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "AID": { "def": "Help.", "pl": "pomoc" },
@@ -394,20 +394,20 @@
       ]
     },
     {
-      "intro": "It is Saturday evening on Hartley Hill, and the first guests are arriving. You stand at the gate with Nell and listen to the car engines on the road below. The air is cool, and the sky above the dome is turning dark blue. Dr Hale greets the visitors with a warm smile, and Peter laughs loudly near the court. The thread, the red dust, the yellow silk and the clock drawer all fit together. Nothing else needs to be found tonight. The comet will rise soon, and everyone can see it together. You take a deep breath and let the calm settle over you.",
-      "cliffhanger": "Above the dome, the first stars come out.",
-      "plate": { "title": "The workshop window", "text": "The cottage window now glows warm and yellow. On its sill lies a little red-brown dust, and a thin yellow thread hangs near the bench. Above the dome, the first stars come out, and the comet is coming soon. The picture is complete. The night is calm, and everything fits together." },
+      "intro": "It is the last evening before the new show, and 500 people are coming again. Dr. Hale has ordered a new eyepiece from Germany, just in case. When she told everybody, one person dropped a cup. You are sitting in the grass with your notebook, your hat and a very small cold. You have a yellow thread, some red dust and a list of people who can't find a comet. It's a funny kind of crime. The thing that somebody stole costs maybe $300. You turn the page and look up at the sky for a while. It is big, black and full of small honest lights.",
+      "cliffhanger": "A little girl was here with her school last month. “I saw the comet,” she told me. “It was on the moon. Then it was on a tree.”",
+      "plate": {"title":"The lamp is on","text":"The window of the small house is warm and yellow now. There is some red dust on it, and a thin yellow thread by the bench outside. Somebody in there is working very hard. Over the dome the first stars are coming out. The comet will be here soon, the posters say. You have started to wonder."},
       "pages": [
         {
           "wheel": "UEDCTNO",
-          "text": "Before the guests arrive, I {COUNTED} the cloths in the drawer, one by one. The silk roll weighs only one {OUNCE}, a tiny weight much less than a pound, and its yellow thread matches the thread on the latch. Peter's scarf is thick wool, and Maja's towels are cotton. Dr Hale {NOTED} the match in the logbook, while Sofia {TUNED} her radio dish in the field, turning it slowly until the signal was strong.",
+          "text": "I {COUNTED} the letters from other observatories. Fourteen, and all of them say no. I {NOTED} that down and underlined it. Sofia had {TUNED} her radio dish again, and we listened together. Nothing. Not even an {OUNCE} of noise from that corner of the sky. “A comet is a dirty ball of ice as big as a city,” she said. “It can't be shy.” That was the second time this week that I had heard that word.",
           "words": {
             "COUNTED": { "type": "verb", "def": "Said numbers in order to find out how many there are.", "ex": "The children counted the red apples in the bag.", "pl": "policzyłem, liczyłem" },
             "OUNCE": { "type": "noun", "def": "A small unit of weight, about 28 grams.", "ex": "The tea weighed two ounces.", "pl": "uncja (ok. 28 g)" },
             "NOTED": { "type": "verb", "def": "Saw something and wrote it down or remembered it.", "ex": "He noted the time in his diary.", "pl": "odnotowała, zanotowała" },
             "TUNED": { "type": "verb", "def": "Set a radio so that it picks up one station clearly.", "ex": "She tuned the radio to the music station.", "pl": "nastroiła, dostroiła" }
           },
-          "bonus": { "word": "NODE", "line": "The thread on the latch had one tiny node, a knot tied by hand.", "type": "noun", "def": "A small knot or lump in a thread or a stem.", "ex": "The string had a small knot at its end.", "pl": "węzełek, sęk" },
+          "bonus": { "word": "NODE", "line": "On her map of the sky every star is a little node with a line, and in the place of the comet she had drawn a question mark.", "type": "noun", "def": "A small knot or lump in a thread or a stem.", "ex": "The string had a small knot at its end.", "pl": "węzełek, sęk" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
@@ -431,17 +431,17 @@
         },
         {
           "wheel": "RIDITRE",
-          "text": "Bruno did not come to the dinner in the hall. A young {RIDER} on a bike from the village brought me a short note: 'Wait for me at the dome door at eight.' Mrs Pym said he looked {TIRED} after two nights at his bench, with little sleep. The hill path was {DIRTIER} than usual after the rain, with mud on every step. His workshop is always {TIDIER} than any other in the village, with every tool in its place.",
+          "text": "A bicycle {RIDER} with a green flag fell into the fence. Everybody is so {TIRED} that they are making mistakes. The parking lot gets {DIRTIER} every day, with cups and cookie papers, but the shelf with the small parts looked {TIDIER} than before. Somebody had been there and moved things. There was a clean round circle next to number 7. Dr. Hale said that the eyepiece from Germany would come at noon. “Then we'll finally see it clearly,” she said.",
           "words": {
             "RIDER": { "type": "noun", "def": "A person who sits on a horse or a bicycle and controls it.", "ex": "The rider on the brown horse waved at us.", "pl": "jeździec, rowerzysta" },
             "TIRED": { "type": "adjective", "def": "Needing sleep or rest.", "ex": "After the long walk, I felt very tired.", "pl": "zmęczony" },
             "DIRTIER": { "type": "adjective", "def": "More dirty; covered with mud or dust.", "ex": "My shoes are dirtier than yours after the walk.", "pl": "brudniejszy, bardziej brudny" },
             "TIDIER": { "type": "adjective", "def": "More neat and in good order.", "ex": "Her room is tidier since yesterday.", "pl": "schludniejszy, bardziej uporządkowany" }
           },
-          "bonus": { "word": "TIER", "line": "Peter set up the top tier of seats for the guests.", "type": "noun", "def": "One row of seats or shelves, placed above another.", "ex": "The cake had three tiers.", "pl": "rząd, poziom, piętro" },
+          "bonus": { "word": "TIER", "line": "The baker made a cake with a tier for every planet, and there was a green comet on top.", "type": "noun", "def": "One row of seats or shelves, placed above another.", "ex": "The cake had three tiers.", "pl": "rząd, poziom, piętro" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
             "DIET": { "def": "the food a person usually eats", "pl": "dieta, jadłospis" },
             "DIRT": { "def": "loose earth or soil on the ground", "pl": "ziemia, brud" },
@@ -452,21 +452,21 @@
         },
         {
           "wheel": "SECROBU",
-          "text": "Thick clouds began to {OBSCURE} the stars above the dome, hiding them from view. Sofia said the sky would clear, and I hoped she was right. Bruno walked up the dark path with a serious {SOBER} face, not smiling at all. He had tried to {SCRUB} his hands with soap, but red-brown dust was still on his fingers. His workshop was the {SOURCE} of the yellow silk and the dust, the place where they came from.",
+          "text": "No clouds will {OBSCURE} the sky tomorrow, said the radio. Peter was completely {SOBER}, for the first time since Tuesday, and he looked sad. I tried to {SCRUB} the red powder off my fingers, but it stays for days. It's what people use to polish glass. So that was the {SOURCE} of the dust. I asked myself what a person can see through a telescope. The sky, of course. And the glass.",
           "words": {
             "OBSCURE": { "type": "verb", "def": "To hide something so that it cannot be seen clearly.", "ex": "Thick fog can obscure the road.", "pl": "zasłaniać, przesłaniać" },
             "SOBER": { "type": "adjective", "def": "Serious and not smiling; quiet and thoughtful.", "ex": "The judge had a sober look on his face.", "pl": "poważny, surowy" },
             "SCRUB": { "type": "verb", "def": "To rub something hard in order to clean it.", "ex": "She had to scrub the pan with hot water.", "pl": "szorować, wyszorować" },
             "SOURCE": { "type": "noun", "def": "The place or person that something comes from.", "ex": "The river's source is high in the hills.", "pl": "źródło" }
           },
-          "bonus": { "word": "SURE", "line": "Now I was sure who had taken the eyepiece.", "type": "adjective", "def": "Certain; not doubting.", "ex": "Are you sure about the time?", "pl": "pewny, pewien" },
+          "bonus": { "word": "SURE", "line": "I wasn't sure yet, so I bought one more cookie and went to talk to the children.", "type": "adjective", "def": "Certain; not doubting.", "ex": "Are you sure about the time?", "pl": "pewny, pewien" },
           "extras": {
             "BUS": { "def": "a large vehicle that carries many passengers on roads", "pl": "autobus" },
             "OUR": { "def": "belonging to us", "pl": "nasz" },
             "ROB": { "def": "to steal from a person or place", "pl": "okraść, obrabować" },
             "RUB": { "def": "to move your hand over something with pressure", "pl": "trzeć, pocierać" },
             "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
-            "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
             "ROBE": { "def": "a long, loose outer garment", "pl": "szata" },
             "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
@@ -487,22 +487,16 @@
     }
   ],
   "glossary": {
-    "observatory": { "type": "noun", "def": "A building with a large telescope, where people study the stars.", "pl": "obserwatorium" },
-    "dome": { "type": "noun", "def": "The round roof of a building, shaped like half a ball.", "pl": "kopuła" },
-    "comet": { "type": "noun", "def": "A bright object in the sky with a long tail of light.", "pl": "kometa" },
-    "eyepiece": { "type": "noun", "def": "The small lens at the end of a telescope, which you look through.", "pl": "okular" },
-    "cabinet": { "type": "noun", "def": "A cupboard with doors, often used to keep valuable things safe.", "pl": "gablota, szafka" },
-    "latch": { "type": "noun", "def": "A small metal bar that holds a door or gate closed.", "pl": "zasuwa, zatrzask" },
-    "rouge": { "type": "noun", "def": "A fine red-brown powder used to polish glass and metal.", "pl": "czerwony puder polerski" },
-    "choir": { "type": "noun", "def": "A group of people who sing together.", "pl": "chór" },
-    "lens": { "type": "noun", "def": "A piece of glass that makes things look bigger or clearer.", "pl": "soczewka" },
+    "observatory": { "type": "noun", "def": "A building with a big telescope for looking at the stars.", "pl": "obserwatorium" },
+    "comet": { "type": "noun", "def": "A bright object in space with a long tail.", "pl": "kometa" },
+    "eyepiece": { "type": "noun", "def": "The part of a telescope that you look through.", "pl": "okular" },
+    "lens": { "type": "noun", "def": "A curved piece of glass used in glasses, cameras and telescopes.", "pl": "soczewka" },
     "workshop": { "type": "noun", "def": "A room or building where people make or repair things.", "pl": "warsztat" },
-    "neighbour": { "type": "noun", "def": "A person who lives near you.", "pl": "sąsiad, sąsiadka" },
-    "staff": { "type": "noun", "def": "The people who work in a place.", "pl": "personel, pracownicy" },
-    "galaxy": { "type": "noun", "def": "A very large group of stars, planets and dust in space.", "pl": "galaktyka" },
-    "dew": { "type": "noun", "def": "Small drops of water that form on cold things at night or in the early morning.", "pl": "rosa" },
-    "lane": { "type": "noun", "def": "A narrow road, often in the countryside.", "pl": "wąska droga, uliczka" },
-    "logbook": { "type": "noun", "def": "A book where you write down what happens each day.", "pl": "dziennik" },
-    "silk": { "type": "noun", "def": "A smooth, soft cloth or thread made by silkworms.", "pl": "jedwab" }
+    "silk": { "type": "noun", "def": "A smooth, soft cloth or thread made by silkworms.", "pl": "jedwab" },
+    "telescope": { "type": "noun", "def": "A long tool for looking at stars.", "pl": "teleskop" },
+    "scratch": { "type": "noun", "def": "A thin mark on a surface made by something sharp.", "pl": "rysa" },
+    "polish": { "type": "verb", "def": "To rub something until it shines.", "pl": "polerować" },
+    "rust": { "type": "noun", "def": "The red-brown stuff that forms on old iron.", "pl": "rdza" },
+    "dish": { "type": "noun", "def": "A big round metal thing that catches radio waves.", "pl": "antena (czasza)" }
   }
 }

@@ -1,32 +1,32 @@
 {
   "id": "quilt",
-  "title": "The Quilt Square at Meadowby Hall",
+  "title": "The Bird Quilt",
   "suspects": [
-    { "id": "gwen", "name": "Gwen Tilley", "line": "A proud quilter who won the show last year." },
-    { "id": "hamish", "name": "Hamish Gray", "line": "The hall caretaker, who has all the keys." },
-    { "id": "halina", "name": "Halina Sikora", "line": "A quiet newcomer who brings flowers to the hall." },
-    { "id": "lottie", "name": "Lottie Spence", "line": "The cheerful cake-stall helper, who has a small grandson." }
+    { "id": "gwen", "name": "Gwen Tilley", "line": "Last year's winner, who calls quilting “a war with needles.”" },
+    { "id": "hamish", "name": "Hamish Gray", "line": "The janitor, who has all the keys and a big bill from the dentist." },
+    { "id": "halina", "name": "Halina Sikora", "line": "A quiet woman who moved here in spring, and nobody knows why." },
+    { "id": "lottie", "name": "Lottie Spence", "line": "She sells the cakes, and she tells everybody everything, except the police." }
   ],
   "solution": {
     "suspect": "halina",
-    "text": "Halina Sikora took the bird square, and she only wanted to mend it. On Friday afternoon the corner of the square was coming loose, and Ned's video shows it. Halina saw it too, but she was new and shy, and Mrs Penrose is proud, so she did not dare to speak. Halina brings the Friday flowers, so she knew about the spare key under the flowerpot. Lottie saw a small torch light in the hall at half past nine, and the floor was clean at eight, so the pale blue silk thread fell later. Halina mended the corner with tiny stitches, and her lamp burned until three. The others are cleared. Gwen sang in the choir at Longmead until ten and could not come home. Hamish was in the church tower with the vicar until eleven. Lottie was at the school play rehearsal until nine, and then she walked home with Ned and saw the light. On Sunday at three, Halina brought the square back with a kind note, and the quilt was judged at four."
+    "text": "Halina took the bird. She had been looking for it for forty years.\n\nIn the winter of 1986 somebody left a baby on the steps of a hospital in Chicago. The baby had no name, no letter, nothing. She only had half of a blue blanket, and on it was half a bird.\n\nThe nurses called her Halina, like one of them. She grew up, she became a nurse herself, and she kept the blanket. Last spring she saw a photo of a quilt in a magazine. In the middle of it was the other half of her bird.\n\nSo she moved to this little town, she brought flowers every Friday, and she was afraid to ask. On Friday night she couldn't wait anymore. She took the square home and put the two halves next to each other. They fit perfectly. Then she sat there until three in the morning, and she sewed them together.\n\nGwen was singing in another town. Hamish was in the church. Lottie was at the school play.\n\nEdna Penrose was seventeen in 1986. Her father had taken the baby away, and he never told her where.\n\nThis time I didn't write a report. When Edna opened the package, she didn't say a word. She looked at the whole bird, and then at Halina's hands. They have the same crooked finger.\n\nThe quilt didn't win. Nobody noticed."
   },
   "nights": [
     {
-      "intro": "You arrive at Meadowby Hall on a bright Saturday morning. The village hall smells of tea and old wood. Quilts hang in long rows on wooden frames, and each one has a square with a story. Mrs Agnes Penrose is waiting for you near the stage. She is the organiser of the Meadowby Quilt Show, and she looks worried. The centre square has gone missing, and judging starts on Sunday at four. She asks you to help her find it. You take a deep breath, open your logbook, and listen carefully. The hall is quiet now, and there is time to think.",
-      "cliffhanger": "Outside, the church bell rings once, and Agnes looks at the clock.",
-      "plate": {"title":"A Window on the Green","text":"The hall is bright in the morning light. You see a plain wooden floor and a wall the colour of old cream. High on the wall, a tall window looks out over the green. Through the glass you can see the church tower and a patch of grass. Nothing is moving. The hall is quiet, and the tower stands calm against the sky."},
+      "intro": "You are the only police officer in Meadow, Pennsylvania. It has 900 people and about 4,000 quilts. A quilt is a big blanket made of many small pieces, and here it is more important than football. On Sunday is the great Quilt Show. This year the town expected blood, because Gwen Tilley and Edna Penrose both want the gold cup. On Saturday morning somebody cut a square out of the middle of Edna's quilt. It was the best one, a little blue bird. Edna is 57, and she never cries. She didn't cry this time, either. She just sat down on the floor and stayed there.",
+      "cliffhanger": "The square wasn't torn out. Somebody had opened every stitch, one by one. It must have taken an hour.",
+      "plate": {"title":"The town hall","text":"The hall is bright and empty this morning. A high window looks out over the grass and the church tower. Tomorrow 900 people will stand in here and say that they aren't jealous. For now there is only a clean wooden floor and a woman sitting on it. You bring her a chair. She doesn't use it."},
       "pages": [
         {
           "wheel": "ESEVRN",
-          "text": "Agnes Penrose was full of {NERVES} when I arrived. The centre square showed a small bird, with a short {VERSE} stitched beneath it. She had {NEVER} lost a square at a show. Nothing like this had {EVER} happened in Meadowby before.",
+          "text": "“I have {NEVER} had a day like this,” said Hamish. He has {NERVES} like a small bird, and he was shaking so much that his keys made music. In the kitchen, the pastor was practicing a poem for the opening. It has eleven parts, and he was only at the second {VERSE}. “Did you {EVER} have a problem with Edna?” I asked him. “Everybody has,” said the pastor. “She's very good, and she doesn't say sorry for it.”",
           "words": {
             "NERVES": { "type": "noun", "def": "a feeling of being worried or afraid before something important", "ex": "She felt nerves before her first exam.", "pl": "nerwy, zdenerwowanie" },
             "VERSE": { "type": "noun", "def": "a short group of lines in a poem or song", "ex": "The child learned the first verse by heart.", "pl": "zwrotka, wiersz" },
             "NEVER": { "type": "adverb", "def": "at no time; not ever", "ex": "He never forgets a birthday.", "pl": "nigdy" },
             "EVER": { "type": "adverb", "def": "at any time, up to now", "ex": "Have you ever tried swimming in the sea?", "pl": "kiedykolwiek" }
           },
-          "bonus": { "word": "SEEN", "line": "Nobody had seen the square leave the hall.", "type": "verb", "def": "the past participle of see: looked at something with your eyes", "ex": "I have seen that film twice.", "pl": "widziany" },
+          "bonus": { "word": "SEEN", "line": "The last person had seen the bird on Friday at eight, when the floor was washed.", "type": "verb", "def": "the past participle of see: looked at something with your eyes", "ex": "I have seen that film twice.", "pl": "widziany" },
           "extras": {
             "EVEN": { "def": "Used to show something is surprising.", "pl": "nawet" },
             "SEVEN": { "def": "The number 7.", "pl": "siedem" },
@@ -36,14 +36,14 @@
         },
         {
           "wheel": "HSTRTU",
-          "text": "Agnes {THRUST} her cold hands into her coat pockets. Hamish had locked the hall at eight on Friday. Four helpers had worked there: Gwen, Hamish, Halina and Lottie. 'I {TRUST} them all,' she said. 'I only want the {TRUTH}, and I do not want anyone to be {HURT}.'",
+          "text": "Edna {THRUST} the quilt into my arms, as if it were a wounded animal. “I don't {TRUST} anybody in this town,” she said. “Tell me the {TRUTH}. Will you find it?” I said yes, and it was a lie, because I didn't know. Around the hole there wasn't one broken thread. Whoever did this was careful and patient. It looked as if they didn't want to {HURT} it. In twenty years I have never met a thief like that.",
           "words": {
             "THRUST": { "type": "verb", "def": "to push something quickly and with force", "ex": "He thrust the letter into his bag.", "pl": "wepchnąć, wsunąć" },
             "TRUST": { "type": "verb", "def": "to believe that a person is good and honest", "ex": "I trust my best friend with my secrets.", "pl": "ufać, wierzyć" },
             "TRUTH": { "type": "noun", "def": "what is really true; the facts of a situation", "ex": "Tell me the truth, even if it is hard.", "pl": "prawda" },
             "HURT": { "type": "verb", "def": "to cause pain or harm to a person", "ex": "The cold wind hurt my ears.", "pl": "zranić, skrzywdzić" }
           },
-          "bonus": { "word": "SHUT", "line": "Every window was shut, and the main door was locked.", "type": "adjective", "def": "closed, so that nothing can get in or out", "ex": "The shop was shut on Sunday.", "pl": "zamknięty" },
+          "bonus": { "word": "SHUT", "line": "The door was shut and locked in the morning, and the key was back under the flowerpot, clean.", "type": "adjective", "def": "closed, so that nothing can get in or out", "ex": "The shop was shut on Sunday.", "pl": "zamknięty" },
           "extras": {
             "HUT": { "def": "A small simple building.", "pl": "chata, szałas" },
             "RUSH": { "def": "to move or do something very quickly", "pl": "pędzić, pośpiech" },
@@ -53,14 +53,14 @@
         },
         {
           "wheel": "GSUTOH",
-          "text": "The empty frame stood against the {SOUTH} wall, the one that faces the sun at noon. Under it lay a pale blue thread, thin but {TOUGH}, like fine silk. Yesterday I {SOUGHT}, looked hard for, a clue in every corner of the hall. Agnes laughed and said the hall had a friendly {GHOST}.",
+          "text": "People come from the north and the {SOUTH} of the state for this show, and they all have opinions. A museum in New York {SOUGHT} to buy Edna's quilt for ten years, and she always hung up the phone. It's made of {TOUGH} old cotton that will live longer than all of us. The hall has a {GHOST}, Hamish told me, a lady in white, who moves the chairs. I have met her. It's his wife, and she walks in her sleep.",
           "words": {
             "SOUGHT": { "type": "verb", "def": "tried to find or get something", "ex": "The children sought shelter from the rain.", "pl": "szukał, poszukiwał" },
             "TOUGH": { "type": "adjective", "def": "strong and difficult to break or tear", "ex": "This rope is tough and will not snap.", "pl": "wytrzymały, twardy" },
             "SOUTH": { "type": "noun", "def": "the direction on your right when you face the rising sun", "ex": "The birds fly south in winter.", "pl": "południe" },
             "GHOST": { "type": "noun", "def": "the spirit of a dead person, said to appear to the living", "ex": "The old story is about a ghost in a castle.", "pl": "duch, zjawa" }
           },
-          "bonus": { "word": "HOST", "line": "Agnes was the host of the show, and she had made the missing square herself.", "type": "noun", "def": "a person who receives and looks after guests or runs an event", "ex": "The host welcomed everyone at the door.", "pl": "gospodarz" },
+          "bonus": { "word": "HOST", "line": "Gwen is the host of the dinner tonight, and she has put Edna next to the toilet.", "type": "noun", "def": "a person who receives and looks after guests or runs an event", "ex": "The host welcomed everyone at the door.", "pl": "gospodarz" },
           "extras": {
             "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
             "HUG": { "def": "To hold someone close in your arms.", "pl": "przytulać; uścisk" },
@@ -79,28 +79,28 @@
       ]
     },
     {
-      "intro": "It is noon on Saturday, and the hall smells of tea and warm bread. You sit at the wooden table in the kitchen with Gwen Tilley, a proud quilter who won the show last year. She holds her cup in both hands and gives you a calm, confident look. Outside, the green is quiet, and the morning mist has finally gone. You listen as she talks about her work, and you write careful notes in your logbook. Nobody here is in a hurry. The clock ticks slowly, and the warm tea makes the room feel safe. You are glad to help with the search, and you feel settled as you begin.",
-      "cliffhanger": "Outside, someone drops a bunch of keys on the green.",
-      "plate": {"title":"The Empty Frame","text":"One quilt hangs on a wooden frame against the wall. It is plain cloth for now. Further along stands the centre frame, and it is empty. Its wooden edges are clear, but nothing hangs inside. Each frame rests on a low rail, with two legs touching the floor. The gap in the middle is the first thing you notice, and it makes the hall feel unfinished."},
+      "intro": "It is Saturday evening. You have asked Edna who hates her, and she gave you a list with two pages. “But they hate me politely,” she said. The square was there on Friday at eight, when the hall was cleaned. At six the next morning it was gone. There is a spare key under a flowerpot by the door, and everybody knows about it. You have written to the town about those flowerpots three times. You sit in your car with a sandwich and look at the lit windows. Behind each of them someone is sewing in secret. It is the night before the show.",
+      "cliffhanger": "“That bird was never part of the pattern,” said Edna. “It was from an old blanket. I only had half of it.”",
+      "plate": {"title":"The empty frame","text":"One quilt is hanging on a wooden frame by the wall. The frame in the middle is empty, because Edna took her quilt down. She doesn't want people to look at the hole. It's a small hole, no bigger than a book. But when you come in, it is the only thing in the room that you see."},
       "pages": [
         {
           "wheel": "NKGTSIH",
-          "text": "Gwen showed me her own square, which had a {KNIGHT}, a brave soldier of old times, on a small horse. She had sewn it over two {NIGHTS}, working late by lamp, and she had won the show last year. \"The bird is too grand,\" Gwen said, \"and Agnes {THINKS} it is perfect.\" The kitchen bin gave off a bad {STINK}, a smell like old fish, but Gwen did not seem to notice.",
+          "text": "Gwen sings in a choir, and on Friday she was in Longmead until ten, 40 miles away. The road was closed, so she slept there. “I'm like a {KNIGHT},” she said. “I fight with my face to the enemy. I don't cut birds.” She works on her quilt for a hundred {NIGHTS} every year, and her husband eats cereal. There was a terrible {STINK} in her house. It was cabbage, for the dinner. She {THINKS} that Edna did it herself, to get attention.",
           "words": {
             "KNIGHT": { "type": "noun", "def": "a soldier of long ago who rode a horse", "ex": "The knight rode his horse across the field.", "pl": "rycerz" },
             "NIGHTS": { "type": "noun", "def": "the dark hours from evening to morning; plural means more than one night", "ex": "We stayed up late for three nights.", "pl": "noce" },
             "THINKS": { "type": "verb", "def": "believes that something is true or has an opinion about it", "ex": "My brother thinks the film is too long.", "pl": "uważa, myśli" },
             "STINK": { "type": "noun", "def": "a very bad smell", "ex": "The stink of burnt toast filled the flat.", "pl": "smród" }
           },
-          "bonus": { "word": "THIS", "line": "Gwen told me this was her twelfth year at the show.", "type": "pronoun", "def": "used to point to a person or thing that is near you", "ex": "I like this blue cup.", "pl": "ten, ta, to" },
+          "bonus": { "word": "THIS", "line": "“Put this in your report,” said Gwen: “mine has 4,000 pieces, and hers has a hole.”", "type": "pronoun", "def": "used to point to a person or thing that is near you", "ex": "I like this blue cup.", "pl": "ten, ta, to" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "HIS": { "def": "Belonging to him.", "pl": "jego" },
             "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
-            "INK": { "def": "coloured liquid used for writing or printing", "pl": "atrament, tusz" },
+            "INK": { "def": "colored liquid used for writing or printing", "pl": "atrament, tusz" },
             "KIT": { "def": "a set of tools or equipment for a job", "pl": "zestaw, komplet" },
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "HINT": { "def": "A small piece of help or a clue.", "pl": "wskazówka, podpowiedź" },
             "KING": { "def": "the male ruler of a country", "pl": "król" },
             "SHIN": { "def": "the front part of your leg below the knee", "pl": "goleń" },
@@ -117,14 +117,14 @@
         },
         {
           "wheel": "ANERDOG",
-          "text": "Gwen said the {DRAGON}, a big animal with wings that breathes fire, on her square was {ORANGE}, and it looked fierce. She laughed and said there was no {DANGER}, no risk at all, that a plain bird would beat her square. On Friday evening she had sung with the choir at Longmead, while the church {ORGAN} played. She stayed the night at her sister's house.",
+          "text": "On Friday evening Hamish was in the church until eleven. The {ORGAN} was making a sound like a sick cow, and he and the pastor were lying under it with a flashlight. Somebody had put half an {ORANGE} in there. “I love this town,” said Hamish, “but in the week of the show I feel in {DANGER}.” On Gwen's quilt there is a green {DRAGON}. It has Edna's glasses. I'm not an art expert, but I think that's on purpose.",
           "words": {
             "DRAGON": { "type": "noun", "def": "a large animal in old stories that can breathe fire", "ex": "The boy drew a dragon with green wings.", "pl": "smok" },
-            "ORANGE": { "type": "adjective", "def": "a colour between red and yellow", "ex": "She wore an orange scarf to the market.", "pl": "pomarańczowy" },
+            "ORANGE": { "type": "adjective", "def": "a color between red and yellow", "ex": "She wore an orange scarf to the market.", "pl": "pomarańczowy" },
             "DANGER": { "type": "noun", "def": "a risk that something bad could happen", "ex": "There is danger on the icy road.", "pl": "niebezpieczeństwo, zagrożenie" },
             "ORGAN": { "type": "noun", "def": "a large musical instrument with keys and pipes, often in a church", "ex": "The organ played softly during the wedding.", "pl": "organy" }
           },
-          "bonus": { "word": "AGED", "line": "Her sister, aged eighty, said Gwen slept there all night.", "type": "adjective", "def": "having lived for a long time; old in years", "ex": "The aged dog slept by the fire.", "pl": "w wieku" },
+          "bonus": { "word": "AGED", "line": "The keys of the hall are on an iron ring, aged and heavy, and he never gives them to anyone.", "type": "adjective", "def": "having lived for a long time; old in years", "ex": "The aged dog slept by the fire.", "pl": "w wieku" },
           "extras": {
             "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -140,7 +140,7 @@
             "ONE": { "def": "The number 1.", "pl": "jeden" },
             "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
             "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
@@ -149,23 +149,23 @@
         },
         {
           "wheel": "SRHEADC",
-          "text": "Mrs Nolan, the choir leader, rang me from Longmead. She said that she {HEARD} Gwen sing in the choir until ten. To Agnes, the bird square was almost {SACRED}, holy and precious, to her. The wind {CHASED} a paper cup, running after it, across the green, and then we began a {SEARCH} of the hall.",
+          "text": "We made a big {SEARCH} of the hall: under the stage, in the piano, in the soup. A small dog {CHASED} me around the tables, because I had ham in my pocket. Then I {HEARD} Edna's voice from the last row. “It isn't about the cup,” she said. “That bird is {SACRED} to me. I put it in the middle so I could look at it every day. I should have kept it in a drawer.” She was turning her crooked little finger, round and round.",
           "words": {
             "SACRED": { "type": "adjective", "def": "very special and important to a person", "ex": "The old church was sacred to the village.", "pl": "święty, bardzo cenny" },
             "CHASED": { "type": "verb", "def": "moved quickly after something, as if to catch it", "ex": "The cat chased a mouse under the table.", "pl": "gonił, pędził za" },
             "SEARCH": { "type": "noun", "def": "a careful look in many places to find something", "ex": "The search for the lost cat took all morning.", "pl": "poszukiwanie, przeszukanie" },
             "HEARD": { "type": "verb", "def": "took in a sound with your ears", "ex": "I heard a loud bang last night.", "pl": "słyszała, usłyszała" }
           },
-          "bonus": { "word": "DASH", "line": "Gwen could not dash home, because the last bus had left at seven.", "type": "verb", "def": "to run or move quickly and suddenly", "ex": "We had to dash for the bus.", "pl": "pognać, pędzić" },
+          "bonus": { "word": "DASH", "line": "Halina made a quick dash to the kitchen, and she came back with a glass of water for Edna.", "type": "verb", "def": "to run or move quickly and suddenly", "ex": "We had to dash for the bus.", "pl": "pognać, pędzić" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
             "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
@@ -183,20 +183,20 @@
       ]
     },
     {
-      "intro": "It is Saturday evening, and Meadowby Hall smells of floor polish and warm bread. You are helping to set up the village dance. The frame where the bird square hung is empty in the corner. Hamish Gray, the caretaker, walks down the hall with a ring of keys on his belt. He has a kind voice and a tired smile. He shows you the stage, the kitchen and the side door, and he tells you about the old clock tower across the green. You feel safe here, with a cup of tea in your hands. Nothing needs to be rushed. You write down what he says in your logbook, one careful line at a time, while the lamps are lit.",
-      "cliffhanger": "The clock strikes eleven, and the green is still.",
-      "plate": {"title":"Stitches and Squares","text":"A second quilt now hangs on the right, and both quilts show their squares. The left quilt has four small squares, in two neat rows. The right quilt has two. Between them, the centre frame is still empty. The squares sit calmly against the cloth, and the wall now feels full, except for the one gap in the middle."},
+      "intro": "It is late on Saturday, and you have drunk four cups of tea with four different ladies. You know now that there are two kinds of quilts: the wrong kind, and hers. You asked everyone about the bird. Gwen says it was ugly. Hamish didn't notice it. Lottie says it made her sad, and she didn't know why. Only Halina asked you a question back. “How is Edna?” she said. “Is she sleeping?” Nobody else had asked that. You wrote it down, and you don't know yet if it's a clue or just kindness. It is a bit warmer outside. The church bell rings ten.",
+      "cliffhanger": "Lottie finally told me something useful. On Friday at 9:30 she saw a small light moving in the dark hall. “It wasn't in a hurry,” she said.",
+      "plate": {"title":"Two quilts","text":"There are two quilts on the wall now, one on the left and one on the right. They have neat little squares in clean rows. Between them is still the empty frame. You have started to look at the squares when nobody is watching. There is a house, a tree, a boat. Each of them is somebody's memory of something."},
       "pages": [
         {
           "wheel": "CNALDEG",
-          "text": "Hamish {GLANCED} at the wall clock while he talked. He had mopped the floor at eight on Friday, so it was {CLEAN} and had no thread on it. A {CANDLE} stood on the table for the {DANCE} that night, and he locked the main door.",
+          "text": "The floor was {CLEAN} on Friday at eight, Hamish swears. But on Saturday I found a thread there, pale blue and very old. I held it close to a {CANDLE} to see it better, and I burned my eyebrow. Next month there is a {DANCE} in the hall, and everybody was already fighting about the music. Halina was cleaning the tables. She {GLANCED} at the thread in my hand, only for a second, and then she looked away. She had gone white.",
           "words": {
             "GLANCED": { "type": "verb", "def": "looked at something quickly", "ex": "She glanced at her watch and smiled.", "pl": "rzucił okiem, zerknął" },
             "CANDLE": { "type": "noun", "def": "a stick of wax with a string in the middle that gives light when it burns", "ex": "We lit a candle in the dark kitchen.", "pl": "świeca" },
             "CLEAN": { "type": "adjective", "def": "without any dirt on it", "ex": "The plates are clean and dry.", "pl": "czysty" },
             "DANCE": { "type": "noun", "def": "an event where people move to music", "ex": "The school held a summer dance in the hall.", "pl": "taniec, potańcówka" }
           },
-          "bonus": { "word": "CAGED", "line": "His canary was caged and asleep when he left at eight.", "type": "adjective", "def": "kept inside a cage", "ex": "The bird stayed caged all day.", "pl": "w klatce" },
+          "bonus": { "word": "CAGED", "line": "Edna has lived in this town like a caged bird, said Lottie, ever since her father sent her away for a winter.", "type": "adjective", "def": "kept inside a cage", "ex": "The bird stayed caged all day.", "pl": "w klatce" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
@@ -214,21 +214,21 @@
             "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
             "LAND": { "def": "the ground; an area of earth", "pl": "ląd, ziemia" },
             "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
-            "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
             "LEAN": { "def": "to bend or tilt the body to one side", "pl": "pochylać się, chudy" },
             "LEND": { "def": "to give something to someone for a short time", "pl": "pożyczać" }
           }
         },
         {
           "wheel": "WECDNRO",
-          "text": "Hamish and the vicar mended the tower clock until eleven. The tower was {CROWNED}, with a small gold bird on top like a crown, that turned in the wind. The bell was so loud that it would {DROWN} out any sound. On Friday a {CROWD} had filled the hall, so I had to {WONDER}, to ask myself, who knew where the spare key was kept.",
+          "text": "There was a {CROWD} in front of the hall, and everybody wanted to see the hole. I turned on my siren to {DROWN} the noise. Lottie was sitting on a wall, {CROWNED} with a paper hat from the cake stand. She was at the school play with her grandson Ned until nine, and she walked home past the hall. “I {WONDER} what that girl sees in our little town,” she said, and she looked at Halina. “She could live anywhere. She only ever asks me about Edna.”",
           "words": {
             "CROWNED": { "type": "verb", "def": "having something placed on top, like a crown on a head", "ex": "The hill is crowned with a small wood.", "pl": "uwieńczony, ukoronowany" },
             "WONDER": { "type": "verb", "def": "to think about a question when you do not know the answer", "ex": "I wonder if the bus is late.", "pl": "zastanawiać się" },
             "DROWN": { "type": "verb", "def": "to cover a sound so that you cannot hear it", "ex": "The music drowned out their voices.", "pl": "zagłuszać" },
             "CROWD": { "type": "noun", "def": "a large group of people together in one place", "ex": "A crowd waited at the bus stop.", "pl": "tłum" }
           },
-          "bonus": { "word": "OWNER", "line": "The owner of the spare key was the hall committee, and only four people knew where it was.", "type": "noun", "def": "a person who has something that belongs to them", "ex": "She is the owner of a small blue car.", "pl": "właściciel" },
+          "bonus": { "word": "OWNER", "line": "The owner of the flower shop told me that Halina always buys blue ones, every Friday, and always for the hall.", "type": "noun", "def": "a person who has something that belongs to them", "ex": "She is the owner of a small blue car.", "pl": "właściciel" },
           "extras": {
             "COW": { "def": "a large farm animal that gives milk", "pl": "krowa" },
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
@@ -239,33 +239,33 @@
             "NOW": { "def": "At this time.", "pl": "teraz" },
             "ONE": { "def": "The number 1.", "pl": "jeden" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
             "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
             "CODE": { "def": "A secret way of writing.", "pl": "szyfr, kod" },
             "CONE": { "def": "a shape that is round at the bottom and pointed at the top", "pl": "stożek, rożek" },
             "CORD": { "def": "a long thin rope or string", "pl": "sznur, przewód" },
-            "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CORN": { "def": "a tall plant with yellow seeds that grow on a cob", "pl": "kukurydza" },
             "CREW": { "def": "a group of people who work together on a ship or film", "pl": "załoga, ekipa" }
           }
         },
         {
           "wheel": "ROIEDPV",
-          "text": "Ned filmed the quilts on Friday at five, and his {VIDEO} showed the bird corner coming loose. Halina liked to {PROVIDE} flowers at the hall every Friday, so she knew the spare key was under the green flowerpot. Nobody should have been in the hall during the {PERIOD} between eight and eleven. Mrs Penrose took great {PRIDE} in her bird square.",
+          "text": "Ned is eight, and he films everything. I offered to {PROVIDE} the ice cream, and he showed me his {VIDEO} from Friday afternoon. You can see the quilts, his foot, and then the quilts again. For a long {PERIOD}, almost four minutes, a woman is standing in front of the blue bird. She doesn't move. Edna walks past her, full of {PRIDE}, and says hello. The woman opens her mouth, and then she closes it again. It was Halina. But a lot of people looked at that bird.",
           "words": {
             "PROVIDE": { "type": "verb", "def": "to give something that someone needs", "ex": "The school will provide lunch for every child.", "pl": "dostarczać, zapewniać" },
             "PERIOD": { "type": "noun", "def": "a length of time", "ex": "There was a long period of rain in May.", "pl": "okres, czas" },
             "PRIDE": { "type": "noun", "def": "a good feeling you have about something you made or did", "ex": "She felt pride when her son won the race.", "pl": "duma" },
             "VIDEO": { "type": "noun", "def": "a moving picture recorded with a camera", "ex": "We watched a video of the wedding.", "pl": "nagranie wideo" }
           },
-          "bonus": { "word": "DIVE", "line": "Ned's film showed a pigeon making a quick dive through the open door.", "type": "noun", "def": "a quick jump head first into water or through the air", "ex": "The boy did a dive into the pool.", "pl": "skok, nurkowanie" },
+          "bonus": { "word": "DIVE", "line": "“I can dive from the big rock,” said Ned, “and I have a video of that, too, if you buy two ice creams.”", "type": "noun", "def": "a quick jump head first into water or through the air", "ex": "The boy did a dive into the pool.", "pl": "skok, nurkowanie" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DIP": { "def": "to put something briefly into a liquid", "pl": "zanurzać, maczać" },
             "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "DRIP": { "def": "A small drop of liquid that falls slowly.", "pl": "kropla, kapka" },
@@ -285,20 +285,20 @@
       ]
     },
     {
-      "intro": "You walk across the green on Sunday morning. The sun is low and soft, and the air smells of cut grass. The village hall has its doors open. The quilts wait on their frames for the judging at four o'clock, but the bird square is still missing. Lottie Spence waves at you from the cake stall. She has a tray of lemon cakes and a big smile. You sit down on the bench beside her and open your logbook. There is no hurry. The church bell rings once for the early service, and you take a slow breath. Whatever you find this morning, you can face it with a calm mind and a cup of tea.",
-      "cliffhanger": "A cottage curtain moves, then stays still.",
-      "plate": {"title":"The Kitchen and the Stage","text":"The kitchen door on the left has a round handle. On the right, a low wooden stage stands by the wall. In the middle of the floor is a small round table, with one cup on it. Everything in the hall is tidy and in its place, and the little table waits for guests."},
+      "intro": "You couldn't sleep, so it is still the same long night, and you are driving through town with the heater on. You think about what Edna said. An old blanket, and only half a bird. What happened to the other half? You asked her at ten, on the phone. There was a long silence. “I gave it away,” she said. “A long time ago. It was the only thing they let me give.” Then she said good night. You have known Edna all your life, and you had never heard that voice before. You park the car and turn off the lights.",
+      "cliffhanger": "In one house on the green the lamp was on until three. I could see a woman through the curtain. She was sewing, and she was crying.",
+      "plate": {"title":"One cup","text":"The hall is ready for the guests. There is a low stage by the wall, and a kitchen door on the left. In the middle of the floor stands a small round table with one cup on it. Edna drank her tea here on Friday. Halina washed all the other cups. She left this one."},
       "pages": [
         {
           "wheel": "ANCUIOT",
-          "text": "Lottie ran the cake {AUCTION} at the hall, and I helped her carry the boxes. On Friday she took her grandson Ned to school practice, where he wore a blue {TUNIC}. When Ned began to cry, she took {ACTION} and gave him a warm lemon cake. Before she left, she signed the register at nine, and I made a quick {COUNT} of the cakes.",
+          "text": "There will be an {AUCTION} on Sunday, and the money goes to the hospital. I wanted some {ACTION}, so I started to {COUNT} everything in the hall. 61 quilts, 212 chairs, 14 pairs of scissors. Halina came in with a tray. She was wearing a gray {TUNIC} over her dress, the kind that nurses wear. “I worked with babies for twenty years,” she told me. “In Chicago. The ones that nobody comes for.” She said it like someone who knows a lot about it.",
           "words": {
             "AUCTION": { "type": "noun", "def": "a sale where people offer money for things, and the highest offer wins", "ex": "The auction raised money for a new roof.", "pl": "aukcja, licytacja" },
             "TUNIC": { "type": "noun", "def": "a loose top that you wear over other clothes", "ex": "She put on a long white tunic for the play.", "pl": "tunika" },
             "ACTION": { "type": "noun", "def": "something you do to deal with a problem", "ex": "The teacher took quick action when the door stuck.", "pl": "działanie, interwencja" },
             "COUNT": { "type": "noun", "def": "the act of counting, or the total you get from counting", "ex": "The final count was twenty-six cakes.", "pl": "policzenie, liczba" }
           },
-          "bonus": { "word": "AUNT", "line": "Ned's Aunt Maud kept the register and wrote Lottie's name at nine.", "type": "noun", "def": "the sister of your mother or father, or the wife of your uncle", "ex": "My aunt sends a card every birthday.", "pl": "ciocia" },
+          "bonus": { "word": "AUNT", "line": "Edna had an aunt in Chicago, Lottie told me, and she stayed with her once, for one winter, when she was seventeen.", "type": "noun", "def": "the sister of your mother or father, or the wife of your uncle", "ex": "My aunt sends a card every birthday.", "pl": "ciocia" },
           "extras": {
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
@@ -310,7 +310,7 @@
             "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
             "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
             "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "COAT": { "def": "A piece of clothing with sleeves that you wear over other clothes outside.", "pl": "płaszcz" },
             "UNIT": { "def": "one single thing used as a measure", "pl": "jednostka" },
             "TONIC": { "def": "a clear fizzy drink with a slightly bitter taste", "pl": "woda tonikowa, tonik" },
@@ -323,14 +323,14 @@
         },
         {
           "wheel": "INOOTPR",
-          "text": "Lottie walked home across the green at half past nine, with a {PORTION} of cake for Ned's tea. A {TROOP} of children had only just left the school, so the path was noisy. There was no other {OPTION} but to keep walking, because Ned was tired and cold. Her apron had a bright flower {PRINT} on it, and from the green she saw a small torch light inside the hall.",
+          "text": "The girl scouts, a whole {TROOP} of them, were sleeping on the stage with their flashlights on. I got a double {PORTION} of potato salad for guarding them. Edna showed me the back of the quilt, where the old blanket still had a bit of its {PRINT}: small white stars on blue. “They were very popular,” she said. “In 1986.” I could wait until the show was over and let it all go away. That was one {OPTION}. I had a second plate and thought about it.",
           "words": {
             "PORTION": { "type": "noun", "def": "one part of food that is given to one person", "ex": "She ate a large portion of soup.", "pl": "porcja, kawałek" },
             "TROOP": { "type": "noun", "def": "a group of people, often children, who move together", "ex": "A troop of boys ran past the gate.", "pl": "gromada, grupa" },
             "OPTION": { "type": "noun", "def": "a thing that you can choose", "ex": "We have one option: wait for the bus.", "pl": "możliwość, wybór" },
             "PRINT": { "type": "noun", "def": "a pattern or picture printed on cloth", "ex": "The curtains had a print of small blue birds.", "pl": "wzór, nadruk" }
           },
-          "bonus": { "word": "TRIO", "line": "The light shone behind the middle one of a trio of windows.", "type": "noun", "def": "a group of three things or people", "ex": "A trio of cats slept on the step.", "pl": "trójka, trio" },
+          "bonus": { "word": "TRIO", "line": "The trio on the radio played something slow, and Edna said that she used to know a baby who liked it.", "type": "noun", "def": "a group of three things or people", "ex": "A trio of cats slept on the step.", "pl": "trójka, trio" },
           "extras": {
             "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
             "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
@@ -339,7 +339,7 @@
             "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
             "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
             "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "TIP": { "def": "a helpful hint, or the pointed end of something", "pl": "wskazówka, koniuszek" },
             "TOO": { "def": "also; more than needed", "pl": "też; zbyt" },
             "TOP": { "def": "the highest part of something", "pl": "szczyt, wierzch" },
@@ -356,14 +356,14 @@
         },
         {
           "wheel": "RELVSAE",
-          "text": "At the flower table I met Halina, who had brought {SEVERAL} jars of garden flowers. She came to Meadowby in spring, and she learned tiny stitches from her grandmother. When I asked about Friday night, she would not {REVEAL} much and changed the subject. Lottie laughed and said the tea ladies would {SLAVE} over the hot kettles all day. Soon Halina said she had to {LEAVE} early.",
+          "text": "You can {SLAVE} over a quilt for a year, and a judge looks at it for ten seconds. I asked {SEVERAL} ladies what they would do if they lost a square. “Kill,” they said. Edna had a different answer. “Some things {LEAVE}, and you can't run after them,” she said. “You don't know where they went. You sew, so your hands have something to do.” I think she wanted to {REVEAL} more, but Lottie came in, and nobody tells a secret in front of Lottie.",
           "words": {
             "SEVERAL": { "type": "determiner", "def": "more than two, but not a lot", "ex": "She has several new books on her shelf.", "pl": "kilka, kilku" },
             "REVEAL": { "type": "verb", "def": "to show or tell something that was secret", "ex": "The letter will reveal the truth.", "pl": "ujawnić, odsłonić" },
             "SLAVE": { "type": "verb", "def": "to work very hard for a long time", "ex": "He would slave in the garden all summer.", "pl": "harować, ciężko pracować" },
             "LEAVE": { "type": "verb", "def": "to go away from a place", "ex": "We must leave before the rain starts.", "pl": "wyjść, wyjechać, odejść" }
           },
-          "bonus": { "word": "EASE", "line": "She spoke with more ease about her grandmother than about the show.", "type": "noun", "def": "a feeling of being calm and not worried", "ex": "She answered the questions with ease.", "pl": "swoboda, łatwość" },
+          "bonus": { "word": "EASE", "line": "“She has a gift: people feel at ease with her,” they said about Halina at the hospital, when I called.", "type": "noun", "def": "a feeling of being calm and not worried", "ex": "She answered the questions with ease.", "pl": "swoboda, łatwość" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
@@ -390,20 +390,20 @@
       ]
     },
     {
-      "intro": "It is Sunday afternoon, and the light through the village hall windows is warm and slow. Outside on the green, the church is quiet, and the judges will come at four. You sit with your logbook open on your knees. Your notes are neat now, and the pieces are fitting together. Nobody in Meadowby is in real trouble, and the bird square was taken with care rather than anger. You only need to read your pages once more and think. The tea has gone cold, but you do not mind. Somewhere a dog barks, and then it is quiet again. You take a slow breath and feel calm. Soon you will know the answer, and then you can rest.",
-      "cliffhanger": "At three, the hall door opens, and someone small carries a parcel with a note.",
-      "plate": {"title":"A Light in the Cottage","text":"Through the high window, a small cottage now sits on the green. A lamp glows in one of its windows, warm and steady. Down on the floor, a pale thread lies in a loose curl, thin and easy to miss. Near the frames waits a small parcel, with a tiny bird square tucked on top. The picture is complete. Your notes now hold the last pieces."},
+      "intro": "It is Sunday, and the show opens at noon. The hall smells of coffee, cake and danger. Gwen is standing in front of her quilt like a soldier. The judges have arrived from Pittsburgh, and they are wearing white gloves. Edna's frame is still empty. She came anyway, in her good blue dress, and she is sitting in the last row. You have talked to everyone, and you have one thread, one light and one question that you don't want to ask. In your job you learn to look for money, or for hate. You have found neither. This case smells of something else.",
+      "cliffhanger": "There was a small package by the empty frame. On it was a note: “I'm sorry. I had to be sure. Please look at the hands of the person who made this.”",
+      "plate": {"title":"The package","text":"Through the high window you can see a small house on the green, with a lamp in it. A pale blue thread is lying on the floor. By the frame waits a little package, tied with string, and on top of it there is a bird. You look at the bird. It has two wings now."},
       "pages": [
         {
           "wheel": "AOPVLRE",
-          "text": "I read Mrs Penrose's pattern book, which shows the bird square in full. The bird was a {PLOVER}, and the border stitches did not {OVERLAP} neatly. Mrs Penrose had seen that the corner was weak, but she had no time to mend it. A square with a {POLAR} bear hung beside it, and any {LOVER} of birds would have noticed the gap.",
+          "text": "The judge had a big nose and thin legs, like a {PLOVER} on the beach, and he ran from quilt to quilt. It was a {POLAR} morning, and people came in with ice on their hats. “In a good quilt the edges {OVERLAP} just a little,” he explained to me, “so one piece can hold the other.” He is a great {LOVER} of blue. He stopped at Edna's empty frame and took off his hat. Nobody had told him anything. I liked him after that.",
           "words": {
             "PLOVER": { "type": "noun", "def": "a small bird that lives near water and runs along the mud", "ex": "A plover ran quickly along the edge of the pond.", "pl": "siewka (ptak)" },
             "OVERLAP": { "type": "verb", "def": "to lie partly on top of something, so that two parts cover the same space", "ex": "The roof tiles overlap, so the rain cannot get in.", "pl": "zachodzić na siebie, nakładać się" },
             "POLAR": { "type": "adjective", "def": "from the very cold north or south of the world", "ex": "A polar bear has thick white fur to keep it warm.", "pl": "polarny" },
             "LOVER": { "type": "noun", "def": "a person who likes something very much", "ex": "She is a lover of old books and quiet cafés.", "pl": "miłośnik" }
           },
-          "bonus": { "word": "OVAL", "line": "The border of the missing square was an OVAL, and I noted it.", "type": "adjective", "def": "shaped like an egg, long and round", "ex": "The pond was a long oval with reeds at each end.", "pl": "owalny" },
+          "bonus": { "word": "OVAL", "line": "There was an oval photo in Edna's bag, of a girl in a hospital bed, and the girl isn't smiling.", "type": "adjective", "def": "shaped like an egg, long and round", "ex": "The pond was a long oval with reeds at each end.", "pl": "owalny" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -414,7 +414,7 @@
             "LEAP": { "def": "To jump high or far.", "pl": "skakać, skok" },
             "ORAL": { "def": "Spoken, not written.", "pl": "ustny" },
             "OVER": { "def": "above something, or across from one side to the other", "pl": "nad, ponad" },
-            "PALE": { "def": "Light in colour; without much colour.", "pl": "blady, jasny" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
             "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
             "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
             "RAVE": { "def": "to talk with great enthusiasm; a big party with loud music", "pl": "zachwycać się; impreza" },
@@ -429,14 +429,14 @@
         },
         {
           "wheel": "PEECTRS",
-          "text": "At Halina's cottage, her neighbour said the lamp burned until three on Friday night. In her sewing basket lay the same pale blue silk thread. She felt shy among her {PEERS}, and she kept a {SECRET} she was afraid to share. I had {RESPECT} for her quiet work, so I tried to {STEER} the talk back to the quilts.",
+          "text": "“My {PEERS} don't like me, and that's fine,” said Edna. “But today they were kind. It was horrible.” Even Gwen came over and gave her a cookie, with {RESPECT} in her eyes. I tried to {STEER} our talk back to the blanket. “It's an old {SECRET},” said Edna, “and it isn't a pretty one. I was seventeen, and my father decided everything.” Then she looked across the room. Halina was putting blue flowers on the table, and her hands were shaking.",
           "words": {
             "PEERS": { "type": "noun", "def": "people who are the same age or have the same job as you", "ex": "She made friends with her school peers on the first day.", "pl": "rówieśnicy, koledzy" },
             "SECRET": { "type": "noun", "def": "something that only a few people know", "ex": "They kept the surprise party a secret from her.", "pl": "sekret, tajemnica" },
             "RESPECT": { "type": "noun", "def": "a good feeling about someone because of what they do", "ex": "She has great respect for her grandmother's skill.", "pl": "szacunek" },
             "STEER": { "type": "verb", "def": "to guide a conversation or a boat in a certain direction", "ex": "He tried to steer the boat away from the rocks.", "pl": "sterować, kierować" }
           },
-          "bonus": { "word": "STEP", "line": "On the last STEP of her path lay a scrap of the same blue thread.", "type": "noun", "def": "one flat part of stairs or a path that you put your foot on", "ex": "Mind the step at the front door, it is high.", "pl": "stopień" },
+          "bonus": { "word": "STEP", "line": "I was only one step away from the answer, and for once I didn't want to take it.", "type": "noun", "def": "one flat part of stairs or a path that you put your foot on", "ex": "Mind the step at the front door, it is high.", "pl": "stopień" },
           "extras": {
             "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
@@ -456,14 +456,14 @@
         },
         {
           "wheel": "SRHLEEP",
-          "text": "I sat in the hall and thought about the {HELPERS}, the people who gave their time to help with the quilts. Halina had little {SLEEP} on Friday night, and her eyes looked tired. On her table sat a silk cushion for pins, shaped like a {SPHERE}, a round ball, next to a reel of {SHEER}, very thin, pale blue silk. She had seen the loose corner on Friday. She did not want to hurt Mrs Penrose's pride, so she said nothing.",
+          "text": "The {HELPERS} were putting out the cakes, and Halina was one of them. She had dark rings around her eyes, like someone who didn't {SLEEP} at all. The curtain on the stage was so {SHEER} that I could see the scouts eating behind it. Over our heads hung a big {SPHERE} of colored glass, and it threw little blue spots on all the faces. One of them was on Edna. One was on Halina. They were both looking at the same empty frame.",
           "words": {
             "HELPERS": { "type": "noun", "def": "people who help with a job or an event", "ex": "The helpers carried the tables into the hall.", "pl": "pomocnicy" },
             "SLEEP": { "type": "verb", "def": "to rest with your eyes closed, usually at night", "ex": "Babies sleep for many hours each day.", "pl": "spać" },
             "SPHERE": { "type": "noun", "def": "a round shape like a ball", "ex": "The moon looks like a silver sphere in the sky.", "pl": "kula, sfera" },
             "SHEER": { "type": "adjective", "def": "very thin and light, so you can almost see through it", "ex": "She wore a sheer blue scarf over her coat.", "pl": "przezroczysty, bardzo cienki" }
           },
-          "bonus": { "word": "PEER", "line": "Halina told me she had never felt like a PEER of the other quilters.", "type": "noun", "def": "a person who is equal to you in age, rank or skill", "ex": "He was a peer of the best painters in the town.", "pl": "równy, rówieśnik" },
+          "bonus": { "word": "PEER", "line": "“I'm not a thief,” somebody said behind me, and when I turned around to peer into the dark, there was no one.", "type": "noun", "def": "a person who is equal to you in age, rank or skill", "ex": "He was a peer of the best painters in the town.", "pl": "równy, rówieśnik" },
           "extras": {
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
@@ -482,12 +482,13 @@
     }
   ],
   "glossary": {
-    "silk": { "type": "noun", "def": "a very soft, smooth cloth or thread", "pl": "jedwab" },
-    "quilter": { "type": "noun", "def": "a person who sews quilts, the warm covers made from layers of cloth", "pl": "osoba szyjąca pikowane kołdry (patchworki)" },
-    "caretaker": { "type": "noun", "def": "a person who looks after a building", "pl": "dozorca, konserwator" },
-    "newcomer": { "type": "noun", "def": "a person who has just arrived in a place", "pl": "nowo przybyły, nowa osoba" },
-    "vicar": { "type": "noun", "def": "a priest in a village church", "pl": "proboszcz, pastor" },
-    "rehearsal": { "type": "noun", "def": "a practice before a show", "pl": "próba (przedstawienia)" },
-    "committee": { "type": "noun", "def": "a small group that makes decisions for a club", "pl": "komitet" }
+    "quilt": { "type": "noun", "def": "A warm blanket made of many small pieces of cloth.", "pl": "narzuta patchworkowa" },
+    "quilting": { "type": "noun", "def": "Making quilts.", "pl": "szycie patchworków" },
+    "stitch": { "type": "noun", "def": "One small line of thread made with a needle.", "pl": "ścieg" },
+    "janitor": { "type": "noun", "def": "A person who cleans and takes care of a building.", "pl": "woźny, dozorca" },
+    "crooked": { "type": "adjective", "def": "Not straight.", "pl": "krzywy" },
+    "pattern": { "type": "noun", "def": "The plan or design of something you sew.", "pl": "wzór" },
+    "sew": { "type": "verb", "def": "To join cloth with a needle and thread.", "pl": "szyć" },
+    "sewed": { "type": "verb", "def": "Joined with a needle and thread.", "pl": "zszyła" }
   }
 }
