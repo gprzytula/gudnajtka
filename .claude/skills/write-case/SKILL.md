@@ -23,7 +23,7 @@ Tools (plain Node, no packages):
 
 ## Step 1: plan
 
-1. Pick a setting not used yet (see `cases/index.json`; ideas: night train, greenhouse, museum, ferry, observatory, bakery, theatre, canal boat, mountain hut, orchard). Gentle stakes, nobody hurt, a kind or proud reason.
+1. Pick a setting not used yet (see `cases/index.json`; ideas: night train, greenhouse, museum, ferry, observatory, bakery, theatre, canal boat, mountain hut, orchard). A real crime, a selfish motive and one fair twist (story rules in `docs/WRITING-CASES.md`).
 2. `node tools/wordkit.mjs plan --seed N` (and `--json > drafts/<id>/wheels.json` for the one you keep). Swap single words from the `[alt]` list if a word does not fit the story; if you swap, edit `wheels.json` too (it is the machine-readable record). Keep the average at or above the printed target when you can.
 3. Write `drafts/<id>/case.json`: `{ "id", "title", "suspects": [4 x { id, name, line }], "solution": { "suspect", "text" } }`, plain B1 English.
 4. Write `drafts/<id>/plan.md`. It starts with the **story bible**, which every night agent must follow:
@@ -59,7 +59,7 @@ Each case has a picture that grows by one layer per page (DESIGN.md section 9); 
 4. Run `node tools/add-plate.mjs <id>` to join the captions and the index entry, then `node tools/check-cases.mjs` and `node tools/wordkit.mjs rare cases/<id>.json`.
 5. **Look at it.** Open `tools/plate-sheet.html` for the picture (check that buildings have bodies under their roofs, nothing floats, the culprit's secret is not shown too early), then play the Plate screen at 375x812 for night 1 and night 5.
 
-**Short demo case:** a case may have 1 to 5 nights (the checker accepts it). The first case, `demo` ("The Garden Cup"), has 1 night, 3 pages, 3 suspects' worth of clues and a 3-layer picture (so 1 layer per page and one caption). Use it as the model if a short case is ever wanted again. A short case is exempt from the rising-difficulty WARN, but its words still follow the 10-case reuse gap, so plan its wheels with `wordkit plan` like any other case.
+**Short demo case:** a case may have 1 to 5 nights (the checker accepts it). The first case, `demo` ("The Pumpkin Cup"), has 1 night, 3 pages, 3 suspects' worth of clues and a 3-layer picture (so 1 layer per page and one caption). Use it as the model if a short case is ever wanted again. A short case is exempt from the rising-difficulty WARN, but its words still follow the 10-case reuse gap, so plan its wheels with `wordkit plan` like any other case.
 
 ## Step 4: release
 

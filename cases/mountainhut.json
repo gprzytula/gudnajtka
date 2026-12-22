@@ -1,32 +1,32 @@
 {
   "id": "mountainhut",
-  "title": "The Hut Guest Book",
+  "title": "The Cabin Guest Book",
   "suspects": [
-    { "id": "anka", "name": "Anka Wolska", "line": "A young photographer who loves old pictures." },
-    { "id": "henrik", "name": "Henrik Dahl", "line": "A retired writer with a sore knee and a loud laugh." },
-    { "id": "lucia", "name": "Lucia Moreno", "line": "A nurse who knows the winter paths well." },
-    { "id": "stefan", "name": "Stefan Lindt", "line": "A quiet man who has visited the hut every autumn for twenty years." }
+    { "id": "anka", "name": "Anka Wolska", "line": "A photographer, who offered Hilde $500 for the book." },
+    { "id": "henrik", "name": "Henrik Dahl", "line": "A writer with no new ideas, who reads other people's diaries." },
+    { "id": "lucia", "name": "Lucia Moreno", "line": "A nurse, who knows the mountain well and wanted to leave before sunrise." },
+    { "id": "stefan", "name": "Stefan Lindt", "line": "A quiet man, who has come here every fall for twenty years and always eats soup." }
   ],
   "solution": {
     "suspect": "stefan",
-    "text": "Stefan Lindt took the guest book. He is shy, and in twenty years he never wrote more than his name in the book. This was Hilde's twentieth winter at the hut, and he wanted to thank her, but not in front of people. He is a retired tailor, so he also sewed the loose spine of the book with strong blue thread. Hilde gave him a candle on Friday, and he slept alone in the little room next to the drying room. The warm iron stove, the candle stub, the blue ink bottle top, the thread and the smell of wax were all in the drying room, and his thumb was blue. The others are cleared. Anka's camera shows her asleep in a chair on the landing from midnight until seven, so she could not pass the stairs. Henrik was on the radio with Dario at the valley depot from five until half past six, and the radio log shows it. Lucia stayed in the kitchen with her dough, and her floury hands left no white prints near the shelf. At breakfast, Stefan put the book on the table, red in the face. Hilde read his page and cried a little, and everyone clapped."
+    "text": "Stefan took the guest book, because it was the only witness.\n\nTwenty years ago two friends came to this cabin. They had a tailor shop together in Denver, called Lindt and Moss. In the evening both of them signed the guest book. In the morning only Stefan went home. He told everybody that Peter Moss had moved to Mexico with the money.\n\nPeter was under the ice, a mile from the cabin. Stefan pushed him. Then he came back every fall for twenty years, always alone. Hilde thought he loved the mountains. He was only checking the ice.\n\nThis summer was very hot, and the ice melted. On Friday the radio said that hikers had found an old boot. So that night Stefan took the book to the warm drying room. He cut out the page with two names on it, and then he sewed the book together again. He is a good tailor. You can hardly see it.\n\nBut Hilde writes a number on every page, and one number was missing.\n\nAnka was asleep, and her own camera filmed it. Henrik was talking on the radio. Lucia was making bread, and her hands were white with flour.\n\n“I only wanted to repair it for Hilde,” said Stefan.\n\nThe boot had a label inside. Good tailors always put their name in things. It said: Lindt and Moss."
   },
   "nights": [
     {
-      "intro": "Three days of snow have covered the hut, high in the mountains above the village of Brenn. You are the fifth guest here, and you arrived before the path closed. Hilde Moser, the warden, has kept this hut for twenty winters. She gives you hot soup, and her grey cat, Mimi, sleeps by the stove. The other guests are still asleep. On the shelf by the front door sits the old guest book, with its blue cloth cover and twenty years of names. Nobody can leave today. The stove is warm, and the hut is safe.",
-      "cliffhanger": "Upstairs, a floorboard creaks, and then everything is quiet.",
-      "plate": {"title":"The hut in the snow","text":"The hut stands alone under the snowy mountains. Its one window glows warm and yellow. Around it, the white ground and the dark peaks stay quiet and still. Inside, a stove is burning, and the guest book is missing from its shelf. Nobody can leave while the path stays closed. Everything here is calm, and the hut waits patiently in the cold."},
+      "intro": "You are a park ranger in Colorado, and you came up to the mountain cabin to check the roof. It was going to take one hour. Then the snow came, and the path closed behind you. So now you are here with the owner, Hilde, and her four guests. There is soup, there is a stove, and there is one bathroom. On Saturday morning Hilde came to you with a pale face. Her guest book is gone. Everybody who slept here in thirty years has signed it. “It's only an old book,” says one of the guests. That is exactly what worries you.",
+      "cliffhanger": "There was one more thing on the empty shelf: a tiny piece of blue thread.",
+      "plate": {"title":"The cabin","text":"The cabin stands alone under the white mountains, with one yellow window. The path is closed, and the next house is six miles away. Inside, a stove is burning, and five people are looking at each other over their soup. Nobody can leave until the snow stops. It is very cozy, if you don't think about it."},
       "pages": [
         {
           "wheel": "ELMSPU",
-          "text": "I woke at six, and the snow had finally stopped. Smoke rose in thick {PLUMES} from the chimney, and I felt my {PULSE} slow. Far below, the village of Brenn lay quiet, and all the guests were still asleep. A {SLUMP}, a heavy fall, of snow slid off the roof with a soft sound. In summer the {MULES} carry food up, but now they stay in the valley.",
+          "text": "Two {MULES} carry the food up to the cabin every week, and they are the only ones here who know what they're doing. On Saturday morning a big {SLUMP} of snow fell from the mountain and closed the path. White {PLUMES} of snow rose over the trees like smoke. My {PULSE} went up to 140. “We are six people now,” I told Hilde. “How much soup do you have?” She said, “Enough for a month.” She smiled. Nobody else did.",
           "words": {
             "PLUMES": { "type": "noun", "def": "A large cloud of smoke or steam that rises up.", "ex": "A plume of dust rose behind the car.", "pl": "kłąb, smuga" },
             "PULSE": { "type": "noun", "def": "The regular beat you can feel in your wrist, from your heart.", "ex": "The nurse checked the pulse in my wrist.", "pl": "puls, tętno" },
             "SLUMP": { "type": "noun", "def": "A heavy mass of snow or earth that falls down all at once.", "ex": "A slump of mud blocked the road after the rain.", "pl": "zsuw, osunięcie" },
             "MULES": { "type": "noun", "def": "Strong animals, a cross between a horse and a donkey, used to carry things.", "ex": "The farmer used two mules to carry the heavy sacks.", "pl": "muły" }
           },
-          "bonus": { "word": "PLUS", "line": "Five guests were in the hut, plus Hilde and the cat, and nobody could leave in the snow.", "type": "preposition", "def": "In addition to; as well as.", "ex": "We bought bread, plus some milk for the tea.", "pl": "oprócz, a także" },
+          "bonus": { "word": "PLUS", "line": "In the cabin there is a stove, a radio, plus one bathroom for everybody.", "type": "preposition", "def": "In addition to; as well as.", "ex": "We bought bread, plus some milk for the tea.", "pl": "oprócz, a także" },
           "extras": {
             "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
             "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
@@ -37,14 +37,14 @@
         },
         {
           "wheel": "CTRSUK",
-          "text": "The clock {STRUCK} six, with six loud bells, while I was making breakfast. I checked the front door, and it was still bolted from the inside. The cat {TUCKS} her paws under her and watches the stove. The path to the village is still closed, so the supply {TRUCK} waits below in Brenn. I cut the {CRUST} off yesterday's bread for breakfast.",
+          "text": "The clock {STRUCK} seven, and Hilde cut the bread. The {CRUST} was so hard that Henrik lost a tooth. Every evening she takes the big blue book, writes the date and {TUCKS} the pen behind her ear. But that morning the shelf was empty. “Who takes a guest book?” she asked. “You can't sell it, and you can't eat it.” Down in the village a {TRUCK} was waiting with the rescue team, but they couldn't come up. I was the only police here, and I'm mostly for bears.",
           "words": {
             "STRUCK": { "type": "verb", "def": "Past tense of strike: when a clock made its sound for the hour.", "ex": "The bell struck nine in the town square.", "pl": "wybił, wybiła" },
             "TUCKS": { "type": "verb", "def": "Pushes the end of something into a small, neat place.", "ex": "She tucks the blanket around the baby.", "pl": "podwija, podkłada" },
             "TRUCK": { "type": "noun", "def": "A large vehicle that carries heavy goods on the road.", "ex": "The truck carried bricks to the building site.", "pl": "ciężarówka, samochód ciężarowy" },
             "CRUST": { "type": "noun", "def": "The hard, brown outside part of bread.", "ex": "I like the crust of fresh bread with butter.", "pl": "skórka, skorupa" }
           },
-          "bonus": { "word": "RUST", "line": "The old bolt had a little rust, but it was still shut from the inside, so nobody left in the night.", "type": "noun", "def": "A reddish-brown coating that forms on old iron when it gets wet.", "ex": "The old gate had rust on its hinges.", "pl": "rdza" },
+          "bonus": { "word": "RUST", "line": "There was rust on the old lock of the front door, so nobody came in from outside that night.", "type": "noun", "def": "A reddish-brown coating that forms on old iron when it gets wet.", "ex": "The old gate had rust on its hinges.", "pl": "rdza" },
           "extras": {
             "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
             "TUSK": { "def": "a long pointed tooth of an elephant or walrus", "pl": "kieł" },
@@ -54,14 +54,14 @@
         },
         {
           "wheel": "LATOIR",
-          "text": "At five o'clock I checked the stove and saw the guest book on the shelf by the front door. At half past six it was gone, so I made a quick search of the room, a {TRIAL} before the real search. My blue coat, made by the village {TAILOR} in Brenn, hangs right beside that shelf. With so few guests, the {RATIO}, such as two people to ten beds, of people to beds is low, and I know everyone. Then I put the hard morning {TOIL} of carrying wood and water aside.",
+          "text": "Stefan has a small shop in Denver. He is a {TAILOR}, so he looked at my uniform, and I saw pain in his face. “It takes years of {TOIL} to learn this job,” he said, and he offered to fix my pocket. Henrik was cooking that day, as a {TRIAL}, and it was the first and the last time. The {RATIO} of salt to potatoes was one to one. Lucia was packing her bag by the door. “I have to go down before sunrise,” she said. Nobody could go anywhere.",
           "words": {
             "TAILOR": { "type": "noun", "def": "A person whose job is to make clothes, such as coats and suits.", "ex": "My uncle is a tailor who makes suits.", "pl": "krawiec, krawcowa" },
             "TRIAL": { "type": "noun", "def": "A short try or test, done to see what happens.", "ex": "We made a trial run of the new bus route.", "pl": "próba, test" },
             "RATIO": { "type": "noun", "def": "How many of one thing there are compared to another.", "ex": "The ratio of girls to boys in the class is two to one.", "pl": "stosunek, proporcja" },
             "TOIL": { "type": "noun", "def": "Hard work that takes a lot of time and effort.", "ex": "After a day of toil in the fields, he slept well.", "pl": "harówka, trud" }
           },
-          "bonus": { "word": "RIOT", "line": "The shelf still held a riot of colourful postcards and pencils, but only the blue book was gone.", "type": "noun", "def": "A lot of different bright things, all mixed together.", "ex": "The garden was a riot of red and yellow flowers.", "pl": "feeria, mieszanina" },
+          "bonus": { "word": "RIOT", "line": "When Hilde told them about the soup, there was almost a riot.", "type": "noun", "def": "A lot of different bright things, all mixed together.", "ex": "The garden was a riot of red and yellow flowers.", "pl": "feeria, mieszanina" },
           "extras": {
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -84,20 +84,20 @@
       ]
     },
     {
-      "intro": "The snow has stopped, and the hut is quiet this morning. You sit at the big table with a cup of hot tea. Hilde sits across from you with a pencil and a clean sheet of paper. She wants your help to think clearly about the missing book. Four other guests were here last night, and each one had a reason to want the old blue book. Hilde writes down what she knows about each of them, one by one. Nobody is rushed. The stove ticks softly, and the cat sleeps on a chair near the window. Slowly, you begin to make a list. You feel calm and ready to listen, and the morning is warm and slow.",
-      "cliffhanger": "Near the window, Stefan sits very still, and he does not look up.",
-      "plate": {"title":"Smoke from the chimney","text":"Smoke rises straight up from the chimney into the still air. Dark fir trees stand on each side of the hut. The wooden door is shut, and a small lamp glows at the window. Four guests slept here last night, and each one had a reason to want the old blue book. The morning is cold, calm and slow."},
+      "intro": "It is the second evening in the cabin. You have learned that Henrik laughs in his sleep, and that the bathroom door doesn't lock. The radio works for one hour in the morning. On Friday it said that hikers had found an old boot in the ice, not far from here. It happens. The ice is melting everywhere, and it gives things back. After the news somebody turned the radio off, and Hilde can't remember who. Now you sit by the stove with a cup of hot wine and think about the night from Friday to Saturday. The snow is still falling, softly, on everything.",
+      "cliffhanger": "“The book was here at midnight,” said Hilde. “I put it on the shelf myself, after the news about the boot.”",
+      "plate": {"title":"Four guests","text":"Smoke goes straight up into the cold air. Dark trees stand on both sides of the cabin, and they don't move at all. The door is shut. Four guests are sleeping here, or saying that they are sleeping. Each one of them has a reason to want an old blue book. One of them has a very good one."},
       "pages": [
         {
           "wheel": "HLIFTSG",
-          "text": "Anka Wolska, a young photographer from Poland, came down from the loft this morning. She wants to photograph the old drawing on page 12. Last night she turned off the {LIGHTS} and climbed the steep {FLIGHT} to bed. Hilde's night {SHIFT} at the stove had ended, and Mimi the cat {FIGHTS}, in play, with a ball of wool.",
+          "text": "Anka is a photographer, and she works the night {SHIFT} at a hospital, so she can't sleep when it's dark. On Friday she took her camera and went up one {FLIGHT} of stairs. She wanted to film the northern {LIGHTS}. She sat down in the chair at the top and pressed the button. Then she fell asleep. The camera filmed her from midnight until seven. It's the most boring movie I have ever seen, and I watched it twice. In minute 212 she {FIGHTS} with a blanket and loses.",
           "words": {
             "LIGHTS": { "type": "noun", "def": "Lamps or electric lamps that give light in a room.", "ex": "Please turn off the lights when you leave the room.", "pl": "światła, lampy" },
             "FLIGHT": { "type": "noun", "def": "A set of stairs between one floor and the next.", "ex": "The old house has a steep flight of stairs.", "pl": "bieg schodów" },
             "SHIFT": { "type": "noun", "def": "A period of time when a person works, for example at night.", "ex": "She works the morning shift at the hospital.", "pl": "zmiana, dyżur" },
             "FIGHTS": { "type": "verb", "def": "Struggles or pushes against something or someone, often in play or in anger.", "ex": "The puppy fights with its toy all morning.", "pl": "walczy, szamocze się" }
           },
-          "bonus": { "word": "GIFT", "line": "Anka brought a gift for the hut, a photo of the hut at dawn, and she asked Hilde if she could copy page 12.", "type": "noun", "def": "Something you give to another person, for example on a special day.", "ex": "She gave her friend a gift for her birthday.", "pl": "prezent, dar" },
+          "bonus": { "word": "GIFT", "line": "Anka wanted to buy the book as a gift for her mother, who once signed it, too.", "type": "noun", "def": "Something you give to another person, for example on a special day.", "ex": "She gave her friend a gift for her birthday.", "pl": "prezent, dar" },
           "extras": {
             "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
             "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
@@ -118,14 +118,14 @@
         },
         {
           "wheel": "EWSRRTI",
-          "text": "Henrik Dahl sat at the table with a cold coffee and his stick. He told me that he still {WRITES} books about mountain walks. He was a retired travel writer. His knee was very sore, and the sun was coming up in the east, so the hills in the {WEST} were still dark. Hilde was {WISER}, with more sense, than to ask him straight out about the book. He tapped his big watch on his {WRIST} and laughed loudly.",
+          "text": "Henrik {WRITES} novels about murders, but the last one was in 2009. “I read the guest book for ideas,” he said. “People are so stupid, it's wonderful.” He looks out of the {WEST} window every evening, watches the sun go down, and drinks. “With every glass I get {WISER},” he told me. He broke his {WRIST} last winter, so he can't sew or carry anything. From five to six thirty he was talking on the radio. The rescue team told me. They asked me to take the radio away from him.",
           "words": {
             "WRITES": { "type": "verb", "def": "Puts words on paper or a screen to make a book, letter or story.", "ex": "She writes a letter to her grandmother every week.", "pl": "pisze" },
             "WEST": { "type": "noun", "def": "The direction where the sun goes down.", "ex": "The sun sets in the west.", "pl": "zachód" },
             "WISER": { "type": "adjective", "def": "More sensible, and better at judging what is right.", "ex": "The wiser choice was to wait until morning.", "pl": "mądrzejszy, rozsądniejszy" },
             "WRIST": { "type": "noun", "def": "The part of your arm between your hand and your lower arm.", "ex": "She wears a red bracelet on her wrist.", "pl": "nadgarstek" }
           },
-          "bonus": { "word": "WIRE", "line": "Henrik said that in 1998 he wrote a rude joke about the coffee, which he said was as thin as wire.", "type": "noun", "def": "A long thin piece of metal, like a string.", "ex": "The fence was made of wire.", "pl": "drut" },
+          "bonus": { "word": "WIRE", "line": "A wire goes from the radio to the roof, and Henrik uses it to dry his socks.", "type": "noun", "def": "A long thin piece of metal, like a string.", "ex": "The fence was made of wire.", "pl": "drut" },
           "extras": {
             "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
             "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
@@ -147,14 +147,14 @@
         },
         {
           "wheel": "ERINEST",
-          "text": "Lucia Moreno was a nurse from the city, and she knew the winter paths well. She wanted to {INSERT} a new route card into the guest book, because the old notes were wrong. The thermometer by the door showed minus fifteen, a number in the {TEENS}, and the {ENTIRE} valley was white. She told me she {RENTS} a small flat in the city, but she was happy to stay here.",
+          "text": "The temperature was in the {TEENS}, minus fourteen, and my beard froze on the way to the wood. The {ENTIRE} cabin has only one good stove, and people sit around it like cats. Hilde {RENTS} the place from the state for one dollar a year. “I never lost anything in thirty years,” she said. “One year somebody had to {INSERT} a new page, because a goat ate the old one. I wrote the number on it, of course. I number every page.”",
           "words": {
             "INSERT": { "type": "verb", "def": "To put something inside something else.", "ex": "Please insert the card into the slot.", "pl": "włożyć, wsunąć" },
             "TEENS": { "type": "noun", "def": "The numbers from 13 to 19. Here: a temperature a little below minus ten.", "ex": "She was in her teens when she first went skiing.", "pl": "kilkanaście, lata nastoletnie" },
             "ENTIRE": { "type": "adjective", "def": "Whole; with nothing left out.", "ex": "We ate the entire cake before dinner.", "pl": "cały, całkowity" },
             "RENTS": { "type": "verb", "def": "Pays money to use a flat or house that belongs to someone else.", "ex": "My brother rents a room near the river.", "pl": "wynajmuje" }
           },
-          "bonus": { "word": "NEST", "line": "Lucia slept in the spare bed in Hilde's room, in a nest of blankets.", "type": "noun", "def": "A home that a bird makes for its eggs and young.", "ex": "We found a small nest in the old tree.", "pl": "gniazdo" },
+          "bonus": { "word": "NEST", "line": "A bird had made its nest on top of the shelf, and it was the only witness.", "type": "noun", "def": "A home that a bird makes for its eggs and young.", "ex": "We found a small nest in the old tree.", "pl": "gniazdo" },
           "extras": {
             "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
@@ -163,7 +163,7 @@
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
             "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
             "SENT": { "def": "Past tense of send: made something go to someone.", "pl": "wysłał, wysłała" },
@@ -178,26 +178,26 @@
       ]
     },
     {
-      "intro": "More snow falls on the hut, soft and slow. The wind is quiet, and the stove ticks in the main room. You sit with Hilde near the warm iron stove, and she pours you more tea. The guests talk in low voices about old walks and old winters. Hilde looks at each face, and she thinks about the missing book. Two of the guests are soon cleared by small facts. One quiet man in the corner says very little. You listen, and you wait. The light in the windows goes grey and then blue. It is a calm evening, and there is no hurry.",
-      "cliffhanger": "In the drying room, a faint smell of candle wax hangs in the air.",
-      "plate": {"title":"Stars over the steps","text":"A pale moon and small stars come out over the snow. The stone steps by the door are blocked by a rope, because the ice is dangerous. A rough track runs down the hill towards the valley and the village. Two guests have now been cleared. The evening is quiet, and the hut sleeps under the stars."},
+      "intro": "It is the third evening, and the soup is the same. You have started to talk to people one by one, in the little room with the skis. Everybody is polite, and everybody wants to go home. It is a funny thing about guest books. People write in them without thinking: a name, a date, a small joke about the weather. Then they forget it. But the book remembers. It knows who was here, and when, and who they were with. You look at the empty shelf and drink your tea. Outside, the moon is coming up over the snow, very bright and very cold.",
+      "cliffhanger": "“Stefan? He's an angel,” said Hilde. “Twenty years, always alone. Only the first time he came with a friend.”",
+      "plate": {"title":"The closed steps","text":"There is a pale moon over the snow, and a few stars. The stone steps by the door have a rope across them, because of the ice. A path goes down the hill to the village, but you can't see it anymore. Two of the guests now have a good story for that night. The other two are playing cards."},
       "pages": [
         {
           "wheel": "UDERPOC",
-          "text": "Stefan Lindt was a shy man, and he had come every autumn for twenty years. He slept alone in the little room next to the drying room. I {POURED} him tea, and he smiled and said very little. He was {PROUD} of his old walking stick, and he could {PRODUCE} a small apple from his bag. That day the steps by the door were {ROPED} off because of ice.",
+          "text": "Hilde {POURED} me some hot wine. She is {PROUD} of her book, and she told me about the famous people in it: one senator, two actors and a man who later went to prison. “I can remember everybody,” she said. The stone steps outside were {ROPED} off, because of the ice, so nobody used the front door. I asked the guests to {PRODUCE} their bags and open them. I found eleven pairs of socks, a sewing kit, a wet novel and one very old sandwich.",
           "words": {
             "POURED": { "type": "verb", "def": "Past tense of pour: made a liquid flow out of a pot or a bottle.", "ex": "He poured milk into my glass.", "pl": "nalał, nalała" },
             "PROUD": { "type": "adjective", "def": "Happy and pleased about something you have or have done.", "ex": "She is proud of her garden.", "pl": "dumny" },
             "PRODUCE": { "type": "verb", "def": "To make something appear or bring it out.", "ex": "The man can produce a coin from behind your ear.", "pl": "wydobyć, wyczarować" },
             "ROPED": { "type": "verb", "def": "Closed with a rope so that people cannot go there.", "ex": "The wet floor was roped off.", "pl": "odgrodzony liną" }
           },
-          "bonus": { "word": "CROP", "line": "Stefan brought a crop of apples each year, but in twenty autumns he never wrote more than his name in the book.", "type": "noun", "def": "A plant that a farmer grows, or the amount picked at one time.", "ex": "This year the farmer had a big crop of potatoes.", "pl": "plon, zbiory" },
+          "bonus": { "word": "CROP", "line": "The best crop of potatoes this year went into the soup, and so did the rest.", "type": "noun", "def": "A plant that a farmer grows, or the amount picked at one time.", "ex": "This year the farmer had a big crop of potatoes.", "pl": "plon, zbiory" },
           "extras": {
             "OUR": { "def": "belonging to us", "pl": "nasz" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "CODE": { "def": "A secret way of writing.", "pl": "szyfr, kod" },
-            "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
             "RODE": { "def": "Past tense of ride.", "pl": "jechał, jechała" },
             "RUDE": { "def": "not polite; impolite", "pl": "niegrzeczny" },
@@ -213,14 +213,14 @@
         },
         {
           "wheel": "FDNSTOE",
-          "text": "Anka showed me her camera. Her {FONDEST} wish was to photograph the night sky. Her camera took one picture every ten minutes, from midnight to seven. Each picture showed her asleep in a chair on the landing, the only way down from the loft. She also made posters, and she loved old {FONTS}, the shapes of printed letters. She {OFTEN} woke cold, and snow can {SOFTEN} every sound.",
+          "text": "It is Hilde's {FONDEST} wish to put the whole book on the internet. “Next week my nephew will come and scan it,” she said on Friday at dinner. “Every page, for the whole world!” Everybody clapped, except one person, who dropped a spoon. I tried to {SOFTEN} my bread in the soup. “How {OFTEN} do you look at the old pages?” I asked her. “Never,” she said. The computer people already asked her about colors and {FONTS}. She likes the letters with little feet.",
           "words": {
             "FONDEST": { "type": "adjective", "def": "Most strongly wished for; most loved.", "ex": "His fondest dream is to sail around the world.", "pl": "najdroższy, najmilszy" },
             "FONTS": { "type": "noun", "def": "Different styles of letters used in printing or on a computer.", "ex": "This poster uses three different fonts.", "pl": "czcionki, kroje pisma" },
             "OFTEN": { "type": "adverb", "def": "Many times; again and again.", "ex": "We often walk in the park on Sundays.", "pl": "często" },
             "SOFTEN": { "type": "verb", "def": "To make something softer or quieter.", "ex": "A thick carpet can soften the sound of steps.", "pl": "złagodzić, wyciszyć" }
           },
-          "bonus": { "word": "TOES", "line": "Her toes were cold on the landing, so she wore two pairs of socks and slept in the chair.", "type": "noun", "def": "The five small parts at the end of your foot.", "ex": "The baby has tiny toes.", "pl": "palce u nóg" },
+          "bonus": { "word": "TOES", "line": "My toes were so cold that I counted them, and I got a different number each time.", "type": "noun", "def": "The five small parts at the end of your foot.", "ex": "The baby has tiny toes.", "pl": "palce u nóg" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DOT": { "def": "A very small round mark.", "pl": "kropka" },
@@ -245,14 +245,14 @@
         },
         {
           "wheel": "IDSTEOP",
-          "text": "The radio log showed that Henrik spoke to his friend Dario from five until half past six. Dario works at the rescue {DEPOT} in the valley. They talked about the forecast and the deep {DEPOSIT} of new snow on the pass. Henrik {POSED} many questions about the weather. Even with his sore knee, he moved to the radio with calm {POISE}, standing straight and sure.",
+          "text": "I called the rescue team at the {DEPOT} in the valley. “What about that boot?” I asked. It was a good one, they said, made by hand, twenty years old. There was a white {DEPOSIT} of salt on it, from the ice. There was more under the ice, but the snow had stopped their work. At dinner I {POSED} a question to everyone: “Did anybody know a person who got lost up here?” They all looked surprised. Stefan ate his soup with perfect {POISE}, and he didn't lose one drop.",
           "words": {
             "DEPOT": { "type": "noun", "def": "A place where supplies or rescue teams are kept.", "ex": "The bus goes back to the depot at night.", "pl": "baza, skład" },
             "DEPOSIT": { "type": "noun", "def": "A layer of something that has been left in a place.", "ex": "A deposit of mud lay on the road after the flood.", "pl": "warstwa, osad" },
             "POSED": { "type": "verb", "def": "Past tense of pose: asked a question.", "ex": "The child posed a hard question to her teacher.", "pl": "zadał, postawił (pytanie)" },
             "POISE": { "type": "noun", "def": "A calm and steady way of moving or behaving.", "ex": "She walked across the stage with poise.", "pl": "opanowanie, wdzięk" }
           },
-          "bonus": { "word": "DOSE", "line": "Henrik drank a strong dose of coffee to stay awake for the call.", "type": "noun", "def": "An amount of medicine or of a drink that you take at one time.", "ex": "The doctor told him to take one dose each morning.", "pl": "dawka" },
+          "bonus": { "word": "DOSE", "line": "Lucia gave him a small dose of something for his stomach, because he hadn't slept.", "type": "noun", "def": "An amount of medicine or of a drink that you take at one time.", "ex": "The doctor told him to take one dose each morning.", "pl": "dawka" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DIP": { "def": "to put something briefly into a liquid", "pl": "zanurzać, maczać" },
@@ -276,20 +276,20 @@
       ]
     },
     {
-      "intro": "The snow has stopped, and the hut is quiet in the late afternoon light. You sit near the iron stove with a cup of tea. Hilde moves slowly between the kitchen and the main room, calm and kind. Anka and Henrik have been cleared, and that makes you feel lighter. Lucia is busy with her baking. Stefan sits by the window and says little. You look at the shelf by the front door, where the blue cover of the book is missing. Hilde hopes the book will turn up soon. You trust her, and you feel settled.",
-      "cliffhanger": "On a shelf in the drying room, something small and bright catches the light.",
-      "plate": {"title":"The drying room","text":"A small drying room sits beside the hut, with a warm glow in its window. Logs are stacked on the snow near the wall. Beside the door stands an old stone trough, full of white snow. Inside, the iron stove is still warm, and a candle has burned low. Anka and Henrik have been cleared. The afternoon light is soft and settled."},
+      "intro": "It is the fourth evening, and the snow has finally stopped. Tomorrow the path will open, and everybody will go home, with or without that book. So this is your last quiet night. You looked for the book in the kitchen, in the beds and under the soup pot. Then you remembered the drying room, the small one behind the cabin, where people hang their wet socks. Nobody goes there at night. It is dark, and it smells terrible. You take your flashlight and a clean handkerchief for your nose. It is only ten steps through the snow, and somebody has walked there before you.",
+      "cliffhanger": "The stove in the drying room was still warm. In the ashes there was a small corner of burned paper, with a line of blue ink.",
+      "plate": {"title":"The drying room","text":"Next to the cabin is a small room for wet clothes, with a weak light in the window. There is wood along the wall and an old stone box full of snow. The iron stove inside is still warm. A candle has burned almost to the end. Somebody sat here for a long time, and it wasn't because of the socks."},
       "pages": [
         {
           "wheel": "ROUYHTG",
-          "text": "Lucia started her baking at half past five, in the warm kitchen. She stirred in some {YOGHURT} and pressed the dough with her hands. Her {ROUGH} hands left flour prints on every door handle she touched, but not on the book shelf or the front door. She has baked bread since her {YOUTH}. The old stone {TROUGH} outside was full of snow.",
+          "text": "Lucia was in the kitchen all night with her dough. “I can't sleep before a long walk,” she said. Her hands were white with flour, and there was no white print near the shelf. She was eating {YOGHURT} from Canada, and on the cup it was spelled with an H. In her {YOUTH} she climbed every mountain here. “The ice is {ROUGH},” she said, “and it moves. It keeps things for twenty years, and then it spits them out.” The mules were drinking from their {TROUGH} and listening.",
           "words": {
-            "YOGHURT": { "type": "noun", "def": "A thick, slightly sour food made from milk.", "ex": "I eat yoghurt with fresh fruit for breakfast.", "pl": "jogurt" },
+            "YOGHURT": { "type": "noun", "def": "A thick, slightly sour food made from milk.", "ex": "I eat yogurt with fresh fruit for breakfast.", "pl": "jogurt" },
             "ROUGH": { "type": "adjective", "def": "Not smooth; with an uneven surface.", "ex": "The old wooden bench feels rough under my hand.", "pl": "szorstki, chropowaty" },
             "YOUTH": { "type": "noun", "def": "The time in your life when you are young.", "ex": "She was very strong in her youth.", "pl": "młodość" },
             "TROUGH": { "type": "noun", "def": "A long, narrow box that holds water or food for animals.", "ex": "The horse drank water from the trough.", "pl": "koryto" }
           },
-          "bonus": { "word": "HOUR", "line": "She stayed in the kitchen for one whole hour with her bread.", "type": "noun", "def": "A period of sixty minutes.", "ex": "The train journey takes two hours.", "pl": "godzina" },
+          "bonus": { "word": "HOUR", "line": "At what hour the drying room door closed, she couldn't say, but it was long after midnight.", "type": "noun", "def": "A period of sixty minutes.", "ex": "The train journey takes two hours.", "pl": "godzina" },
           "extras": {
             "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
             "HUG": { "def": "To hold someone close in your arms.", "pl": "przytulać; uścisk" },
@@ -313,21 +313,21 @@
         },
         {
           "wheel": "GUTEDNR",
-          "text": "Henrik {GRUNTED} when I asked him, and said he had not touched the book. Lucia {URGED} me to look in the drying room. I gave the door a small {NUDGE}, and the air was warm and smelled of candle wax. A candle had burned low on the bench there. The radio forecast shows a {TREND} towards clearer skies.",
+          "text": "“Did you hear anybody on the stairs?” I asked Henrik. He {GRUNTED} and turned to the wall. I gave him a {NUDGE} with my foot. “Only Stefan,” he said. “Stefan always walks around at night. Old men have to.” I {URGED} him to try to remember more. “He had a candle,” Henrik said. “I thought: how romantic.” It's a new {TREND} to go to the mountains alone and be silent. Stefan started it twenty years early.",
           "words": {
             "GRUNTED": { "type": "verb", "def": "Made a short, low sound instead of saying words.", "ex": "He grunted and turned back to his tea.", "pl": "burknął, mruknął" },
             "URGED": { "type": "verb", "def": "Strongly asked someone to do something.", "ex": "My mother urged me to eat my soup.", "pl": "nalegał, namawiał" },
             "NUDGE": { "type": "noun", "def": "A small, gentle push.", "ex": "She gave me a nudge to wake me up.", "pl": "lekkie pchnięcie, szturchnięcie" },
             "TREND": { "type": "noun", "def": "The way things are changing or moving over time.", "ex": "There is a trend towards smaller phones.", "pl": "trend, tendencja" }
           },
-          "bonus": { "word": "TEND", "line": "Hilde keeps the spare candles in the kitchen, and on Friday she gave one to Stefan.", "type": "verb", "def": "To look after someone or something.", "ex": "The nurse tends to the sick children.", "pl": "opiekować się, doglądać" },
+          "bonus": { "word": "TEND", "line": "People tend to tell me everything, if I don't talk and just hold a cup.", "type": "verb", "def": "To look after someone or something.", "ex": "The nurse tends to the sick children.", "pl": "opiekować się, doglądać" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "GUN": { "def": "a weapon that shoots bullets", "pl": "pistolet, broń palna" },
             "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
             "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "RUG": { "def": "a small carpet on the floor", "pl": "dywanik" },
             "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
@@ -343,14 +343,14 @@
         },
         {
           "wheel": "IOUFNMR",
-          "text": "The drying room was still warm, and the iron stove was not cold. On the bench lay a small blue bottle top and a silver thimble. My green hut {UNIFORM} hung on a hook, and I must {INFORM} the rescue team. Nobody needs to {MOURN} the book, because it is still in the hut. Every evening, the big table becomes a {FORUM} for stories by the stove.",
+          "text": "I put on my {UNIFORM}, because it makes people more honest. “I have to {INFORM} you,” I said, “that nobody leaves tomorrow before I see all the bags again.” Anka said there's a {FORUM} on the internet where people talk about lost hikers. She read us some names. “Peter Moss, Denver. Moved to Mexico, says his partner.” Nobody ever came to {MOURN} him, because nobody thought he was dead. It was very quiet. Then Stefan asked if there was more soup.",
           "words": {
             "UNIFORM": { "type": "noun", "def": "Special clothes that people wear for a job or a team.", "ex": "The guard wears a dark blue uniform.", "pl": "mundur, strój" },
             "INFORM": { "type": "verb", "def": "To tell someone about something.", "ex": "Please inform the teacher if you will be late.", "pl": "poinformować, powiadomić" },
             "MOURN": { "type": "verb", "def": "To feel very sad because someone or something is gone.", "ex": "They mourned their old dog for a long time.", "pl": "opłakiwać, żałować" },
             "FORUM": { "type": "noun", "def": "A place where people meet to talk and share ideas.", "ex": "The school forum lets parents share their views.", "pl": "forum, miejsce wymiany zdań" }
           },
-          "bonus": { "word": "IRON", "line": "At seven o'clock, the iron stove in the drying room was still warm.", "type": "noun", "def": "A hard, strong metal, used to make tools and stoves.", "ex": "The old gate is made of iron.", "pl": "żelazo" },
+          "bonus": { "word": "IRON", "line": "There was an old iron on the drying room table, and somebody had used it to make something flat again.", "type": "noun", "def": "A hard, strong metal, used to make tools and stoves.", "ex": "The old gate is made of iron.", "pl": "żelazo" },
           "extras": {
             "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
             "FUR": { "def": "The soft hair of an animal.", "pl": "futro, sierść" },
@@ -371,20 +371,20 @@
       ]
     },
     {
-      "intro": "You wake late on the last morning of the snow. Through the window the sky is pale blue, and the sun is coming out over the mountains. The hut is warm and quiet. Hilde has made hot tea, and Mimi the cat sleeps by the stove with a ball of wool. The other guests sit at the big table, talking softly. Hilde asks you to help her find the guest book. She has been kind to everyone for twenty winters, and she wants her book back. You take a deep breath and look around the room. The clues are here, in the warm light, and you feel calm. You are ready to think slowly and carefully.",
-      "cliffhanger": "At the table, Stefan stands up slowly, with something in his hands.",
-      "plate": {"title":"The morning sun","text":"The sun rises over the mountains, and the sky turns pale blue. A candle stub sits on the drying room sill. A spool of blue thread lies on the bench by the door, next to a small silver thimble. These are the last small clues of the case. The picture shows a bright, calm morning, and the book is close to being found."},
+      "intro": "It is the last morning, and the sun is out. The guests are packing, and Henrik is singing. And now the best part: the book is back! Hilde found it on the kitchen table when she came down to make coffee. Somebody had even repaired the old cover, very nicely. She cried and made pancakes for everyone. “You see?” she told you. “Nobody here is bad.” You ate three pancakes and agreed with her. But then you washed your hands and opened the book on your knees, slowly, page by page. You have time. The path will be free in one hour.",
+      "cliffhanger": "Hilde writes a small number on every page. I looked for the week when the friend was here. After page 211 came page 213.",
+      "plate": {"title":"Blue thread","text":"The sun comes up over the mountains, and the sky is pale blue. On the window of the drying room there is the end of a candle. By the door lies some blue thread, and next to it a little silver thing that protects your finger when you sew. It is a beautiful morning. Far away, on the ice, you can see a rescue team."},
       "pages": [
         {
           "wheel": "NOIESTC",
-          "text": "Under Mimi's bowl I found an unsigned note in blue ink. Only Stefan uses a fountain pen; the others write with normal pens. The drying room smelled of wax and ink, a strange {SCENT}, a smell I did not know. Henrik's herb {TONICS}, his bottles of healthy drink, stood on the shelf, as usual. A good warden {NOTICES} small things, even the {SONIC} whistle of the wind, a thin, high sound.",
+          "text": "I opened the book and put my nose in it. There was a {SCENT} of candle, smoke and wet socks. A person who {NOTICES} small things has a hard life, but it helps in this job. The new thread in the cover was strong and blue, and every hole was perfect. Lucia gave us all her {TONICS}, little brown bottles with roots in them, for the walk. Then a {SONIC} boom came from a plane, high above us, and Henrik lay down on the floor.",
           "words": {
             "SCENT": { "type": "noun", "def": "a smell that you notice in the air", "ex": "The bakery had a warm scent of cinnamon.", "pl": "zapach, woń" },
             "TONICS": { "type": "noun", "def": "a medicine or drink that is meant to make you feel stronger", "ex": "My grandmother drinks a herbal tonic every morning.", "pl": "tonik, środek wzmacniający" },
             "NOTICES": { "type": "verb", "def": "sees something and pays attention to it", "ex": "Good teachers notice when a child is sad.", "pl": "zauważa, dostrzega" },
             "SONIC": { "type": "adjective", "def": "about sound", "ex": "The phone gave a sonic beep when the battery was low.", "pl": "dźwiękowy" }
           },
-          "bonus": { "word": "NOTE", "line": "The note said only: For Hilde, with thanks, in neat, small letters.", "type": "noun", "def": "a short written message", "ex": "She left a note on the kitchen table.", "pl": "notatka, liścik" },
+          "bonus": { "word": "NOTE", "line": "There was no note with the book, and that surprised me, because sorry people usually write one.", "type": "noun", "def": "a short written message", "ex": "She left a note on the kitchen table.", "pl": "notatka, liścik" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
@@ -396,7 +396,7 @@
             "SON": { "def": "A person's male child.", "pl": "syn" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
             "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
             "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
@@ -409,14 +409,14 @@
         },
         {
           "wheel": "EHEPNWS",
-          "text": "Stefan was the village tailor in Brenn before he retired, and he sews very well. He made my blue coat, and his two {NEPHEWS} now run his old shop. He still talks about the wool from the {SHEEP} in the valley. This morning the snow had a soft {SHEEN} in the sun. Now I must {SWEEP} the drying room floor.",
+          "text": "Hilde took the broom and started to {SWEEP} the floor, and she was singing. Her two {NEPHEWS} are coming next week, the sons of her brother, with the scanner. “Look at that {SHEEN} on the cover!” she said. “Somebody even cleaned it.” Outside the door stood three {SHEEP} in their winter coats, and they looked at me like a jury. “Who was the friend, Hilde?” I asked. “The one who came with Stefan, the first time?” She thought about it. “A Peter,” she said.",
           "words": {
             "NEPHEWS": { "type": "noun", "def": "the sons of your brother or sister", "ex": "My nephew is learning to swim.", "pl": "bratankowie, siostrzeńcy" },
             "SHEEP": { "type": "noun", "def": "an animal with thick wool that lives on farms", "ex": "We saw a flock of sheep on the hill.", "pl": "owca, owce" },
             "SHEEN": { "type": "noun", "def": "a soft, smooth shine", "ex": "The old wooden table had a dark sheen.", "pl": "połysk, lśnienie" },
             "SWEEP": { "type": "verb", "def": "to clean a floor with a brush", "ex": "Please sweep the kitchen before dinner.", "pl": "zamiatać" }
           },
-          "bonus": { "word": "SEWN", "line": "On the floor lay a loose blue thread, and the spine of the book had been sewn.", "type": "verb", "def": "joined together with a needle and thread", "ex": "She had sewn a button onto my shirt.", "pl": "zszyty, przyszyty" },
+          "bonus": { "word": "SEWN", "line": "The page was cut out so cleanly, and the book was sewn so well, that only the numbers could tell me.", "type": "verb", "def": "joined together with a needle and thread", "ex": "She had sewn a button onto my shirt.", "pl": "zszyty, przyszyty" },
           "extras": {
             "HEN": { "def": "A female chicken.", "pl": "kura" },
             "NEW": { "def": "Not old.", "pl": "nowy" },
@@ -430,18 +430,18 @@
         },
         {
           "wheel": "ASEHCTW",
-          "text": "This is my twentieth winter at the hut, and Stefan slept alone near the drying room. All morning, he {WATCHES} me, never looking away, across the table. He ate only one {CASHEW}, a curved nut, from the bowl, and his hands were damp with {SWEAT}. His thumb was blue, and the cat tried to {CHASE}, run after, a loose thread.",
+          "text": "“Is it time to go?” asked Stefan. There was {SWEAT} on his face, and it was minus ten. I ate a {CASHEW}, and then another one. I always eat nuts when I think. A man who feels safe looks at the mountains. A man who doesn't {WATCHES} the door. I looked at all four of them, with their bags and their boots. I'm fifty, and I have a bad knee. I really didn't want to {CHASE} anybody through the snow.",
           "words": {
             "WATCHES": { "type": "verb", "def": "looks at someone or something for a time", "ex": "My dog watches the birds from the window.", "pl": "obserwuje, przygląda się" },
-            "CASHEW": { "type": "noun", "def": "a small, curved nut that is pale in colour", "ex": "She put a bowl of salted cashews on the table.", "pl": "orzech nerkowca" },
+            "CASHEW": { "type": "noun", "def": "a small, curved nut that is pale in color", "ex": "She put a bowl of salted cashews on the table.", "pl": "orzech nerkowca" },
             "SWEAT": { "type": "noun", "def": "the salty water that comes out of your skin when you are hot or nervous", "ex": "After the long run, his shirt was wet with sweat.", "pl": "pot" },
             "CHASE": { "type": "verb", "def": "to run after someone or something to catch it", "ex": "The dog likes to chase the ball in the park.", "pl": "gonić, ścigać" }
           },
-          "bonus": { "word": "WASH", "line": "At six, Stefan went to the sink to wash, and the water was blue.", "type": "verb", "def": "to clean something with water and soap", "ex": "Please wash your hands before you eat.", "pl": "myć, umyć" },
+          "bonus": { "word": "WASH", "line": "There was blue ink on somebody's thumb, and it doesn't wash off for a week.", "type": "verb", "def": "to clean something with water and soap", "ex": "Please wash your hands before you eat.", "pl": "myć, umyć" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
@@ -465,18 +465,18 @@
     }
   ],
   "glossary": {
-    "warden": { "type": "noun", "def": "The person in charge of a mountain hut.", "pl": "zarządca, opiekun schroniska" },
-    "bolt": { "type": "noun", "def": "A metal bar that slides across a door to lock it.", "pl": "rygiel, zasuwa" },
     "photographer": { "type": "noun", "def": "A person who takes photographs as a job.", "pl": "fotograf, fotografka" },
-    "loft": { "type": "noun", "def": "The room or space under the roof of a house.", "pl": "poddasze, strych" },
-    "route card": { "type": "noun", "def": "A card with a map and notes about the way of a walk.", "pl": "karta trasy" },
-    "landing": { "type": "noun", "def": "The flat place at the top of the stairs.", "pl": "podest, półpiętro" },
-    "log": { "type": "noun", "def": "A notebook where things are written down, day by day.", "pl": "dziennik, rejestr" },
-    "forecast": { "type": "noun", "def": "A report that says what the weather will be.", "pl": "prognoza pogody" },
-    "pass": { "type": "noun", "def": "A path between two mountains.", "pl": "przełęcz" },
     "drying room": { "type": "noun", "def": "A warm room where wet coats and boots are dried.", "pl": "suszarnia" },
-    "thimble": { "type": "noun", "def": "A small metal cap you wear on your finger when you sew.", "pl": "naparstek" },
-    "fountain pen": { "type": "noun", "def": "a pen that holds liquid ink in a tank inside it", "pl": "pióro wieczne" },
-    "spine": { "type": "noun", "def": "the back edge of a book, where the pages are joined", "pl": "grzbiet" }
+    "cabin": { "type": "noun", "def": "A small wooden house in the mountains or in a forest.", "pl": "chata, schronisko" },
+    "ranger": { "type": "noun", "def": "A person whose job is to take care of a park or forest.", "pl": "strażnik parku" },
+    "hikers": { "type": "noun", "def": "People who take long walks in the mountains.", "pl": "turyści piesi" },
+    "stove": { "type": "noun", "def": "A thing that burns wood or gas to give heat or cook food.", "pl": "piec" },
+    "sew": { "type": "verb", "def": "To join cloth with a needle and thread.", "pl": "szyć" },
+    "sewed": { "type": "verb", "def": "Joined with a needle and thread.", "pl": "zszył" },
+    "ashes": { "type": "noun", "def": "The gray powder that is left after a fire.", "pl": "popiół" },
+    "melted": { "type": "verb", "def": "Became water because of heat.", "pl": "stopniał" },
+    "melting": { "type": "verb", "def": "Becoming water because of heat.", "pl": "topnieje" },
+    "handkerchief": { "type": "noun", "def": "A small piece of cloth for your nose.", "pl": "chusteczka" },
+    "pancakes": { "type": "noun", "def": "Flat round cakes cooked in a pan.", "pl": "naleśniki, placuszki" }
   }
 }

@@ -30,6 +30,16 @@ Find the next case: the first row marked "to fix" in the local log `drafts/fix-c
 7. **Record:** in `drafts/fix-case-log.md` set the case row to "fixed" with its scores and date, and update the "Fixed: X of N. To fix: Y." line. Add `<id> (before% → after%)` to the "Guessability fix" list in `docs/ROADMAP.md`. Tell the user the new counts. Commit: `<id>: guessable blanks, plainer page text (blind test X% → Y%)`.
 8. **Release** (per batch of fixed cases, when the user says so): bump `APP_VERSION` in `sw.js` (patch), `node --test tests/*.test.mjs`, `node tools/check-cases.mjs`, commit, push to `main`.
 
+## Retell a case (new voice and twist)
+
+The plan since Dec 2026: every old case gets modern American English and a real twist. Keep the culprit, the clue objects, the wheels, the blanks and the picture; change the motive.
+
+1. Read `node tools/wordkit.mjs story cases/<id>.json` and write a short twist sheet, `drafts/twists/<id>.md` (motive, the lie, the clue that exposes it, alibis). Do not name or accuse the culprit in the night 5 pages or cliffhanger: the player guesses after them.
+2. **The main agent writes `drafts/retell/<id>.json` itself**, by the rules and the format in `_brief-retell.md`. Pilot result: a Haiku agent only swapped names in the old sentences, lost the humor and used far more tokens.
+3. `node tools/wordkit.mjs retext cases/<id>.json drafts/retell/<id>.json --write`, then `node tools/wordkit.mjs american cases/<id>.json --write`.
+4. Read the 60 definitions against the new sentences: a word may have a new meaning (SPEAR: beam of light, now a weapon). Update the title in `cases/index.json`.
+5. Checker, tests, one Haiku blind test, then fix the misses.
+
 ## Tools (in `tools/wordkit.mjs`)
 
 - `blind <case>`: page texts with blanks hidden (`[a: 6 letters]`), for the guesser.

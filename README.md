@@ -90,7 +90,7 @@
 | ◆ **Ink** | A soft currency for helping yourself. Meanings are always shown. Polish, a letter or a whole word costs a little ink, and a safety net means you are never stuck at night. |
 | 📚 **Lexicon** | Every word you meet, with search, sorting and a "learned" mark. |
 | 🖼️ **Case picture** | Every case grows a small picture as you go, three pieces a night, and you see the whole picture when the case is closed. |
-| 🌱 **A short first case** | New players start with "The Garden Cup", a one-night mini mystery, so they reach a first ending in one sitting. Then the five-night cases follow. |
+| 🌱 **A short first case** | New players start with "The Pumpkin Cup", a one-night mini mystery, so they reach a first ending in one sitting. Then the five-night cases follow. |
 | 🌸 **Haiku shelf** | Six sealed haiku slips, one per mood, to unseal with ink, from a book of 58 classics. Each shows the Japanese, romaji, English and Polish, with a short note on what it may mean. |
 | 🔎 **Word hunt** | A side mode with no story: one letter wheel from a night you have already read, and 8 to 10 hidden words to find from the letters alone. The same always-visible meanings, Polish and letter hints as the logbook, and no clock. |
 | 🔁 **Review words** | An optional little warm-up of up to 5 words. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |
@@ -127,7 +127,7 @@ node tools/check-cases.mjs       # check every case
 
 ## 🕯️ Add a case
 
-Cases are plain JSON files that are written ahead of time, so the app itself never needs a server or an API key. The rules (gentle story, fair clues, simple B1 English, accurate Polish) are in [docs/WRITING-CASES.md](docs/WRITING-CASES.md), and the schema is in [DESIGN.md](DESIGN.md). A checker (`tools/check-cases.mjs`) catches broken puzzles before they go live, and Claude Code skills speed up the work: [`write-case`](.claude/skills/write-case/SKILL.md) writes a whole case (story, picture and captions), and [`write-haiku`](.claude/skills/write-haiku/SKILL.md) adds poems to the haiku book.
+Cases are plain JSON files that are written ahead of time, so the app itself never needs a server or an API key. The rules (a fair twist, fair clues, simple B1 American English, accurate Polish) are in [docs/WRITING-CASES.md](docs/WRITING-CASES.md), and the schema is in [DESIGN.md](DESIGN.md). A checker (`tools/check-cases.mjs`) catches broken puzzles before they go live, and Claude Code skills speed up the work: [`write-case`](.claude/skills/write-case/SKILL.md) writes a whole case (story, picture and captions), and [`write-haiku`](.claude/skills/write-haiku/SKILL.md) adds poems to the haiku book.
 
 ## 🫖 Behind the scenes
 

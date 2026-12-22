@@ -1,32 +1,32 @@
 {
   "id": "museum",
-  "title": "The Empty Case at the Harbour Museum",
+  "title": "The Empty Case at the Harbor Museum",
   "suspects": [
-    { "id": "marta", "name": "Marta Bell", "line": "The new curator, who wants a fresh, modern museum." },
-    { "id": "tom", "name": "Tom Fisher", "line": "The carpenter, who has been repairing the old building." },
-    { "id": "leo", "name": "Leo Park", "line": "A young assistant, who films the exhibits for the museum website." },
-    { "id": "ida", "name": "Ida Greaves", "line": "A retired volunteer guide, who has loved the museum for thirty years." }
+    { "id": "marta", "name": "Marta Bell", "line": "The new boss, who thinks old things are boring and wants more screens." },
+    { "id": "tom", "name": "Tom Fisher", "line": "The carpenter, who found the empty case and is behind with his rent." },
+    { "id": "leo", "name": "Leo Park", "line": "The assistant, who films everything for the internet and has a new, expensive camera." },
+    { "id": "ida", "name": "Ida Greaves", "line": "The old guide, who has worked here for free for thirty years and never gave back her key." }
   ],
   "solution": {
     "suspect": "ida",
-    "text": "Ida Greaves took the little wooden tern, and she did it with love. Her father, Abel Greaves, carved the bird, and the letters A.G. are cut under its base. The museum label says only \"maker unknown\". Ida's sister Rose is ill and cannot walk to the museum, so Ida carried the bird to her at Seaview House on Sunday night. Ida still had her old brass key from her years as a guide, and she was alone in the gallery on Tuesday. She left her father's lucky pebble in the case, and she wrote the note in her green ink. She was ready to bring the bird home before the doors opened. The others are cleared. Marta was at a wedding in Kraków and on the night train home. Leo was at his gran's tea and then at the bakery all night. Tom sang in the church concert and slept at the vicar's house. At dawn on Friday, Ida used her key and put the bird back in its case. She asked Marta to change the label, and the new one says: Carved by Abel Greaves."
+    "text": "Ida took the bird. She has been taking things for eleven years.\n\nHer sister Rose isn't sick at all. Rose has the best hands in the state, just like their father, and she can carve anything. Every few months Ida carried something old out of the museum in her handbag. Rose made a copy, Ida put the copy in the glass case, and a collector in Texas got the real one. That is how two retired ladies paid $9,000 a month for a room with a view of the sea.\n\nUsually the museum never noticed. But this week the building was closed for repairs, and Tom opened the case three days too early.\n\nRose worked all night to finish the bird. She was in a hurry, and she made one small mistake. For a hundred years the bird looked to the left. Now it looks to the right.\n\nMarta was at a wedding in Chicago. Tom was singing in a church, with witnesses who wished he had stopped. Leo was frying donuts all night.\n\n“I only wanted to show it to my poor sister,” said Ida. Then an expert checked the whole museum. It has 212 objects. 140 of them are by Rose.\n\nThe museum has a new name now: The Rose Greaves Collection. The tickets cost twice as much."
   },
   "nights": [
     {
-      "intro": "It is Monday night in Saltmarsh, and the harbour is calm and dark. You are the new night guard at the small museum by the water. The museum is closed for repairs, and it will open again in three weeks. Marta Bell, the new curator, meets you at the side door with a torch in her hand. She looks tired but kind. This morning, a small carved wooden bird was found gone from its glass case in the East Gallery. Marta asks you to walk through the building and write down what you see in your logbook. Take it one room at a time. The building is quiet, and you are ready to begin.",
-      "cliffhanger": "The side door gives a very small click in the dark.",
-      "plate": { "title": "The museum by the water", "text": "The museum stands by the harbour, low and quiet. Its old quay runs along the front, and the water beside it is dark and still. Behind the tall windows is a gallery where a small wooden bird should be. Tonight the building is closed for repairs, and nothing in it has been touched since the morning." },
+      "intro": "You work for an insurance company in Boston. People tell you sad stories about stolen things, and you try not to believe them. Today your boss sent you to a small town by the sea. The museum there lost a wooden bird. It is a hundred years old, it is as big as a sandwich, and it is insured for $80,000. You read that number three times in the car. The museum is closed this week, because the roof is leaking. So there are no visitors, no crowd and no screaming children. Just an empty glass case, a wet floor and four people with a key.",
+      "cliffhanger": "The glass wasn't broken. The thief had opened the case, taken the bird, and then locked the case again.",
+      "plate": {"title":"The museum","text":"The museum stands by the harbor, low and gray, with its feet almost in the water. Behind the tall windows there are old maps, old ships and one empty glass case. A sign says “Closed for repairs.” Someone has written under it: “Finally.” The water is black and still, and a cat is walking home."},
       "pages": [
         {
           "wheel": "ERCEIP",
-          "text": "The museum is closed for repairs, and tonight is my first night here. My thin torch beam can only just {PIERCE} the dark, like a needle through cloth. Each new paint tin still has a shop {PRICE} tag on the lid. Marta left a {PIECE} of paper with my notes on the desk. I tried to {CREEP} quietly, but the old floor creaked at every step.",
+          "text": "I came in through the back and tried to {CREEP} past the dog, but he was awake. The light of my flashlight could hardly {PIERCE} the dark. Marta, the new boss, was standing next to an empty glass case. “It was a {PIECE} of wood with a beak,” she said. “I don't understand the {PRICE}, either. Eighty thousand dollars! I could buy forty screens for that.” I liked her honesty. It didn't help her.",
           "words": {
             "PIERCE": { "type": "verb", "def": "To go right through something, like light through the dark.", "ex": "The bright sun can pierce the morning fog.", "pl": "przebijać, przenikać" },
             "PRICE": { "type": "noun", "def": "The amount of money that you must pay for something.", "ex": "The price of the bread went up this week.", "pl": "cena" },
             "PIECE": { "type": "noun", "def": "A part of something, cut or separated from the rest.", "ex": "She ate a piece of cake.", "pl": "kawałek, kartka" },
             "CREEP": { "type": "verb", "def": "To move slowly and quietly, so that no one hears you.", "ex": "The cat began to creep across the floor.", "pl": "skradać się" }
           },
-          "bonus": { "word": "RIPE", "line": "A bowl of ripe pears sat in the staff room, a gift from a volunteer.", "type": "adjective", "def": "Fully grown and ready to eat.", "ex": "The apples are ripe in September.", "pl": "dojrzały" },
+          "bonus": { "word": "RIPE", "line": "She gave me a banana, not quite ripe, and she called it lunch.", "type": "adjective", "def": "Fully grown and ready to eat.", "ex": "The apples are ripe in September.", "pl": "dojrzały" },
           "extras": {
             "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
             "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
@@ -39,14 +39,14 @@
         },
         {
           "wheel": "BAESLT",
-          "text": "Marta, the new curator, showed me the empty case in the East Gallery. Tom last saw the little bird, the Harbour Tern, on Sunday at 4.30 pm. Marta found it at 7.30 am on Monday, with the glass whole and the lock unbroken. The air felt {STALE}, as if nobody had opened a window for weeks, and a {BLAST} of cold air came from the door. Old {TABLES} were stacked against the wall, ready to be taken away. A painted wooden {BEAST} with big teeth and sharp nails stood by the case.",
+          "text": "All the {TABLES} were covered with old maps and wet towels. The air in there was {STALE}, because nobody had opened a window since summer. Then a {BLAST} of cold wind came through the hole in the roof, and everything flew. In the corner stood a huge stuffed bear. I hit the {BEAST} in the face before I understood that it was dead. I said sorry to it. Marta wrote something in her notebook.",
           "words": {
             "TABLES": { "type": "noun", "def": "Flat pieces of furniture with legs, used for eating or working.", "ex": "The children did their homework at the kitchen table.", "pl": "stoły" },
             "STALE": { "type": "adjective", "def": "Smelling old and stuffy, because the air has not moved for a long time.", "ex": "The room had a stale smell after the windows stayed shut.", "pl": "zastały, stęchły" },
             "BLAST": { "type": "noun", "def": "A sudden strong rush of air, wind or heat.", "ex": "A blast of hot air came out of the oven.", "pl": "podmuch, powiew" },
             "BEAST": { "type": "noun", "def": "A large animal, often a wild one.", "ex": "The big brown beast slept under the tree.", "pl": "bestia, zwierzę" }
           },
-          "bonus": { "word": "BEST", "line": "Marta said the bird was the best loved thing in the museum.", "type": "adjective", "def": "Better than all the others.", "ex": "This is the best cake in town.", "pl": "najlepszy" },
+          "bonus": { "word": "BEST", "line": "“The bird was our best object,” said Marta, “and the bear is our second best.”", "type": "adjective", "def": "Better than all the others.", "ex": "This is the best cake in town.", "pl": "najlepszy" },
           "extras": {
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
@@ -62,7 +62,7 @@
             "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" },
             "TALE": { "def": "a story about something that happened", "pl": "opowieść, historia" },
             "LEAST": { "def": "Not less than; at the very minimum.", "pl": "co najmniej, przynajmniej" },
-            "SLATE": { "def": "A dark grey stone, often used for roofs.", "pl": "łupek" },
+            "SLATE": { "def": "A dark gray stone, often used for roofs.", "pl": "łupek" },
             "STEAL": { "def": "To take something that is not yours.", "pl": "kraść" },
             "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" },
             "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
@@ -71,14 +71,14 @@
         },
         {
           "wheel": "OENPSR",
-          "text": "I checked the side door, and the old lock had no scratch on it. Only an old brass key opens the side door and the glass case, so no {PERSON} could have forced the lock. This old building is {PRONE} to damp, and the walls often feel wet. A tiny mould {SPORE} had grown into a grey patch in the corner. Biscuit, the museum cat, was asleep and gave a small {SNORE} by the radiator.",
+          "text": "“The last {PERSON} who saw the bird was me,” said Ida, the old guide. “On Sunday at four. I always say goodnight to it.” The museum is {PRONE} to water, so everything there is a little green. One small {SPORE} can fill a whole wall in a month, she explained. We heard a loud {SNORE} from the next room. It was Tom, the carpenter. He was resting, he said, but only his eyes.",
           "words": {
             "PERSON": { "type": "noun", "def": "A man, woman or child.", "ex": "A person was waiting at the bus stop.", "pl": "osoba, człowiek" },
             "PRONE": { "type": "adjective", "def": "Likely to have or get something bad, often.", "ex": "She is prone to colds in winter.", "pl": "podatny, skłonny" },
-            "SPORE": { "type": "noun", "def": "A tiny cell that grows into a new mould or fungus.", "ex": "The spore floated through the air and landed on the bread.", "pl": "zarodnik" },
+            "SPORE": { "type": "noun", "def": "A tiny cell that grows into a new mold or fungus.", "ex": "The spore floated through the air and landed on the bread.", "pl": "zarodnik" },
             "SNORE": { "type": "noun", "def": "A noisy sound made when someone breathes in their sleep.", "ex": "His snore woke up the whole house.", "pl": "chrapanie" }
           },
-          "bonus": { "word": "PENS", "line": "The visitors' book lay by the door, next to a jar of pens: blue, black, and one old green.", "type": "noun", "def": "Tools for writing, with ink inside.", "ex": "I need a pen to sign the form.", "pl": "długopisy, pióra" },
+          "bonus": { "word": "PENS", "line": "Ida always has three pens in her hair, all with green ink.", "type": "noun", "def": "Tools for writing, with ink inside.", "ex": "I need a pen to sign the form.", "pl": "długopisy, pióra" },
           "extras": {
             "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
             "ONE": { "def": "The number 1.", "pl": "jeden" },
@@ -97,20 +97,20 @@
       ]
     },
     {
-      "intro": "Rain falls on Saltmarsh all Tuesday, and the harbour is grey and quiet. The museum is still closed for repairs, and you are back on the night shift. Marta Bell, the curator, meets you at the side door with a cup of tea. She shows you the key box by the desk, and you read the names on the little labels. You listen to the rain on the roof while she talks about her weekend. Nothing in the museum has moved since yesterday, and the little bird is still missing. Take a slow breath, open your logbook, and write down what you notice. The night is calm, and you have plenty of time.",
-      "cliffhanger": "On the mat by the side door, a thin envelope lies with no name on the back.",
-      "plate": { "title": "Four windows, one lamp", "text": "Four windows look out over the quay, and a lamp glows above the front door. The door is shut, and a pale moon rises over the water. Inside, a key box hangs by the desk, with hooks for four old brass keys. Four people have a key to the building, and one of those keys has never been given back." },
+      "intro": "It is your second evening here, and you are staying in a hotel called The Wet Dog. You slept badly, because the hotel really has one. The boss of the museum has checked her calendar with you. The bird was in its case on Sunday afternoon. On Tuesday the carpenter saw that it was gone. So you have one weekend, four people and four old brass keys. In your job you learn that the thief is usually a person who cries too much. So far nobody has cried at all, except the dog. You open your notebook, turn on the small lamp and begin.",
+      "cliffhanger": "“Four keys,” said Marta, and she looked into the box. “Three are here. Ida, dear, do you still have yours?”",
+      "plate": {"title":"The door","text":"A lamp burns over the front door, and a pale moon is coming up behind the roof. Inside, by the desk, there is a box with four hooks and three keys. The fourth key went home with somebody many years ago. Nobody asked for it back, because she is such a nice lady. That is not how keys work."},
       "pages": [
         {
           "wheel": "WRSONED",
-          "text": "Marta told me about her Sunday while the kettle boiled. She had been at a wedding in Kraków, and she shared a room with her sister, who {SNORED} all night. The night train was slow, because it had {SNOWED} in the hills, and it reached the station at 7.10 on Monday. She feared the damp in the old walls would {WORSEN} in the cold, so she checked them first. Then she came straight to the museum, and the old ship's {SWORD}, with its long sharp edge, on the wall had not been touched.",
+          "text": "Tom is a big man, and he was happy to talk. “On Sunday I sang in the church concert,” he said. “After that I slept at the priest's house, because it {SNOWED} and my car didn't start.” The priest says it's true, because Tom {SNORED} so loudly that a picture fell down. Tom's money problems may {WORSEN} this winter, he told me. On the wall hung a long {SWORD} from some old war. The label said 1750. The blade was very shiny.",
           "words": {
             "SNORED": { "type": "verb", "def": "Past tense of snore: made loud noises while breathing in sleep.", "ex": "My brother snored so loudly that the dog woke up.", "pl": "chrapał" },
             "SNOWED": { "type": "verb", "def": "Past tense of snow: snow fell from the sky.", "ex": "It snowed all night, and the garden was white in the morning.", "pl": "padał śnieg, sypało" },
             "WORSEN": { "type": "verb", "def": "To become worse, or to make something worse.", "ex": "Do not wait, or the pain may worsen.", "pl": "pogorszyć się, pogarszać się" },
             "SWORD": { "type": "noun", "def": "A long metal blade with a handle, used as a weapon long ago.", "ex": "The old knight carried a sword.", "pl": "miecz, szpada" }
           },
-          "bonus": { "word": "SEND", "line": "She said she would send me the wedding photos, with the dates on them.", "type": "verb", "def": "To make something go to another person.", "ex": "I will send the letter tomorrow.", "pl": "wysłać, przesłać" },
+          "bonus": { "word": "SEND", "line": "“Please send me a copy of your report,” said Tom, “but send it to my mother, because I'm moving.”", "type": "verb", "def": "To make something go to another person.", "ex": "I will send the letter tomorrow.", "pl": "wysłać, przesłać" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
@@ -121,7 +121,7 @@
             "ONE": { "def": "The number 1.", "pl": "jeden" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
             "OWN": { "def": "To have something that belongs to you.", "pl": "posiadać; własny" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
             "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
@@ -136,18 +136,18 @@
         },
         {
           "wheel": "TELCSAH",
-          "text": "Fine sawdust lay in a line beside the case, and it smelled of pine. Tom Fisher fitted the new front lock last month, so he has a brass key too. When I asked him about it, he was cross, because he did not like people thinking he did it. He told me he builds wooden holiday {CHALET}s, and he likes to {TEACH} his young helper how to cut wood. Beside the case, a small lavender {SACHET}, a little cloth bag of dried flowers, lay on the floor, and a matchstick model of a {CASTLE} with tall towers stood nearby.",
+          "text": "Marta was at a wedding in Chicago, in a hotel that looked like a {CASTLE}, with towers and a fake king. I saw 300 photos. She is in the back of every one, on her phone. On Monday she flew home. She used to {TEACH} art in a school, and she dreams of a small {CHALET} in the mountains, far from the sea. Ida had put a little {SACHET} of lavender in her drawer, to make it smell nice. It didn't help. It smelled like the dog.",
           "words": {
             "CASTLE": { "type": "noun", "def": "A large old building with thick walls, where kings and lords lived.", "ex": "We walked around the old castle on the hill.", "pl": "zamek" },
             "CHALET": { "type": "noun", "def": "A small wooden house, often used for holidays in the mountains.", "ex": "They spent a week in a small chalet by the lake.", "pl": "domek drewniany, chata" },
             "SACHET": { "type": "noun", "def": "A small bag filled with dried herbs or perfume, to make things smell nice.", "ex": "She tucked a sachet of mint into her coat pocket.", "pl": "saszetka, woreczek zapachowy" },
             "TEACH": { "type": "verb", "def": "To show someone how to do something, so they can learn it.", "ex": "Can you teach me to make soup?", "pl": "uczyć, nauczyć" }
           },
-          "bonus": { "word": "EAST", "line": "Leo's bakery is on East Quay, and he works there at night.", "type": "noun", "def": "The direction where the sun comes up in the morning.", "ex": "The sea lies to the east of the town.", "pl": "wschód, na wschód" },
+          "bonus": { "word": "EAST", "line": "The museum has a room about the Far East, and half of it is from a store in New Jersey.", "type": "noun", "def": "The direction where the sun comes up in the morning.", "ex": "The sea lies to the east of the town.", "pl": "wschód, na wschód" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
@@ -169,19 +169,19 @@
         },
         {
           "wheel": "LEDRNES",
-          "text": "The key box by the desk has hooks for four old brass keys, but Ida Greaves never gave hers back when she retired. Marta, the {LENDER}, writes every key she hands out in the book. This morning's post brought a note, posted in town on Monday, with no {SENDER} name. It was written in green ink: 'The little bird is safe. It will come home before the doors open.' Outside, the sky over the harbour was so {DENSE} with grey cloud that the light was dim, and the old fishing {REELS}, the round wheels for the fishing line, lay in a box by the door.",
+          "text": "The fog was so {DENSE} that I couldn't see my own shoes. A fisherman was sitting on the wall, and he was cleaning the {REELS} of his fishing rods. “That bird came here in a box with no name on it,” he told me. “Nobody knew the {SENDER}. But the old folks say Abel Greaves carved it.” Greaves, like Ida. The museum has a list of every {LENDER} who ever gave it something for a while. Abel isn't on it.",
           "words": {
             "LENDER": { "type": "noun", "def": "A person who gives something to someone for a while, and then gets it back.", "ex": "The bank was the lender for our new house.", "pl": "pożyczkodawca, osoba pożyczająca" },
             "SENDER": { "type": "noun", "def": "A person who sends something to someone else.", "ex": "The sender of the letter wrote in pencil.", "pl": "nadawca" },
             "DENSE": { "type": "adjective", "def": "Very thick, so you cannot see through it easily.", "ex": "We walked slowly through the dense forest.", "pl": "gęsty" },
             "REELS": { "type": "noun", "def": "Round holders that a fishing line is wound on.", "ex": "He bought two new fishing reels.", "pl": "kołowrotki, szpule" }
           },
-          "bonus": { "word": "REED", "line": "A dry marsh reed was tied to the note with thread.", "type": "noun", "def": "A tall grass with a long, hollow stem, found in wet places.", "ex": "Ducks hid among the reeds by the pond.", "pl": "trzcina" },
+          "bonus": { "word": "REED", "line": "“Abel could cut a bird from a piece of reed,” he said, “and his girls could do it, too.”", "type": "noun", "def": "A tall grass with a long, hollow stem, found in wet places.", "ex": "Ducks hid among the reeds by the pond.", "pl": "trzcina" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
             "DEER": { "def": "A large wild animal with antlers.", "pl": "jeleń, sarna" },
             "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
@@ -198,20 +198,20 @@
       ]
     },
     {
-      "intro": "It is Wednesday, and grey morning light slips through the tall windows of the museum. The air smells of fresh paint, because the workmen have been busy in the hall all week. The museum is still closed for repairs, and it will open again in three weeks. The Harbour Tern is still missing, so you open your logbook and write the facts down, one line at a time. Biscuit the cat is asleep by the radiator in her basket, and the old building ticks and creaks around you. There is no rush. You will look at each clue slowly, and each one will be a small piece of the story. For now, you take a deep breath and feel calm.",
-      "cliffhanger": "A long dust sheet now lies over the case, as if someone wants it hidden.",
-      "plate": { "title": "A lit gallery window", "text": "Stars fill the sky above the flag, and one window in the gallery glows warmly. A small boat rests beside the harbour wall, its mast bare and still. Inside the glass case, where the bird should be, a smooth grey pebble now sits. Someone has covered the case with a dust sheet, and nobody has said why." },
+      "intro": "It is the third evening. You called your office and told them the bird was probably stolen by somebody from the museum. “Can't you just find it?” your boss asked. He thinks this is like looking for glasses. Outside there is fog, and the big ships are making sad noises. The carpenter is still working on the roof, and water is still coming in. You have found something odd in the empty case. It is a small gray stone from the beach, smooth and round. Somebody put it there, in the exact place of the bird. It weighs almost the same.",
+      "cliffhanger": "The case has a small alarm that feels weight. The stone wasn't a present. It was there to keep the alarm quiet.",
+      "plate": {"title":"The stone","text":"Stars are out above the flag, and one window is still bright. A small boat is resting against the harbor wall. In the glass case, where the bird should be, there is a gray stone from the beach. Somebody covered the case with a white sheet, so nobody would look. It almost worked. The carpenter needed a sheet."},
       "pages": [
         {
           "wheel": "CVNASRE",
-          "text": "Leo sat by the radiator and told me where he was on Sunday. He was at his gran's birthday tea until eight, then at the bakery until five, and Mr Brun has the time sheet. He has a key too, and he filmed the little bird for the website only last month. His film of the sea {CAVERNS}, the big caves in the cliffs, is lovely, but the stuffed {RAVEN} in the hall looked at us with glass eyes. 'I was so quiet, because I did not want to {SCARE} anyone,' he said, and he tapped the old {SNARE} drum, the one with wires underneath.",
+          "text": "The basement is dark and cold, like the {CAVERNS} under the sea in a pirate movie. I found a {SNARE} drum, a boat without a floor, and a black {RAVEN} on a branch. It was wood, but it was so good that it gave me a real {SCARE}. I turned it around. Under its foot were two small letters: A.G. Then I looked at the painted fish next to it. On the fish it said R.G.",
           "words": {
             "CAVERNS": { "type": "noun", "def": "Large caves, often under rock or by the sea.", "ex": "We walked into the cool caverns under the cliff.", "pl": "jaskinie" },
             "RAVEN": { "type": "noun", "def": "A large black bird, like a big crow.", "ex": "A raven sat on the fence and watched us.", "pl": "kruk" },
             "SNARE": { "type": "noun", "def": "A small drum with thin metal wires across its bottom.", "ex": "The drummer hit the snare hard.", "pl": "werbel" },
             "SCARE": { "type": "verb", "def": "To make someone feel afraid, often suddenly.", "ex": "Thunder can scare a small dog.", "pl": "przestraszyć, wystraszyć" }
           },
-          "bonus": { "word": "CANE", "line": "A walking cane leaned by the door that afternoon.", "type": "noun", "def": "A stick that helps a person to walk.", "ex": "My grandfather walks slowly with a cane.", "pl": "laska" },
+          "bonus": { "word": "CANE", "line": "Ida doesn't need a cane, but she carries one, and she walks faster when nobody is looking.", "type": "noun", "def": "A stick that helps a person to walk.", "ex": "My grandfather walks slowly with a cane.", "pl": "laska" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -237,21 +237,21 @@
         },
         {
           "wheel": "SEDLROI",
-          "text": "At eight, Marta lifted the dust sheet, which was {SOILED} with dirty grey marks at one corner. Inside the case, where the bird should be, sat a smooth grey pebble with a small blue dot. It was not there on Monday, when Marta looked into the empty case. Marta, Tom and Leo were working in other rooms, so only Ida was alone in the East Gallery on Tuesday afternoon, and she signed the visitors' book in green ink. Beside the case lay an old glass {SLIDE}, a picture of the harbour to show on a screen, next to a toy {SOLDIER} in a red coat. The pebble looked {OLDER} than the museum itself.",
+          "text": "There was a tin {SOLDIER} in the next room, with a red coat and a gun. The label says he is {OLDER} than the country. I put a little dust from his foot on a glass {SLIDE} and looked at it under Leo's microscope. The paint was fresh. My shirt was {SOILED} with the same red, and it didn't come out in the wash. Two hundred years old, and still wet. I had to sit down for a minute.",
           "words": {
             "SOILED": { "type": "adjective", "def": "Dirty, with marks or stains on it.", "ex": "The white shirt was soiled after the football game.", "pl": "zabrudzony, brudny" },
             "SLIDE": { "type": "noun", "def": "A thin flat piece of glass with a picture or sample on it.", "ex": "The teacher put a glass slide under the microscope.", "pl": "szkiełko, przezrocze" },
             "SOLDIER": { "type": "noun", "def": "A person who serves in an army, or a toy figure of one.", "ex": "The boy lined up his tin soldiers on the floor.", "pl": "żołnierz, żołnierzyk" },
             "OLDER": { "type": "adjective", "def": "Having lived or existed for more years.", "ex": "My sister is older than me.", "pl": "starszy" }
           },
-          "bonus": { "word": "ISLE", "line": "An old photo on the wall shows a small isle in the bay.", "type": "noun", "def": "A small island.", "ex": "The little isle was green and quiet in the summer.", "pl": "wyspa, wysepka" },
+          "bonus": { "word": "ISLE", "line": "A rich man from a small isle near Scotland once offered to buy the soldier, and Ida said no very quickly.", "type": "noun", "def": "A small island.", "ex": "The little isle was green and quiet in the summer.", "pl": "wyspa, wysepka" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
             "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
             "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
@@ -268,18 +268,18 @@
         },
         {
           "wheel": "EBWDSRO",
-          "text": "Marta thought the pebble was strange, so she turned it over in her hand. It was a smooth harbour pebble, cool to the touch. Leo {BROWSED} the old photo album, turning its pages slowly, and in the pictures men {ROWED} their boats across the grey water. Ida came in to water the plants and said her knee hurt. The weather got {WORSE} outside, with more rain and wind every hour, and Biscuit looked {BORED} by the radiator, with nothing to do.",
+          "text": "Leo was {BORED}, so he showed me his videos. On Sunday he visited his grandmother, and at night he worked in his uncle's bakery and fried donuts until six. The camera there shows him. He is dancing with a mop. I {BROWSED} through all his films of the museum. In one of them the famous old boat, which a hero {ROWED} across the bay, has a new price tag on it. My headache got {WORSE}.",
           "words": {
             "BROWSED": { "type": "verb", "def": "Looked at many things slowly, to see what is there.", "ex": "We browsed the books in the little shop.", "pl": "przeglądał, przeglądać" },
             "ROWED": { "type": "verb", "def": "Moved a boat through water using oars.", "ex": "They rowed across the lake before lunch.", "pl": "wiosłowali, wiosłować" },
             "WORSE": { "type": "adjective", "def": "More bad than before.", "ex": "The cold made my cough worse at night.", "pl": "gorszy, gorzej" },
             "BORED": { "type": "adjective", "def": "Tired and without interest, because nothing is happening.", "ex": "I was bored during the long meeting.", "pl": "znudzony" }
           },
-          "bonus": { "word": "SORE", "line": "Ida's knee was sore, so she sat down often.", "type": "adjective", "def": "Painful, when a part of the body hurts.", "ex": "My feet are sore after a long walk.", "pl": "obolały, bolesny" },
+          "bonus": { "word": "SORE", "line": "His thumb was sore from all the filming, and he asked me if the insurance pays for that.", "type": "adjective", "def": "Painful, when a part of the body hurts.", "ex": "My feet are sore after a long walk.", "pl": "obolały, bolesny" },
           "extras": {
             "BED": { "def": "A piece of furniture you sleep on.", "pl": "łóżko" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
             "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
@@ -300,20 +300,20 @@
       ]
     },
     {
-      "intro": "It is Thursday evening, and the museum is quiet. The lamps are low, and the old floors have settled for the night. Marta has come in early, and she sits with you at the desk in the hall. She opens the museum catalogue, which lists every object in the building. The bird has its own entry, and you read it slowly, twice. Biscuit the cat is asleep by the radiator, and the tea in your mug has gone cold. Some names on your list have already been cleared. You do not need to rush. Take your time with the facts, and let the quiet evening help you think.",
-      "cliffhanger": "Outside, the sea wind makes the old door sigh.",
-      "plate": { "title": "Seaview House on the hill", "text": "Gulls circle over the quay, and a rope hangs from the iron post by the steps. On the far right, Seaview House sits high above the water, with one window still lit. Rose, Ida's sister, is ill and lives there now. The museum catalogue says only: maker unknown. The old label agrees." },
+      "intro": "It is the fourth evening, and you know most of the stories now. One person was at a wedding, one was singing, one was making donuts, and one was having tea with her sick sister. They are all very good stories. You have heard better ones from people who burned down their own boats. This afternoon you did something boring, and boring things often help. You read the visitor book, from the last ten years. People wrote nice things in it. But one sentence came back again and again. “Everything looks so new!” You close the book slowly and ask for another cup of coffee.",
+      "cliffhanger": "I looked up the price of a room at Seaview House. It's $9,000 a month. A guide who works for free is paying for it.",
+      "plate": {"title":"Seaview House","text":"Birds fly in circles over the harbor. High on the hill stands Seaview House, a very expensive home for old people. One window there is always lit until late. Ida's sister Rose lives in that room, and they say she is too sick to hold a cup. She has the best view in town. She also has a very big trash can."},
       "pages": [
         {
           "wheel": "WCEIGNH",
-          "text": "Tom Fisher told me where he was on Sunday evening. He sang in the St Anne's church concert, and his name was on the vicar's programme. The roads were wet, so he slept on the vicar's sofa, and the vicar saw him {CHEWING} toast at breakfast. In the East Gallery, Tom stood by the empty {NICHE}, a small space in the wall, where the bird had sat. The wind blew hard, so the old window began to {WHINE}, and when Tom stepped on the cold floor, he gave a small {WINCE} of pain.",
+          "text": "I visited Rose at Seaview House. She was sitting in bed and slowly {CHEWING} a piece of toast. “I can't even hold a spoon,” she said in a weak voice. The wind made a thin {WHINE} in the window. In a little {NICHE} in the wall stood a perfect wooden cat. “My father made it,” she said. I shook her hand, and I saw her {WINCE}. She had four fresh cuts on her fingers. From toast, I guess.",
           "words": {
             "CHEWING": { "type": "verb", "def": "Moving food around in your mouth with your teeth, to break it up.", "ex": "The child was chewing an apple on the bus.", "pl": "żując, przeżuwając" },
             "NICHE": { "type": "noun", "def": "A small hollow space in a wall, for a statue or an ornament.", "ex": "A small lamp stood in a niche above the door.", "pl": "wnęka, nisza" },
             "WHINE": { "type": "verb", "def": "To make a long, high sound, like a thin cry or a wind.", "ex": "The fan began to whine when it got hot.", "pl": "jęczeć, zawodzić (o wietrze)" },
             "WINCE": { "type": "noun", "def": "A quick face or small movement that shows pain.", "ex": "She gave a wince when she touched the cut.", "pl": "grymas bólu, skrzywienie" }
           },
-          "bonus": { "word": "WINE", "line": "After the concert, the vicar gave the singers a little wine and cake.", "type": "noun", "def": "A drink made from grapes, often red or white.", "ex": "We shared a glass of white wine with dinner.", "pl": "wino" },
+          "bonus": { "word": "WINE", "line": "There was a bottle of very good wine next to her medicine, and more of it was missing.", "type": "noun", "def": "A drink made from grapes, often red or white.", "ex": "We shared a glass of white wine with dinner.", "pl": "wino" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "HEN": { "def": "A female chicken.", "pl": "kura" },
@@ -324,21 +324,21 @@
             "WING": { "def": "the part of a bird that lets it fly", "pl": "skrzydło" },
             "HINGE": { "def": "The metal joint that lets a door or lid swing open.", "pl": "zawias" },
             "CHIN": { "def": "the part of the face below the mouth", "pl": "podbródek" },
-            "INCH": { "def": "a unit of length, about 2.5 centimetres", "pl": "cal" },
+            "INCH": { "def": "a unit of length, about 2.5 centimeters", "pl": "cal" },
             "WHEN": { "def": "at what time; at the time that", "pl": "kiedy" },
             "WEIGH": { "def": "to measure how heavy something is", "pl": "ważyć" }
           }
         },
         {
           "wheel": "ITELRGT",
-          "text": "Marta showed me the catalogue, open at the page for the bird. The {TITLE} at the top of the page was Harbour Tern, and it said: maker unknown, marked A.G. The photo showed the boatbuilder Abel Greaves, who carved the tern, on launch day in 1952. Bright sun made the water {GLITTER}, sparkling with tiny points of light, and {LITTER}, the paper and bags that people drop in the street, blew along the quay. Biscuit, the striped museum cat, looked like a small {TIGER}, asleep by the radiator.",
+          "text": "In the museum's big list, the {TITLE} for the bird is “Bird, wood, maker unknown.” I looked at the floor of the gallery, under the {GLITTER} from some school party and the usual {LITTER} of candy papers. There I found thin yellow curls of wood. A stuffed {TIGER} was watching me with glass eyes. The curls were soft and new, and they smelled like a Christmas tree. The bird is a hundred years old. It shouldn't smell like Christmas.",
           "words": {
             "TITLE": { "type": "noun", "def": "The name given to a book, a picture or an entry in a list.", "ex": "The title of the song was easy to remember.", "pl": "tytuł, nazwa" },
             "GLITTER": { "type": "noun", "def": "Small bright points of light that shine on a surface.", "ex": "The glitter of the sun danced on the lake.", "pl": "połysk, migotanie" },
             "LITTER": { "type": "noun", "def": "Pieces of paper or rubbish left lying on the ground.", "ex": "Please put your litter in the bin.", "pl": "śmieci, odpadki" },
             "TIGER": { "type": "noun", "def": "A large wild cat with orange fur and black stripes.", "ex": "A tiger can swim well.", "pl": "tygrys" }
           },
-          "bonus": { "word": "GIRL", "line": "A small girl, his daughter Ida, stood beside him with a grey pebble in her hand.", "type": "noun", "def": "A young female child.", "ex": "The girl played with her ball in the park.", "pl": "dziewczynka" },
+          "bonus": { "word": "GIRL", "line": "A girl from the school told me that the old lady with the bag always comes on Sunday, when it's empty.", "type": "noun", "def": "A young female child.", "ex": "The girl played with her ball in the park.", "pl": "dziewczynka" },
           "extras": {
             "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
@@ -354,14 +354,14 @@
         },
         {
           "wheel": "LTANREP",
-          "text": "Marta showed me the {PANEL} by the case, a small sign with words about the object, and it still said: maker unknown. She also showed me the volunteer list, and Ida Greaves had never given back her old brass key. Ida's sister Rose was ill at Seaview House, and she could not walk to the museum. Ida always watered the {PLANTER} in the hall, where the green plants grow, and I found a {PEARL} button, pale and shiny, from her coat by the desk. A deep {PLEAT} ran across the old cloth by the case, folded neatly like a skirt.",
+          "text": "I sat down on the {PANEL} that fell from the ceiling last week. It says “WELCOME.” Ida came with tea. She was wearing her good skirt, with a sharp {PLEAT} in the front, and one {PEARL} in each ear. They looked real. “A present from a friend in Texas,” she said. She watered the plant in the big {PLANTER}, but it was plastic. She didn't seem to notice. Or she had stopped seeing what was real.",
           "words": {
             "PLANTER": { "type": "noun", "def": "A container, like a pot or box, where plants grow.", "ex": "The planter by the window is full of red flowers.", "pl": "donica, skrzynka na kwiaty" },
             "PANEL": { "type": "noun", "def": "A flat board or sign with writing or pictures on it.", "ex": "The panel on the wall explains the old ship.", "pl": "tabliczka, panel" },
             "PLEAT": { "type": "noun", "def": "A fold in cloth, pressed or sewn in place.", "ex": "Her skirt had a neat pleat at the front.", "pl": "fałda, plisa" },
             "PEARL": { "type": "noun", "def": "A hard, round, shiny white stone that grows inside some shells.", "ex": "She wore a pearl ring on her finger.", "pl": "perła" }
           },
-          "bonus": { "word": "LEAN", "line": "Ida had to lean on her cane when she walked.", "type": "verb", "def": "To bend or rest your body against something for support.", "ex": "Please lean the ladder against the wall.", "pl": "opierać się, pochylać się" },
+          "bonus": { "word": "LEAN", "line": "I had to lean on the wall for a second, and a piece of the wall came off.", "type": "verb", "def": "To bend or rest your body against something for support.", "ex": "Please lean the ladder against the wall.", "pl": "opierać się, pochylać się" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -388,20 +388,20 @@
       ]
     },
     {
-      "intro": "It is Friday night, the last quiet night before the museum opens again. The sea is calm, and there is almost no wind. You walk through the halls one more time with your torch. The paint is dry, and the new floor smells of wax. Biscuit the cat sleeps by the radiator, and the clock ticks slowly in the hall. Marta went home to rest a little while ago, but she asked you to stay until the morning. You think about the four people with brass keys and about the little wooden bird. Tonight you can decide who took it. Open your logbook and take your time.",
-      "cliffhanger": "A soft tap-tap crosses the hall in the dark.",
-      "plate": { "title": "Dawn over the harbour", "text": "The sun is coming up over the harbour, and the sky turns pale gold. In the East Gallery, a small wooden tern sits in its glass case again, with a grey pebble beside it. Someone came back in the night. The museum is still quiet, and a little more of the puzzle is clear now." },
+      "intro": "It is Friday morning, and Marta is dancing in the office. The bird is back! It is sitting in its case, behind the locked glass, as if nothing had happened. Your boss is happy, because he doesn't have to pay. Marta is happy, because the roof is dry. Everybody wants you to sign a paper and go home. You have the pen in your hand. But you have looked at photos of that bird for four days, and something is bothering you. It is like a friend with a new haircut. You put down the pen, take out your phone and look for the old photo.",
+      "cliffhanger": "In every old photo, the bird is looking to the left. I looked at the bird in the case. It was looking to the right.",
+      "plate": {"title":"The bird is back","text":"The sun is coming up over the harbor, pale gold, and the first boats are going out. In the museum the little wooden bird sits in its glass case again, next to the gray stone. It is very pretty, and very clean. Somebody came back in the night to bring it. Somebody worked very hard, and maybe a little too fast."},
       "pages": [
         {
           "wheel": "GREUSTE",
-          "text": "On Friday, Marta came back from Seaview House with news. The nurse said that Rose had a visitor on Sunday night, and that Rose held a small wooden bird and smiled all week. Marta felt a sudden {SURGE} of hope as she told me. 'Somebody made a kind {GESTURE} for Rose, a small act of love,' she said. 'The old label is wrong, so we cannot {REUSE} it. We must write a new one.' She stopped to {GREET} Biscuit, who sat by the door, with a soft hello.",
+          "text": "Marta ran to {GREET} me at the door with coffee and a hug. “It's back! Somebody was sorry,” she said. “What a beautiful {GESTURE}!” She wanted to {REUSE} the old label, to save four dollars. I felt a {SURGE} of joy, because I could go home to my own bed, without a dog in it. Then I looked at the bird, and the joy went away again. I didn't know why yet.",
           "words": {
             "SURGE": { "type": "noun", "def": "A sudden strong feeling.", "ex": "She felt a surge of joy when she saw her friend.", "pl": "przypływ, fala (uczucia)" },
             "GESTURE": { "type": "noun", "def": "A kind or friendly action that shows your feelings.", "ex": "Bringing me soup was a lovely gesture.", "pl": "gest" },
             "REUSE": { "type": "verb", "def": "To use something again.", "ex": "We reuse old jars for jam.", "pl": "użyć ponownie, wykorzystać ponownie" },
-            "GREET": { "type": "verb", "def": "To say hello to someone.", "ex": "He likes to greet every neighbour with a smile.", "pl": "witać, pozdrawiać" }
+            "GREET": { "type": "verb", "def": "To say hello to someone.", "ex": "He likes to greet every neighbor with a smile.", "pl": "witać, pozdrawiać" }
           },
-          "bonus": { "word": "GUST", "line": "A gust of wind blew the side door open for a moment.", "type": "noun", "def": "A short, strong rush of wind.", "ex": "A gust of wind took my hat.", "pl": "podmuch" },
+          "bonus": { "word": "GUST", "line": "A gust of wind came through the last hole in the roof and blew my report into the harbor.", "type": "noun", "def": "A short, strong rush of wind.", "ex": "A gust of wind took my hat.", "pl": "podmuch" },
           "extras": {
             "RUG": { "def": "a small carpet on the floor", "pl": "dywanik" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
@@ -424,18 +424,18 @@
         },
         {
           "wheel": "CSTCRHA",
-          "text": "The nurse also said that Rose often talks about her father's boats. I went back to the East Gallery and looked at the case again. There was no {SCRATCH} on the lock, not even a small line, and the small metal {CATCH}, the small piece that holds the lid shut, was whole. Old sea {CHARTS} hung on the wall, with the harbour drawn in blue. Ida still {CHATS} happily about the old boats to anyone who will listen.",
+          "text": "The little {CATCH} on the glass door was closed, and there wasn't a {SCRATCH} on it. So the thief used a key, twice. Ida came in and began one of her long {CHATS} with the visitors, about whales, love and her knees. I spread out the old sea {CHARTS} on the table, and next to them I put twenty photos of the bird. The oldest one is from 1931. I looked at them one after another, like a movie.",
           "words": {
             "SCRATCH": { "type": "noun", "def": "A thin mark made by something sharp.", "ex": "There is a scratch on my phone.", "pl": "zadrapanie, rysa" },
             "CATCH": { "type": "noun", "def": "A small part that keeps a door or box closed.", "ex": "The catch on the window was broken.", "pl": "zatrzask, zapięcie" },
             "CHARTS": { "type": "noun", "def": "Maps of the sea that sailors use.", "ex": "The captain looked at his charts before the trip.", "pl": "mapy morskie" },
-            "CHATS": { "type": "verb", "def": "Talks in a friendly, easy way.", "ex": "She chats with her neighbour every morning.", "pl": "gawędzi, rozmawia" }
+            "CHATS": { "type": "verb", "def": "Talks in a friendly, easy way.", "ex": "She chats with her neighbor every morning.", "pl": "gawędzi, rozmawia" }
           },
-          "bonus": { "word": "STAR", "line": "A small star was painted in blue ink next to the letters A.G. in the catalogue.", "type": "noun", "def": "A small bright shape; also a mark with five points.", "ex": "The child drew a star on the card.", "pl": "gwiazda, gwiazdka" },
+          "bonus": { "word": "STAR", "line": "“You're a star,” said Marta, “but please sign the paper.”", "type": "noun", "def": "A small bright shape; also a mark with five points.", "ex": "The child drew a star on the card.", "pl": "gwiazda, gwiazdka" },
           "extras": {
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
             "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
             "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
@@ -454,14 +454,14 @@
         },
         {
           "wheel": "OARHNMC",
-          "text": "Dawn was near, and the harbour was calm. The old {ANCHOR} lay heavy in the hall, with its iron chain lying on the floor beside it. A painted orange butterfly, a {MONARCH}, hung above it. From the window I saw the old {MANOR} house by the harbour, still dark, a large home for a rich family long ago. Rose's son lives on a sheep {RANCH} far away, and I hoped he would hear the good news. Then a brass key turned in the side door.",
+          "text": "An orange butterfly, a {MONARCH}, landed on the big iron {ANCHOR} by the door. It was the only thing in the room I trusted. “The collector in Texas has a {RANCH} with 2,000 cows,” Leo told me. “And a {MANOR} from England, he moved it here stone by stone. He loves our museum. He never visits, he just calls Ida.” I looked up the man's photo on my phone. Behind him, on a shelf, was a tin man in a red coat.",
           "words": {
             "ANCHOR": { "type": "noun", "def": "A heavy metal object that keeps a ship in one place.", "ex": "The sailors dropped the anchor near the beach.", "pl": "kotwica" },
             "MONARCH": { "type": "noun", "def": "A large orange and black butterfly.", "ex": "A monarch landed on the flower.", "pl": "monarcha (motyl)" },
             "MANOR": { "type": "noun", "def": "A large old house with land around it.", "ex": "The manor has a big garden and a stone wall.", "pl": "dwór, rezydencja" },
             "RANCH": { "type": "noun", "def": "A big farm where people keep cows, horses or sheep.", "ex": "He grew up on a cattle ranch.", "pl": "rancho, farma" }
           },
-          "bonus": { "word": "HARM", "line": "Nobody had done any harm, and the bird had come to no harm.", "type": "noun", "def": "Damage or pain to a person or thing.", "ex": "The storm did little harm to the garden.", "pl": "szkoda, krzywda" },
+          "bonus": { "word": "HARM", "line": "“There's no harm in a little phone call,” said Ida behind me.", "type": "noun", "def": "Damage or pain to a person or thing.", "ex": "The storm did little harm to the garden.", "pl": "szkoda, krzywda" },
           "extras": {
             "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
             "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
@@ -486,19 +486,18 @@
     }
   ],
   "glossary": {
-    "tern": { "type": "noun", "def": "A sea bird with a long tail and pointed wings.", "pl": "rybitwa" },
-    "curator": { "type": "noun", "def": "A person who looks after the things in a museum.", "pl": "kustosz" },
     "brass": { "type": "noun", "def": "A yellow metal made from copper and zinc.", "pl": "mosiądz" },
-    "quay": { "type": "noun", "def": "A flat place by the water where boats can stop.", "pl": "nabrzeże, kei" },
-    "sawdust": { "type": "noun", "def": "Tiny pieces of wood that fall off when you cut wood.", "pl": "trociny" },
     "lavender": { "type": "noun", "def": "A plant with purple flowers and a sweet smell.", "pl": "lawenda" },
-    "pebble": { "type": "noun", "def": "A small, smooth stone, often from a beach or a river.", "pl": "kamyk, otoczak" },
-    "dust sheet": { "type": "noun", "def": "A big cloth that covers things to keep dust off.", "pl": "pokrowiec, płachta ochronna" },
-    "catalogue": { "type": "noun", "def": "A list of all the objects in a museum, with details about each one.", "pl": "katalog" },
-    "vicar": { "type": "noun", "def": "A priest who looks after a church and the people in it.", "pl": "proboszcz (w Kościele anglikańskim)" },
-    "boatbuilder": { "type": "noun", "def": "A person who builds boats.", "pl": "szkutnik, budowniczy łodzi" },
     "seaview house": { "type": "noun", "def": "A care home, where older or ill people live and get help.", "pl": "Seaview House (dom opieki)" },
-    "nurse": { "type": "noun", "def": "A person who looks after ill people.", "pl": "pielęgniarka" },
-    "label": { "type": "noun", "def": "A small card that tells you about an object.", "pl": "etykieta, podpis (przy eksponacie)" }
+    "label": { "type": "noun", "def": "A small card that tells you about an object.", "pl": "etykieta, podpis (przy eksponacie)" },
+    "insurance": { "type": "noun", "def": "Money you pay a company every month, so it pays you if something bad happens.", "pl": "ubezpieczenie" },
+    "insured": { "type": "adjective", "def": "Protected by insurance.", "pl": "ubezpieczony" },
+    "carve": { "type": "verb", "def": "To cut shapes in wood or stone.", "pl": "rzeźbić" },
+    "carved": { "type": "verb", "def": "Cut shapes in wood or stone.", "pl": "rzeźbił, wyrzeźbił" },
+    "carpenter": { "type": "noun", "def": "A person whose job is to make and fix wooden things.", "pl": "stolarz, cieśla" },
+    "leaking": { "type": "verb", "def": "Letting water in or out through a hole.", "pl": "przecieka" },
+    "donuts": { "type": "noun", "def": "Round sweet cakes with a hole, cooked in oil.", "pl": "pączki z dziurką" },
+    "collector": { "type": "noun", "def": "A person who buys and keeps special things.", "pl": "kolekcjoner" },
+    "alarm": { "type": "noun", "def": "A machine that makes a loud noise when something is wrong.", "pl": "alarm" }
   }
 }

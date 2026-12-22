@@ -1,32 +1,32 @@
 {
   "id": "nighttrain",
-  "title": "The Music Box on the Snowline Sleeper",
+  "title": "The Music Box on the Snowline Train",
   "suspects": [
-    { "id": "elsa", "name": "Elsa Voss", "line": "The night attendant, who keeps the keys of the train." },
-    { "id": "pavel", "name": "Pavel Novak", "line": "The cook in the dining car, who loves old songs." },
-    { "id": "jonas", "name": "Jonas Weiss", "line": "A teenager travelling alone, who is full of questions." },
-    { "id": "oskar", "name": "Oskar Pell", "line": "A quiet passenger with a long black case." }
+    { "id": "elsa", "name": "Elsa Ross", "line": "The night attendant, who has every key on the train and owes a casino $9,000." },
+    { "id": "pavel", "name": "Paulie Novak", "line": "The cook, who went to prison for stealing and makes very good fries." },
+    { "id": "jonas", "name": "Jonah White", "line": "A boy of 17 who travels alone and asks too many questions about the box." },
+    { "id": "oskar", "name": "Oscar Pell", "line": "A quiet man in room 12, who never puts down his long black case." }
   ],
   "solution": {
     "suspect": "oskar",
-    "text": "Oskar Pell took the music box, and he only wanted to help it. He is a piano tuner, and the fifth note of Mrs Lind's tune was wrong. He tapped his finger when he heard it, but he was too shy to offer to mend it. When Mrs Lind left the box on the shelf, he was alone in carriage four with the lights low, so he took it to his compartment, number twelve. Nobody else could have done it. Elsa was on the platform at Hallen with a woman and a sleigh, and the station master wrote it in his book. Pavel was in the dining car until half past eleven, and little Lotte watched him through the hatch. Jonas was in carriage eight, behind the gate that Elsa locked at half past ten. Oskar worked at night with his tuning fork and his small tools, and I heard the soft note at three. The green thread came from the felt in his black case, and the brass screw fell outside his door. On the last morning, he put the box back on the shelf, and the fifth note was true again."
+    "text": "Oscar did it. He took the music box, and he shot Frank. He is not a piano tuner. He and Frank stole twelve diamonds together, and Frank hid them inside an old music box in his shop. Then Frank's nephew sold the box to a nice old lady for $40. Oscar was not happy. He killed Frank, bought a train ticket and a tuning fork, and followed Ruth.\n\nThe fifth note was wrong because the bag of diamonds was pressing on the metal inside. When I heard the right note at 3 AM, the bag was already out.\n\nElsa was on the station camera in Granby. Paulie was in his kitchen, with Lottie watching every fry. Jonah was behind a locked gate. Only Oscar was in car 4. The thread came from the green felt in his case, and the screw fell when he opened the box. And a real piano tuner doesn't smile at a wrong note for five nights. He fixes it.\n\n\"I only wanted to fix it for her,\" Oscar said. Then he put his hand in the black case, where the gun was. Paulie was standing behind him, and he was taking his favorite frying pan home. He used it. \"I've eaten prison food,\" Paulie told him. \"You'll miss mine.\"\n\nThe police found eleven diamonds in the case. Eleven, not twelve. I looked at Ruth. She said she was just an old woman and didn't understand these things. She did open the box on the first day, she said, but only to clean it.\n\nMaren loved her birthday present. She loved the new ring even more. I did not put that in my report."
   },
   "nights": [
     {
-      "intro": "You are the night conductor of the Snowline Sleeper. It is a slow train that climbs from Marlen to Kalden, and the journey takes five nights across the snowy mountains. The carriages are warm, and the passengers are settling down for the night. Mrs Lind, in carriage 4, has lost her brass music box. It was a gift for her sister, and she is worried. Four people were near her shelf this evening: an attendant, a cook, a teenager and a quiet passenger. You open your logbook, pour a cup of tea and begin to write. There is time, and the night is calm.",
-      "cliffhanger": "On the shelf, I find one thin green thread.",
-      "plate": { "title": "The quiet track", "text": "A long dark track runs across the white land. Under a pale moon, the mountains rise above the snow, and stars fill the sky. The rails are empty for now. The night is calm and quiet. You know only what the logbook says so far: Mrs Lind has lost her music box." },
+      "intro": "You are the night conductor of the Snowline, an old sleeper train from Denver to Portland. The trip should take two days. With this much snow, it will take five nights. The company calls this \"extra time to relax.\" There is no internet, the coffee is bad, and the heating has two settings: off and desert. You like it here. Nobody calls you, and nothing ever happens. Then, just before midnight, an old woman in a pink robe knocks on your office door. Someone on this train is a thief. You pour two cups of bad coffee and open your notebook. Outside, the snow keeps falling.",
+      "cliffhanger": "I looked at the empty shelf again. One thin green thread was hanging from it.",
+      "plate": {"title":"The quiet track","text":"One dark track runs across miles of white snow. The mountains are asleep under a pale moon, and the sky is full of stars. There is no town, no road and no phone signal. If somebody took Ruth's music box, that person can't go anywhere. They are still on the train, and breakfast is at seven."},
       "pages": [
         {
           "wheel": "VNEETS",
-          "text": "The Snowline Sleeper left Marlen at {SEVEN} o'clock in the evening. The journey to Kalden takes five nights. I walked the corridors and checked the warm air {VENTS} in every carriage. Mrs Lind, in carriage 4, was worried. She looked {TENSE} and asked to talk about the strange {EVENTS} on the train.",
+          "text": "Ruth is 74, and she has room 11 in car 4. She looked {TENSE}, so I told her to sit down and relax. \"It isn't even midnight,\" I said. \"We only left Denver at {SEVEN} o'clock this evening.\" Warm air was coming from the {VENTS} in the wall, and slowly she stopped shaking. Then she told me about the strange {EVENTS} of the night, one after another, from the beginning.",
           "words": {
             "SEVEN": { "type": "number", "def": "The number 7.", "ex": "There are seven days in a week.", "pl": "siedem" },
-            "VENTS": { "type": "noun", "def": "Small openings that let fresh air into a room or a carriage.", "ex": "Warm air came out of the vents in the floor.", "pl": "kratki wentylacyjne, otwory wentylacyjne" },
+            "VENTS": { "type": "noun", "def": "Small openings in a wall that let air into a room.", "ex": "Warm air came out of the vents in the floor.", "pl": "kratki wentylacyjne, otwory wentylacyjne" },
             "TENSE": { "type": "adjective", "def": "Nervous, and not able to relax.", "ex": "She felt tense before the exam.", "pl": "spięty, zdenerwowany" },
             "EVENTS": { "type": "noun", "def": "Things that happen, especially important or unusual ones.", "ex": "The concert was one of the best events of the year.", "pl": "wydarzenia, zdarzenia" }
           },
-          "bonus": { "word": "TEEN", "line": "A teen, Jonas Weiss, was travelling alone in carriage 8.", "type": "noun", "def": "A young person aged between 13 and 19.", "ex": "The teen helped her grandmother with the shopping.", "pl": "nastolatek, nastolatka" },
+          "bonus": { "word": "TEEN", "line": "The only teen on the train was Jonah, in car 8, and he had already asked Ruth about the box four times.", "type": "noun", "def": "A young person aged between 13 and 19.", "ex": "The teen helped her grandmother with the shopping.", "pl": "nastolatek, nastolatka" },
           "extras": {
             "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
@@ -40,18 +40,18 @@
         },
         {
           "wheel": "RSEOCU",
-          "text": "The box played the lullaby “Silver Moon”, a gift for her sister Maren’s big birthday in Kalden. A small paper {SCORE}, the written music of the tune, was tucked inside the lid. “Of {COURSE} I kept it safe,” she said. She was sad, but she did not {CURSE} her bad luck. She only sat down. We spoke very quietly, so we would not {ROUSE} the sleeping passengers.",
+          "text": "Someone took her music box, a birthday present for her sister Maren. Ruth bought it for $40 at Frank's Pawn Shop in Denver, the day before the trip. It plays \"Silver Moon\", and the {SCORE}, a page with all the notes, is inside the lid. \"Did you lock your door?\" I asked. \"Of {COURSE} not,\" she said. \"I'm from Iowa.\" Then she started to {CURSE}, and I learned three new bad words. I asked her to speak quietly, because I didn't want to {ROUSE} the people who were sleeping.",
           "words": {
             "SCORE": { "type": "noun", "def": "Written music, with all the notes of a tune on paper.", "ex": "She read the score before she played the piano.", "pl": "nuty, zapis nutowy" },
             "COURSE": { "type": "phrase", "def": "Used to say yes, or to show that something is obvious.", "ex": "Of course you can come to the party.", "pl": "oczywiście, naturalnie" },
             "CURSE": { "type": "verb", "def": "To say bad words when you are angry or upset.", "ex": "He cursed when he hit his finger with the hammer.", "pl": "kląć, przeklinać" },
             "ROUSE": { "type": "verb", "def": "To wake someone up.", "ex": "The loud bell roused the whole house.", "pl": "obudzić, budzić" }
           },
-          "bonus": { "word": "ROSE", "line": "A small rose was carved on the lid of the box.", "type": "noun", "def": "A flower with a sweet smell and thorns on its stem.", "ex": "She gave him a red rose.", "pl": "róża" },
+          "bonus": { "word": "ROSE", "line": "There was a rose on the lid, and Ruth said she knew every part of that box, inside and out.", "type": "noun", "def": "A flower with a sweet smell and thorns on its stem.", "ex": "She gave him a red rose.", "pl": "róża" },
           "extras": {
             "OUR": { "def": "belonging to us", "pl": "nasz" },
             "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
-            "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
             "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
             "SOUR": { "def": "having a sharp taste, like a lemon", "pl": "kwaśny" },
@@ -63,18 +63,18 @@
         },
         {
           "wheel": "ASRHPE",
-          "text": "At quarter past ten, Mrs Lind put the box on the small shelf at the front of carriage 4. Then she went to fetch her grey wool stole, and at half past eleven the box was gone. She kept saying the same short {PHRASE}: “It was just here.” She searched the floor with quick, {SHARP} eyes, and she missed nothing. My lamp threw a long, pointed beam of light, like a {SPEAR}, along the corridor. The night had moved into a quiet {PHASE}, when most people sleep.",
+          "text": "At 10:30 Ruth put the box on the shelf at the front of car 4 and went to the dining car for one drink. She had three. At 11:15 she came back, and the box was gone. She kept repeating the same {PHRASE}: \"It was right here.\" For an old lady after three drinks, she had very {SHARP} eyes. She held her umbrella in front of her like a {SPEAR}, ready to attack. First she was sad, but that {PHASE} was over quickly, and the next one was anger.",
           "words": {
             "PHRASE": { "type": "noun", "def": "A short group of words that people say together.", "ex": "He used the same phrase every time he was late.", "pl": "zwrot, wyrażenie" },
             "SHARP": { "type": "adjective", "def": "Quick to notice things; very alert.", "ex": "The old dog has sharp ears.", "pl": "bystry, przenikliwy" },
-            "SPEAR": { "type": "noun", "def": "A long, thin line or beam that points in one direction.", "ex": "A spear of sunlight came through the gap in the curtains.", "pl": "włócznia, smuga światła" },
+            "SPEAR": { "type": "noun", "def": "A long stick with a sharp point, used as a weapon.", "ex": "The hunter threw his spear at the target.", "pl": "włócznia" },
             "PHASE": { "type": "noun", "def": "One stage or part of a longer period of time.", "ex": "The baby is going through a difficult phase.", "pl": "etap, faza" }
           },
-          "bonus": { "word": "PEAR", "line": "Only one pear lay on the shelf, a fruit from the dining car.", "type": "noun", "def": "A sweet green or yellow fruit that is wider at the bottom.", "ex": "She ate a ripe pear for breakfast.", "pl": "gruszka" },
+          "bonus": { "word": "PEAR", "line": "Where the box used to be, somebody had left half a pear, and I hoped it wasn't evidence, because I was hungry.", "type": "noun", "def": "A sweet green or yellow fruit that is wider at the bottom.", "ex": "She ate a ripe pear for breakfast.", "pl": "gruszka" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
@@ -96,20 +96,20 @@
       ]
     },
     {
-      "intro": "The second night begins in a small village high in the hills. By day the Snowline Sleeper rests here, and the train is quiet. You sleep a little, drink strong tea and read your notes again. Four people were near the shelf: an attendant, a cook, a teenager and a quiet passenger. You decide to ask about each of them, one by one. In the evening the train climbs again, and Mrs Lind brings you a cup of tea in your warm office. Snow falls softly outside, and the wheels make a slow, steady sound.",
-      "cliffhanger": "Somewhere in the train, a tiny bell rings once and stops.",
-      "plate": { "title": "The carriages", "text": "The Snowline Sleeper stands on the track now. It is a row of warm carriages with a black engine at the front, and smoke rises from its chimney into the cold air. Each carriage is split into small rooms. You know that four people were near Mrs Lind's shelf, and you have a place to begin your questions." },
+      "intro": "It is the second night, and the train has moved about as far as a healthy man can walk. You slept for four hours. You dreamed about coffee, good coffee. Now you have a list of four names in your notebook: Elsa, Paulie, Jonah and Oscar. All four knew about the music box, because Ruth showed it to everyone. She also showed everyone photos of her cat. Nobody took the cat. Tonight you will ask each of them one simple question: where were you between 10:30 and 11:15? You drink your coffee, find a pen that works, and walk slowly down the warm, dark train.",
+      "cliffhanger": "At midnight my phone found one bar of signal. The Denver news said that Frank, the owner of the pawn shop, was shot dead the night before we left.",
+      "plate": {"title":"The train","text":"The Snowline stands in the snow, with its black engine at the front and smoke above it. It is eighty years old, and so are the beds. Behind these windows there are four suspects, one cook's kitchen and one very sad old lady. From outside, it looks like a Christmas card. Most Christmas cards have fewer thieves."},
       "pages": [
         {
           "wheel": "ESHLIGN",
-          "text": "Elsa Voss locked the gate between carriages seven and eight at half past ten every night. On the first night, the train stopped at Hallen from half past ten until a quarter past eleven. Elsa was on the platform, helping a woman with a broken arm in a {SLING}. They loaded the bags onto a horse-drawn {SLEIGH}, under a {SINGLE} lamp, the only light on the platform. Mr Brandt, the station master, wrote it in his book. Later the train crossed the snowy {GLENS}, the valleys between the hills.",
+          "text": "Elsa has every key on this train. Just before 10:30 she locked the gate between cars 7 and 8, and then we stopped in Granby. A woman there broke her arm in a bar fight, and she had it in a {SLING}. The ambulance was stuck in the snow, so Elsa helped her into a {SLEIGH} behind a horse. It took until 11:15, and the station camera recorded every {SINGLE} minute. Then the train went on, down from the mountains and through the narrow {GLENS} between them.",
           "words": {
             "SLING": { "type": "noun", "def": "A band of cloth that holds a hurt arm against your body.", "ex": "He wore a sling for a month after he fell.", "pl": "temblak, usztywnienie na temblaku" },
             "SLEIGH": { "type": "noun", "def": "A vehicle for snow that a horse pulls.", "ex": "The children rode in a sleigh across the snow.", "pl": "sanie" },
             "SINGLE": { "type": "adjective", "def": "Only one; not more than one.", "ex": "A single candle lit the room.", "pl": "pojedynczy, jeden" },
             "GLENS": { "type": "noun", "def": "Narrow valleys, especially in hills.", "ex": "The river runs through two green glens.", "pl": "wąskie doliny" }
           },
-          "bonus": { "word": "SHINE", "line": "The lamps made the snow shine as Elsa carried the heavy bags.", "type": "verb", "def": "To give out bright light.", "ex": "The sun will shine tomorrow.", "pl": "świecić, błyszczeć" },
+          "bonus": { "word": "SHINE", "line": "Elsa's flashlight didn't shine at all, because the company buys the cheap batteries.", "type": "verb", "def": "To give out bright light.", "ex": "The sun will shine tomorrow.", "pl": "świecić, błyszczeć" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "HEN": { "def": "A female chicken.", "pl": "kura" },
@@ -130,14 +130,14 @@
         },
         {
           "wheel": "SIRIAGN",
-          "text": "Pavel Novak, the cook, bakes in the dining car and hums old songs all day. On the first night, he asked Mrs Lind to play the box for him at dinner, and he liked the tune. In the warm kitchen, he had made sweet {RAISIN} buns, the kind with dried fruit inside. The dough was soft and warm, so the buns were {RISING} in the oven. Bags of wheat, rice and other {GRAINS} stood by the wall. A small bell sat on the counter, so every guest could {RING} it to call the cook.",
+          "text": "Paulie, the cook, was making bread, and the dough was {RISING} next to the warm oven. He put flour and other {GRAINS} in it, and then one {RAISIN}, because we only had one. \"Yes, I was in prison,\" he said. \"Yes, I offered Ruth $200 for the box. My mom had one like it. She said no.\" On the counter there is a little bell, and guests {RING} it when they want food. Paulie hates that bell.",
           "words": {
             "RAISIN": { "type": "noun", "def": "A small dried grape, often put in cakes and bread.", "ex": "She put one raisin on top of each cake.", "pl": "rodzynka" },
             "RISING": { "type": "verb", "def": "Getting bigger and lighter as it bakes, like bread.", "ex": "The bread was rising slowly in the warm kitchen.", "pl": "rosnący, rosnąć (o cieście)" },
             "GRAINS": { "type": "noun", "def": "The small hard seeds of plants like wheat, used to make flour.", "ex": "The farmer stores his grains in a dry barn.", "pl": "ziarna, zboża" },
             "RING": { "type": "verb", "def": "To make a bell give its sound.", "ex": "Please ring the bell when you are ready.", "pl": "dzwonić" }
           },
-          "bonus": { "word": "RAIN", "line": "The rain in the valley turned to snow high up in the hills.", "type": "noun", "def": "Water that falls from the sky in small drops.", "ex": "We stayed inside because of the rain.", "pl": "deszcz" },
+          "bonus": { "word": "RAIN", "line": "\"In prison I could hear the rain,\" Paulie said, \"but here I only hear people who want more ketchup.\"", "type": "noun", "def": "Water that falls from the sky in small drops.", "ex": "We stayed inside because of the rain.", "pl": "deszcz" },
           "extras": {
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
@@ -157,14 +157,14 @@
         },
         {
           "wheel": "SFGIERN",
-          "text": "Mrs Lind was once a church {SINGER} who sang every Sunday, and she slept in compartment 11 of carriage 4. A quiet man, Oskar Pell, had compartment 12, and the rest of the carriage was empty on this trip. Before dinner, she played the box in the corridor, and Oskar tapped his {FINGER} on his knee at the fifth note. She said that note was always a little wrong. Far away, a {SIREN} sounded over the snow, a long, rising cry. Winter had ruled the hills for months, and its {REIGN} felt very long.",
+          "text": "Only two people sleep in car 4: Ruth in room 11, and Oscar Pell in room 12. Ruth used to be a {SINGER} in a church choir, so she knows music. On the first evening she played the box for Oscar, and the fifth note was wrong. He tapped his {FINGER} on the table at that note and smiled, but he said nothing. Outside, a police {SIREN} got louder and then went away, and he stopped smiling. Ruth didn't notice. She was telling him about her old cat, who ruled the house like a queen. Her {REIGN} lasted nineteen years.",
           "words": {
             "SINGER": { "type": "noun", "def": "A person who sings, often as a job.", "ex": "My aunt is a singer in a small choir.", "pl": "śpiewak, śpiewaczka" },
             "FINGER": { "type": "noun", "def": "One of the long thin parts at the end of your hand.", "ex": "She pointed one finger at the door.", "pl": "palec (u ręki)" },
             "SIREN": { "type": "noun", "def": "A machine that makes a loud, long sound as a warning.", "ex": "We heard a siren in the street.", "pl": "syrena (alarmowa)" },
             "REIGN": { "type": "noun", "def": "The time when someone, such as a king, rules; a long period of control.", "ex": "The queen's reign lasted forty years.", "pl": "panowanie, rządy" }
           },
-          "bonus": { "word": "FERN", "line": "The thread on the shelf was dark green, the colour of a fern.", "type": "noun", "def": "A green plant with long thin leaves and no flowers.", "ex": "A fern grew in the shade by the wall.", "pl": "paproć" },
+          "bonus": { "word": "FERN", "line": "The thread from the shelf was dark green, like a fern, and nobody on the train was wearing green.", "type": "noun", "def": "A green plant with long thin leaves and no flowers.", "ex": "A fern grew in the shade by the wall.", "pl": "paproć" },
           "extras": {
             "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
@@ -185,20 +185,20 @@
       ]
     },
     {
-      "intro": "It is the third night on the Snowline Sleeper. The train waited a long time for the snow to be cleared from the track, so it moves slowly now through the white hills. You walk the corridors with your keys and your logbook. Mrs Lind is quiet and tired, and she hopes you will find her box. You talk to the passengers one by one. The cook smiles often. The teenager is full of questions. The quiet man in carriage four keeps his long black case close. Nothing is rushed tonight. The lamps are soft, and the train rocks gently from side to side. The answer is somewhere in these carriages, and you will take your time to find it.",
-      "cliffhanger": "Late at night, one very soft note drifts along the corridor.",
-      "plate": { "title": "Windows in the snow", "text": "Now the windows glow warmly along the carriages. Snow drifts gently past the glass, and dark pine trees stand at the edges of the line. The train is slow in the white hills, and every light tells you someone is awake. You have spoken with all four people by now, and each one has a reason to be near the shelf." },
+      "intro": "It is the third night. A man in Denver is dead, and Ruth's music box came from his shop. You don't believe in accidents like that. You haven't told the passengers. They are already angry about the shower, and you can only give them one problem at a time. Tonight you will look for the box in every place where a box can be. Then you will talk to the cook and the boy. The snow is so high now that it covers half of the windows. The train is quiet, somebody is snoring in car 6, and the night is long enough for everything.",
+      "cliffhanger": "More news from Denver. Frank was a thief too, and twelve stolen diamonds are still missing.",
+      "plate": {"title":"Windows in the snow","text":"Yellow light falls from the windows onto the snow. Dark trees stand along the track and watch us go by, very slowly. Behind one window, someone is playing cards. Behind another, someone is pretending to sleep. A killer could be sitting there with a cup of tea, like everyone else. That is the bad thing about killers. They look like passengers."},
       "pages": [
         {
           "wheel": "ECLSTSO",
-          "text": "I opened every cupboard, or {CLOSETS}, in carriages three and four, using my keys. I checked the shelves above the seats and the narrow letter {SLOTS} by the doors. The dining car opens at six and {CLOSES} at half past eleven, and I looked there too. Mrs Lind’s grey wool {STOLE}, a long, warm cloth she wore over her shoulders, was folded on her seat, but the box was not beside it.",
+          "text": "I opened all the {CLOSETS} in cars 3 and 4, and I found coats, boots and one sleeping child. I looked in the narrow mail {SLOTS}, one for each room. The dining car opens at 6:00 and {CLOSES} at 11:30, so I waited until then and searched it too. There was no music box. Ruth followed me the whole time with a wool {STOLE} around her shoulders, because the heating was off again. She said I was doing it wrong.",
           "words": {
             "CLOSETS": { "type": "noun", "def": "A small room or cupboard used to store things.", "ex": "The spare sheets are kept in the hall closet.", "pl": "schowek, szafa wnękowa" },
             "SLOTS": { "type": "noun", "def": "A long, narrow opening, for putting something into.", "ex": "Put your coin in the slot.", "pl": "szczelina, wąski otwór" },
             "CLOSES": { "type": "verb", "def": "Shuts, so that people cannot go in or out.", "ex": "The shop closes at six o'clock.", "pl": "zamyka (się)" },
             "STOLE": { "type": "noun", "def": "A long piece of cloth or wool worn around the shoulders.", "ex": "She wore a warm stole over her coat.", "pl": "szal, etola" }
           },
-          "bonus": { "word": "SETS", "line": "Pavel counted forty tea sets that night and saw every guest.", "type": "noun", "def": "A group of things that are used together.", "ex": "She bought a new set of plates.", "pl": "zestawy, komplety" },
+          "bonus": { "word": "SETS", "line": "Paulie counted his tea sets that night, forty of them, and he was proud that nobody took any.", "type": "noun", "def": "A group of things that are used together.", "ex": "She bought a new set of plates.", "pl": "zestawy, komplety" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
@@ -215,14 +215,14 @@
         },
         {
           "wheel": "FWSORLE",
-          "text": "On the first night, the dining car was warm and full of voices. Bright paper {FLOWERS} stood in glasses on every table, because no fresh ones grew in the snow. The train climbed the steep hill, moving {SLOWER} than before. Pavel had the lamps turned {LOWER}, so the room was soft and dim. The {LOSER} of the card game had to wash all the cups. Pavel stayed in his kitchen until half past eleven and never left it.",
+          "text": "On the first night, the train went up a long hill, {SLOWER} than a man on a bicycle. On the tables there were paper {FLOWERS}, because real ones die in this heating. Four men were playing cards, and the {LOSER} had to wash the dishes. Paulie turned the music {LOWER}, because it was too loud. He was in the kitchen from dinner until 11:30. He has a witness: Lottie, who is six, sat on a chair and watched him all evening. He was giving her free fries.",
           "words": {
-            "FLOWERS": { "type": "noun", "def": "The coloured parts of a plant, often with a sweet smell.", "ex": "The garden is full of flowers in spring.", "pl": "kwiaty" },
+            "FLOWERS": { "type": "noun", "def": "The colored parts of a plant, often with a sweet smell.", "ex": "The garden is full of flowers in spring.", "pl": "kwiaty" },
             "SLOWER": { "type": "adverb", "def": "At a lower speed; not as fast.", "ex": "He drove slower in the rain.", "pl": "wolniej" },
             "LOWER": { "type": "adjective", "def": "Less high or less bright.", "ex": "The shelf is lower than the table.", "pl": "niżej, słabiej" },
             "LOSER": { "type": "noun", "def": "A person who does not win a game or contest.", "ex": "The loser paid for the drinks.", "pl": "przegrany" }
           },
-          "bonus": { "word": "WOLF", "line": "Little Lotte, with her toy wolf, watched Pavel through the kitchen hatch all evening.", "type": "noun", "def": "A wild animal like a large dog, which lives in forests.", "ex": "A wolf lives in the cold forest.", "pl": "wilk" },
+          "bonus": { "word": "WOLF", "line": "Lottie had a toy wolf with her, and she said the wolf also saw everything.", "type": "noun", "def": "A wild animal like a large dog, which lives in forests.", "ex": "A wolf lives in the cold forest.", "pl": "wilk" },
           "extras": {
             "FEW": { "def": "not many", "pl": "niewiele, kilka" },
             "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
@@ -244,14 +244,14 @@
         },
         {
           "wheel": "APEPDLC",
-          "text": "Jonas came to my desk and tried to {PLEAD} with Mrs Lind, begging her to let him hold the box. She said not tonight, and he {CLAPPED} his hands softly, a quiet clap, and smiled. Then he sat on the bench and ate a red {APPLE}. I did not want to forget, so I {PLACED} a short note about the box on the page of my logbook, in its right spot. Oskar Pell said he had slept early and heard nothing.",
+          "text": "Jonah makes videos about old toys, and he has nine fans. One of them is his grandmother. On the first day he started to {PLEAD} with Ruth: \"Please, please, can I hold the box?\" When she said \"maybe tomorrow\", he was so happy that he {CLAPPED} his hands. He offered me a red {APPLE} from his bag, and I {PLACED} it on my desk, next to the coffee. Then I asked Oscar about that night. He said he went to bed early and heard nothing.",
           "words": {
             "PLEAD": { "type": "verb", "def": "To ask someone very strongly and with feeling for something.", "ex": "He pleaded with the teacher for more time.", "pl": "błagać, prosić" },
             "CLAPPED": { "type": "verb", "def": "Hit your hands together to make a sound, to show you like something.", "ex": "The crowd clapped at the end of the show.", "pl": "klaskał, klasnął" },
             "APPLE": { "type": "noun", "def": "A round fruit with red, yellow or green skin.", "ex": "I eat an apple every morning.", "pl": "jabłko" },
             "PLACED": { "type": "verb", "def": "Put something down in a certain place.", "ex": "She placed the cup on the table.", "pl": "położył, umieścił" }
           },
-          "bonus": { "word": "CAPE", "line": "Mr Pell wore a long grey cape and always kept his black case at his side.", "type": "noun", "def": "A loose coat with no sleeves, worn over the shoulders.", "ex": "The old king wore a red cape.", "pl": "peleryna" },
+          "bonus": { "word": "CAPE", "line": "Oscar wore a long black cape to breakfast, and he held his black case under it, even while he ate his eggs.", "type": "noun", "def": "A loose coat with no sleeves, worn over the shoulders.", "ex": "The old king wore a red cape.", "pl": "peleryna" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -261,10 +261,10 @@
             "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
             "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
             "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
-            "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
             "LEAP": { "def": "To jump high or far.", "pl": "skakać, skok" },
             "PACE": { "def": "the speed at which someone walks or moves", "pl": "tempo, krok" },
-            "PALE": { "def": "Light in colour; without much colour.", "pl": "blady, jasny" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
             "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
             "PEDAL": { "def": "a lever you press with your foot", "pl": "pedał" }
           }
@@ -272,23 +272,23 @@
       ]
     },
     {
-      "intro": "On the fourth night, the Snowline Sleeper climbs the highest pass. The engine works hard, and the carriages sway slowly from side to side. Outside, the snow is deep and blue under the moon. Mrs Lind sits quietly in the dining car with her cup of tea. She is tired, but she is still hopeful. You tell her that you have learned a lot about the people near her. Three of them have good reasons to be somewhere else. Only one is left to think about. You pull your warm coat close, open the logbook, and wait for the night.",
-      "cliffhanger": "Under door twelve, a thin line of light goes out.",
-      "plate": { "title": "The empty shelf", "text": "A lamp shines on a post beside the platform. Inside the dining car, a small table holds a vase of flowers. In carriage four, the shelf stands empty. The box that once sat there is gone, and the space is still waiting for it. Three of the four people have a clear story now, and only one of them still needs checking." },
+      "intro": "It is the fourth night, and the train is climbing the last big mountain. You now have a missing music box, a dead man and twelve missing diamonds. You also have a letter from the passengers about the shower. All 31 of them signed it. You put the letter at the bottom of the pile. Tonight you want to finish two things: the boy's story, and a talk with the quiet man in room 12. Quiet people are not always hiding something. Sometimes they are just tired. But you have worked nights for twenty years, and you know the difference. You button your jacket and go to see him.",
+      "cliffhanger": "I took one step closer. Under the door of room 12, the light went out.",
+      "plate": {"title":"The empty shelf","text":"The shelf in car 4 is still empty. In the dining car there are paper flowers on the table, and outside, one lamp shines on the snow. You think about a cheap old box that everybody wanted. The cook wanted it, the boy wanted it, and somebody wanted it enough to take it. It cost $40. Nobody kills for $40."},
       "pages": [
         {
           "wheel": "IRGKWNO",
-          "text": "Jonas was {WORKING} on his homework in his bed in carriage eight. He told me he was going to a {ROWING} camp in Kalden, where he would learn to move a small boat on the water. He had paid every bill, so he had no money {OWING} to anyone. His gloves were dripping, so he tried to {WRING} the water out of them. Elsa locked the gate between carriages seven and eight at half past ten, and the key stayed in her pocket all night.",
+          "text": "Jonah is going to a {ROWING} camp in Portland, where people sit in a long boat and pull. He has very thin arms. His gloves fell in the snow, and he had to {WRING} the water out of them over my sink. On the first night he was {WORKING} on a new video in his bed in car 8. The gate next to car 8 was locked from 10:30 until 6:00, so he could not get out. He pays for his own trips, and he hates {OWING} money to anyone.",
           "words": {
             "WORKING": { "type": "verb", "def": "Doing a job or a task.", "ex": "She is working on a letter to her sister.", "pl": "pracował, pracowała" },
             "ROWING": { "type": "noun", "def": "The sport of moving a small boat with long oars.", "ex": "Rowing on the lake is good exercise.", "pl": "wioślarstwo" },
             "OWING": { "type": "adjective", "def": "Not yet paid; still to be given to someone.", "ex": "There is still some money owing for the repairs.", "pl": "należny, do zapłacenia" },
             "WRING": { "type": "verb", "def": "To twist wet cloth to push the water out.", "ex": "Wring the towel before you hang it up.", "pl": "wyżymać" }
           },
-          "bonus": { "word": "KNOW", "line": "Elsa did not know of anyone passing, because the gate stayed locked until six.", "type": "verb", "def": "To have something in your mind as a fact.", "ex": "I know the way to the station.", "pl": "wiedzieć, znać" },
+          "bonus": { "word": "KNOW", "line": "\"I know it was locked,\" Elsa said, \"because I had the only key in my pocket.\"", "type": "verb", "def": "To have something in your mind as a fact.", "ex": "I know the way to the station.", "pl": "wiedzieć, znać" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
-            "INK": { "def": "coloured liquid used for writing or printing", "pl": "atrament, tusz" },
+            "INK": { "def": "colored liquid used for writing or printing", "pl": "atrament, tusz" },
             "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
             "NOW": { "def": "At this time.", "pl": "teraz" },
             "OWN": { "def": "To have something that belongs to you.", "pl": "posiadać; własny" },
@@ -308,14 +308,14 @@
         },
         {
           "wheel": "ESLATNT",
-          "text": "In the dining car, Oskar Pell opened his black case, lined with dark green felt, to show me a tuning fork. He is a shy piano tuner, and he has great {TALENTS} for sound, many special gifts. He goes to Kalden to tune the old town hall piano. The list of train times had changed again, so I copied the {LATEST} times onto the small {SLATE} board by the door, in chalk. Mrs Lind said her box was always in a poor {STATE}, or condition, old and worn, and its tune was never quite true.",
+          "text": "Oscar told me he was a piano tuner. \"Music is one of my many {TALENTS},\" he said. In his case, in thick green felt, there was a tuning fork, still in its plastic. Next to it was an empty place in the shape of a gun. \"That's for a bigger fork,\" he said. He was on his way to tune the piano in the Portland town hall, because it was in a terrible {STATE}. I went back and wrote the {LATEST} train times in chalk on the {SLATE} by the door. We were now three days late.",
           "words": {
             "TALENTS": { "type": "noun", "def": "Natural skills that a person is good at.", "ex": "She has many talents, and music is one of them.", "pl": "talenty, uzdolnienia" },
             "LATEST": { "type": "adjective", "def": "The newest; the most recent.", "ex": "Have you heard the latest news?", "pl": "najnowszy, ostatni" },
             "STATE": { "type": "noun", "def": "The way that something is, for example good or bad.", "ex": "The old chair is in a bad state.", "pl": "stan" },
-            "SLATE": { "type": "noun", "def": "A dark grey stone that breaks into flat pieces, used for roofs or boards.", "ex": "The cafe wrote its menu on a slate.", "pl": "łupek, tablica łupkowa" }
+            "SLATE": { "type": "noun", "def": "A dark gray stone that breaks into flat pieces, used for roofs or boards.", "ex": "The cafe wrote its menu on a slate.", "pl": "łupek, tablica łupkowa" }
           },
-          "bonus": { "word": "SALE", "line": "The old town hall piano will go on sale on Saturday, after he tunes it.", "type": "noun", "def": "The act of selling something.", "ex": "The sale of the house took a month.", "pl": "sprzedaż, wyprzedaż" },
+          "bonus": { "word": "SALE", "line": "I called the town hall in Portland, and the woman laughed: \"A piano? We put it up for sale in 2009.\"", "type": "noun", "def": "The act of selling something.", "ex": "The sale of the house took a month.", "pl": "sprzedaż, wyprzedaż" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
@@ -340,14 +340,14 @@
         },
         {
           "wheel": "LEGVANI",
-          "text": "I was just {LEAVING} the dining car at three in the morning. Pavel had {GIVEN} me an orange for Mrs Lind, a sweet {NAVEL} orange with a small mark on top, so I walked to carriage four. I leaned at an {ANGLE} by the window, so I could hear better. Then I heard one soft, steady note, and a tiny, slow tune came from near compartment twelve. I smelled a little machine oil.",
+          "text": "At 3 AM I was {LEAVING} the dining car to go to bed. Paulie had {GIVEN} me an orange for Ruth, a {NAVEL} orange, the kind with a little belly button. In car 4, I stopped. Someone was playing \"Silver Moon\", very quietly, near room 12. I turned my head to a better {ANGLE}, and I counted the notes. One, two, three, four, five. The fifth note was right.",
           "words": {
             "LEAVING": { "type": "verb", "def": "Going away from a place.", "ex": "We are leaving the house at eight.", "pl": "w trakcie opuszczania" },
             "GIVEN": { "type": "verb", "def": "Past form of give: handed something to someone.", "ex": "She has given me a warm scarf.", "pl": "dany, podarowany" },
             "NAVEL": { "type": "adjective", "def": "A navel orange is a sweet orange with a small round mark at one end and no seeds.", "ex": "He peeled a navel orange for breakfast.", "pl": "pomarańcza (odmiana) navel, pępkowa" },
             "ANGLE": { "type": "noun", "def": "The way that something is turned or leaning, not straight.", "ex": "She held the picture at an angle.", "pl": "kąt, ukośne ustawienie" }
           },
-          "bonus": { "word": "LANE", "line": "The corridor was a narrow lane of low light.", "type": "noun", "def": "A narrow road or path.", "ex": "A quiet lane runs behind the farm.", "pl": "wąska droga, uliczka" },
+          "bonus": { "word": "LANE", "line": "The hall in car 4 is as narrow as a country lane, so there was nowhere to hide, for him or for me.", "type": "noun", "def": "A narrow road or path.", "ex": "A quiet lane runs behind the farm.", "pl": "wąska droga, uliczka" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
@@ -373,20 +373,20 @@
       ]
     },
     {
-      "intro": "It is the last night on the Snowline Sleeper. You feel the train slow down as it climbs the final hill before Kalden. Outside, the snow glows blue in the early dark. Inside, the carriages are warm and quiet. For four nights you have walked up and down the train. You have listened to every story and checked every shelf. Mrs Lind still hopes to find her music box before her sister's birthday party. Tonight you will sit down with your logbook and put the pieces in order. There is no need to rush. The answer is nearer than you think, and it may be a kind one.",
-      "cliffhanger": "The mountains turn gold, and the answer is clear.",
-      "plate": { "title": "The last clue", "text": "The black case from the dining car sits on a seat in carriage four, with its handle up. Beside it, a tuning fork and a small brass screw lie on the floor. A green thread hangs from the shelf. Far ahead, the spire of Kalden church rises above the hills. You have seen all these pieces before, and now they fit together." },
+      "intro": "It is the last night. Tomorrow morning the Snowline will be in Portland, only three days late. The company has already sent everyone an email to celebrate. You sit in your office with your notebook, and you read it from the first page. A green thread. A wrong note. A case with an empty place in it. You have most of the answer now, and you don't like it, because it has a gun. So you will be careful, polite and boring until the train stops. You are good at boring. You drink the last cup of bad coffee and turn off the small lamp.",
+      "cliffhanger": "The police officer closed the station door. \"Nobody leaves yet,\" she said, and she looked at me. \"So, who was it?\"",
+      "plate": {"title":"The last clue","text":"The black case lies on a seat in car 4. Next to it are a tuning fork that nobody ever used and a very small brass screw. The green thread is still on the shelf. Out of the window you can see the top of a church, far away. That is Portland. Everything you need is in this picture."},
       "pages": [
         {
           "wheel": "EPDSETI",
-          "text": "I was tired, but I walked up the train once more before dawn, {DESPITE} the bitter cold. Outside door 12, I {SPIED} a small metal screw on the carpet. It caught the light of my lamp. Mrs Lind said it matched the screws in her music box. I did not think anyone had done it out of {SPITE}, just to be unkind. The train was slow because the hill was very {STEEP}.",
+          "text": "The last hill was so {STEEP} that the train almost stopped. I went to car 4 again, {DESPITE} the cold and my bad knee. On the carpet outside room 12, I {SPIED} something very small and shiny. It was a brass screw. Ruth looked at it for one second and said, \"That's from the bottom of my box.\" So someone had opened it. A person who breaks things out of {SPITE} uses a hammer. This person used a screwdriver.",
           "words": {
             "DESPITE": { "type": "preposition", "def": "Even though something is difficult or unpleasant.", "ex": "She went swimming despite the rain.", "pl": "mimo, pomimo" },
             "SPIED": { "type": "verb", "def": "Saw something small that was hard to notice.", "ex": "She spied a bird high in the tree.", "pl": "dostrzegł, dostrzegła" },
             "SPITE": { "type": "noun", "def": "A wish to hurt or annoy someone.", "ex": "He broke the cup out of spite.", "pl": "złośliwość, przekora" },
             "STEEP": { "type": "adjective", "def": "Going up or down at a very big angle.", "ex": "The path up the hill is very steep.", "pl": "stromy" }
           },
-          "bonus": { "word": "SPEED", "line": "The train kept a slow speed up the hill.", "type": "noun", "def": "How fast something moves.", "ex": "The car drove at high speed.", "pl": "prędkość, szybkość" },
+          "bonus": { "word": "SPEED", "line": "At this speed, a cow walked next to us for ten minutes, and then she passed us.", "type": "noun", "def": "How fast something moves.", "ex": "The car drove at high speed.", "pl": "prędkość, szybkość" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DIP": { "def": "to put something briefly into a liquid", "pl": "zanurzać, maczać" },
@@ -411,14 +411,14 @@
         },
         {
           "wheel": "MEPSOIR",
-          "text": "Mrs Lind made me a {PROMISE} that she would not be cross. I did not want to {IMPOSE} on her and be a trouble to her, so I kept my questions short. Her {PRIME} concern was to give the box to Maren, before anything else. I thought about the green thread, the screw and the soft note at three. Far ahead, I saw the tall, pointed {SPIRE} of Kalden church.",
+          "text": "I told Ruth to stay in her room and lock the door. \"I {PROMISE},\" she said, with her hand on her heart. She was very calm. \"I don't want to {IMPOSE}, dear, I know you're busy,\" she said. \"But how much does a diamond cost?\" I had never told her about any diamonds. My {PRIME} suspect was still in room 12, so I didn't have time to think about it. Then I saw a tall church {SPIRE} far away. That was Portland, and my phone was working again. I called the police.",
           "words": {
-            "PROMISE": { "type": "noun", "def": "A statement that you will certainly do something, or not do it.", "ex": "He made a promise to call every day.", "pl": "obietnica, przyrzeczenie" },
+            "PROMISE": { "type": "verb", "def": "To say that you will certainly do something, or not do it.", "ex": "I promise to call you tomorrow.", "pl": "obiecywać, przyrzekać" },
             "IMPOSE": { "type": "verb", "def": "To ask someone for time or help when it may be a problem for them.", "ex": "I do not want to impose on my friends.", "pl": "narzucać się, sprawiać kłopot" },
             "PRIME": { "type": "adjective", "def": "Most important; first in importance.", "ex": "Safety is our prime concern.", "pl": "główny, najważniejszy" },
             "SPIRE": { "type": "noun", "def": "The tall, thin, pointed top of a church tower.", "ex": "The church spire can be seen from far away.", "pl": "iglica" }
           },
-          "bonus": { "word": "POSE", "line": "Mrs Lind and Maren will pose for a photo with the box.", "type": "verb", "def": "To stand or sit in a certain way so that someone can take your photo.", "ex": "Please pose for a picture by the window.", "pl": "pozować" },
+          "bonus": { "word": "POSE", "line": "Ruth asked me to pose for a photo with her, \"in case one of us gets shot.\"", "type": "verb", "def": "To stand or sit in a certain way so that someone can take your photo.", "ex": "Please pose for a picture by the window.", "pl": "pozować" },
           "extras": {
             "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
             "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
@@ -433,9 +433,9 @@
             "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
             "SOME": { "def": "A number or amount of something.", "pl": "trochę, kilka" },
             "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
-            "POISE": { "def": "calm and confident behaviour", "pl": "opanowanie, gracja" },
+            "POISE": { "def": "calm and confident behavior", "pl": "opanowanie, gracja" },
             "PORES": { "def": "Very small holes in skin or in paper.", "pl": "pory" },
-            "PRISM": { "def": "A piece of clear glass that splits light into colours.", "pl": "pryzmat" },
+            "PRISM": { "def": "A piece of clear glass that splits light into colors.", "pl": "pryzmat" },
             "PROSE": { "def": "ordinary written language, not poetry", "pl": "proza" },
             "SPORE": { "def": "a tiny cell from which a fungus grows", "pl": "zarodnik" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
@@ -443,14 +443,14 @@
         },
         {
           "wheel": "SSONAIP",
-          "text": "An old stone bridge {SPANS} the river, from one bank to the other, as we pull into Kalden. The warm tea room at the station is a calm {OASIS} after the cold night. Oskar Pell is a {PIANO} tuner, and sound is his great {PASSION}. His black case is lined with dark green felt, and the thread on the shelf was green too.",
+          "text": "The train crossed the long bridge that {SPANS} the river, and we stopped in Portland. After five nights of bad coffee, the station coffee shop looked like an {OASIS} in the desert. Two police officers were waiting there. Elsa, Paulie, Jonah and Oscar stood at the door with their bags. \"I'll miss this train,\" Oscar said. \"The wheels, the bells. Sound is my great {PASSION}. I hear everything.\" I looked at the four of them, and I thought about a wrong note. What does a real {PIANO} tuner do when he hears one?",
           "words": {
             "SPANS": { "type": "verb", "def": "Goes from one side of something to the other.", "ex": "A long bridge spans the lake.", "pl": "przecina, rozciąga się nad" },
             "OASIS": { "type": "noun", "def": "A quiet, pleasant place in a hard or busy place.", "ex": "The little garden was an oasis in the city.", "pl": "oaza" },
             "PIANO": { "type": "noun", "def": "A large musical instrument with black and white keys.", "ex": "She plays the piano every evening.", "pl": "fortepian, pianino" },
             "PASSION": { "type": "noun", "def": "A very strong love for something.", "ex": "Her passion is painting.", "pl": "pasja, zamiłowanie" }
           },
-          "bonus": { "word": "SPIN", "line": "The little wheel inside the box could spin freely again.", "type": "verb", "def": "To turn round and round quickly.", "ex": "The wheel began to spin.", "pl": "kręcić się, wirować" },
+          "bonus": { "word": "SPIN", "line": "My head was starting to spin, but that was probably the coffee.", "type": "verb", "def": "To turn round and round quickly.", "ex": "The wheel began to spin.", "pl": "kręcić się, wirować" },
           "extras": {
             "NAP": { "def": "a short sleep", "pl": "drzemka" },
             "PAN": { "def": "a metal pot for cooking", "pl": "patelnia, garnek" },
@@ -468,21 +468,18 @@
   ],
   "glossary": {
     "conductor": { "type": "noun", "def": "The person who looks after a train and its passengers.", "pl": "konduktor" },
-    "carriage": { "type": "noun", "def": "One part of a train where people sit or sleep.", "pl": "wagon" },
     "attendant": { "type": "noun", "def": "A person whose job is to help people in a place such as a train.", "pl": "pracownik obsługi" },
     "music box": { "type": "noun", "def": "A small box that plays a tune when you open it.", "pl": "pozytywka" },
-    "lullaby": { "type": "noun", "def": "A soft, slow song to help a child go to sleep.", "pl": "kołysanka" },
-    "compartment": { "type": "noun", "def": "A small room on a train.", "pl": "przedział" },
-    "station master": { "type": "noun", "def": "The person in charge of a small station.", "pl": "zawiadowca stacji" },
-    "hum": { "type": "verb", "def": "To sing a tune with your mouth closed.", "pl": "nucić" },
-    "bun": { "type": "noun", "def": "A small round sweet bread.", "pl": "bułka, słodka bułeczka" },
-    "corridor": { "type": "noun", "def": "A long narrow passage with doors on the sides.", "pl": "korytarz" },
     "counter": { "type": "noun", "def": "A long table in a shop or kitchen where people are served.", "pl": "lada" },
-    "hatch": { "type": "noun", "def": "a small opening in a wall, used to pass things through", "pl": "okienko, luk" },
     "felt": { "type": "noun", "def": "Thick soft cloth.", "pl": "filc" },
     "tuning fork": { "type": "noun", "def": "A small metal tool that makes one clear note.", "pl": "kamerton" },
     "piano tuner": { "type": "noun", "def": "A person whose job is to make a piano sound right.", "pl": "stroiciel fortepianów" },
     "screw": { "type": "noun", "def": "A small metal pin with a groove, used to fix things together.", "pl": "śruba" },
-    "tuner": { "type": "noun", "def": "A person whose job is to make a piano sound right.", "pl": "stroiciel fortepianów" }
+    "tuner": { "type": "noun", "def": "A person whose job is to make a piano sound right.", "pl": "stroiciel fortepianów" },
+    "pawn shop": { "type": "noun", "def": "A shop that lends money for your things and sells them if you don't pay it back.", "pl": "lombard" },
+    "casino": { "type": "noun", "def": "A place where people play games for money.", "pl": "kasyno" },
+    "frying pan": { "type": "noun", "def": "A flat metal pan with a long handle, used to cook food in oil.", "pl": "patelnia" },
+    "robe": { "type": "noun", "def": "A long, soft coat that you wear at home over your pajamas.", "pl": "szlafrok" },
+    "snoring": { "type": "verb", "def": "Breathing loudly while sleeping.", "pl": "chrapie, chrapanie" }
   }
 }

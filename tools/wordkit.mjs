@@ -41,6 +41,13 @@
 //   node tools/wordkit.mjs retext <case.json> <rewrite.json> [--write]
 //        replaces page texts / bonus lines from { "1.1": { "text", "bonus" } }, keeping every blank, word and extra;
 //        checks each blank is used once and no blank or bonus word leaks into the text. Writes nothing on error.
+//        Optional whole-story keys (fix-case/_brief-retell.md): "title", "solution": "text",
+//        "suspects": { "<id>": { "name", "line" } }, "nights": { "1": { "intro", "cliffhanger", "caption": { "title", "text" } } },
+//        "glossary": { "word": { "type", "def", "pl" } } (added to the old one). Prints rare words and length problems of the result.
+//   node tools/wordkit.mjs bones <case.json>...
+//        what a retell must keep (suspect ids, blanks with meanings, pictures, old solution), without the old page texts
+//   node tools/wordkit.mjs american <case.json> [--write]
+//        British to American spelling in every English text (not Polish, not the puzzle words; those are only reported).
 //   node tools/wordkit.mjs families <case.json> [--write]
 //        word families: no page may list two words of one family (HELP/HELPS, WRITE/WRITER; see js/family.js).
 //        Removes extras related to a core or bonus word, and among related extras keeps the base (shortest). Then, only if a
@@ -54,7 +61,8 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
-import { rareWords } from "./rare.mjs";
+import { rareWords, storyFields } from "./rare.mjs";
+import { glossKeysIn } from "../js/gloss.js";
 import { sameFamily } from "../js/family.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -305,10 +313,27 @@ function storyText(c) {
       if (p.bonus) L.push(`  bonus ${p.bonus.word}: ${p.bonus.line}`);
     });
     L.push(`Cliffhanger: ${n.cliffhanger}`);
+    if (n.plate) L.push(`Caption "${n.plate.title}": ${n.plate.text}`);
   });
   if (c.solution) L.push("", `== SOLUTION (${c.solution.suspect}) ==`, c.solution.text);
   return L.join("\n");
 }
+
+/* ---- american ---- */
+// Spelling only. Words that differ (torch, biscuit) depend on the sentence, so the retell step handles them.
+const US = [
+  [/(col|fav|hon|neighb|harb|flav|rum|hum|lab|od|parl|arm|vap|behavi)our/gi, "$1or"],
+  [/\bgrey/gi, (m) => m.slice(0, 2) + (m[2] === "E" ? "A" : "a") + m[3]],
+  [/\b(theat|cent|lit|fib|(?:kilo|centi|milli)?met)re(s?)\b/gi, "$1er$2"],
+  [/\b(travel|cancel|label|model|signal|marvel|quarrel|tunnel)l(ed|ing|ers?)\b/gi, "$1$2"],
+  [/\b(apolog|organ|real|recogn|memor|critic|special|emphas|final|author|minim|maxim)is(e|es|ed|ing|ation|ations)\b/gi, "$1iz$2"],
+  [/\blorry\b/g, "truck"], [/\blorries\b/g, "trucks"], [/\btrousers\b/g, "pants"],
+  [/\bjewellery\b/gi, "jewelry"], [/\btyre/g, "tire"], [/\bTyre/g, "Tire"], [/\bcosy\b/g, "cozy"], [/\bCosy\b/g, "Cozy"],
+  [/\bmould/g, "mold"], [/\bMould/g, "Mold"], [/\bplough/g, "plow"], [/\bcheque/g, "check"], [/\bpyjamas/g, "pajamas"],
+  [/\bdraught/g, "draft"], [/\bkerb/g, "curb"], [/\bwhilst\b/g, "while"], [/\bwoollen/g, "woolen"], [/\bcatalogue/g, "catalog"],
+  [/\bprogramme/g, "program"], [/\bmum\b/g, "mom"], [/\bMum\b/g, "Mom"], [/\byoghurt/g, "yogurt"], [/\b(def|off)ence/gi, "$1ense"],
+];
+const american = (t) => t.split(/(\{[A-Z]+\})/).map((p) => p[0] === "{" ? p : US.reduce((x, [a, b]) => x.replace(a, b), p)).join("");   // blanks stay
 
 /* ---- clash ---- */
 const readJsonSafe = (f) => { try { return JSON.parse(readFileSync(f, "utf8")); } catch { return {}; } };
@@ -592,7 +617,27 @@ if (cmd === "anchors") {
   const c = JSON.parse(readFileSync(pos[0], "utf8"));
   const rw = JSON.parse(readFileSync(pos[1], "utf8"));
   let errs = 0; const err = (k, m) => { errs++; console.log(`ERROR ${k}: ${m}`); };
-  for (const [k, v] of Object.entries(rw)) {
+  const { title, solution, suspects = {}, nights = {}, glossary = {}, ...pages } = rw;
+  const wc = (t) => t.trim().split(/\s+/).length;
+  if (title) c.title = title;
+  if (solution) c.solution.text = solution;
+  for (const [id, v] of Object.entries(suspects)) {
+    const s = c.suspects.find((x) => x.id === id);
+    if (!s) { err(id, "no such suspect id"); continue; }
+    if (v.name) s.name = v.name;
+    if (v.line) s.line = v.line;
+  }
+  for (const [k, v] of Object.entries(nights)) {
+    const n = c.nights[k - 1];
+    if (!n) { err("night " + k, "no such night"); continue; }
+    if (v.intro) { n.intro = v.intro; const w = wc(v.intro); if (w < 80 || w > 120) err("night " + k, `intro has ${w} words, expected 80-120`); }
+    if (v.cliffhanger) n.cliffhanger = v.cliffhanger;
+    if (v.caption && n.plate) { Object.assign(n.plate, v.caption); const w = wc(n.plate.text); if (w < 25 || w > 80) err("night " + k, `caption has ${w} words, expected 40-70`); }
+  }
+  c.glossary = { ...c.glossary, ...glossary };
+  // With a full retell ("nights" given), drop glossary words the new story no longer uses.
+  c._drop = Object.keys(nights).length > 0;
+  for (const [k, v] of Object.entries(pages)) {
     const [ni, pi] = k.split(".").map(x => +x - 1), p = c.nights?.[ni]?.pages?.[pi];
     if (!p) { err(k, "no such page"); continue; }
     const blanks = Object.keys(p.words);
@@ -604,13 +649,52 @@ if (cmd === "anchors") {
       for (const w of [...blanks, p.bonus.word]) if (new RegExp(`\\b${w}\\b`, "i").test(plain)) err(k, `${w} must not appear outside its blank`);
       if (!errs) p.text = v.text;
     }
+    // "words": { "OLIVE": { "type", "def", "ex", "pl" } }: new meaning of a blank or the bonus word
+    for (const [w, d] of Object.entries(v.words || {})) {
+      const o = p.words[w] || (p.bonus.word === w ? p.bonus : null);
+      if (o) Object.assign(o, d); else err(k, `${w} is not a word of this page`);
+    }
     if (v.bonus != null) {
       if (!new RegExp(`\\b${p.bonus.word}\\b`, "i").test(v.bonus)) err(k, `bonus line must contain ${p.bonus.word}`);
       else p.bonus.line = v.bonus;
     }
   }
+  if (c._drop) { 
+    // the same rules as check-cases: used in the story, and not a puzzle word
+    const used = glossKeysIn(storyFields(c).map((f) => f.text).join("\n"), c.glossary);
+    const puzzle = new Set(c.nights.flatMap((n) => n.pages.flatMap((p) => [...Object.keys(p.words), p.bonus.word])).map((w) => w.toLowerCase()));
+    for (const k of Object.keys(c.glossary)) if (!new Set(used).has(k) || puzzle.has(k)) delete c.glossary[k];
+  }
+  delete c._drop;
+  const rare = [...new Set(rareWords(c).map((r) => `${r.word} (${r.loc})`))];
+  if (rare.length) console.log("Rare words, simplify or add to glossary:\n  " + rare.join("\n  "));
   if (errs) { console.log(`retext: ${errs} error(s), nothing written`); process.exitCode = 1; }
   else writeCase(c, pos[0], write);
+} else if (cmd === "bones" && pos.length) {
+  // What a retell must keep: ids, culprit, blanks with meanings, pictures. Not the old page texts.
+  for (const f of pos) {
+    const c = readDraft(f);
+    console.log(`\n### ${c.id}: ${c.title}\n` + c.suspects.map((x) => `${x.id}${x.id === c.solution.suspect ? "*" : ""} = ${x.name}: ${x.line}`).join("\n"));
+    console.log("SOLUTION " + c.solution.text);
+    c.nights.forEach((n, i) => {
+      n.pages.forEach((p, j) => console.log(`${i + 1}.${j + 1} ` + Object.entries(p.words).map(([w, o]) => `${w} (${o.type?.slice(0, 4)}: ${o.def})`).join(" ") + ` *${p.bonus.word}`));
+      if (n.plate) console.log(`   PICTURE ${n.plate.text}`);
+    });
+  }
+} else if (cmd === "american" && pos[0]) {
+  const c = JSON.parse(readFileSync(pos[0], "utf8"));
+  let n = 0;
+  const walk = (o) => {
+    for (const k of Object.keys(o)) {
+      if (/^[A-Z]{3,}$/.test(k) && american(k) !== k) console.log(`puzzle word ${k}: change by hand`);
+      if (k === "pl" || k === "id" || k === "wheel" || k === "word") continue;
+      if (typeof o[k] === "string") { const t = american(o[k]); if (t !== o[k]) { o[k] = t; n++; } }
+      else if (o[k] && typeof o[k] === "object") walk(o[k]);
+    }
+  };
+  walk(c);
+  console.log(`${n} text(s) changed`);
+  writeCase(c, pos[0], write);
 } else if (cmd === "story" && pos[0]) {
   console.log(storyText(readDraft(pos[0])));
 } else if (cmd === "clash" && pos.length) {

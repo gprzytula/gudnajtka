@@ -36,6 +36,6 @@ Gudnajtka is a calm bedtime word-wheel mystery for a Polish adult who reads plai
 - Short sentences, mostly 8-15 words. One idea per sentence. Subject, verb, object.
 - Everyday words. No idioms, no literary or old-fashioned phrasing ("whoever left, left by boat", "on the night in question", "put on airs"). No inverted word order.
 - Avoid British-only words where a common word works (path not lane, harbour wall not quay), unless the word is a blank or already part of the story.
-- British spelling (colour, grey, centre). Page text 3-6 sentences.
+- American spelling (color, gray, center). Page text 3-6 sentences.
 
 Do not edit other files, do not commit. Report briefly: done, retext result, and any blank you could not anchor well (page: WORD).

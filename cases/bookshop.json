@@ -1,32 +1,32 @@
 {
   "id": "bookshop",
-  "title": "The Snowbound Bookshop",
+  "title": "The Snowbound Bookstore",
   "suspects": [
-    { "id": "clara", "name": "Clara Wren", "line": "The young shop assistant, who loves the old book." },
-    { "id": "marsh", "name": "Mr Gideon Marsh", "line": "A rich book collector from the city." },
-    { "id": "dora", "name": "Mrs Dora Quill", "line": "The baker next door, who bakes bread all night." },
-    { "id": "felix", "name": "Felix Hart", "line": "The bookbinder, who mends old books with great care." }
+    { "id": "clara", "name": "Clara Wren", "line": "The store assistant, who hasn't been paid since September." },
+    { "id": "marsh", "name": "Gideon Marsh", "line": "A rich collector who owns 6,000 books and has read four of them." },
+    { "id": "dora", "name": "Dora Quill", "line": "The baker next door, who wants to buy the bookstore and put a bigger oven in it." },
+    { "id": "felix", "name": "Felix Hart", "line": "The bookbinder, who repairs old books and asked Walter not to sell this one." }
   ],
   "solution": {
     "suspect": "felix",
-    "text": "Felix Hart took the book, and he meant only to help it. On Tuesday, over tea, he saw that the spine of The Silver Tide was cracked. Mr Fenwick was too proud to accept his help, so Felix mended the book in secret. Felix knew about the spare key in the tea tin, because he came to the shop every Tuesday. He walked to the shop after the snow stopped at nine. His narrow boots with square toes and a worn right heel made the prints in the lane, and Mr Orme saw him cross the square at ten with a flat bundle in a cloth. The cream waxed thread in the case is the same as the thread in his workshop, and his lamp burned all night while he worked. The others are cleared. Clara took the last bus to Millbrook, and the snow closed the road behind her. Mr Marsh played cards at the Crown Inn from eight until midnight, and Mrs Dunn locked the door at ten. Dora and her nephew Tom were in the bakery all night, because the ovens cannot be left alone. At dawn on Thursday, Felix came to the back door with the book, strong and beautiful again, and asked Mr Fenwick to forgive him. The book was safe, and the auction went ahead."
+    "text": "Felix killed Martin Pike, because the famous book was a fake. Felix made it himself.\n\nFifteen years ago he was young and broke. He made an \"old\" copy of The Silver Tide and sold it at a market for $300. The buyer was Walter's sister. Then Walter decided to sell the book for $90,000, and an expert came to look at it. Martin found the plastic thread in five minutes. He called the only bookbinder in town to ask about it. That was a mistake.\n\nThe two threads in the glass case were not from the killer's clothes. They were from the book. Nobody had plastic thread in 1851.\n\nFelix left after nine, when the snow stopped, so his boots left prints. He locked the door and put the key back in the coffee can, with the lid on wrong. His lamp was on all night, but a lamp is not a person.\n\nClara was in Millbrook, behind a closed road. Gideon was losing at cards. Dora was in her bakery with Tom, who counts everything.\n\nIt was Felix who knocked on the door. He had the book in his hands, with new cotton thread in it. \"I found it in the snow,\" he said. \"I only wanted to fix it.\"\n\nOn Thursday Walter told everyone that the book was a fake, and that a man had died for it. Gideon bought it anyway. He paid $120,000."
   },
   "nights": [
     {
-      "intro": "It snowed in Alderby all Friday evening, and now the whole market town is white and quiet. The roads are closed, and no trains run. This morning, Mr Fenwick, who owns the old bookshop on the square, sent you a short note. A rare and valuable book has disappeared from his locked glass case, and the auction is on Thursday. You live nearby, so you put on your warm coat and walk through the snow. Four people were close to the shop last night: an assistant, a collector, a baker and a bookbinder. Take your time. The logbook is open, and there is no hurry.",
-      "cliffhanger": "Back in the shop, an old tea tin sat on a high shelf with its lid on crooked.",
-      "plate": {"title":"Snow over the square","text":"Snow covers the market square of Alderby. The old bookshop stands on its corner, its plain wall a little dim in the grey light. Nothing moves in the street. The roads are closed, and the town is hushed. Every window is dark, and nobody is out yet. Tonight the bookshop waits quietly for you."},
+      "intro": "It snowed all Friday in Alder, Vermont. The roads are closed, and the trains have stopped. The police are forty miles away, and they are stuck behind a cow. So the mayor called you. You are a retired detective, and you came here to relax. This morning, a man was found dead on the floor of the old bookstore. His name was Martin Pike, and he was a book expert from Boston. Somebody hit him on the head with a dictionary, the big one, M to Z. A famous book is also missing. You finish your pancakes, because he isn't in a hurry anymore.",
+      "cliffhanger": "By the back door there was an old coffee can. Its lid was on wrong, and Walter told me he never puts it on wrong.",
+      "plate": {"title":"Snow over the square","text":"Deep snow covers the town square, and nothing is moving. The old bookstore stands on the corner with its lights off. Martin Pike came here to look at one book for one evening. He is still here. The doctor says it will take two days to move him, so the store is closed. The sign on the door says \"Back in 5 minutes.\""},
       "pages": [
         {
           "wheel": "NELTIS",
-          "text": "The whole market town was {SILENT} that morning. Deep snow lay on the roofs and hid the {TILES}. I stopped by the old clock and tried to {LISTEN}, but I heard only my own breath. Mr Fenwick had {SENT} me a short note, and I walked on to his shop.",
+          "text": "The town was completely {SILENT}. I stopped to {LISTEN}, but there was not one car, not one dog. There was so much snow on the roofs that I couldn't see the {TILES}. Walter Fenwick, who owns the bookstore, had {SENT} a boy to my house with a note. It said: \"Dead man in the store. Please come. Also, do you want to buy a book?\"",
           "words": {
             "SILENT": { "type": "adjective", "def": "Making no sound; very quiet.", "ex": "The house was silent after the children went to bed.", "pl": "cichy, milczący" },
             "LISTEN": { "type": "verb", "def": "To pay attention so that you can hear something.", "ex": "Please listen to the rain on the roof.", "pl": "słuchać" },
             "TILES": { "type": "noun", "def": "Flat pieces of baked clay that cover a roof or a floor.", "ex": "Some of the roof tiles fell in the wind.", "pl": "dachówki, płytki" },
             "SENT": { "type": "verb", "def": "Past tense of send: made something go to someone.", "ex": "She sent her grandmother a card.", "pl": "wysłał, wysłała" }
           },
-          "bonus": { "word": "LIST", "line": "Mr Fenwick's note held a short list: the book, the case, the auction on Thursday, and four names.", "type": "noun", "def": "A series of names or things written one under another.", "ex": "She wrote a shopping list.", "pl": "lista, spis" },
+          "bonus": { "word": "LIST", "line": "In Martin's pocket was a list of things to check in the book: paper, ink, cover, thread.", "type": "noun", "def": "A series of names or things written one under another.", "ex": "She wrote a shopping list.", "pl": "lista, spis" },
           "extras": {
             "LENS": { "def": "A curved piece of glass in glasses or a camera.", "pl": "soczewka, szkło" },
             "LINE": { "def": "A long thin mark, or a row of people or things.", "pl": "linia, rząd" },
@@ -39,20 +39,20 @@
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" }
           }
         },
         {
           "wheel": "HGUTSO",
-          "text": "The Silver Tide is a famous book of sea stories. Mr Fenwick had {SOUGHT} a first edition for years, and then he found one at a house sale. It is bound in {TOUGH} brown leather, hard to tear or cut, and it stood in a glass case against the {SOUTH} wall, the one that faces the warm sun. 'I {OUGHT} to have guarded it better,' he said. The glass was whole, and the lock was not broken.",
+          "text": "The missing book is The Silver Tide, a first edition from 1851. Collectors have {SOUGHT} a copy for years, and most of them never find one. Its cover is {TOUGH} brown leather, and even Walter's cat couldn't destroy it. It was in a glass case on the {SOUTH} wall, on the sunny side of the store. At six on Friday, Walter opened the case for Martin and went upstairs to bed. \"I {OUGHT} to have stayed with him,\" he said. \"But my show was on.\"",
           "words": {
             "SOUGHT": { "type": "verb", "def": "Past tense of seek: looked for something.", "ex": "He sought a quiet place to read.", "pl": "szukał, poszukiwał" },
             "TOUGH": { "type": "adjective", "def": "Strong and hard to break or cut.", "ex": "The tough boots lasted ten winters.", "pl": "wytrzymały, twardy" },
             "SOUTH": { "type": "adjective", "def": "Of or in the south, the direction opposite to north.", "ex": "The south window gets the afternoon sun.", "pl": "południowy" },
             "OUGHT": { "type": "verb", "def": "Used to say what is right or the best thing to do.", "ex": "You ought to rest after a long day.", "pl": "powinien" }
           },
-          "bonus": { "word": "SHOUT", "line": "He did not shout. He said he had locked the case himself at six, and the key had not left his pocket.", "type": "verb", "def": "To speak very loudly.", "ex": "Please do not shout in the library.", "pl": "krzyczeć" },
+          "bonus": { "word": "SHOUT", "line": "Walter heard nobody shout, but he takes out his hearing aid at seven.", "type": "verb", "def": "To speak very loudly.", "ex": "Please do not shout in the library.", "pl": "krzyczeć" },
           "extras": {
             "GHOST": { "def": "The spirit of a dead person in stories.", "pl": "duch" },
             "HOST": { "def": "A person who has guests at their home.", "pl": "gospodarz" },
@@ -70,14 +70,14 @@
         },
         {
           "wheel": "ODREWN",
-          "text": "The snow stopped at nine, and then the sky cleared. In the lane behind the shop, one line of prints lay on top of the new snow. The boots were narrow with square toes, and the right heel was {WORN} flat. The line went {DOWN} the lane to the square and vanished among many other steps, so I could only {WONDER} about the {OWNER} of those boots.",
+          "text": "The snow stopped at nine on Friday night. After that, only one person walked away from the back door, and the prints were still there. The boots were narrow, with square toes, and the right heel was badly {WORN}. The line went {DOWN} the lane to the square, and there it got lost between a hundred other prints. I started to {WONDER} about the {OWNER} of those boots. He needed a new heel, and a good lawyer.",
           "words": {
             "WORN": { "type": "adjective", "def": "Damaged or thin because it has been used a lot.", "ex": "The old carpet was worn near the door.", "pl": "zniszczony, wytarty" },
             "DOWN": { "type": "preposition", "def": "From a higher place to a lower place, or along.", "ex": "We walked down the hill to the river.", "pl": "w dół, wzdłuż" },
             "WONDER": { "type": "verb", "def": "To think about something and want to know more about it.", "ex": "I wonder what the weather will be like tomorrow.", "pl": "zastanawiać się" },
             "OWNER": { "type": "noun", "def": "A person who has something that belongs to them.", "ex": "The owner of the shop opens at nine.", "pl": "właściciel" }
           },
-          "bonus": { "word": "DREW", "line": "I drew one print in my logbook. The front step had no prints, and the back door was still locked.", "type": "verb", "def": "Past tense of draw: made a picture with a pencil or pen.", "ex": "She drew a small house with a red door.", "pl": "narysował, narysowała" },
+          "bonus": { "word": "DREW", "line": "I drew the print in my notebook, and Walter said it was a very nice fish.", "type": "verb", "def": "Past tense of draw: made a picture with a pencil or pen.", "ex": "She drew a small house with a red door.", "pl": "narysował, narysowała" },
           "extras": {
             "DONE": { "def": "Finished.", "pl": "skończony, zrobiony" },
             "RODE": { "def": "Past tense of ride.", "pl": "jechał, jechała" },
@@ -90,7 +90,7 @@
             "NOW": { "def": "At this time.", "pl": "teraz" },
             "ONE": { "def": "The number 1.", "pl": "jeden" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
             "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
@@ -101,20 +101,20 @@
       ]
     },
     {
-      "intro": "Last night, in the back room, you saw a tea tin with its lid on crooked. Today is Sunday, and the snow lies deep and soft. The plough has not come yet. Mr Fenwick says the tin holds a spare key to the back door and the glass case. Nothing was broken, so whoever took the book must have used a key. Today you will talk to the people who know the shop best. Drink your tea, and listen with care. People tell you more when you are not in a hurry. Nobody here wants to hurt anyone. Everyone only has a small secret.",
-      "cliffhanger": "At the Crown Inn, the innkeeper was waiting with a tray of tea and a long story.",
-      "plate": {"title":"The roof and the door","text":"A steep roof sits above the shop, and a thick cap of snow covers its edge. The wooden door is closed and shut tight. Above it hangs a small sign board. The door was not broken. Only a few people knew the shop well enough to open it quietly."},
+      "intro": "It is the second night, and the snow is higher than the mailboxes. Walter says there was a spare key in the coffee can by the back door. The killer locked the door and put the key back, which was very polite. So this was not a stranger. This was somebody who knew the store, the can and the book. The town doctor looked at the body again. He is really an animal doctor, but he is sure about the time: between nine and ten on Friday night. You write it down. Then you put on two pairs of socks and go out to ask some questions.",
+      "cliffhanger": "I asked Gideon where he was on Friday night. He smiled for the first time. \"Ask at the hotel,\" he said. \"They will remember me.\"",
+      "plate": {"title":"The roof and the door","text":"A thick hat of snow sits on the roof of the bookstore. The door below it is closed, and it isn't broken. The killer had a key, and the whole town knew where it was. Walter says he hid it in a very secret place. The secret place has a sticker on it. The sticker says \"KEY.\""},
       "pages": [
         {
           "wheel": "DNSFIRE",
-          "text": "The spare key lived in an old tea tin on a high shelf in the back room. Every {FRIEND} of the shop knew where to {FIND} it. Dora came for tea on Mondays, and Felix came on Tuesdays to {RINSE} the cups for Mr Fenwick. Clara {RIDES} the bus from Millbrook every day, and she had even told Mr Marsh about the tin as a joke.",
+          "text": "Every {FRIEND} of Walter's knew about the key in the coffee can, because it was easy to {FIND}. Dora used it on Mondays, when she brought him bread. Felix used it on Tuesdays. He came for coffee, and he even stayed to {RINSE} the cups under the tap. Clara {RIDES} the bus from Millbrook every morning, and she opened the store with it. And Gideon? Clara had told him about the can as a joke.",
           "words": {
             "FRIEND": { "type": "noun", "def": "A person you know well and like.", "ex": "My oldest friend lives by the sea.", "pl": "przyjaciel, przyjaciółka" },
             "FIND": { "type": "verb", "def": "To discover something you were looking for.", "ex": "I cannot find my glasses.", "pl": "znaleźć" },
             "RINSE": { "type": "verb", "def": "To wash something quickly with clean water.", "ex": "Rinse the cups before you put them away.", "pl": "opłukać, przepłukać" },
             "RIDES": { "type": "verb", "def": "Travels on a bus, a bike or a horse.", "ex": "She rides the bus to work every day.", "pl": "jeździ (autobusem, rowerem)" }
           },
-          "bonus": { "word": "SIDE", "line": "The key lay on its side in the tin, and the lid was crooked. Mr Fenwick always puts the key flat and the lid straight.", "type": "noun", "def": "One of the flat surfaces of something, or one edge.", "ex": "He put the cup down on its side.", "pl": "bok, strona" },
+          "bonus": { "word": "SIDE", "line": "I looked at one side of the can and then the other, but there was nothing on it except old coffee.", "type": "noun", "def": "One of the flat surfaces of something, or one edge.", "ex": "He put the cup down on its side.", "pl": "bok, strona" },
           "extras": {
             "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
             "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
@@ -125,21 +125,21 @@
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "DRIES": { "def": "Takes the water off something.", "pl": "suszy, wyciera" }
           }
         },
         {
           "wheel": "TSOCLDE",
-          "text": "Clara Wren looked very sad. 'I left at five on the last bus to Millbrook,' she {TOLD} me. The driver agreed, and he said that the snow {CLOSED} the road soon after. Clara could not come back, and she sat by her fire all night, feeling {COLD} and {LOST} without that book.",
+          "text": "\"I didn't kill anybody,\" Clara {TOLD} me. \"I left at five, on the last bus.\" The bus driver said the same. An hour after that, the police {CLOSED} the road to Millbrook, and nobody could drive back. Clara's apartment has no heating, so she was {COLD} all night, and she went to bed in her coat. She looked {LOST}, like a tourist without a phone. \"Walter hasn't paid me for three months,\" she said. \"Who will pay me now?\"",
           "words": {
             "TOLD": { "type": "verb", "def": "Past tense of tell: gave someone information in words.", "ex": "She told me a long story.", "pl": "powiedział, powiedziała" },
             "CLOSED": { "type": "verb", "def": "Made a road or a place no longer open to use.", "ex": "The snow closed the road for two days.", "pl": "zamknął, zablokował" },
             "COLD": { "type": "adjective", "def": "Having a low temperature.", "ex": "The water was too cold to swim in.", "pl": "zimny" },
             "LOST": { "type": "adjective", "def": "Not knowing where you are or what to do.", "ex": "She felt lost in the big city.", "pl": "zagubiony" }
           },
-          "bonus": { "word": "SCOLD", "line": "Mr Fenwick said he could never scold Clara, because she dusts the case every evening and loves the old book.", "type": "verb", "def": "To tell someone angrily that they have done something wrong.", "ex": "He did not scold the child for the mistake.", "pl": "besztać, ganić" },
+          "bonus": { "word": "SCOLD", "line": "\"I can't scold him,\" Clara said, \"because every time I get angry, he gives me soup.\"", "type": "verb", "def": "To tell someone angrily that they have done something wrong.", "ex": "He did not scold the child for the mistake.", "pl": "besztać, ganić" },
           "extras": {
             "CODE": { "def": "A secret way of writing.", "pl": "szyfr, kod" },
             "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
@@ -161,14 +161,14 @@
         },
         {
           "wheel": "DYSTREA",
-          "text": "Mr Gideon Marsh is a tall collector from the city. He came on the three o'clock train on Friday, and the snow stopped all trains soon after, so he {STAYED} at the Crown Inn. He was {READY} to pay any price for the book. 'I have wanted it for ten {YEARS},' he said in a calm, {STEADY} voice that did not shake, 'but I would never take it.'",
+          "text": "Gideon came by train on Friday afternoon, to be here for the auction. Then the trains stopped, so he {STAYED} at the hotel. He offered Walter $60,000 for the book, in cash, and he had the money {READY} in a sports bag. Walter said no. \"I have wanted that book for twenty {YEARS},\" said Gideon. His voice was calm and {STEADY}, but he was holding his wine glass very hard. \"I'm sorry about the dead man. Is the book all right?\"",
           "words": {
             "STAYED": { "type": "verb", "def": "Past tense of stay: did not leave a place.", "ex": "We stayed at home because of the rain.", "pl": "został, zatrzymał się" },
             "READY": { "type": "adjective", "def": "Prepared and able to do something.", "ex": "I am ready to go.", "pl": "gotowy" },
             "STEADY": { "type": "adjective", "def": "Calm and not changing or shaking.", "ex": "He spoke in a steady voice.", "pl": "spokojny, stały" },
             "YEARS": { "type": "noun", "def": "Periods of twelve months.", "ex": "We have lived here for ten years.", "pl": "lata" }
           },
-          "bonus": { "word": "READS", "line": "Mr Marsh reads sea stories every winter. He said he would never take a book that was not his.", "type": "verb", "def": "Looks at words and understands them.", "ex": "He reads a story to his son every night.", "pl": "czyta" },
+          "bonus": { "word": "READS", "line": "He never reads his books, he told me, because fingers are bad for the price.", "type": "verb", "def": "Looks at words and understands them.", "ex": "He reads a story to his son every night.", "pl": "czyta" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
@@ -181,7 +181,7 @@
             "YES": { "def": "A word you use to agree.", "pl": "tak" },
             "DAY": { "def": "Twenty-four hours; or the time when it is light.", "pl": "dzień" },
             "DRY": { "def": "Not wet.", "pl": "suchy" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
             "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
             "EASY": { "def": "Not difficult.", "pl": "łatwy" },
@@ -193,26 +193,26 @@
       ]
     },
     {
-      "intro": "On Sunday you learned that many people knew about the tea tin, and that the key was put back with the lid crooked. Clara could not come back through the snow, and Mr Marsh told you to ask the innkeeper. This morning the sky is bright and the snow shines. The roads are still closed, so nobody can leave town with a book. That means it must still be here, somewhere. You make a warm drink and open the logbook. Today you will check one more story, and you will learn what Mr Fenwick has not said.",
-      "cliffhanger": "Next door, the baker's ovens had glowed all night.",
-      "plate": {"title":"Books behind the glass","text":"Two windows face the street, and old books stand on their shelves behind the glass. At the left, a tall clock tower rises above the square, and its round face shows the time. The hands point towards eleven. Nothing has been broken. The bookshop still keeps its secrets for now."},
+      "intro": "It is the third night. The roads are still closed, so the killer is still in town. That is good for you, and not so good for the town. Everybody locks the door now, and everybody has a theory. The mayor thinks it was a tourist. The tourists think it was the mayor. You have a dead man, one line of prints in the snow, and a book worth $90,000 that nobody can find. You also have a feeling that Walter didn't tell you everything. People do that when they are ashamed. You buy a bottle of red wine, because it helps old men talk.",
+      "cliffhanger": "I held one of the threads over the candle. Cotton burns. This thread melted, like plastic.",
+      "plate": {"title":"Books in the window","text":"Old books stand in the two windows, and they have seen everything. On the left, the tall clock tower looks over the square, and its hands are close to eleven. Somebody was up in that tower on Friday night. He was there at ten, all alone, and he looked down. You should probably buy him a drink too."},
       "pages": [
         {
           "wheel": "RSAYPEL",
-          "text": "The Crown Inn smelled of {PARSLEY} soup and warm bread. Mrs Dunn, the innkeeper, wore a string of {PEARLS} and a kind smile. 'Mr Marsh sat at the card table with three other {PLAYERS},' she said. 'They played from eight until midnight, and nobody left {EARLY}. I locked the front door at ten and kept the key.'",
+          "text": "Betty owns the hotel. She was wearing white {PEARLS} around her neck, and there was a piece of green {PARSLEY} in her teeth. I didn't tell her. \"There were four {PLAYERS} at the card table on Friday,\" she said. \"They started at eight and finished at midnight. Gideon wanted to leave {EARLY}, because he was losing. We didn't let him.\" She made $900 from him that night. She will remember him all her life.",
           "words": {
             "PARSLEY": { "type": "noun", "def": "A green herb with small curly leaves, used in cooking.", "ex": "She added parsley to the soup.", "pl": "pietruszka" },
             "PEARLS": { "type": "noun", "def": "Small, round, shiny white jewels from the sea.", "ex": "She wore a string of pearls.", "pl": "perły" },
             "PLAYERS": { "type": "noun", "def": "People who take part in a game.", "ex": "There are four players at the table.", "pl": "gracze" },
             "EARLY": { "type": "adverb", "def": "Before the usual or expected time.", "ex": "We arrived early and waited outside.", "pl": "wcześnie" }
           },
-          "bonus": { "word": "LAYER", "line": "His thin city shoes had round toes, and a layer of dust lay on them. They had not been in the snow.", "type": "noun", "def": "A flat covering or thickness of something.", "ex": "A thin layer of dust covered the table.", "pl": "warstwa" },
+          "bonus": { "word": "LAYER", "line": "Gideon only has thin city shoes, and there was a layer of dust on them, but no snow.", "type": "noun", "def": "A flat covering or thickness of something.", "ex": "A thin layer of dust covered the table.", "pl": "warstwa" },
           "extras": {
             "SPARE": { "def": "Extra and kept for when you need it.", "pl": "zapasowy" },
             "SPRAY": { "def": "To send out tiny drops of water.", "pl": "spryskiwać; mgiełka" },
             "EASY": { "def": "Not difficult.", "pl": "łatwy" },
             "LEAP": { "def": "To jump high or far.", "pl": "skakać, skok" },
-            "PALE": { "def": "Light in colour; without much colour.", "pl": "blady, jasny" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
             "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
             "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
             "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
@@ -229,14 +229,14 @@
         },
         {
           "wheel": "KSEWEAT",
-          "text": "'I did not tell you everything,' said Mr Fenwick. 'The spine of The Silver Tide is cracked, and it is the {WEAKEST} part of an old book. A friend who knows books saw it on Tuesday. A repair {TAKES} time and costs money, and I did not want to {WASTE} my friend's time. I am too proud to ask for help, so I worried for {WEEKS}.'",
+          "text": "After two glasses of wine, Walter started to talk. \"The spine of the book is broken,\" he said. \"That is the {WEAKEST} part of an old book. It {TAKES} a long time to fix, and I'm broke. I didn't want to {WASTE} money on it before the auction.\" Then he looked at the floor. \"Felix has been asking me for {WEEKS} not to sell it. He asked me again on Tuesday. He said an old book needs love, not an auction. He was almost crying.\"",
           "words": {
             "WEAKEST": { "type": "adjective", "def": "Having the least strength.", "ex": "The weakest part of the chair is the leg.", "pl": "najsłabszy" },
             "TAKES": { "type": "verb", "def": "Needs a certain amount of time or effort.", "ex": "The bus takes twenty minutes.", "pl": "zajmuje, trwa" },
             "WASTE": { "type": "verb", "def": "To use more of something than you need, or to use it badly.", "ex": "Do not waste water.", "pl": "marnować" },
             "WEEKS": { "type": "noun", "def": "Periods of seven days.", "ex": "We waited for three weeks.", "pl": "tygodnie" }
           },
-          "bonus": { "word": "TASK", "line": "'My friend said he would mend it for nothing,' he said, 'but I would not let him. I told him it was my own task, and he looked sad.'", "type": "noun", "def": "A piece of work that you must do.", "ex": "Washing the cups is my task tonight.", "pl": "zadanie" },
+          "bonus": { "word": "TASK", "line": "Martin's task was simple: he had to look inside the book and say that it was real.", "type": "noun", "def": "A piece of work that you must do.", "ex": "Washing the cups is my task tonight.", "pl": "zadanie" },
           "extras": {
             "SKATE": { "def": "To move over ice on special boots.", "pl": "jeździć na łyżwach" },
             "SWEAT": { "def": "Water that comes out of your skin when you are hot.", "pl": "pot; pocić się" },
@@ -259,14 +259,14 @@
         },
         {
           "wheel": "SHDATER",
-          "text": "I looked into the glass case with a candle. Caught on a small nail were two short cream {THREADS}, thin, strong and shiny with wax. Mr Fenwick {STARED} at them for a long time. 'That is not cotton, and it is not the string that the baker uses,' he said. 'It is made for sewing books, and few {TRADES}, like baking or farming, would need it.' We were quiet until I {HEARD} the shop clock strike eleven.",
+          "text": "At night I looked at the glass case again. Two short white {THREADS} were lying in it, thin and shiny. Walter {STARED} at them with his mouth open. \"Those are from the spine of the book,\" he said. \"That's how they hold the pages together.\" Sewing books is one of the oldest {TRADES} in the world, he told me, like baking and stealing. Then we {HEARD} a loud noise from the kitchen, and we both jumped. It was the cat. I took a candle from the table.",
           "words": {
             "THREADS": { "type": "noun", "def": "Long thin strings used for sewing.", "ex": "She sewed on the button with strong threads.", "pl": "nici" },
             "STARED": { "type": "verb", "def": "Past tense of stare: looked at something for a long time.", "ex": "He stared at the old photo.", "pl": "wpatrywał się" },
             "TRADES": { "type": "noun", "def": "Jobs that need special skill with your hands.", "ex": "Baking and building are old trades.", "pl": "zawody, rzemiosła" },
             "HEARD": { "type": "verb", "def": "Past tense of hear: noticed a sound with your ears.", "ex": "I heard a bell far away.", "pl": "usłyszał, słyszał" }
           },
-          "bonus": { "word": "SHARE", "line": "'Few people own thread like this, and nobody likes to share it,' said Mr Fenwick.", "type": "verb", "def": "To let someone else use or have part of what is yours.", "ex": "They share one umbrella.", "pl": "dzielić się" },
+          "bonus": { "word": "SHARE", "line": "I asked Walter to share the rest of the wine with me, and we drank it very quietly.", "type": "verb", "def": "To let someone else use or have part of what is yours.", "ex": "They share one umbrella.", "pl": "dzielić się" },
           "extras": {
             "EARTH": { "def": "The planet we live on; also soil.", "pl": "Ziemia; ziemia" },
             "HEART": { "def": "The part of the body that pumps blood; also kind feelings.", "pl": "serce" },
@@ -291,20 +291,20 @@
       ]
     },
     {
-      "intro": "Yesterday you found two short cream threads in the glass case. They are strong and shiny, and they are made for sewing books. You also learned that the spine is cracked, and that a friend knew about it. This morning the plough has cleared the main road, but the town is still quiet. Today you will visit the bakery next door, then walk to the church. Nobody here is a bad person. Think about who knew about the key, who walked in narrow boots, and who cared about the book more than money. The answer is getting closer, and it is a gentle one.",
-      "cliffhanger": "By the bookbinder's door stood a pair of narrow boots with square toes, and the right heel was worn flat.",
-      "plate": {"title":"Tracks in the lane","text":"A lamp post stands near the shop, with a small light in its glass. Tiny snowflakes drift slowly across the square. Beside the old wall, a narrow lane runs down, and its fresh snow holds a line of footprints. The prints are narrow, with square toes and a worn heel. Someone walked here with care."},
+      "intro": "It is the fourth night. You can't sleep, because you are thinking about thread. Most people think about money or love. The thread from the glass case was made of plastic, and the book is from 1851. You put those two facts next to each other, and they don't like each other. Tonight you still have three people to visit: a baker, a man in a tower and a man who repairs books. The main street is open again, but only for people with a shovel. You take your flashlight and the last of the wine, and you walk slowly across the white square.",
+      "cliffhanger": "In the hall I saw a pair of narrow boots with square toes. I turned the right one over. The heel was almost gone.",
+      "plate": {"title":"Prints in the lane","text":"One small lamp shines at the corner, and light snow is falling again. Along the old wall, a line of prints goes down the lane. They are narrow, with square toes and one bad heel. The person didn't run. They walked slowly and carefully, like a waiter with a full tray. Killers usually run. This one was worried about something else."},
       "pages": [
         {
           "wheel": "TMSAWER",
-          "text": "Dora Quill's bakery was the {WARMEST} place in town that night. {STEAM} rose from the loaves as she took them from the oven. 'She is a {MASTER} baker, and she never left her ovens,' said her nephew Tom, a clever, {SMART} boy of twelve. 'I stayed with her until it was light.'",
+          "text": "Dora's bakery was the {WARMEST} place in town, and my glasses turned white with {STEAM}. She has been a {MASTER} baker for thirty years, and she has the arms of a boxer. \"I wanted Walter's store,\" she said. \"I didn't want a dead man in it.\" Her nephew Tom is ten, and he is very {SMART}. On Friday he helped her all night. \"She made 212 rolls,\" he said. \"She went to the bathroom twice. Four minutes.\"",
           "words": {
             "WARMEST": { "type": "adjective", "def": "Having the most heat, in a pleasant way.", "ex": "The kitchen is the warmest room in the house.", "pl": "najcieplejszy" },
             "STEAM": { "type": "noun", "def": "The hot white cloud that rises from hot water.", "ex": "Steam rose from the cup of tea.", "pl": "para (wodna)" },
             "MASTER": { "type": "adjective", "def": "Very skilled at a job.", "ex": "The master baker made the wedding cake.", "pl": "mistrzowski" },
             "SMART": { "type": "adjective", "def": "Quick to learn and understand.", "ex": "She is a smart girl who loves books.", "pl": "bystry, mądry" }
           },
-          "bonus": { "word": "WEAR", "line": "'She does not wear anything but her wide, round work boots,' Tom added.", "type": "verb", "def": "To have clothes or shoes on your body.", "ex": "I always wear a hat in winter.", "pl": "nosić, mieć na sobie" },
+          "bonus": { "word": "WEAR", "line": "\"I wear these,\" Dora said, and she showed me two big, round, pink rubber shoes.", "type": "verb", "def": "To have clothes or shoes on your body.", "ex": "I always wear a hat in winter.", "pl": "nosić, mieć na sobie" },
           "extras": {
             "STREAM": { "def": "A small narrow river.", "pl": "strumień" },
             "STRAW": { "def": "Dry yellow stalks of wheat; or a thin tube for drinking.", "pl": "słoma; słomka" },
@@ -329,14 +329,14 @@
         },
         {
           "wheel": "HSLECOT",
-          "text": "Mr Orme winds the town clock, and at ten o'clock on Friday night he was alone in the tower. 'I saw someone cross the square in dark {CLOTHES},' he said. 'They held something flat, wrapped in {CLOTH}, against their {CHEST}. They went into the narrow lane {CLOSE} to the church, where the vicar, Miss Pym and the bookbinder live. I could not see a face.'",
+          "text": "Every night at ten, old Hank goes up the tower and takes care of the clock. \"On Friday I saw somebody cross the square,\" he said. \"Dark {CLOTHES}, dark hat. They had something flat with a white {CLOTH} around it, and they were holding it against their {CHEST}, like a baby.\" The person went into the lane {CLOSE} to the church. Three people live there: the priest, Penny and Felix. \"Did you see the face?\" I asked. \"I'm 84,\" said Hank. \"I didn't see the church.\"",
           "words": {
-            "CLOTHES": { "type": "noun", "def": "Things you wear, such as shirts, coats and trousers.", "ex": "She packed her warm clothes in a bag.", "pl": "ubrania" },
+            "CLOTHES": { "type": "noun", "def": "Things you wear, such as shirts, coats and pants.", "ex": "She packed her warm clothes in a bag.", "pl": "ubrania" },
             "CLOTH": { "type": "noun", "def": "A piece of cotton, wool or other material.", "ex": "He wrapped the bread in a clean cloth.", "pl": "ścierka, kawałek materiału" },
             "CHEST": { "type": "noun", "def": "The front part of the body between your neck and your stomach.", "ex": "She held the box against her chest.", "pl": "klatka piersiowa" },
             "CLOSE": { "type": "adjective", "def": "Not far away.", "ex": "The bakery is close to the station.", "pl": "blisko, niedaleko" }
           },
-          "bonus": { "word": "THOSE", "line": "'Those steps were slow and careful,' said Mr Orme, 'as if the person carried something precious.'", "type": "determiner", "def": "Plural of that: the people or things over there.", "ex": "Those shoes are very old.", "pl": "tamte, ci" },
+          "bonus": { "word": "THOSE", "line": "\"Those steps were very slow,\" Hank said, \"and nobody walks slowly in that cold without a good reason.\"", "type": "determiner", "def": "Plural of that: the people or things over there.", "ex": "Those shoes are very old.", "pl": "tamte, ci" },
           "extras": {
             "HOTEL": { "def": "A building where you pay to sleep for a night.", "pl": "hotel" },
             "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
@@ -361,14 +361,14 @@
         },
         {
           "wheel": "RHELEAT",
-          "text": "Felix Hart's workshop smelled of {LEATHER} and warm paste. People say that he is a {HEALER} of old books. He went to {REHEAT} the cold tea in his pot on the small {HEATER}, a little stove that warms a room, and he told me that he had worked on church hymn books all Friday night. On a hook by the window hung a reel of cream waxed thread, the same as the pieces from the case.",
+          "text": "Felix's workshop smells of glue and old {LEATHER}. He calls himself a {HEALER} of sick books. He was going to {REHEAT} yesterday's coffee for me, but I was brave and said no. It was freezing in there, because his little {HEATER} was broken. \"I was here all Friday night,\" he said. \"I was fixing Bibles for the church. My lamp was on until morning. Ask my neighbor.\" On the wall there was a big roll of white thread, thin and shiny.",
           "words": {
             "LEATHER": { "type": "noun", "def": "A strong material made from animal skin, used for shoes and books.", "ex": "The old chair had a leather seat.", "pl": "skóra" },
             "HEALER": { "type": "noun", "def": "A person who makes people or things well again.", "ex": "People called her a healer because she was so kind.", "pl": "uzdrowiciel" },
             "REHEAT": { "type": "verb", "def": "To make food warm again.", "ex": "I will reheat the soup.", "pl": "podgrzać" },
             "HEATER": { "type": "noun", "def": "A machine that makes a room warm.", "ex": "A small heater stood by the bed.", "pl": "grzejnik" }
           },
-          "bonus": { "word": "ALTER", "line": "Felix said that a good bookbinder can alter an old book so gently that nobody sees where it was mended.", "type": "verb", "def": "To change something a little.", "ex": "She altered the dress to make it fit.", "pl": "przerobić, zmienić" },
+          "bonus": { "word": "ALTER", "line": "\"I can alter anything in a book,\" said Felix, \"and nobody will ever see it.\"", "type": "verb", "def": "To change something a little.", "ex": "She altered the dress to make it fit.", "pl": "przerobić, zmienić" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
@@ -392,20 +392,20 @@
       ]
     },
     {
-      "intro": "It is Wednesday, and the auction is tomorrow at ten. The road is open again, but the railway is still closed. Tonight you will read your last pages. You will listen to a neighbour, sit with Mr Fenwick and wait for the morning. Think about who knew about the tin, who walked in narrow boots, and who cared about a cracked spine. When you are ready, you will choose. Do not be afraid of being wrong. The truth is gentle, and it is kinder than you think. Bring a warm coat and your best guess.",
-      "cliffhanger": "Outside, in the blue light, someone knocked three times, very softly.",
-      "plate": {"title":"The workshop light","text":"At the end of the lane stands a small workshop with a sloping roof and a stone chimney. Its one window glows warm and gold through the night. Soft smoke curls from the chimney into the cold blue sky. Inside, a lamp is still burning. The lane is quiet, and the snow is clean."},
+      "intro": "It is Wednesday, the last night. The auction is tomorrow, and Walter doesn't want to cancel it. \"The book will come back,\" he says. He says it every hour, like a clock. The police called too. The cow has moved, and they will be here at breakfast. So you have one night to finish this. You have the prints, the time, the can and two pieces of thread. You also have a question that nobody else has asked: why did a book expert have to die? He didn't own the book. He only looked at it. You make coffee and sit down with Walter.",
+      "cliffhanger": "At six in the morning, somebody knocked on the back door. Three times, very softly.",
+      "plate": {"title":"One light","text":"At the end of the lane there is a small house with a workshop. Its window is yellow, and smoke is coming from the chimney. It is four in the morning, and everybody else in town is asleep. From here it looks warm and friendly. But you can only see the light. You can't see if anybody is home."},
       "pages": [
         {
           "wheel": "TSEANER",
-          "text": "Miss Pym lives in the narrow lane next to Felix, and she is his {NEAREST} neighbour. 'On Friday night his lamp burned until dawn,' she told me in an {EARNEST} voice. 'I saw it at midnight and again at four. No one came to his door, and no one else could {ENTER} his workshop, because he keeps it locked.' She did not {RESENT} my questions or feel angry about them, and she made me a cup of tea.",
+          "text": "Penny lives next door to Felix, so she is his {NEAREST} neighbor. She is a very {EARNEST} woman, and she never makes jokes. \"His lamp was on all night,\" she said. \"I saw it at midnight, and again at four.\" \"Did you see Felix?\" I asked. She thought about it for a long time. \"I saw the lamp,\" she said. Did anyone {ENTER} his house? She didn't know. \"I hope you don't {RESENT} all these questions,\" I said. \"No,\" said Penny. \"It is nice to have a visitor.\"",
           "words": {
             "NEAREST": { "type": "adjective", "def": "Closest in distance.", "ex": "The nearest shop is five minutes away.", "pl": "najbliższy" },
             "EARNEST": { "type": "adjective", "def": "Serious and honest.", "ex": "He gave an earnest answer.", "pl": "poważny, szczery" },
             "ENTER": { "type": "verb", "def": "To go into a place.", "ex": "Please knock before you enter.", "pl": "wejść" },
             "RESENT": { "type": "verb", "def": "To feel angry because you think something is unfair.", "ex": "She did not resent his questions.", "pl": "mieć za złe, czuć urazę" }
           },
-          "bonus": { "word": "SEEN", "line": "The tapping stopped just before dawn, she said, and a quiet, happy whistle began. She had never seen his lamp burn so late.", "type": "verb", "def": "Past participle of see: looked at with your eyes.", "ex": "I have never seen a whale.", "pl": "widziany, zobaczony" },
+          "bonus": { "word": "SEEN", "line": "She hadn't seen him on Friday at all, and he usually comes over at nine to borrow milk.", "type": "verb", "def": "Past participle of see: looked at with your eyes.", "ex": "I have never seen a whale.", "pl": "widziany, zobaczony" },
           "extras": {
             "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
             "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
@@ -428,14 +428,14 @@
         },
         {
           "wheel": "OSISTRE",
-          "text": "Mr Fenwick sold all {SORTS} of books, old and new, but he never wanted to sell this one. 'My {SISTER} gave it to me when I was young,' he said. 'She read me the {STORIES} on winter nights.' Even now he {TRIES} to smile at me, but his eyes are sad, and tonight he cannot. I poured him more tea.",
+          "text": "Walter sells all {SORTS} of books, good and bad. But The Silver Tide was special. \"My big {SISTER} gave it to me fifteen years ago,\" he said. \"She found it at a market. She paid $300 to a nice young man, and he didn't know what he had.\" I thought that he probably did. Walter {TRIES} not to cry when he talks about her. She used to read him {STORIES} about the sea, he said, and she did all the voices.",
           "words": {
             "SORTS": { "type": "noun", "def": "Kinds or types of something.", "ex": "They sell all sorts of old things.", "pl": "rodzaje, gatunki" },
             "SISTER": { "type": "noun", "def": "A girl or woman who has the same parents as you.", "ex": "My sister is two years older than me.", "pl": "siostra" },
             "STORIES": { "type": "noun", "def": "Tales that tell about people and events.", "ex": "Grandpa told us stories every night.", "pl": "opowieści, historie" },
             "TRIES": { "type": "verb", "def": "Makes an effort to do something.", "ex": "He tries to smile.", "pl": "próbuje, stara się" }
           },
-          "bonus": { "word": "STORE", "line": "'I only agreed to the auction because I need money for the shop,' he said. 'The roof, the stove and the store room are all very old.'", "type": "noun", "def": "A room or place where things are kept.", "ex": "Boxes of old books were in the store.", "pl": "magazyn, schowek" },
+          "bonus": { "word": "STORE", "line": "\"If the book is gone, I will lose the store,\" said Walter, \"and the cat will have to get a job.\"", "type": "noun", "def": "A room or place where things are kept.", "ex": "Boxes of old books were in the store.", "pl": "magazyn, schowek" },
           "extras": {
             "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
             "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
@@ -456,14 +456,14 @@
         },
         {
           "wheel": "GNSTARI",
-          "text": "Before dawn I sat with Mr Fenwick by the back door. No {TRAINS} ran, and the snow lay in {GIANT} drifts as tall as a man along the lane. He kept {STARING} at the lock, and he wiped a tea {STAIN} from his sleeve. The room was warm and still, and the shop clock ticked softly.",
+          "text": "We waited by the back door all night. No {TRAINS} were running, so it was quiet, and the snow outside was as high as a {GIANT}. Walter was {STARING} at the empty glass case. There was a red wine {STAIN} on his shirt, and he looked older than his books. \"Who kills a man for a book?\" he asked. I turned the two little threads over in my hand. They were white, shiny and much too new.",
           "words": {
             "TRAINS": { "type": "noun", "def": "Long vehicles that carry people on railway lines.", "ex": "No trains ran during the snowstorm.", "pl": "pociągi" },
             "GIANT": { "type": "adjective", "def": "Very big.", "ex": "The children built a giant snowman.", "pl": "ogromny, gigantyczny" },
             "STARING": { "type": "verb", "def": "Looking at something for a long time without moving your eyes.", "ex": "She sat staring at the fire.", "pl": "wpatrując się, gapiąc się" },
             "STAIN": { "type": "noun", "def": "A mark that is hard to remove.", "ex": "There was a tea stain on the cloth.", "pl": "plama" }
           },
-          "bonus": { "word": "SIGN", "line": "There was no sign of anyone in the lane yet, only clean blue snow.", "type": "noun", "def": "A mark or signal that shows that something is there.", "ex": "There was no sign of life in the street.", "pl": "ślad, oznaka" },
+          "bonus": { "word": "SIGN", "line": "There was still no sign of the police, but I could hear a cow somewhere.", "type": "noun", "def": "A mark or signal that shows that something is there.", "ex": "There was no sign of life in the street.", "pl": "ślad, oznaka" },
           "extras": {
             "STRING": { "def": "Thin rope used for tying.", "pl": "sznurek" },
             "STRAIN": { "def": "To pull or try very hard; a heavy worry.", "pl": "wysilać się; napięcie" },
@@ -483,26 +483,23 @@
             "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
             "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" }
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" }
           }
         }
       ]
     }
   ],
   "glossary": {
-    "auction": { "type": "noun", "def": "A public sale where people say how much they will pay.", "ex": "The auction is on Thursday.", "pl": "aukcja" },
-    "bookbinder": { "type": "noun", "def": "A person who makes books or mends old ones.", "ex": "The bookbinder mended the old book.", "pl": "introligator" },
-    "bound": { "type": "adjective", "def": "Having a cover put on, like a book.", "ex": "The book is bound in blue cloth.", "pl": "oprawiony" },
-    "crooked": { "type": "adjective", "def": "Not straight.", "ex": "The picture on the wall was crooked.", "pl": "krzywy, przekrzywiony" },
-    "hymn": { "type": "noun", "def": "A song that people sing in church.", "ex": "They sang a hymn at the church.", "pl": "hymn, pieśń kościelna" },
-    "innkeeper": { "type": "noun", "def": "A person who runs a small hotel or pub.", "ex": "The innkeeper brought us hot soup.", "pl": "oberżysta, właściciel zajazdu" },
-    "logbook": { "type": "noun", "def": "A book where you write down what happens each day.", "ex": "She wrote the day in her logbook.", "pl": "dziennik, księga zapisów" },
-    "paste": { "type": "noun", "def": "A thick, soft mix that sticks things together.", "ex": "He put paste on the paper.", "pl": "klej (papierowy), pasta" },
-    "plough": { "type": "noun", "def": "A big machine that clears snow from roads.", "ex": "The plough cleared the road.", "pl": "pług (śnieżny)" },
-    "reel": { "type": "noun", "def": "A round object that thread is wound around.", "ex": "A reel of thread hung by the window.", "pl": "szpulka, rolka" },
-    "spine": { "type": "noun", "def": "The back edge of a book, where the pages are joined.", "ex": "The spine of the book was cracked.", "pl": "grzbiet (książki)" },
-    "vicar": { "type": "noun", "def": "A priest who looks after a church in a village.", "ex": "The vicar lives near the church.", "pl": "proboszcz, pastor" },
-    "wax": { "type": "noun", "def": "A soft, smooth material that candles are made of.", "ex": "The thread was shiny with wax.", "pl": "wosk" },
-    "waxed": { "type": "adjective", "def": "Covered with a thin layer of wax.", "ex": "The waxed thread was strong.", "pl": "woskowany, powleczony woskiem" }
+    "auction": { "type": "noun", "def": "A sale where the person who offers the most money gets the thing.", "pl": "aukcja, licytacja" },
+    "bookbinder": { "type": "noun", "def": "A person who makes and repairs books by hand.", "pl": "introligator" },
+    "spine": { "type": "noun", "def": "The back part of a book, where the pages are joined.", "pl": "grzbiet (książki)" },
+    "hearing aid": { "type": "noun", "def": "A small machine in the ear that helps a person hear.", "pl": "aparat słuchowy" },
+    "expert": { "type": "noun", "def": "A person who knows a lot about one subject.", "pl": "ekspert, znawca" },
+    "first edition": { "type": "noun", "def": "One of the first copies of a book that was ever printed.", "pl": "pierwsze wydanie" },
+    "lid": { "type": "noun", "def": "The top cover of a can or a box.", "pl": "pokrywka, wieczko" },
+    "heel": { "type": "noun", "def": "The back part of the bottom of a shoe.", "pl": "obcas" },
+    "melted": { "type": "verb", "def": "To become soft or liquid because of heat.", "pl": "topić się" },
+    "mayor": { "type": "noun", "def": "The leader of a town.", "pl": "burmistrz" },
+    "lane": { "type": "noun", "def": "A narrow street.", "pl": "uliczka" }
   }
 }

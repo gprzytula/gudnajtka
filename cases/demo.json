@@ -1,31 +1,31 @@
 {
   "id": "demo",
-  "title": "The Garden Cup",
+  "title": "The Pumpkin Cup",
   "suspects": [
-    { "id": "hugo", "name": "Hugo Lamb", "line": "A proud grower who wins most of the prizes." },
-    { "id": "nell", "name": "Nell Farrow", "line": "A girl from the village school who helps to set up the hall." },
-    { "id": "sam", "name": "Sam Tully", "line": "The caretaker, who looks after the hall and its keys." },
-    { "id": "edith", "name": "Edith Rudd", "line": "The baker who brings the cakes for the show." }
+    { "id": "hugo", "name": "Hugo Lamb", "line": "A farmer who has won nine times and talks to his pumpkins every night." },
+    { "id": "nell", "name": "Nell Farrow", "line": "A high school student who thinks the whole contest is stupid." },
+    { "id": "sam", "name": "Sam Tully", "line": "The janitor, who takes care of the town hall and has a key." },
+    { "id": "edith", "name": "Edith Rudd", "line": "A baker who came second last year and is still angry about it." }
   ],
   "solution": {
     "suspect": "sam",
-    "text": "Sam Tully took the cup, and he meant only to help it. Nell had told everyone that the cup looked dull, and Sam felt sorry about it. He has the second key to the hall, so at half past six he went in by lamp light, lifted the cup with care and carried it to the shed. He polished it all evening with a soft cloth, and he was too shy to say so before it was ready. Mr Lamb was at the committee table, Mrs Rudd had gone home with her trays, and Nell was at choir. The cup is back on its table, and it has never shone so brightly."
+    "text": "Sam stole the real cup. The one in the shed was a cheap copy, painted silver.\n\nHis plan was good. If a cup disappears, people call the police. If a cup comes back, people clap. So Sam turned off the lights, went in with his key and took the real cup. Then he put a copy in the shed, and he waited for somebody to find it. \"I only wanted to help,\" he said, and the whole town believed him.\n\nBut real silver is heavy, and the cup in the shed was as light as a sandwich. Real silver also doesn't leave paint on your fingers.\n\nHugo was at a meeting with nine people. Edith was at home before the cup disappeared. Nell was at basketball practice, and she scored two points for the wrong team.\n\nThe real cup was in Sam's truck, under a bag of dog food. Next to it was a one-way ticket to Florida. Sam doesn't have a dog."
   },
   "nights": [
     {
-      "intro": "It is a Wednesday evening in Ashby Green, a small village with one green, one pub and one stone hall. Tomorrow is the Garden Show, and the whole village will come to look at the vegetables and the flowers. This afternoon, Mrs Agnes Pike, who runs the show, sent you a short note. The silver Garden Cup has disappeared from its table in the hall, and the vote is at ten tomorrow morning. You put on your coat and walk across the green. The sky is turning a soft blue, a few windows are lit, and the air smells of cut grass.",
-      "cliffhanger": "The church clock struck nine, and the cup shone softly in the dark, ready for the morning.",
+      "intro": "It is Wednesday evening in Ashby, Ohio. The town has one school, one bar and 400 people. It also has the biggest pumpkin contest in the state, and people here take it very seriously. Two years ago, somebody cried on the radio. The contest is tomorrow morning, but there is a problem. The Pumpkin Cup is gone. It is a hundred years old, it is made of real silver, and it is worth $30,000. You are the only detective in town. Your last case was a missing goat. You finish your beer, put on your jacket and walk to the town hall.",
+      "cliffhanger": "Everybody clapped, and Agnes opened the wine. I looked at my hand. There was silver paint on my thumb.",
       "pages": [
         {
           "wheel": "VTEOIL",
-          "text": "The village hall was dark and cool. On the front table lay a cloth of pale purple, the colour of a {VIOLET} flower. In the middle of it was a clean round ring where the cup had stood. Mrs Pike, in her {OLIVE} green coat, told me that the village would {VOTE} on the winner at ten the next morning. She held a torch with a small nine-{VOLT} battery, because the electric lights had failed at six. She locked the hall at six, and only she and the caretaker, Mr Tully, have a key. At half past five the cup was still there, and at seven it was gone.",
+          "text": "Agnes runs the contest. She was sitting in the dark hall with a martini, and she was eating the green {OLIVE} from it. \"Tomorrow at ten, the town will {VOTE} for the best pumpkin,\" she said. \"And I have no cup!\" Her flashlight was weak, because it needed a new nine-{VOLT} battery. The lights in the hall went out at six, and nobody knew why. At 5:30 the cup was on the table, on a {VIOLET} cloth, a color between blue and purple. At seven it was gone. The door was locked, and only Agnes and Sam have a key.",
           "words": {
-            "VIOLET": { "type": "adjective", "def": "Having a colour between blue and purple.", "ex": "She wore a violet scarf.", "pl": "fioletowy" },
-            "OLIVE": { "type": "adjective", "def": "Having a dull green colour, like an olive.", "ex": "He has an olive jacket.", "pl": "oliwkowy" },
-            "VOTE": { "type": "noun", "def": "A way for people to choose something, often by raising a hand or writing a name.", "ex": "The vote will be on Friday.", "pl": "głosowanie" },
+            "VIOLET": { "type": "adjective", "def": "Having a color between blue and purple.", "ex": "She wore a violet scarf.", "pl": "fioletowy" },
+            "OLIVE": { "type": "noun", "def": "A small green or black fruit with a salty taste.", "ex": "She put an olive on the pizza.", "pl": "oliwka" },
+            "VOTE": { "type": "verb", "def": "To choose something with other people, often by raising a hand or writing a name.", "ex": "We vote for a new president every four years.", "pl": "głosować" },
             "VOLT": { "type": "noun", "def": "A unit that measures the power of electricity.", "ex": "The little torch uses a nine volt battery.", "pl": "wolt" }
           },
-          "bonus": { "word": "VEIL", "line": "On the table, a thin veil of dust lay all round the clean ring, and nothing had been dragged.", "type": "noun", "def": "A very thin layer of something, like mist or dust, that covers a surface.", "ex": "A veil of mist lay over the field.", "pl": "welon, cienka warstwa" },
+          "bonus": { "word": "VEIL", "line": "A thin veil of dust covered the table, except for one clean ring where the heavy cup had stood.", "type": "noun", "def": "A very thin layer of something, like mist or dust, that covers a surface.", "ex": "A veil of mist lay over the field.", "pl": "welon, cienka warstwa" },
           "extras": {
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
@@ -42,14 +42,14 @@
         },
         {
           "wheel": "TTEALB",
-          "text": "Next I asked who had been near the hall. Mr Lamb laughed and said the show was never a fight or a {BATTLE} for him. He only hopes his marrow will be bigger, so he can {BEAT} last year's winner. He sat with the committee at a long wooden {TABLE} in the vicarage from five until eight, so he was not {ABLE} to be in the hall. Mrs Rudd left with her cake trays at half past five. Little Nell was at choir until seven.",
+          "text": "Hugo's pumpkin weighs 900 pounds, and its name is Barbara. \"Nobody can {BEAT} Barbara,\" he said. For him this isn't a contest, it is a {BATTLE}, like in a war. From five until eight he was sitting at a long {TABLE} in the church with nine other farmers, so he wasn't {ABLE} to steal anything. Edith took her cakes home at 5:30, and her neighbor helped her carry them. Nell was at basketball practice until 7:30.",
           "words": {
             "BATTLE": { "type": "noun", "def": "A hard fight between two sides.", "ex": "It was a long battle, but they won.", "pl": "bitwa, walka" },
             "BEAT": { "type": "verb", "def": "To do better than someone else in a game or a contest.", "ex": "She hopes to beat her brother at chess.", "pl": "pokonać, wygrać z" },
             "TABLE": { "type": "noun", "def": "A piece of furniture with a flat top and legs.", "ex": "We put the soup on the table.", "pl": "stół" },
             "ABLE": { "type": "adjective", "def": "Having the power or the chance to do something.", "ex": "He was able to open the door.", "pl": "zdolny, w stanie" }
           },
-          "bonus": { "word": "TALE", "line": "Nell told me a small tale of her own: last week the cup looked dull, and she said it needed a good rub.", "type": "noun", "def": "A story, often a short one.", "ex": "My grandfather tells a tale about a fox.", "pl": "opowieść, historia" },
+          "bonus": { "word": "TALE", "line": "Agnes told me an old tale: a rich man gave the cup to the town, because his pumpkin once saved his marriage.", "type": "noun", "def": "A story, often a short one.", "ex": "My grandfather tells a tale about a fox.", "pl": "opowieść, historia" },
           "extras": {
             "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
             "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
@@ -65,14 +65,14 @@
         },
         {
           "wheel": "DEYAMR",
-          "text": "I walked round the hall into the back {YARD}, where a shed stood with its door open. A smell of polish came out of it. On a shelf, wrapped in a soft cloth, stood the cup, shining like new. Mr Tully, who once served as a soldier in the {ARMY}, came across the grass with a soft, {DREAMY} look, like a man thinking of something far away, and then he turned very pink. 'I polished it all evening, and I {MADE} it shine,' he said. 'I wanted it bright for the show, and I was too shy to say so.'",
+          "text": "Behind the hall there is a small {YARD} with a shed. I opened the shed, and there was the cup, bright and clean. I picked it up with two fingers. Sam came out with a {DREAMY} smile, like a man who is thinking about a beach. \"Surprise!\" he said. \"I cleaned it all evening, and I {MADE} it shine. We did that with our boots when I was a soldier in the {ARMY}. I only wanted to help.\" Agnes cried and kissed him on both cheeks.",
           "words": {
             "YARD": { "type": "noun", "def": "A small area of ground next to a building.", "ex": "The children play in the yard.", "pl": "podwórko, dziedziniec" },
             "DREAMY": { "type": "adjective", "def": "Looking as if you are thinking of something far away.", "ex": "He gave her a dreamy smile.", "pl": "rozmarzony, marzycielski" },
             "MADE": { "type": "verb", "def": "Past tense of make: caused something to be a certain way.", "ex": "The tea made her feel better.", "pl": "sprawił, uczynił" },
             "ARMY": { "type": "noun", "def": "A large group of soldiers who fight for a country.", "ex": "His brother is in the army.", "pl": "armia, wojsko" }
           },
-          "bonus": { "word": "DEAR", "line": "The cup is dear to the whole village, he said, and it should never look dull.", "type": "adjective", "def": "Loved very much by someone.", "ex": "She is a dear friend of mine.", "pl": "drogi, ukochany" },
+          "bonus": { "word": "DEAR", "line": "\"This cup is very dear to me,\" Sam said, and he put his hands in his pockets very quickly.", "type": "adjective", "def": "Loved very much by someone.", "ex": "She is a dear friend of mine.", "pl": "drogi, ukochany" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
@@ -82,7 +82,7 @@
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "MAD": { "def": "very angry; crazy", "pl": "wściekły, szalony" },
             "RAY": { "def": "A thin line of light.", "pl": "promień" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "MARE": { "def": "A female horse.", "pl": "klacz" },
             "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
             "YEAR": { "def": "Twelve months.", "pl": "rok" },
@@ -91,14 +91,13 @@
           }
         }
       ],
-      "plate": { "title": "The hall on the green", "text": "Ashby Green lies quiet in the last blue light. The stone hall stands at its edge, with a lit window at each side. Inside, one table waits with a clean round ring on it. Behind the hall, a small shed stands in the yard, and something in it shines softly in the dark." }
+      "plate": {"title":"The hall at night","text":"The town hall stands in the last blue light, with two bright windows. On the table inside, there is a clean round ring where the cup used to be. Behind the hall is a small shed, and something in it is shining. Everybody thinks the case is closed. Everybody wants to go home. You are still looking at your thumb."}
     }
   ],
   "glossary": {
-    "caretaker": { "type": "noun", "def": "A person who looks after a building.", "pl": "dozorca, woźny" },
-    "committee": { "type": "noun", "def": "A small group of people who plan something together.", "pl": "komitet" },
-    "vicarage": { "type": "noun", "def": "The house of a church minister.", "pl": "plebania" },
-    "choir": { "type": "noun", "def": "A group of people who sing together.", "pl": "chór" },
-    "marrow": { "type": "noun", "def": "A very large green vegetable.", "pl": "kabaczek (duża dynia)" }
+    "martini": { "type": "noun", "def": "A strong alcoholic drink, often with an olive in it.", "pl": "martini" },
+    "janitor": { "type": "noun", "def": "A person who cleans and takes care of a building.", "pl": "woźny, dozorca" },
+    "pumpkin": { "type": "noun", "def": "A very big, round, orange vegetable.", "pl": "dynia" },
+    "shed": { "type": "noun", "def": "A small simple building for tools.", "pl": "szopa" }
   }
 }

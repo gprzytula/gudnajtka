@@ -30,6 +30,6 @@ Haiku drawings often fail with floating roofs and shapes that do not read as any
 
 ## The captions `drafts/<id>/captions.json`
 
-A JSON array of 5 objects `{ "title": "...", "text": "..." }`, one per night (shown after page 3 of that night, with that night's 3 new pieces). Title 2 to 5 words. Text 40 to 70 words, plain modern B1 English, short sentences, British spelling, calm and bedtime-like, present tense. Describe only what the picture shows and what the player already knows by the end of that night. Never name the culprit before the story does. No hard words (use plain words; if you need a rare word, use a simpler one).
+A JSON array of 5 objects `{ "title": "...", "text": "..." }`, one per night (shown after page 3 of that night, with that night's 3 new pieces). Title 2 to 5 words. Text 40 to 70 words, plain modern B1 English, short sentences, American spelling, calm with dry humor, present tense. Describe only what the picture shows and what the player already knows by the end of that night. Never name the culprit before the story does. No hard words (use plain words; if you need a rare word, use a simpler one).
 
 Do not edit any other file and do not commit. Report briefly: done, and what the picture shows.

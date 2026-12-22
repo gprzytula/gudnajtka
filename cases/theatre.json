@@ -2,31 +2,31 @@
   "id": "theatre",
   "title": "The Paper Crown",
   "suspects": [
-    { "id": "ruby", "name": "Ruby Hale", "line": "The young actress who plays the Sea Queen and wears the crown." },
-    { "id": "edmund", "name": "Mr Edmund Dalton", "line": "The director, who wants the play to be perfect." },
-    { "id": "bram", "name": "Bram Okafor", "line": "The stagehand, who dreams of being an actor." },
-    { "id": "ines", "name": "Ines Varga", "line": "The quiet costume maker, who paints the props." }
+    { "id": "ruby", "name": "Ruby Hale", "line": "The star of the show, who says the crown hurts her neck and hates it." },
+    { "id": "edmund", "name": "Edmund Dalton", "line": "The director, who insured the show for more money than it will ever make." },
+    { "id": "bram", "name": "Bram Okafor", "line": "The stage worker, who wanted the main part and got a mop." },
+    { "id": "ines", "name": "Ines Varga", "line": "The costume maker, who makes everything by hand and never talks about her old job." }
   ],
   "solution": {
     "suspect": "ines",
-    "text": "Ines Varga took the crown, and she meant only to mend it. On Sunday Ruby said that the left point was bent and the gold was flaking. Ines is too shy to ask for help, so she decided to fix it in secret before opening night. She cycled to the theatre on her bicycle with a wide basket, and Mr Wren saw that bicycle leave the pier at ten to eleven. She had a stage door key, and there was gold paint on her thumb and her sleeve. At dawn on Friday she put the crown back, strong and shining, and washed her brushes with the hose. The others are cleared. Ruby left on the ten o'clock cast bus, before Nell locked up. Mr Dalton signed the town hall book at half past ten and stayed with the mayor until midnight. Bram was on his uncle's boat, which sailed from the harbour at half past ten."
+    "text": "Ines took the crown, because it was never made of paper.\n\nTwo years ago somebody stole a gold crown from a museum in Boston. The police looked everywhere: airports, banks, boats. Nobody looked on Ruby's head. Ines had covered the gold with paper and cheap paint, and she called it a prop. It was the best hiding place in America, because nobody looks closely at bad theater.\n\nThen Ruby dropped it, and the paint started to come off. Under the gold paint there was real gold. Ines had to act fast. On Thursday night she put the crown in her bicycle basket and rode away. On Friday she brought back a new one, and this one really was paper.\n\nThat was her mistake. For two years Ruby had a sore neck. On Friday morning the pain was gone.\n\nRuby was on the bus at ten. Edmund was at the mayor's party, where he read a poem that nobody asked for. Bram was on his uncle's boat, and he was sick the whole time.\n\n“I only wanted to fix it,” said Ines. The police found the real crown in her sewing box, under some socks.\n\nThe show opened on Friday. It was terrible. Ruby danced for three hours and felt wonderful."
   },
   "nights": [
     {
-      "intro": "You walk slowly along the pier to the Pier Theatre in Marlow Bay. The sea is calm, and the morning light is soft on the water. Gulls sit on the rail and watch you pass. Nell Cray, the stage manager, has asked you to come. The play opens on Saturday, but the paper crown of the Sea Queen is missing. Nell has started a logbook, and she needs a friend to help her fill it. Only four people have keys to the stage door. You take a slow breath of salt air, and you open the book.",
-      "cliffhanger": "At the stage door, the key hook hangs a little crooked.",
-      "plate": { "title": "The quiet pier", "text": "The sky is pale above the calm sea. A long wooden pier runs out over the water, and the gulls keep watch from the rail. Nothing has been built here yet. The crown is missing, but the pier is peaceful, and the morning light is soft. Only the empty ground waits for the theatre." },
+      "intro": "You are the security guard of the Pier Theater in Ocean Falls, New Jersey. It has 200 seats, and about 30 of them are safe. On Friday the big new show opens. It is called The Sea Queen, and it is three hours long. You have seen it eleven times, and you still don't know why the fish is angry. But now there is a problem. The queen's crown is gone. It is made of paper and gold paint, and it cost eleven dollars. The director called the police. The police laughed. So now it is your case.",
+      "cliffhanger": "On the floor, under the crown's little table, there was one drop of gold paint. It was still wet.",
+      "plate": {"title":"The pier","text":"The long wooden pier goes out over a flat gray sea. It is early, and only the gulls are awake. The theater will open tomorrow, with a queen, an angry fish and no crown. From here, everything looks peaceful. The gulls have seen the show too, and they left early."},
       "pages": [
         {
           "wheel": "RYTAPS",
-          "text": "The cast had a {PARTY} on the stage on Sunday, with music, cake and paper hats. I carried a box of sweet {PASTRY}, made with butter, from the baker. Cold sea {SPRAY} from the waves wet my coat. A thin {STRAY} cat, with no home, ran past me at the stage door. At half past ten I locked the dressing rooms. The paper crown was still on its stand in Dressing Room 2.",
+          "text": "On Thursday, after the last practice, there was a small {PARTY} on the stage, with warm wine in paper cups. The sea was wild that night, and {SPRAY} from the waves came through the holes in the wall. Somebody gave me an apple {PASTRY}, and I put it down for one second. A {STRAY} dog, who lives under the pier and belongs to nobody, ate it. The crown was still there at ten. I saw it with my own eyes.",
           "words": {
             "PARTY": { "type": "noun", "def": "A time when people meet to eat, drink and have fun.", "ex": "We had a small party for her birthday.", "pl": "przyjęcie, impreza" },
             "PASTRY": { "type": "noun", "def": "Sweet baked food made with flour and butter, like a small cake.", "ex": "He bought a pastry with his coffee.", "pl": "ciastko, wypiek" },
             "SPRAY": { "type": "noun", "def": "Tiny drops of water that fly through the air.", "ex": "The spray from the waterfall wet our faces.", "pl": "bryzgi, mgiełka wodna" },
             "STRAY": { "type": "adjective", "def": "A stray animal has no home.", "ex": "A stray dog followed us down the road.", "pl": "bezpański" }
           },
-          "bonus": { "word": "TRAY", "line": "A tray of cups from the party still stood on the shelf, next to the crown stand.", "type": "noun", "def": "A flat board for carrying cups and plates.", "ex": "She put the teapot on a tray.", "pl": "taca, tacka" },
+          "bonus": { "word": "TRAY", "line": "Ruby threw the crown on a tray with the dirty cups, and it landed with a loud bang.", "type": "noun", "def": "A flat board for carrying cups and plates.", "ex": "She put the teapot on a tray.", "pl": "taca, tacka" },
           "extras": {
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
             "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
@@ -49,14 +49,14 @@
         },
         {
           "wheel": "ISEKRT",
-          "text": "On Monday at eight o'clock, the town clock began to {STRIKE} the hour, loud and clear. Ruby ran down the corridor, past a poster of a {SKIER} on snowy hills. A child's {TRIKE}, a small bike with three wheels, stood by the door. Her blue {SKIRT} for the Sea Queen hung on a hook near her room. The crown stand was empty. The door was locked and the window was shut, so someone used a key.",
+          "text": "I heard the town clock {STRIKE} eleven, and I woke up. The little table was empty. I looked in the prop room first. There I found a child's {TRIKE} with only two wheels left, and a long green {SKIRT} for the fish. I also found a wooden man on snow, a {SKIER} from last year's Christmas show. His face was missing. There was no crown.",
           "words": {
             "STRIKE": { "type": "verb", "def": "When a clock strikes, it rings to show the hour.", "ex": "The church bell will strike twelve at midnight.", "pl": "wybijać (godzinę), bić" },
             "SKIER": { "type": "noun", "def": "A person who moves over snow on long flat boards.", "ex": "The skier went down the hill very fast.", "pl": "narciarz, narciarka" },
             "TRIKE": { "type": "noun", "def": "A small bike with three wheels.", "ex": "The little boy rode his trike in the garden.", "pl": "rowerek trójkołowy" },
             "SKIRT": { "type": "noun", "def": "A piece of clothing that hangs from the waist.", "ex": "She wore a green skirt to school.", "pl": "spódnica" }
           },
-          "bonus": { "word": "KITE", "line": "A few gold flakes lay on the shelf, and one stuck to the paper kite on the wall.", "type": "noun", "def": "A toy that flies in the wind on a long string.", "ex": "We flew a red kite on the beach.", "pl": "latawiec" },
+          "bonus": { "word": "KITE", "line": "There was even a kite in there, from a show about the wind, which was canceled because of wind.", "type": "noun", "def": "A toy that flies in the wind on a long string.", "ex": "We flew a red kite on the beach.", "pl": "latawiec" },
           "extras": {
             "KIT": { "def": "a set of tools or equipment for a job", "pl": "zestaw, komplet" },
             "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
@@ -78,14 +78,14 @@
         },
         {
           "wheel": "YLRAEL",
-          "text": "Mr Dalton called the cast onto the stage, and I had to {RELAY} the sad news to them, passing it on one by one. Ruby was {REALLY} upset, not just a little. He asked everyone to {RALLY} together and help her. We searched the narrow {ALLEY} behind the theatre, but the crown was not there. Only four people have stage door keys: Mr Dalton, Ruby, Bram and Ines. The keys hang on a hook in the office.",
+          "text": "I called Nell, who runs the office, and asked her to {RELAY} the news to everyone. An hour later the whole team stood in the narrow {ALLEY} behind the theater, in coats and pajamas. “We must {RALLY} and help each other!” shouted Edmund, the director. “It's an eleven-dollar crown,” I said. “Do we {REALLY} need the police?” Only one person was quiet, and she was looking at her shoes.",
           "words": {
             "RELAY": { "type": "verb", "def": "To pass news or a message from one person to another.", "ex": "Please relay my thanks to your mother.", "pl": "przekazać, przekazywać" },
             "REALLY": { "type": "adverb", "def": "Very, or truly.", "ex": "I am really tired tonight.", "pl": "naprawdę, bardzo" },
             "RALLY": { "type": "verb", "def": "To come together to help or support someone.", "ex": "The whole village will rally to help the family.", "pl": "zjednoczyć się, zebrać się (do pomocy)" },
             "ALLEY": { "type": "noun", "def": "A narrow path between buildings.", "ex": "The cat ran down the dark alley.", "pl": "zaułek, wąska uliczka" }
           },
-          "bonus": { "word": "YEAR", "line": "Ines has worked at the theatre for a year.", "type": "noun", "def": "A period of twelve months.", "ex": "She has lived here for a year.", "pl": "rok" },
+          "bonus": { "word": "YEAR", "line": "This year the theater made $212, and most of it was from the candy machine.", "type": "noun", "def": "A period of twelve months.", "ex": "She has lived here for a year.", "pl": "rok" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
@@ -101,20 +101,20 @@
       ]
     },
     {
-      "intro": "The rain stops in the night, and Tuesday begins clear and bright. You walk back along the pier to the Pier Theatre. The boards are wet, and the air smells of salt and fresh paint. Nell meets you at the door with the logbook and a pot of tea. Today you will ask each person what they know. Ruby, Mr Dalton, Bram and Ines are all in the building. Nobody is cross, and nobody is in a hurry. You sit down in a quiet corner, open the book, and listen to the gulls outside.",
-      "cliffhanger": "On the stage door step, a tiny gold flake shines in the morning light.",
-      "plate": { "title": "The theatre appears", "text": "The Pier Theatre rises on the pier, with a steep grey roof and a small flag on top. A low arched door waits at the front, and the stage is ready behind it. Nell has locked everything, and only four people have keys. The building is calm and solid, and it looks loved." },
+      "intro": "Let's go back to Thursday evening, because that is when it happened. The last practice finished at ten. Four people have a key to the theater: the star, the director, the stage worker and the costume maker. You also have a key, but you know that you didn't do it. You were asleep in seat 14, which is one of the safe ones. You feel bad about that. So now you walk through the dark theater with a cup of coffee, and you ask yourself one simple question. Who steals an eleven-dollar paper crown and leaves the cash box?",
+      "cliffhanger": "The cash box was open the whole night, with $600 in it. Nobody had touched it.",
+      "plate": {"title":"The theater","text":"The Pier Theater stands on its wooden legs, with a steep gray roof and a small flag. The door is low, so tall people hit their heads, and then they ask for their money back. Only five keys open it. One of them is in your pocket. You check again. Yes, it is there."},
       "pages": [
         {
           "wheel": "ANLGEET",
-          "text": "Ruby spoke in a {GENTLE} voice, not loud or sharp, and she looked tired. On Sunday, she said, the left point of the crown was bent and the gold was flaking. She said this at the costume table, where Ines and Bram were sitting. An {ANGEL} costume with white wings hung behind her. A {TANGLE} of lights, twisted in knots, lay on the floor. The party cake was all {EATEN}, and only crumbs were left.",
+          "text": "Nell remembers that Ruby went home on the ten o'clock bus with all the other actors. By then every sandwich was {EATEN}. In the costume room, Ines was sitting in a big {TANGLE} of thread, like a cat after a bad idea. “She has such a soft, {GENTLE} voice,” said Nell. “She is an {ANGEL}. She only needs some wings.” People always say that about someone, and then it gets interesting.",
           "words": {
             "GENTLE": { "type": "adjective", "def": "Soft and kind; not loud or rough.", "ex": "The nurse has a gentle voice.", "pl": "łagodny, delikatny" },
             "TANGLE": { "type": "noun", "def": "A messy knot of threads, wires or hair.", "ex": "There was a tangle of cables behind the desk.", "pl": "plątanina, kołtun" },
             "ANGEL": { "type": "noun", "def": "A holy helper with wings in religious stories.", "ex": "The child dressed as an angel for the school play.", "pl": "anioł" },
             "EATEN": { "type": "verb", "def": "Past participle of eat: taken as food.", "ex": "The soup has already been eaten.", "pl": "zjedzony" }
           },
-          "bonus": { "word": "GATE", "line": "Mr Wren locks the pier gate at eleven every night, and on Monday he found it locked at seven.", "type": "noun", "def": "A door in a fence or wall outside.", "ex": "Please close the garden gate.", "pl": "brama, furtka" },
+          "bonus": { "word": "GATE", "line": "The gate to the pier is never locked, because someone stole the lock.", "type": "noun", "def": "A door in a fence or wall outside.", "ex": "Please close the garden gate.", "pl": "brama, furtka" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
@@ -139,21 +139,21 @@
         },
         {
           "wheel": "UDENTGR",
-          "text": "Ruby left with the cast on the ten o'clock bus to the Cliff Hotel. I saw her go, well before I locked up at half past ten. She {TURNED} round and waved to me from the window. The cast had to {TRUDGE} up the hill to the bus, tired and slow after the party. Mr Dalton gave an {URGENT} speech about opening night, and he said the crown must be found at once. The crown stand stood {UNDER} the big window, on a low shelf.",
+          "text": "At 10:15 the director got an {URGENT} call and ran out without his hat. Then somebody {TURNED} off the stage lights. I was sleeping {UNDER} my jacket in seat 14, so I only heard it. I heard feet, too, and they were slow and heavy. It sounded like a person who has to {TRUDGE} home through deep snow. But this person was only carrying an eleven-dollar paper crown.",
           "words": {
             "TURNED": { "type": "verb", "def": "Moved round to face another way.", "ex": "She turned and smiled at me.", "pl": "odwróciła się, obrócił się" },
             "URGENT": { "type": "adjective", "def": "Needing action very soon.", "ex": "I have an urgent message for the manager.", "pl": "pilny" },
             "TRUDGE": { "type": "verb", "def": "To walk slowly with heavy steps because you are tired.", "ex": "We had to trudge home through the mud.", "pl": "wlec się, brnąć" },
             "UNDER": { "type": "preposition", "def": "In a lower place than something.", "ex": "The cat sleeps under the table.", "pl": "pod" }
           },
-          "bonus": { "word": "RENT", "line": "Mr Dalton said a real metal crown cost too much, because the theatre must pay its rent to the town.", "type": "noun", "def": "Money you pay to use a building or a room.", "ex": "The rent for the flat is due on Monday.", "pl": "czynsz, opłata za wynajem" },
+          "bonus": { "word": "RENT", "line": "The theater hasn't paid its rent since May, so the director is very friendly to rich old ladies.", "type": "noun", "def": "Money you pay to use a building or a room.", "ex": "The rent for the flat is due on Monday.", "pl": "czynsz, opłata za wynajem" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "GUN": { "def": "a weapon that shoots bullets", "pl": "pistolet, broń palna" },
             "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
             "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "RUG": { "def": "a small carpet on the floor", "pl": "dywanik" },
             "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
@@ -171,16 +171,16 @@
         },
         {
           "wheel": "STSREED",
-          "text": "Ines rides to work on a bicycle with a wide basket, and she told me she left work at ten. That evening she was sewing the Queen's blue {DRESS}, with needle and thread. The bus driver {STEERS} slowly down the pier road, holding the wheel with both hands. The empty pier at night felt like a {DESERT}, still and quiet with no one in sight. In the workroom stood a wooden {STEED} on wheels, the horse for the first act.",
+          "text": "I asked Ruby about the crown. “I hate it,” she said, and she held her neck. “It hurts more than the {DRESS}, and that has forty pounds of shells on it.” In the show she rides across the hot, dry {DESERT} on a white {STEED}. It is two men in a horse costume, and the one in front {STEERS}. “I wear that crown for three hours,” said Ruby. “Every night I need ice.”",
           "words": {
             "DRESS": { "type": "noun", "def": "A piece of clothing for a woman or girl, in one piece.", "ex": "She wore a red dress to the party.", "pl": "sukienka, suknia" },
             "STEERS": { "type": "verb", "def": "Makes a car, bus or boat go in the right direction.", "ex": "He steers the boat round the rocks.", "pl": "kieruje, prowadzi (pojazd)" },
             "DESERT": { "type": "noun", "def": "A very dry place with sand and few plants.", "ex": "It is very hot in the desert.", "pl": "pustynia" },
             "STEED": { "type": "noun", "def": "A horse, especially in old stories.", "ex": "The knight rode a white steed.", "pl": "rumak, wierzchowiec" }
           },
-          "bonus": { "word": "TREE", "line": "Her bicycle stood by the painted tree at the back of the stage.", "type": "noun", "def": "A tall plant with a thick trunk, branches and leaves.", "ex": "We sat under a tree and ate lunch.", "pl": "drzewo" },
+          "bonus": { "word": "TREE", "line": "On stage there is one tree, and in the second hour it gets a song.", "type": "noun", "def": "A tall plant with a thick trunk, branches and leaves.", "ex": "We sat under a tree and ate lunch.", "pl": "drzewo" },
           "extras": {
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
             "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
             "DEER": { "def": "A large wild animal with antlers.", "pl": "jeleń, sarna" },
@@ -195,20 +195,20 @@
       ]
     },
     {
-      "intro": "On Wednesday the sea is calm and flat, and the pier is warm in the morning sun. You find Nell on the steps of the theatre, holding her logbook. Yesterday you learned that Ruby left on the bus, so she could not have taken the crown. Today you want to hear about Mr Dalton, the director. He is loud and he worries a lot, but Nell says he is kind. Nell asks you to walk with her and write down what he says. A few gulls call over the water. You sit on a bench, open the logbook, and listen. There is no hurry at all.",
-      "cliffhanger": "Far out at sea, a small boat lamp blinks slowly in the dusk.",
-      "plate": { "title": "Lights in the windows", "text": "A sign now runs across the front of the theatre, and two tall windows look out over the pier. One window glows warmly, as if someone has left a lamp on. Birds drift in the sky above. You have learned that Ruby left on the bus, so the lit window tells you someone is still working late." },
+      "intro": "You have asked a lot of questions, and everybody has an opinion now. The director thinks another theater did it. The nearest one is 90 miles away, and it is a parking lot now. Ruby says she doesn't care about the crown at all. She even looks happy. That is interesting. People who lose something usually don't smile. You sit in the ticket office with your feet on the heater and a list of names in front of you. You sold nine tickets this week. Four of them were to your mother. It is going to be a long, quiet evening.",
+      "cliffhanger": "In the trash I found a small piece of the old crown. It wasn't paper all the way through. Something hard had scratched it from the inside.",
+      "plate": {"title":"The lit window","text":"One window of the theater is bright, and the others are dark. A new sign hangs over the door, with only one spelling mistake. You know that Ruby left on the bus. But somebody was here late, with a lamp on. People who love their job work late. People who are hiding something do it too."},
       "pages": [
         {
           "wheel": "APEDCES",
-          "text": "Mr Dalton {ESCAPED} the noisy cast party at a quarter past ten on Sunday. He left the music and the shouting behind, and walked to the town hall to meet the mayor about opening night. He wanted the chairs {SPACED} out evenly in the front rows. He needed a little {PEACE} and quiet after all the noise. Bram's old {SPADE} for digging still leaned on the sand in the corner of the stage.",
+          "text": "I found some {PEACE} and quiet on the beach and made a plan. A child with a little {SPADE} was digging a hole next to me. “Are you a policeman?” he asked. “No,” I said. Then I saw wheel marks on the sand path. They came from the theater, and next to them were drops of gold paint, evenly {SPACED}, one every few feet. So the thief {ESCAPED} on two wheels, and the crown was dripping.",
           "words": {
             "ESCAPED": { "type": "verb", "def": "Got away from a place or a person you did not want to be near.", "ex": "The cat escaped through the open window.", "pl": "uciekł, wymknął się" },
             "SPACED": { "type": "verb", "def": "Put things with some room between them.", "ex": "She spaced the plants evenly along the wall.", "pl": "rozstawił, rozmieścił w odstępach" },
             "PEACE": { "type": "noun", "def": "A calm and quiet time without noise or worry.", "ex": "He sat by the lake and enjoyed the peace.", "pl": "spokój, cisza" },
             "SPADE": { "type": "noun", "def": "A tool with a flat end that you use to dig in the ground.", "ex": "He dug a small hole with a spade.", "pl": "łopata" }
           },
-          "bonus": { "word": "SEED", "line": "In the corridor I found a tiny gold grain, the size of a seed, on the floor.", "type": "noun", "def": "A small hard part of a plant that can grow into a new plant.", "ex": "She planted a seed in a pot.", "pl": "nasiono, ziarno" },
+          "bonus": { "word": "SEED", "line": "The gulls ate every seed and every sandwich on that beach, but they didn't touch the paint.", "type": "noun", "def": "A small hard part of a plant that can grow into a new plant.", "ex": "She planted a seed in a pot.", "pl": "nasiono, ziarno" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -227,14 +227,14 @@
         },
         {
           "wheel": "DERLGOW",
-          "text": "At the town hall, Mrs Park sat in the little {LODGE} by the gate, the small house where the man at the gate sits. She showed me the visitors' book, and Mr Dalton signed it at half past ten on Sunday. The mayor said he stayed until midnight, though he {GROWLED} low and cross about costs the whole time. A lamp {GLOWED} warm and yellow in the hall, next to a big map of the whole {WORLD}.",
+          "text": "Old Wren lives in the little {LODGE} by the gate of the pier. “Go away,” he {GROWLED}, like a dog with a bone. I gave him a beer, and he became the nicest man in the {WORLD}. “On Thursday one window {GLOWED} until late, a yellow one,” he said. “That's the costume room.” He says he sees everything. He asked me who I was twice.",
           "words": {
             "LODGE": { "type": "noun", "def": "A small house at the gate of a larger building.", "ex": "The keeper lives in the lodge by the park gate.", "pl": "domek przy bramie, portiernia" },
             "GROWLED": { "type": "verb", "def": "Spoke in a low, angry voice.", "ex": "The old man growled at the noisy boys.", "pl": "burknął, warknął" },
             "GLOWED": { "type": "verb", "def": "Gave a soft, warm light.", "ex": "The fire glowed in the dark room.", "pl": "jarzył się, świecił miękkim światłem" },
             "WORLD": { "type": "noun", "def": "The Earth and all the countries and people on it.", "ex": "She wants to travel around the world.", "pl": "świat" }
           },
-          "bonus": { "word": "GREW", "line": "Mrs Park checks the book each night, so nobody can add a name later.", "type": "verb", "def": "Past tense of grow: became bigger.", "ex": "The tree grew very tall in ten years.", "pl": "rósł, wzrósł" },
+          "bonus": { "word": "GREW", "line": "His beard grew so long that he once caught it on his own fishing hook.", "type": "verb", "def": "Past tense of grow: became bigger.", "ex": "The tree grew very tall in ten years.", "pl": "rósł, wzrósł" },
           "extras": {
             "DOG": { "def": "a common pet animal that barks", "pl": "pies" },
             "GOD": { "def": "the being many people worship as creator", "pl": "bóg, Bóg" },
@@ -245,7 +245,7 @@
             "OLD": { "def": "Having lived or existed for a long time.", "pl": "stary" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
             "OWL": { "def": "a night bird with large eyes that hoots", "pl": "sowa" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
             "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
             "DREW": { "def": "Past tense of draw: made a picture with a pencil or pen.", "pl": "narysował, narysowała" },
@@ -259,14 +259,14 @@
         },
         {
           "wheel": "RECPITD",
-          "text": "In the afternoon the cast met at the cafe, where Bram's uncle sold cold apple {CIDER} in glass bottles. Bram was {DIRECT} and honest: he said plainly that he had {TRIED} on the crown last week, and he was sorry. Ines is so shy that she never speaks at meetings. Nobody could {PREDICT} what she would say or do. I saw gold paint on her thumb, but she often paints props.",
+          "text": "I had a glass of apple {CIDER} with Bram in the bar. He is very {DIRECT}, and he says exactly what he thinks. “I should be the queen,” he said. He is six foot four and has a beard. Once he {TRIED} on the crown when nobody was looking. “It almost broke my neck,” he said. “Is paper always that heavy?” He finished his glass. “I {PREDICT} that this show will close on Saturday.”",
           "words": {
             "CIDER": { "type": "noun", "def": "A drink made from apples.", "ex": "We drank cold cider in the garden.", "pl": "cydr" },
             "DIRECT": { "type": "adjective", "def": "Saying things clearly and honestly, without hiding anything.", "ex": "She gave a direct answer to my question.", "pl": "bezpośredni, szczery" },
             "TRIED": { "type": "verb", "def": "Put on clothes to see if they fit or look good.", "ex": "He tried the jacket in the shop.", "pl": "przymierzył" },
             "PREDICT": { "type": "verb", "def": "To say what you think will happen in the future.", "ex": "Nobody can predict the weather next month.", "pl": "przewidzieć, przepowiedzieć" }
           },
-          "bonus": { "word": "TIED", "line": "Ines wore a gold ribbon in her hair, the same gold as the paint on her thumb.", "type": "verb", "def": "Past tense of tie: fastened with string or a ribbon.", "ex": "He tied his shoes before the walk.", "pl": "zawiązał, związał" },
+          "bonus": { "word": "TIED", "line": "On Thursday his uncle's boat was tied to the pier until 10:15, and then it left with Bram on it.", "type": "verb", "def": "Past tense of tie: fastened with string or a ribbon.", "ex": "He tied his shoes before the walk.", "pl": "zawiązał, związał" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DIP": { "def": "to put something briefly into a liquid", "pl": "zanurzać, maczać" },
@@ -274,7 +274,7 @@
             "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
             "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
             "PIT": { "def": "a deep hole in the ground", "pl": "dół, jama" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
             "TIP": { "def": "a helpful hint, or the pointed end of something", "pl": "wskazówka, koniuszek" },
             "DICE": { "def": "small cubes with numbers, used in games", "pl": "kostki do gry" },
@@ -292,20 +292,20 @@
       ]
     },
     {
-      "intro": "Thursday evening is bright and warm. The sun hangs low over the water, and the sea is full of gold light. You walk with Nell down from the pier to the little harbour. Boats rock gently against the wall, and ropes creak in the quiet air. Nell says that the crown has been missing for three days now, and that the play opens on Saturday. She is tired, but she smiles when she sees the boats. Tonight you will ask where each person was on Sunday night. Nell opens the logbook and hands you her pencil. You sit on an old crate and begin.",
-      "cliffhanger": "In the costume room door, a small lamp is still on.",
-      "plate": { "title": "The lamp and the boat", "text": "A tall lamp post stands at the end of the pier, and its light shines softly on the stones. A small boat rocks on the sea, with a thin mast. A wooden bench waits by the rail, with a rope curled in the corner. Mr Wren has seen everyone pass, and the harbour is quiet tonight." },
+      "intro": "You haven't slept much, and you are starting to understand the fish. Tonight you will check the last stories. The stage worker says he was on a boat. The director says he was at a party. The costume maker says very little, but she always says very little. You like her. She once fixed your jacket for free, with tiny perfect lines of thread, like a doctor. You ask her where she learned to work like that. “In a museum,” she says. Then she looks at her hands and starts to talk about the weather. You drink your cold coffee.",
+      "cliffhanger": "Old Wren saw a bicycle leave the pier at 10:50. He couldn't see who it was, but there was something round in the basket.",
+      "plate": {"title":"The end of the pier","text":"A tall lamp shines on the wet wood, and a small boat moves up and down on the black water. There is a bench here, where old Wren sits every night and fishes. He has never caught a fish. But he sees everybody who comes and goes, and that is better than fish."},
       "pages": [
         {
           "wheel": "VROGIEF",
-          "text": "On Thursday evening Bram and I walked down to the harbour. We passed the old {FORGE}, the workshop where men once hammered hot iron. Bram, who is shy about acting, told me he had said sorry and asked Ruby to {FORGIVE} him for trying on the crown. He said it was only a small sadness, not a real {GRIEF}, but it had troubled him all week. Above the town, a dark {GROVE} of trees stood against the pink sky.",
+          "text": "Last month the crown needed a repair, so Nell wanted to take it to the {FORGE}, where a man makes gates and horseshoes. Ines said no, and she almost screamed. Edmund told me about his {GRIEF} when his last show closed. He sat in a {GROVE} of trees for two days and cried. “I can {FORGIVE} the guests,” he said. “But not the newspaper.” On Thursday he was at the mayor's party from 10:30 until midnight.",
           "words": {
             "FORGE": { "type": "noun", "def": "A place where metal is heated and shaped.", "ex": "The old forge is now a small museum.", "pl": "kuźnia" },
             "FORGIVE": { "type": "verb", "def": "To stop being angry with someone for something they did.", "ex": "Please forgive me for being late.", "pl": "wybaczyć, przebaczyć" },
             "GRIEF": { "type": "noun", "def": "A very deep sadness, often after someone dies.", "ex": "She felt great grief when her dog died.", "pl": "żałoba, głęboki smutek" },
             "GROVE": { "type": "noun", "def": "A small group of trees.", "ex": "We had lunch in a grove of apple trees.", "pl": "gaj, zagajnik" }
           },
-          "bonus": { "word": "GIVE", "line": "Bram said that Ines would give her lunch to the stray cat.", "type": "verb", "def": "To hand something to someone so that they have it.", "ex": "I will give you my old coat.", "pl": "dawać, dać" },
+          "bonus": { "word": "GIVE", "line": "The mayor told me: “Please never give that man a microphone again.”", "type": "verb", "def": "To hand something to someone so that they have it.", "ex": "I will give you my old coat.", "pl": "dawać, dać" },
           "extras": {
             "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
             "FOG": { "def": "thick cloud near the ground that blocks the view", "pl": "mgła" },
@@ -319,14 +319,14 @@
         },
         {
           "wheel": "CAHYRTI",
-          "text": "Mr Lund, the harbour master, sat on a wooden {CHAIR} and opened his big log. On Sunday, Bram's uncle's boat sailed at half past ten, with Bram on board, and it came back at six. A white {YACHT} with tall sails rocked outside. Its old rope was rough and {HAIRY}, not smooth at all. Mr Lund said it was good that the play would raise money for {CHARITY}, for people in need.",
+          "text": "Bram's uncle has a big white {YACHT}, and he was having a {CHARITY} dinner on it, to collect money for sick dolphins. Bram was there from 10:15. He sat on a {CHAIR} by the rail all night with a green face. A big man with {HAIRY} arms held him, so he didn't fall into the water. “I remember him,” said the man. “My shoes remember him, too.”",
           "words": {
             "CHAIR": { "type": "noun", "def": "A seat for one person, with a back.", "ex": "Please sit on that chair by the window.", "pl": "krzesło" },
             "YACHT": { "type": "noun", "def": "A boat with sails or an engine, used for pleasure.", "ex": "They sailed their yacht along the coast.", "pl": "jacht" },
-            "HAIRY": { "type": "adjective", "def": "Covered with a lot of hair or small fibres.", "ex": "The dog had a hairy face.", "pl": "włochaty, kudłaty" },
-            "CHARITY": { "type": "noun", "def": "An organisation that gives help and money to people who need it.", "ex": "She gave the money to a charity for children.", "pl": "organizacja charytatywna, dobroczynność" }
+            "HAIRY": { "type": "adjective", "def": "Covered with a lot of hair or small fibers.", "ex": "The dog had a hairy face.", "pl": "włochaty, kudłaty" },
+            "CHARITY": { "type": "noun", "def": "An organization that gives help and money to people who need it.", "ex": "She gave the money to a charity for children.", "pl": "organizacja charytatywna, dobroczynność" }
           },
-          "bonus": { "word": "ARCH", "line": "Mr Wren sat under the stone arch at the pier gate and saw everyone pass.", "type": "noun", "def": "A curved shape over a door or a gate.", "ex": "We walked through the arch into the garden.", "pl": "łuk, sklepienie" },
+          "bonus": { "word": "ARCH", "line": "They sailed under the arch of the old bridge at eleven, and Bram asked everybody to stop moving.", "type": "noun", "def": "A curved shape over a door or a gate.", "ex": "We walked through the arch into the garden.", "pl": "łuk, sklepienie" },
           "extras": {
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
@@ -351,14 +351,14 @@
         },
         {
           "wheel": "TSLAEPR",
-          "text": "At ten to eleven on Sunday, Mr Wren saw a bicycle with a wide basket leave the pier. The rider wore a coat in a soft, pale {PASTEL} colour, like light pink or light blue, and it was too dark to see a face. 'Nobody would {STEAL} a paper crown to sell it for money,' he said. Only Ines rides a bicycle to the theatre. Back in the office, I found a {PETAL} from a paper flower on the stage. I put it beside my {STAPLER}, the tool that joins sheets of paper, and thought hard.",
+          "text": "Ines works in a small room full of soft {PASTEL} colors: pink, light blue, pale yellow. She was making a paper rose, one {PETAL} at a time. She was using glue, because Edmund had broken the {STAPLER}. “Who would {STEAL} a paper crown?” she asked me. She didn't look up. There was gold paint on her thumb. But there is always paint on Ines. That's her job.",
           "words": {
-            "PASTEL": { "type": "adjective", "def": "Soft and pale in colour.", "ex": "She painted the room a pastel blue.", "pl": "pastelowy, jasny" },
+            "PASTEL": { "type": "adjective", "def": "Soft and pale in color.", "ex": "She painted the room a pastel blue.", "pl": "pastelowy, jasny" },
             "STEAL": { "type": "verb", "def": "To take something that is not yours.", "ex": "Someone tried to steal his bicycle.", "pl": "kraść, ukraść" },
-            "PETAL": { "type": "noun", "def": "One of the soft coloured parts of a flower.", "ex": "A white petal fell onto the table.", "pl": "płatek" },
+            "PETAL": { "type": "noun", "def": "One of the soft colored parts of a flower.", "ex": "A white petal fell onto the table.", "pl": "płatek" },
             "STAPLER": { "type": "noun", "def": "A small tool that joins papers with a thin piece of metal.", "ex": "Can I borrow your stapler?", "pl": "zszywacz" }
           },
-          "bonus": { "word": "PEST", "line": "The only pest on the pier was a big hungry bird that took chips.", "type": "noun", "def": "An animal or insect that causes trouble.", "ex": "Mice are a pest in the barn.", "pl": "szkodnik" },
+          "bonus": { "word": "PEST", "line": "“That dog is a pest,” she said, but I saw her give him half her lunch.", "type": "noun", "def": "An animal or insect that causes trouble.", "ex": "Mice are a pest in the barn.", "pl": "szkodnik" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -379,26 +379,26 @@
             "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
             "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
             "LEAP": { "def": "To jump high or far.", "pl": "skakać, skok" },
-            "PALE": { "def": "Light in colour; without much colour.", "pl": "blady, jasny" }
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" }
           }
         }
       ]
     },
     {
-      "intro": "It is Friday, and the Pier Theatre is quiet. The play opens tomorrow, and Nell has asked you to come once more. You walk along the pier in the soft evening light. The sea is calm, and the gulls are asleep on the rail. Inside, the cast has gone to the hotel, and only a few lamps are lit. You have read every note in the logbook, and you have thought about each of the four people with a key. Now you sit with Nell and read the last pages slowly. Tonight the answer feels close, and the old theatre is still.",
-      "cliffhanger": "The crown shines on its stand, and the theatre is ready.",
-      "plate": { "title": "The crown and the bicycle", "text": "The gold crown now shines on a small stand on the pier, freshly mended. Its points catch the light, and tiny sparks lie around it. A bicycle with a wide basket leans beside the rail. You have heard about that basket before. Nothing is forced, and the whole picture feels finished and safe." },
+      "intro": "It is Friday morning, and here is the strange thing. The crown is back. It was on its little table when you opened the door, clean and gold and perfect. Everybody is happy. The director cried and hugged a chair. The case is closed, they say, so go home and sleep. But you don't go home. A thief who brings things back is either very sorry or very smart. You sit down in seat 14 and look at the crown for a long time. The crown looks back at you. The first guests will arrive in ten hours. All nine of them.",
+      "cliffhanger": "Ruby put on the crown and danced across the stage. “It's so light today!” she said. “My neck doesn't hurt at all!”",
+      "plate": {"title":"The crown is back","text":"The gold crown sits on a small stand on the pier and shines in the sun. A bicycle with a wide basket leans on the rail next to it. It is a very nice crown. Every point is straight, and every line is perfect. It looks better than before. That is what worries you."},
       "pages": [
         {
           "wheel": "GINTDSU",
-          "text": "The costume room smelled of fresh paint on Friday morning. Ines was {DUSTING} the top shelf with a soft cloth, and her sleeve was gold. She was {USING} a tiny brush on a small mask. The strong smell of glue made my eyes {STING}, and I shut them for a moment. She kept the window shut, because an insect had {STUNG} her there once, with a sharp bite.",
+          "text": "The cleaning lady was {DUSTING} the seats when I came in, and she screamed. It was only the horse costume. Somebody was {USING} the garden hose behind the theater very early, she told me, to wash some brushes. I touched the crown, and a wasp came out and {STUNG} me on the finger. The {STING} hurt all morning. But I noticed one thing: the paint was completely new.",
           "words": {
             "DUSTING": { "type": "verb", "def": "Wiping dust off things so that they are clean.", "ex": "He is dusting the books on the high shelf.", "pl": "ścierając kurz, odkurzając" },
             "USING": { "type": "verb", "def": "Doing something with a tool or a thing.", "ex": "She is using a pen to write her name.", "pl": "używając, posługując się" },
             "STING": { "type": "verb", "def": "To hurt with a sharp, burning feeling.", "ex": "The cold wind made my cheeks sting.", "pl": "piec, szczypać" },
             "STUNG": { "type": "verb", "def": "Past tense of sting: hurt by a small animal's sharp point.", "ex": "A bee stung my arm in the garden.", "pl": "użądlił, użądlona" }
           },
-          "bonus": { "word": "SUIT", "line": "Her grey work suit had gold paint on the sleeve and the cuff.", "type": "noun", "def": "A jacket and trousers or a skirt made from the same cloth.", "ex": "He wore a dark suit to the meeting.", "pl": "garnitur, kostium" },
+          "bonus": { "word": "SUIT", "line": "Edmund put on his best suit for the opening, the one with only one hole.", "type": "noun", "def": "A jacket and pants or a skirt made from the same cloth.", "ex": "He wore a dark suit to the meeting.", "pl": "garnitur, kostium" },
           "extras": {
             "DIG": { "def": "to make a hole in the ground", "pl": "kopać" },
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
@@ -406,7 +406,7 @@
             "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
             "SUN": { "def": "the bright star that gives us light and heat", "pl": "słońce" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "TUG": { "def": "To pull something hard.", "pl": "szarpnąć, ciągnąć" },
             "GUST": { "def": "A short, strong rush of wind.", "pl": "podmuch" },
             "SIGN": { "def": "A mark or signal that shows that something is there.", "pl": "ślad, oznaka" },
@@ -418,14 +418,14 @@
         },
         {
           "wheel": "DEANGRS",
-          "text": "On Friday the crown was back on its stand in Dressing Room 2. It was mended, with new gold paint and tiny shells on every point. A loose thread had got {SNARED} on the hook, caught tight, but nothing else was wrong. The crown looked {GRAND} in the morning light, tall and proud. Ruby felt no {ANGER} at all; she was calm and happy. Nothing was forced, and the theatre was safe, with no {DANGERS} left.",
+          "text": "The director's coat got {SNARED} on a nail, and he fell down the {GRAND} staircase. It has four steps. His face was red with {ANGER}, until he saw the crown. Then he kissed it. A theater is full of {DANGERS}: nails, holes, actors. I went to look for a chair for him. In the hall stood a bicycle with a wide basket, and in the basket was one long gold scratch.",
           "words": {
             "SNARED": { "type": "verb", "def": "Caught on something so that it cannot move freely.", "ex": "My sleeve snared on a nail in the fence.", "pl": "zaczepił się, uwiązł" },
             "GRAND": { "type": "adjective", "def": "Big, beautiful and impressive.", "ex": "They live in a grand old house by the sea.", "pl": "okazały, wspaniały" },
             "ANGER": { "type": "noun", "def": "The strong feeling you have when you are very annoyed.", "ex": "He shouted in anger and left the room.", "pl": "gniew, złość" },
             "DANGERS": { "type": "noun", "def": "Things that can hurt you.", "ex": "The sign warns about the dangers of deep water.", "pl": "niebezpieczeństwa, zagrożenia" }
           },
-          "bonus": { "word": "DRAG", "line": "A faint line of gold dust ran from the stand to the costume room door.", "type": "verb", "def": "To pull something heavy along the ground.", "ex": "They had to drag the box across the floor.", "pl": "ciągnąć, wlec" },
+          "bonus": { "word": "DRAG", "line": "It took two of us to drag the director away from the crown, because he wanted to sleep next to it.", "type": "verb", "def": "To pull something heavy along the ground.", "ex": "They had to drag the box across the floor.", "pl": "ciągnąć, wlec" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -436,7 +436,7 @@
             "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
             "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
             "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
@@ -450,14 +450,14 @@
         },
         {
           "wheel": "OHRPESP",
-          "text": "A {SHOPPER} with a bag of bread stopped at the window to watch Ruby try on the crown. The new paint had filled the tiny holes, or {PORES}, in the old paper. When Ruby thanked Ines, she blushed and said nothing. Only Ines knew how much work the crown needed. Later I carried the {PROPS}, the small things actors use on stage, like cups and chairs, to the stage, and the sea along the {SHORE} outside was calm and flat.",
+          "text": "I walked along the {SHORE} and watched the waves. Then I went through the {PROPS} again and picked up the sword, the lamp and the fish head. All fake, and all light as air. That's how it should be. I thought about Ruby's neck and the ice. At the store, a {SHOPPER} in front of me was reading an old magazine: “Museum Crown Still Missing After Two Years.” Suddenly sweat came out of all my {PORES}.",
           "words": {
             "SHOPPER": { "type": "noun", "def": "A person who is buying things in shops.", "ex": "A shopper stopped to look at the flowers.", "pl": "kupujący, klient" },
             "PORES": { "type": "noun", "def": "Very small holes in skin or in paper.", "ex": "Warm water opens the pores of your skin.", "pl": "pory" },
             "PROPS": { "type": "noun", "def": "Objects that actors use on a stage.", "ex": "The props for the play are kept in a box.", "pl": "rekwizyty" },
             "SHORE": { "type": "noun", "def": "The land at the edge of the sea.", "ex": "We walked along the shore at sunset.", "pl": "brzeg, wybrzeże" }
           },
-          "bonus": { "word": "HOSE", "line": "At dawn Ines washed her brushes with the hose, and the yard was still wet.", "type": "noun", "def": "A long soft pipe that carries water.", "ex": "He used the hose to water the garden.", "pl": "wąż ogrodowy, szlauch" },
+          "bonus": { "word": "HOSE", "line": "The hose behind the theater was still dripping, and the water on the ground was gold.", "type": "noun", "def": "A long soft pipe that carries water.", "ex": "He used the hose to water the garden.", "pl": "wąż ogrodowy, szlauch" },
           "extras": {
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
             "HOP": { "def": "to jump on one foot or make a small jump", "pl": "skakać, podskoczyć" },
@@ -480,27 +480,15 @@
     }
   ],
   "glossary": {
-    "logbook": { "type": "noun", "def": "A book where you write down what happens each day.", "pl": "dziennik, księga zapisów" },
-    "crooked": { "type": "adjective", "def": "Not straight.", "pl": "krzywy, przekrzywiony" },
-    "cast": { "type": "noun", "def": "All the actors in a play.", "pl": "obsada" },
-    "gull": { "type": "noun", "def": "A grey and white bird that lives by the sea.", "pl": "mewa" },
-    "crate": { "type": "noun", "def": "A large wooden or plastic box for carrying things.", "pl": "skrzynka" },
-    "cuff": { "type": "noun", "def": "The end of a sleeve, around the wrist.", "pl": "mankiet" },
-    "stagehand": { "type": "noun", "def": "A person who moves things on the stage in a theatre.", "pl": "pracownik techniczny sceny" },
-    "workroom": { "type": "noun", "def": "A room where someone makes or mends things.", "pl": "pracownia" },
-    "pier": { "type": "noun", "def": "A long platform built out into the sea.", "pl": "molo" },
-    "stage manager": { "type": "noun", "def": "The person who runs a show behind the stage.", "pl": "kierownik sceny, inspicjent" },
-    "stand": { "type": "noun", "def": "A small holder for an object.", "pl": "stojak, podstawka" },
-    "flake": { "type": "verb", "def": "To come off in small thin pieces.", "pl": "łuszczyć się, odpadać płatkami" },
-    "costume": { "type": "noun", "def": "Special clothes that an actor wears in a play.", "pl": "kostium" },
-    "bent": { "type": "adjective", "def": "Not straight; curved by force.", "pl": "wygięty, zgięty" },
+    "pier": { "type": "noun", "def": "A long wooden platform that goes from the beach out over the sea.", "pl": "molo" },
+    "costume": { "type": "noun", "def": "The clothes that an actor wears in a show.", "pl": "kostium" },
     "mayor": { "type": "noun", "def": "The leader of a town.", "pl": "burmistrz" },
-    "town hall": { "type": "noun", "def": "The main building where a town is run.", "pl": "ratusz" },
-    "prop": { "type": "noun", "def": "An object used on the stage in a play.", "pl": "rekwizyt" },
-    "harbour master": { "type": "noun", "def": "The person in charge of a harbour.", "pl": "kapitan portu" },
-    "log": { "type": "noun", "def": "A book where you write down what happens each day.", "pl": "dziennik, rejestr" },
-    "mask": { "type": "noun", "def": "A cover for the face, worn in a play.", "pl": "maska" },
+    "prop": { "type": "noun", "def": "An object that actors use on a stage.", "pl": "rekwizyt" },
     "thread": { "type": "noun", "def": "A thin string used for sewing.", "pl": "nić" },
-    "sleeve": { "type": "noun", "def": "The part of a coat or shirt that covers your arm.", "pl": "rękaw" }
+    "gulls": { "type": "noun", "def": "Large white birds that live near the sea.", "pl": "mewy" },
+    "crown": { "type": "noun", "def": "The gold ring that a king or queen wears on the head.", "pl": "korona" },
+    "mop": { "type": "noun", "def": "A long stick with soft material at the end, for washing floors.", "pl": "mop" },
+    "wasp": { "type": "noun", "def": "A yellow and black insect like a thin, angry bee.", "pl": "osa" },
+    "dolphins": { "type": "noun", "def": "Friendly gray sea animals that jump out of the water.", "pl": "delfiny" }
   }
 }

@@ -6,7 +6,7 @@ The reader is a Polish adult with B1 English, at bedtime. Check:
 1. Plain B1 English: short sentences, no idioms, no literary/old-fashioned phrasing, no hard words outside the {BLANKS}.
 2. Every fact in `solution.text` is stated earlier (page text, bonus line, intro, cliffhanger). Every other suspect is clearly cleared by a fact before night 5 page 3, and each alibi covers the WHOLE time window of the theft.
 3. Consistent with the story bible: names (exact spelling), tense, voice, days, timeline, places, habits (e.g. when a character arrives). Watch for names from other stories.
-4. Gentle, no violence or fear; warm ending. Cliffhangers add new information and do not clear or accuse too early.
+4. A real crime, a selfish culprit and one fair twist; no gore. Cliffhangers add new information and do not clear or accuse too early.
 5. Each `{BLANK}` is guessable from its sentence and used naturally.
 6. Any clearly wrong Polish (`pl`, watch false friends) or wrong definition you notice.
 

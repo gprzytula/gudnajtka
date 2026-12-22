@@ -2,31 +2,31 @@
   "id": "lighthouse",
   "title": "The Lighthouse Keeper",
   "suspects": [
-    { "id": "tobias", "name": "Tobias Reed", "line": "The fisherman. He keeps his nets and his secrets close." },
-    { "id": "hale", "name": "Mrs Hale", "line": "The postmistress, who delivers everyone's letters." },
-    { "id": "voss", "name": "Dr Voss", "line": "The surveyor from the mainland, who arrived by canoe." },
-    { "id": "venn", "name": "Captain Mara Venn", "line": "Captain of the supply boat." }
+    { "id": "tobias", "name": "Tobias Reed", "line": "A fisherman who hasn't caught a fish since March but has a new truck." },
+    { "id": "hale", "name": "Doris Hale", "line": "The mail lady, who brings everybody's letters and reads most of them first." },
+    { "id": "voss", "name": "Dr. Voss", "line": "A visitor from England who wants to turn the lighthouse into an expensive hotel." },
+    { "id": "venn", "name": "Mara Venn", "line": "A boat captain who once hit Elias with a fish and says she would do it again." }
   ],
   "solution": {
     "suspect": "tobias",
-    "text": "Tobias Reed took him, and nobody meant any harm. The Harbour Board had said it would close the light because of its cracked lens. Elias was too proud to let anyone know the light had failed while he was in charge. The glassworks at Pennick had his new glass ready, but the cliff path was gone, so only a strong rower could cross the bay. After midnight, when the wind dropped, his old friend Tobias rowed him there. Tobias lied about his boat and asked the harbourmaster to rub out the line in the ledger, because he had promised to keep the secret. Dr Voss's canoe never left the beach. Captain Venn was unloading in front of six dockers. Mrs Hale was sorting parcels while her neighbour watched. When the sea calmed, Tobias brought Elias and the glass home, and the lamp was lit again that night."
+    "text": "It was Tobias. But he didn't kidnap Elias. They did it together.\n\nEvery month, Mara's boat carried whiskey past Gull Rock. Tobias and Elias had a plan for it. They broke the glass from the inside, and they turned off the light. In the dark, Mara's boat hit the rocks, and forty crates of whiskey fell into the sea. At midnight the wind stopped. The two old friends walked down to the water, side by side, and picked up the crates. Then Tobias rowed the whiskey to Pennick, where there are eleven bars and no questions.\n\nThey made two mistakes. Elias ordered the new glass a week before the old glass broke. And Tobias left straw from the crates in his boat.\n\nDr. Voss didn't leave his hotel, and his canoe had a spider in it. Mara was in the harbor with six workers and a hole in her boat. Doris was playing cards, and she was cheating. Walt, the harbormaster, removed one line from his book for two free bottles.\n\nElias came home on the evening of his own funeral. He stood at the back and listened to all the speeches. He said they were beautiful. Then he asked if there was any cake left.\n\nThere was. The police officer let him finish it."
   },
   "nights": [
     {
-      "intro": "The storm has been loud around Gull Rock for three days. Last night the lamp in the lighthouse went dark. This morning the keeper, Elias Marlow, is gone. His kettle is still warm, and his logbook lies open on the kitchen table. Most of its pages have been torn out, and only three are left. You are the quiet clerk the harbour office sends when something seems wrong. You came on the first boat the sea allowed. Four people were near the Rock that night: a fisherman, a postmistress, a surveyor and a boat captain. You pick up the book with cold hands. Read slowly. There is no hurry.",
-      "cliffhanger": "Under the kitchen table lies a small folded letter with a broken red seal.",
-      "plate": { "title": "The Rock at dusk", "text": "Gull Rock sits alone in the grey water. The sea is quiet now, and the tower stands on its dark stones. Somewhere inside, a kettle is still warm and a logbook lies open on the table. Nothing moves. Only the tower looks back at you." },
+      "intro": "You work for the Coast Guard in Maine, in a small office with a big fax machine. Usually your job is to count boats. But last night the lighthouse on Gull Rock went dark in the middle of a storm, and a boat hit the rocks. This morning the keeper, Elias Marlow, is gone. He is 68, he lives alone, and he doesn't like people. That is why he works in a lighthouse. Your boss sent you, because everybody else said they were sick. You are standing in his kitchen now, with wet shoes. The storm is over, and the house is very quiet.",
+      "cliffhanger": "Under the kitchen table there was a letter. Somebody had stepped on it, hard, more than once.",
+      "plate": {"title":"Gull Rock","text":"The lighthouse stands alone on its black rock, with gray water all around it. For thirty years its light was never late. Now it is dark, and the man who lived there is gone. In the kitchen, the coffee is still warm. It is the only warm thing on this island, and that includes the people."},
       "pages": [
         {
           "wheel": "RENGAD",
-          "text": "The {GARDEN} behind the cottage was flat after three nights of rain. Elias knew every {DANGER} on this coast, so he would not walk on the cliffs in the dark. His kettle was still warm on the kitchen {RANGE}. An {AGED} clock ticked in the hall.",
+          "text": "Elias grew tomatoes in a small {GARDEN} behind the house, and the storm had killed them all. The coffee pot on the kitchen {RANGE} was still warm. On the wall there was an {AGED} clock, older than Elias, and it was forty minutes late. A sign by the back door said: \"{DANGER}! Do not walk on the rocks!\" Under it, someone had written: \"This means you, Mara.\"",
           "words": {
             "GARDEN": { "type": "noun", "def": "A piece of land near a house where flowers or vegetables grow.", "ex": "She grows tomatoes and beans in her garden.", "pl": "ogród" },
             "DANGER": { "type": "noun", "def": "The chance that someone may be hurt or that something bad may happen.", "ex": "The sign warned walkers of danger near the cliff edge.", "pl": "niebezpieczeństwo" },
             "RANGE": { "type": "noun", "def": "A large kitchen stove, used in old houses.", "ex": "A pot of soup was warm on the range.", "pl": "kuchnia (piec kuchenny)" },
             "AGED": { "type": "adjective", "def": "Very old.", "ex": "An aged oak stood by the gate.", "pl": "leciwy, bardzo stary" }
           },
-          "bonus": { "word": "GEAR", "line": "His rain jacket and sea gear still hung by the door, but his warm wool coat was gone.", "type": "noun", "def": "The clothes and tools you need for an activity.", "ex": "He packed his fishing gear before sunrise.", "pl": "sprzęt, ekwipunek" },
+          "bonus": { "word": "GEAR", "line": "All his rain gear was still by the door, but his good shoes were gone, and nobody wears good shoes to an accident.", "type": "noun", "def": "The clothes and tools you need for an activity.", "ex": "He packed his fishing gear before sunrise.", "pl": "sprzęt, ekwipunek" },
           "extras": {
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
             "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
@@ -45,19 +45,19 @@
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
             "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" }
+            "RED": { "def": "The color of blood.", "pl": "czerwony" }
           }
         },
         {
           "wheel": "OSRLIA",
-          "text": "The last page tells of a visitor, a surveyor called Dr Voss. He knocked at dusk and was clearly no {SAILOR}. He held the {RAIL} of the steps as if the wind might take him, but he put on {AIRS} and spoke as if he knew everything. Before he left, he asked how many {OARS} were in the boathouse.",
+          "text": "Dr. Voss is from England, and he visited Elias on the day before the storm. I found his business card and asked him about it. He is no {SAILOR}: he gets sick when he looks at a glass of water. On the stairs he held the {RAIL} with both hands. But he put on {AIRS}, and he talked to me like I was his waiter. \"I offered the man two million for the lighthouse,\" he said. \"He threw a pair of {OARS} at me and told me to row home.\"",
           "words": {
-            "SAILOR": { "type": "noun", "def": "A person who works on a boat or ship.", "ex": "The old sailor knew every harbour on the coast.", "pl": "żeglarz, marynarz" },
+            "SAILOR": { "type": "noun", "def": "A person who works on a boat or ship.", "ex": "The old sailor knew every harbor on the coast.", "pl": "żeglarz, marynarz" },
             "RAIL": { "type": "noun", "def": "A bar beside steps or along an edge that you hold on to.", "ex": "Hold the rail when you go down the stairs.", "pl": "poręcz, balustrada" },
             "AIRS": { "type": "noun", "def": "A proud way of behaving, to seem more important than you are.", "ex": "She gave herself airs after winning the prize.", "pl": "wyniosłe maniery, zadzieranie nosa" },
             "OARS": { "type": "noun", "def": "Long flat poles used to row a boat.", "ex": "He pulled hard on the oars.", "pl": "wiosła" }
           },
-          "bonus": { "word": "SOIL", "line": "His boots had soil on them, not sand, so he had walked a long way over the fields to reach the sea.", "type": "noun", "def": "The earth in which plants grow.", "ex": "The soil was dark and wet after the rain.", "pl": "gleba, ziemia" },
+          "bonus": { "word": "SOIL", "line": "There was soil on his expensive shoes, because he had already measured the ground for a swimming pool.", "type": "noun", "def": "The earth in which plants grow.", "ex": "The soil was dark and wet after the rain.", "pl": "gleba, ziemia" },
           "extras": {
             "SOLAR": { "def": "Of or from the sun.", "pl": "słoneczny" },
             "SAIL": { "def": "To travel on water in a boat; or the cloth that catches the wind.", "pl": "żeglować; żagiel" },
@@ -72,40 +72,40 @@
         },
         {
           "wheel": "OEDMRO",
-          "text": "At dawn the keeper's rowing boat was still {MOORED} at the jetty, with its rope tied in a neat knot. I looked in every {ROOM} of the cottage, but nobody was there. The {DOOR} of the boathouse was open. High above, the glass {DOME} of the lamp room was cracked from edge to edge.",
+          "text": "Elias's own boat was still {MOORED} at the dock, tied with two ropes. I looked in every {ROOM} of the house, and I found forty cans of beans and no Elias. The {DOOR} at the bottom of the tower was open, so I went up. The storm had broken the glass {DOME} at the top, or that is what everybody said. But there was no glass on the floor. It was all outside, on the rocks below.",
           "words": {
             "MOORED": { "type": "adjective", "def": "Tied up in one place so it cannot drift away.", "ex": "Three small boats were moored beside the quay.", "pl": "zacumowany" },
             "ROOM": { "type": "noun", "def": "One of the spaces inside a building, with walls and a door.", "ex": "The smallest room in the house faces the sea.", "pl": "pokój, pomieszczenie" },
             "DOOR": { "type": "noun", "def": "A panel that you open to go into or out of a room.", "ex": "Please close the door behind you.", "pl": "drzwi" },
             "DOME": { "type": "noun", "def": "A round roof shaped like half a ball.", "ex": "Light poured through the glass dome.", "pl": "kopuła" }
           },
-          "bonus": { "word": "MORE", "line": "There was more: a second mark on the jetty post, where another rope had rubbed the wood.", "type": "determiner", "def": "A greater amount or number.", "ex": "There is more tea in the pot.", "pl": "więcej" },
+          "bonus": { "word": "MORE", "line": "There was one more mark on the dock, a fresh one, where the rope of a second boat had been.", "type": "determiner", "def": "A greater amount or number.", "ex": "There is more tea in the pot.", "pl": "więcej" },
           "extras": {
             "MOOD": { "def": "The way you feel at a particular time.", "pl": "nastrój" },
             "MODE": { "def": "A way of doing something.", "pl": "tryb, sposób" },
             "RODE": { "def": "Past tense of ride.", "pl": "jechał (przeszły od ride)" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" }
           }
         }
       ]
     },
     {
-      "intro": "Last night, under the kitchen table, you found a letter with a broken red seal. You took it back to the village and slept badly. This morning the sea is grey and quiet. The cliff path to Gull Rock fell into the sea on the first night of the storm, so nobody could walk away from the Rock. The person who left must have used a boat. Today you will read the letter. You will also ask the people who know the keeper best how he took the news. Take your time. The tea is hot, and the tide is slow.",
-      "cliffhanger": "In the sand by the jetty, two sets of footprints went down to the water, side by side, and then stopped.",
-      "plate": { "title": "The lamp room", "text": "At the top of the tower is the lamp room, where the great lens waits behind its glass. The keeper climbed these stairs every night for thirty years. Below, a small cottage keeps its door closed, and one window still holds the last of the daylight." },
+      "intro": "You dried your shoes on the heater, and now they are too small. It is the second night. On the first night of the storm, the only path to the mainland fell into the sea, so nobody walked away from Gull Rock. Elias left by boat, but his own boat is still here. So somebody came for him. A friend, or somebody who wasn't a friend. In town, people already say that he is dead. The baker is taking orders for the funeral cake. You sit down on your hotel bed, take the letter out of your pocket and start to read. Outside, the sea is calm.",
+      "cliffhanger": "There were two sets of footprints in the wet sand, side by side. They went down to the water, and only the water knew the rest.",
+      "plate": {"title":"The light room","text":"At the top of the tower is the big light, behind its broken glass. There are 214 steps up to it, and you counted every one of them out loud. Below is the keeper's little house, with its door closed. From up here you can see the whole bay, and every boat that comes in. Elias could see them too."},
       "pages": [
         {
           "wheel": "IRSAPER",
-          "text": "The letter was from the Harbour Board. It began with {PRAISE} for his thirty years of work. Then the news was bad. The cracked lens needed {REPAIR} before the end of the month, but the board could not {SPARE} any money for it. Glass would only {RISE} in price in spring, and if the work was not done, the light would close for good.",
+          "text": "The letter was from the government. It started with {PRAISE}: \"You did a wonderful job for thirty years!\" Then it got worse. \"Prices {RISE} every year, and sadly we can't {SPARE} any money for you. We will not pay to {REPAIR} the roof. The lighthouse will close in June, and you will get a small thank-you gift.\" The gift was in the envelope. It was a pen.",
           "words": {
             "PRAISE": { "type": "noun", "def": "Words that show you admire or approve of someone.", "ex": "The teacher gave her high praise for her work.", "pl": "pochwała" },
-            "REPAIR": { "type": "noun", "def": "Work done to fix something that is broken.", "ex": "The old boat is in need of repair.", "pl": "naprawa" },
+            "REPAIR": { "type": "verb", "def": "To fix something that is broken.", "ex": "He can repair any car.", "pl": "naprawić, naprawiać" },
             "SPARE": { "type": "verb", "def": "To be able to give something, such as time or money, that you do not need.", "ex": "Can you spare a few minutes to help me?", "pl": "poświęcić, odżałować (czas, pieniądze)" },
             "RISE": { "type": "verb", "def": "To go up or become higher.", "ex": "Prices often rise in the summer.", "pl": "rosnąć, podnosić się" }
           },
-          "bonus": { "word": "PAIR", "line": "A pair of cups stood clean on the shelf, as if he had shared one last cup of tea with someone.", "type": "noun", "def": "Two things of the same kind that are used together.", "ex": "She bought a new pair of boots.", "pl": "para" },
+          "bonus": { "word": "PAIR", "line": "In the sink there was a pair of glasses, so somebody had a drink with him that night.", "type": "noun", "def": "Two things of the same kind that are used together.", "ex": "She bought a new pair of boots.", "pl": "para" },
           "extras": {
             "RAISE": { "def": "To lift something up.", "pl": "podnosić, unosić" },
             "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
@@ -129,14 +129,14 @@
         },
         {
           "wheel": "ESTLTER",
-          "text": "Mrs Hale, the postmistress, met me behind her counter with red eyes. She had taken the {LETTER} to Gull Rock herself, because nobody {ELSE} should bring such news. Elias read it twice. He said only that he would {SETTLE} the matter in his own way. He was too proud to ask for help, and he liked to {STEER} his own boat.",
+          "text": "Doris brings the mail. \"I gave Elias the {LETTER} on Monday,\" she said. \"It was closed. Mostly.\" She told me he read it twice and got very red. Then he said he would {SETTLE} this problem himself, and nobody {ELSE} should talk to him about it. \"He is like his old boat,\" she said. \"Nobody can {STEER} him.\" She also told me who in town is getting divorced. I didn't ask.",
           "words": {
             "LETTER": { "type": "noun", "def": "A written message sent to someone in an envelope.", "ex": "I received a letter from my aunt this morning.", "pl": "list" },
             "ELSE": { "type": "adverb", "def": "Other than the person or thing already mentioned.", "ex": "Is there anything else you need?", "pl": "inny, jeszcze (np. nikt inny)" },
             "SETTLE": { "type": "verb", "def": "To deal with a problem or disagreement and end it.", "ex": "They met to settle the argument.", "pl": "załatwić, rozstrzygnąć" },
             "STEER": { "type": "verb", "def": "To control the direction in which a boat or vehicle moves.", "ex": "She steered the boat around the rocks.", "pl": "sterować, kierować" }
           },
-          "bonus": { "word": "TREES", "line": "Through her window the trees were perfectly still. The wind stopped at midnight, the postmistress said, and then everything was quiet.", "type": "noun", "def": "Tall plants with a trunk and branches.", "ex": "The trees were quiet after the storm.", "pl": "drzewa" },
+          "bonus": { "word": "TREES", "line": "\"The wind was so strong that it broke two trees,\" she said, \"and then at midnight it just stopped.\"", "type": "noun", "def": "Tall plants with a trunk and branches.", "ex": "The trees were quiet after the storm.", "pl": "drzewa" },
           "extras": {
             "STREET": { "def": "A road in a town or village with houses along it.", "pl": "ulica" },
             "STEEL": { "def": "A strong metal made from iron.", "pl": "stal" },
@@ -153,14 +153,14 @@
         },
         {
           "wheel": "ASLIDET",
-          "text": "At the inn, Dr Voss answered every question and gave me each {DETAIL}. The great lens had {LASTED} forty years, he said, but it could not last another winter. A new one could be fitted within a week, if someone would {SAIL} across the bay for the glass. He had slept at the inn all night, and his canoe lay {IDLE} on the beach.",
+          "text": "I met Dr. Voss again in the hotel bar. He remembered every {DETAIL} of the night of the storm, even the soup. The storm {LASTED} three days, he said, and he spent all of them in this hotel with a book. He came here in a canoe, because he read that Americans do that. Now it lies {IDLE} on the beach, and nobody has used it for a week. \"I will never {SAIL} again,\" he said. \"Not in a boat, not in a bathtub.\"",
           "words": {
             "DETAIL": { "type": "noun", "def": "A small fact or piece of information about something.", "ex": "She remembered every detail of the meeting.", "pl": "szczegół" },
             "LASTED": { "type": "verb", "def": "Past tense of last: continued to exist or work for a period of time.", "ex": "The old coat lasted ten winters.", "pl": "przetrwał, wytrzymał" },
             "SAIL": { "type": "verb", "def": "To travel on water in a boat.", "ex": "We will sail to the island at dawn.", "pl": "żeglować, płynąć" },
-            "IDLE": { "type": "adjective", "def": "Not being used or not doing anything.", "ex": "The boats lay idle in the harbour.", "pl": "bezczynny, nieużywany" }
+            "IDLE": { "type": "adjective", "def": "Not being used or not doing anything.", "ex": "The boats lay idle in the harbor.", "pl": "bezczynny, nieużywany" }
           },
-          "bonus": { "word": "TIDAL", "line": "'That channel is too tidal for my canoe at night,' he said. 'Only a strong rowing boat can cross it.'", "type": "adjective", "def": "Connected with the rise and fall of the sea.", "ex": "The river is tidal as far as the bridge.", "pl": "pływowy" },
+          "bonus": { "word": "TIDAL", "line": "\"The bay is tidal,\" he said, \"so only a very strong man in a good rowboat could cross it at night.\"", "type": "adjective", "def": "Connected with the rise and fall of the sea.", "ex": "The river is tidal as far as the bridge.", "pl": "pływowy" },
           "extras": {
             "IDEAL": { "def": "Perfect, or the best possible.", "pl": "idealny" },
             "AISLE": { "def": "A narrow passage between rows of seats or shelves.", "pl": "przejście (między rzędami)" },
@@ -168,7 +168,7 @@
             "STEAL": { "def": "To take something that is not yours.", "pl": "kraść" },
             "TALES": { "def": "Stories, often long or exciting ones.", "pl": "opowieści, bajki" },
             "SALTED": { "def": "With salt added.", "pl": "solony" },
-            "SLATE": { "def": "A dark grey stone, often used for roofs.", "pl": "łupek" },
+            "SLATE": { "def": "A dark gray stone, often used for roofs.", "pl": "łupek" },
             "AID": { "def": "Help.", "pl": "pomoc" },
             "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
@@ -187,20 +187,20 @@
       ]
     },
     {
-      "intro": "Last night, at the jetty, you found two sets of footprints in the wet sand. They went side by side down to the water and then stopped. People do not walk side by side with someone they fear, so Elias went freely, with a friend, by boat. Crossing a dark channel in a boat takes a strong back and a good reason. Today you will visit the people who own boats, or who know boat owners, and ask politely where they were. Nobody here is a bad person. Everyone has a secret, and most of them are small.",
-      "cliffhanger": "When you hold it up to the lamp, the rubbed-out line shows one word in the harbourmaster's neat writing: Pennick.",
-      "plate": { "title": "A pale moon", "text": "The moon comes up over the water, and the first stars follow it. The wind has dropped, and the sea has gone quiet. In the village, people tell small stories tonight, and each one is almost true. It is a good night for listening, and a good night for secrets." },
+      "intro": "It is the third night, and the town has already chosen the music for the funeral. You asked people to wait. They said the church is only free on Friday. You can't stop thinking about the footprints on the beach. Two people walked to the water together, slowly, side by side. Nobody was running, and nobody was pulled. So Elias knew this person well. That is not always good news. In your job, you learn that strangers steal your phone, but it takes a friend to steal everything. Tonight you will talk to people who have boats. You button your jacket and go down to the harbor.",
+      "cliffhanger": "I held the page up to the lamp. I could still read the word that somebody had removed: Pennick.",
+      "plate": {"title":"A pale moon","text":"The moon is up, and the sea looks like metal. After midnight on the night of the storm, it looked just like this: flat, quiet and bright. That is a good time to look for a lost friend. It is also a good time for other things. In town, one window after another goes dark. Everybody here sleeps very well."},
       "pages": [
         {
           "wheel": "GHTFIER",
-          "text": "Captain Mara Venn carries every crate of {FREIGHT} that arrives on this coast. Her boat reached the harbour at {EIGHT} on the night in question, and she got a {FRIGHT} on the way in, because the lamp on Gull Rock was dark. Six dockers say she unloaded until dawn, and {THEIR} word is good enough for me.",
+          "text": "Mara's boat carries {FREIGHT} up and down the coast. That night it was whiskey, a hundred crates of it, packed in straw. \"I was here at {EIGHT} o'clock,\" she said. \"I looked for the light, and there was no light. I got the biggest {FRIGHT} of my life. Then I hit the rocks.\" Forty crates fell into the sea. After that she was in the harbor until morning, with six workers. I asked all six, and {THEIR} stories were the same.",
           "words": {
-            "FREIGHT": { "type": "noun", "def": "Goods carried by ship, train or lorry.", "ex": "The ship carried freight to every port on the coast.", "pl": "ładunek, fracht" },
+            "FREIGHT": { "type": "noun", "def": "Goods carried by ship, train or truck.", "ex": "The ship carried freight to every port on the coast.", "pl": "ładunek, fracht" },
             "EIGHT": { "type": "number", "def": "The number after seven.", "ex": "The shop opens at eight o'clock.", "pl": "osiem, ósma" },
             "FRIGHT": { "type": "noun", "def": "A sudden feeling of fear.", "ex": "The loud noise gave me a fright.", "pl": "przestrach, strach" },
             "THEIR": { "type": "determiner", "def": "Belonging to or connected with them.", "ex": "The dockers took off their hats.", "pl": "ich" }
           },
-          "bonus": { "word": "FIGHT", "line": "'After midnight I heard oars,' she said. 'The rower was strong and steady, as if rowing was a fight he knew how to win.'", "type": "noun", "def": "A hard struggle or effort.", "ex": "Rowing against the tide is a real fight.", "pl": "walka" },
+          "bonus": { "word": "FIGHT", "line": "\"After midnight I heard someone rowing out there,\" Mara said, \"but I had a hole in my boat, and one fight at a time is enough.\"", "type": "noun", "def": "A hard struggle or effort.", "ex": "Rowing against the tide is a real fight.", "pl": "walka" },
           "extras": {
             "RIGHT": { "def": "Correct; or the opposite of left.", "pl": "poprawny; prawy" },
             "TIGER": { "def": "A large wild cat with orange fur and black stripes.", "pl": "tygrys" },
@@ -222,14 +222,14 @@
         },
         {
           "wheel": "ETHWRAE",
-          "text": "Tobias Reed was mending nets on the quay. He did not want to talk about last night's {WEATHER}. He said his boat had stayed out of the water all night, but the hull was dark with {WATER}. When I came close, he {THREW} a net over the wet boards to hide them. He has a kind {HEART} and cannot lie well.",
+          "text": "Tobias was sitting on the dock next to his new truck. We talked about the {WEATHER}, because that is what men do here before they lie. \"I was home all night,\" he said. \"My boat was dry.\" But there was a lot of {WATER} in his boat. When I looked at it, he {THREW} a blanket over it, too late. \"Poor Elias,\" he said, and he put his hand on his {HEART}. \"He was my best friend.\" Was. I wrote that down.",
           "words": {
             "WEATHER": { "type": "noun", "def": "The conditions outside, such as sun, rain or wind.", "ex": "The weather was calm after the storm.", "pl": "pogoda" },
             "WATER": { "type": "noun", "def": "The clear liquid that fills seas and rivers.", "ex": "There was still water on the floor of the boat.", "pl": "woda" },
             "THREW": { "type": "verb", "def": "Past tense of throw: sent something through the air.", "ex": "She threw a blanket over the basket.", "pl": "rzucił (przeszły od throw)" },
             "HEART": { "type": "noun", "def": "The part of the body that pumps blood; also a person's kind or loving feelings.", "ex": "He has a good heart.", "pl": "serce" }
           },
-          "bonus": { "word": "THREE", "line": "Under the net lay three pale pieces of straw, the kind used to pack glass.", "type": "number", "def": "The number after two.", "ex": "We waited three hours for the tide.", "pl": "trzy" },
+          "bonus": { "word": "THREE", "line": "On the floor of his boat I saw three pieces of straw, and fish don't need straw.", "type": "number", "def": "The number after two.", "ex": "We waited three hours for the tide.", "pl": "trzy" },
           "extras": {
             "EARTH": { "def": "The planet we live on; also soil.", "pl": "Ziemia; ziemia" },
             "WHERE": { "def": "In or to which place.", "pl": "gdzie" },
@@ -255,14 +255,14 @@
         },
         {
           "wheel": "DREGSEL",
-          "text": "The harbourmaster, one of the village {ELDERS}, keeps thirty years of {LEDGERS} in a locked cupboard. Last Tuesday's page was clean except for one line near the bottom. Someone had rubbed it out until the paper was thin, and the {EDGES} of the page were worn. Beside it a brown ring showed where a cup had stood, and the {DREGS} of the tea were still dry in it.",
+          "text": "Walt is the harbormaster. He is 81, and he is one of the {ELDERS} of the church, so everybody trusts him. He writes down every boat in big, heavy {LEDGERS}, one book for each year. The {EDGES} of the pages were brown and soft. On the page for that night, somebody had removed one line. \"I spilled my coffee,\" said Walt. He never drinks alcohol, he told me. I smelled the {DREGS} at the bottom of his cup. That wasn't coffee.",
           "words": {
             "ELDERS": { "type": "noun", "def": "Older, respected people in a community.", "ex": "The village elders met in the church hall.", "pl": "starsi, starszyzna" },
             "LEDGERS": { "type": "noun", "def": "Large books in which a business keeps its records of money.", "ex": "The shop kept its ledgers in a locked drawer.", "pl": "księgi rachunkowe" },
             "EDGES": { "type": "noun", "def": "The outer limits or borders of something.", "ex": "The edges of the old map had worn thin.", "pl": "krawędzie, brzegi" },
             "DREGS": { "type": "noun", "def": "The last bits left at the bottom of a cup or bottle.", "ex": "She poured the dregs of her tea into the sink.", "pl": "fusy, resztki na dnie" }
           },
-          "bonus": { "word": "LEDGE", "line": "On the window ledge lay a worn rubber and a freshly sharpened pencil, as if someone had stopped to tidy up.", "type": "noun", "def": "A narrow shelf or flat edge that sticks out.", "ex": "A pot of ivy stood on the window ledge.", "pl": "parapet, występ, półka" },
+          "bonus": { "word": "LEDGE", "line": "On the window ledge there were two new bottles of whiskey, and Walt said they were for his plants.", "type": "noun", "def": "A narrow shelf or flat edge that sticks out.", "ex": "A pot of ivy stood on the window ledge.", "pl": "parapet, występ, półka" },
           "extras": {
             "SLEDGE": { "def": "A vehicle used for sliding over snow.", "pl": "sanie, sanki" },
             "GREED": { "def": "A strong wish for more money or things than you need.", "pl": "chciwość" },
@@ -271,7 +271,7 @@
             "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
             "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
             "DEER": { "def": "A large wild animal with antlers.", "pl": "jeleń, sarna" },
             "ELSE": { "def": "Other than what was mentioned.", "pl": "jeszcze, inny" },
@@ -281,25 +281,25 @@
       ]
     },
     {
-      "intro": "Yesterday, you held the harbourmaster's page up to the lamp. The rubbed-out line gave back one word: Pennick. It is a small town across the bay, a night's row from the village, with a glassworks and little else. Somebody wanted that word forgotten. You now have a captain with a long alibi, a surveyor with a small canoe, a postmistress with a tired smile, and a fisherman with a wet boat. Tonight you will check their stories one by one, gently. Nobody is in danger. The sea is flat, the village sleeps, and the answer is close.",
-      "cliffhanger": "At dusk, far out on the dark water, a small light began to move towards Gull Rock.",
-      "plate": { "title": "The jetty", "text": "A short wooden jetty reaches out from the rocks. A rowing boat waits beside it, and on the wet sand two sets of footprints walk side by side towards the water. Nobody walks like that with someone they fear. Whatever happened here, it began with a friend." },
+      "intro": "It is the fourth night. Pennick is a small town across the bay. It has one glass shop, eleven bars and no police station. Somebody went there by boat after the storm, and somebody else didn't want you to know. The funeral is tomorrow. The town has ordered a cake for ninety people and a photo of Elias, the only one where he is almost smiling. You have four names, and all four people have a story for that night. Stories are free. Tonight you will check every one of them, slowly, from door to door, and then you will finally buy new shoes.",
+      "cliffhanger": "In the evening I looked out at the sea. Far away, in the dark, one small light was coming toward Gull Rock.",
+      "plate": {"title":"The dock","text":"This is the little dock at Gull Rock, with a rowboat next to it. In the sand you can still see the footprints, two people, side by side, down to the water. The town thinks it is a murder. You thought so too. But look again. One of them stopped here for a moment, and it looks like he was dancing."},
       "pages": [
         {
           "wheel": "GNTSARE",
-          "text": "Dr Voss is a {STRANGE} man, but he is not guilty. His canoe lay high on the beach, with a spider's web from the seat to the {STERN}. His landlady said he went to bed at nine and left his boots to dry in front of the {GRATE}. He is no secret {AGENT}, only a tired man with a notebook.",
+          "text": "Dr. Voss is a {STRANGE} man, but that is not a crime. A spider lives in his canoe, and its web goes from the front to the {STERN}. It was old and perfect, so nobody had moved that canoe. The hotel owner saw him at midnight, asleep in his chair by the {GRATE}, where a small fire was still burning. He told people he was a secret {AGENT}. He sells hotels.",
           "words": {
             "STRANGE": { "type": "adjective", "def": "Unusual or hard to understand.", "ex": "It was strange to see the lamp so dark.", "pl": "dziwny" },
             "STERN": { "type": "noun", "def": "The back end of a boat.", "ex": "She sat in the stern and held the rope.", "pl": "rufa, tył łodzi" },
             "GRATE": { "type": "noun", "def": "The metal frame that holds the fire in a fireplace.", "ex": "Coals glowed red in the grate.", "pl": "ruszt (w kominku)" },
-            "AGENT": { "type": "noun", "def": "A person who acts for someone else or for an organisation, sometimes in secret.", "ex": "The agent sold the old house for a fair price.", "pl": "agent, pośrednik" }
+            "AGENT": { "type": "noun", "def": "A person who acts for someone else or for an organization, sometimes in secret.", "ex": "The agent sold the old house for a fair price.", "pl": "agent, pośrednik" }
           },
-          "bonus": { "word": "GREAT", "line": "In his notebook he had written in great big letters: 'New lens possible. Glass from Pennick works, a night's row from here.'", "type": "adjective", "def": "Very large or important.", "ex": "A great storm had passed over the coast.", "pl": "wielki" },
+          "bonus": { "word": "GREAT", "line": "In his notebook he had written in great big letters: \"POOL HERE. REMOVE OLD MAN.\"", "type": "adjective", "def": "Very large or important.", "ex": "A great storm had passed over the coast.", "pl": "wielki" },
           "extras": {
             "ANGER": { "def": "The strong feeling you have when you are very annoyed.", "pl": "gniew" },
             "RANGE": { "def": "The area or limits within which something can happen or be found.", "pl": "zakres, zasięg" },
             "GRANT": { "def": "To agree to give or allow something.", "pl": "przyznać, udzielić" },
-            "STAGE": { "def": "The raised floor in a theatre; or one part of a process.", "pl": "scena; etap" },
+            "STAGE": { "def": "The raised floor in a theater; or one part of a process.", "pl": "scena; etap" },
             "SNARE": { "def": "A trap for catching small animals.", "pl": "sidło, pułapka" },
             "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" },
             "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
@@ -320,14 +320,14 @@
         },
         {
           "wheel": "RETSOCA",
-          "text": "Mrs Hale's window was lit until three, because the late {COASTER} had brought a lot of parcels. Her neighbour brought a plate of {ROAST} potatoes at midnight and found her sorting parcels by lamplight, with a {CRATE} at her feet. Nobody on this {COAST} would call her a liar.",
+          "text": "I had dinner with Doris. She made {ROAST} beef, and she shouted when I put my beer on the table without a {COASTER} under it. On the night of the storm she played cards here with three friends until 3 AM. They sat around an old wooden {CRATE}, because her table was broken. All three friends said she cheated. She has lived on this {COAST} for 70 years, and she says the sea is the only thing here that can keep a secret.",
           "words": {
-            "COASTER": { "type": "noun", "def": "A small ship that sails along the coast carrying goods.", "ex": "The coaster brought coal and flour to the village.", "pl": "statek żeglugi przybrzeżnej" },
+            "COASTER": { "type": "noun", "def": "A small flat thing that you put under a glass to protect the table.", "ex": "Please put your cup on a coaster.", "pl": "podstawka (pod szklankę)" },
             "ROAST": { "type": "adjective", "def": "Cooked in an oven with fat or oil.", "ex": "We had roast chicken for dinner.", "pl": "pieczony" },
             "CRATE": { "type": "noun", "def": "A large box, often made of wood, for carrying goods.", "ex": "A crate of apples stood by the door.", "pl": "skrzynia, skrzynka" },
             "COAST": { "type": "noun", "def": "The land next to the sea.", "ex": "They walked along the coast for hours.", "pl": "wybrzeże" }
           },
-          "bonus": { "word": "COAT", "line": "Elias had left a spare coat with her for mending. In its pocket she found a card from the Pennick glassworks: 'Your glass is ready. Collect it when you can.'", "type": "noun", "def": "A piece of clothing with sleeves that you wear over other clothes outside.", "ex": "Take your coat; it is cold.", "pl": "płaszcz" },
+          "bonus": { "word": "COAT", "line": "She was fixing an old coat for Elias, and in the pocket was a card from a shop in Pennick: \"Your new glass is ready.\" The date was a week before the storm.", "type": "noun", "def": "A piece of clothing with sleeves that you wear over other clothes outside.", "ex": "Take your coat; it is cold.", "pl": "płaszcz" },
           "extras": {
             "ESCORT": { "def": "To go with someone to protect or guide them.", "pl": "eskortować, odprowadzać" },
             "SECTOR": { "def": "One part of an area, a business or a country.", "pl": "sektor, odcinek" },
@@ -353,14 +353,14 @@
         },
         {
           "wheel": "TLHEERS",
-          "text": "Tobias's cottage was empty and cold, a poor {SHELTER} for a man who had not slept. On the table lay a {SHEET} of paper with a pencil route from Gull Rock to Pennick and back, and the words 'wait for calm' underlined twice. His neighbour said that for {THESE} last two days Tobias had watched the sky all the time. He would not give up, out of {SHEER} stubbornness, and he waited for calm.",
+          "text": "Nobody was home at Tobias's house. The front door was open, so I went in, to {SHELTER} from the rain. It wasn't raining. On the table was a {SHEET} of paper with some math: \"40 crates, 12 bottles in each, $30 a bottle.\" Under it he had written: \"Wait for calm.\" There were muddy shoes by the bed, two different sizes, and {THESE} were not all his. This was not good luck. It was {SHEER} stupidity to leave that paper there.",
           "words": {
-            "SHELTER": { "type": "noun", "def": "A place that protects you from bad weather or danger.", "ex": "They found shelter from the rain under a tree.", "pl": "schronienie" },
+            "SHELTER": { "type": "verb", "def": "To stay in a place that protects you from bad weather or danger.", "ex": "We had to shelter from the storm in a barn.", "pl": "schronić się" },
             "SHEET": { "type": "noun", "def": "A thin flat piece of paper, cloth or other material.", "ex": "He wrote the address on a sheet of paper.", "pl": "kartka, arkusz" },
             "THESE": { "type": "determiner", "def": "Plural of this: used for things or people that are near or have just been mentioned.", "ex": "These shoes are too small for me.", "pl": "te, ci" },
             "SHEER": { "type": "adjective", "def": "Complete; nothing but (used to stress how strong something is).", "ex": "It was sheer luck that we met.", "pl": "czysty, zwykły (np. upór), całkowity" }
           },
-          "bonus": { "word": "STEEL", "line": "On the windowsill lay a glass cutter with a steel tip, still in its paper: the tool of a man who cuts glass.", "type": "noun", "def": "A strong metal made from iron.", "ex": "The bridge is made of steel.", "pl": "stal" },
+          "bonus": { "word": "STEEL", "line": "On the wall hung a steel bottle opener, as big as my arm, and it looked tired.", "type": "noun", "def": "A strong metal made from iron.", "ex": "The bridge is made of steel.", "pl": "stal" },
           "extras": {
             "THERE": { "def": "In or to that place.", "pl": "tam" },
             "THREE": { "def": "The number after two.", "pl": "trzy" },
@@ -383,20 +383,20 @@
       ]
     },
     {
-      "intro": "Yesterday at dusk, far out on the dark water, a small light began to move towards Gull Rock. You watched it until you fell asleep. This morning you woke up with the whole case clear in your mind. Tonight is the last night. You will read the final pages, wait on the jetty, and at the end decide who took the keeper away. Do not be afraid of being wrong. The truth is waiting, and it is kinder than you think. Bring a warm coat, and your best guess.",
-      "cliffhanger": "Above the sleeping coast, the lamp of Gull Rock burned all night, and everyone slept peacefully.",
-      "plate": { "title": "The light returns", "text": "A small boat comes home across the flat sea, with one lantern swinging at its front. High above, the lamp of Gull Rock wakes up, and its slow golden beam sweeps over the water. The whole coast can see it again. The gulls settle, and nobody needs to worry." },
+      "intro": "It is the last night, and you are at the funeral of Elias Marlow. There is no body, but there is a very good cake. The town is here, all of it. Doris is crying. Dr. Voss is measuring the church. Mara came in her good boots, and somebody's seat in the last row is empty. You wrote everything on one piece of paper: a dark light, a lost letter, some straw, and glass that was ordered too early. You keep looking at it. It is almost an answer. Then somebody opens the church door and shouts that there is a light out on the water.",
+      "cliffhanger": "\"Somebody took me away in a boat,\" Elias told us. \"But I can't say who. It was dark.\" He smelled like a bar.",
+      "plate": {"title":"The light is back","text":"A small boat is coming home over the flat sea, with one lantern on the front. High above it, the big light of Gull Rock turns again, slow and yellow. On the beach, ninety people in black clothes are waving at a dead man. He is waving back. Someone will have to cancel the flowers."},
       "pages": [
         {
           "wheel": "HTENGIL",
-          "text": "It is night five. One candle did little to {LIGHTEN} the dark kitchen, so I closed the logbook and thought. Only a strong rower who knew the whole {LENGTH} of the channel, from the harbour wall to the far rocks, could cross it in the dark. Only a trusted friend could keep such a secret. I felt a small {TINGLE} on my skin, a light shiver of certainty, and a {TINGE} of sadness that the mystery was ending.",
+          "text": "Before the funeral I sat in Elias's kitchen with one small candle. It didn't {LIGHTEN} the room much. I thought about that boat. The bay is three miles across, and somebody had rowed the whole {LENGTH} of it in the dark. I looked at the broken glass on the rocks outside, and I felt a {TINGLE} on the back of my neck. It happens when I'm right, or when I'm sick. I also felt a {TINGE} of sadness, but only a little one, because of the cake.",
           "words": {
             "LIGHTEN": { "type": "verb", "def": "To make something brighter or less heavy.", "ex": "A few candles lightened the dark room.", "pl": "rozjaśnić, rozświetlić" },
             "LENGTH": { "type": "noun", "def": "How long something is from one end to the other.", "ex": "We measured the length of the jetty.", "pl": "długość" },
             "TINGLE": { "type": "noun", "def": "A light, prickling feeling on the skin or inside you.", "ex": "She felt a tingle of excitement.", "pl": "mrowienie, dreszcz" },
-            "TINGE": { "type": "noun", "def": "A small amount of a colour or a feeling.", "ex": "There was a tinge of green in the sky.", "pl": "odcień, nuta (np. smutku)" }
+            "TINGE": { "type": "noun", "def": "A small amount of a color or a feeling.", "ex": "There was a tinge of green in the sky.", "pl": "odcień, nuta (np. smutku)" }
           },
-          "bonus": { "word": "NIGHT", "line": "Late that night, the small light grew into a lantern swinging at the front of a boat.", "type": "noun", "def": "The dark part of each day, when most people sleep.", "ex": "The village is very quiet at night.", "pl": "noc" },
+          "bonus": { "word": "NIGHT", "line": "The storm came at night, but the new glass was ordered in the morning, seven days before.", "type": "noun", "def": "The dark part of each day, when most people sleep.", "ex": "The village is very quiet at night.", "pl": "noc" },
           "extras": {
             "LIGHT": { "def": "The brightness that lets us see; or not heavy.", "pl": "światło; lekki" },
             "THING": { "def": "An object or a fact that you do not name exactly.", "pl": "rzecz" },
@@ -414,7 +414,7 @@
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "HINT": { "def": "A small piece of help or a clue.", "pl": "wskazówka, podpowiedź" },
             "LINE": { "def": "A long thin mark.", "pl": "linia, kreska" },
             "THIN": { "def": "Not thick.", "pl": "cienki, chudy" }
@@ -422,14 +422,14 @@
         },
         {
           "wheel": "TNOSERM",
-          "text": "By nine the {STORM} had gone, and the sea lay flat and still, like a big sleeping {MONSTER}. A small boat came out of the dark with one lantern swinging at its front. A broad man rowed it, and he knew every rock and {STONE} of the channel. Someone hummed a tune in soft {TONES}, and I knew it at once.",
+          "text": "We all ran down to the beach. After the {STORM}, the sea was flat and black, and a boat was coming out of the dark like a {MONSTER} in an old movie. A child threw a {STONE} at it. A big man was rowing, but he had a hood over his face, and he jumped out and ran before we could stop him. The other man stayed in the boat. He was singing about a mermaid, in loud, happy {TONES}. It was Elias. He was wearing his good shoes.",
           "words": {
             "STORM": { "type": "noun", "def": "A period of very bad weather with strong wind and rain.", "ex": "The storm lasted three days.", "pl": "burza, sztorm" },
             "MONSTER": { "type": "noun", "def": "An imaginary creature that is large and frightening.", "ex": "The child drew a friendly green monster.", "pl": "potwór" },
             "STONE": { "type": "noun", "def": "A small piece of rock.", "ex": "He skipped a flat stone across the water.", "pl": "kamień" },
             "TONES": { "type": "noun", "def": "Sounds, especially the way a voice rises, falls or sounds soft or loud.", "ex": "She spoke in quiet tones so as not to wake the baby.", "pl": "tony, ton głosu" }
           },
-          "bonus": { "word": "NOTES", "line": "The notes were from an old sailors' song that Elias hummed every evening while he polished the lens.", "type": "noun", "def": "Single musical sounds; also short written records.", "ex": "She played the notes slowly and carefully.", "pl": "nuty, dźwięki; notatki" },
+          "bonus": { "word": "NOTES", "line": "Not all of the notes were right, but it was a good song, and some people at the funeral joined in.", "type": "noun", "def": "Single musical sounds; also short written records.", "ex": "She played the notes slowly and carefully.", "pl": "nuty, dźwięki; notatki" },
           "extras": {
             "MENTOR": { "def": "An experienced person who gives advice to a younger or less experienced one.", "pl": "mentor, opiekun" },
             "STORE": { "def": "A shop; or to keep something for later.", "pl": "sklep; przechowywać" },
@@ -454,14 +454,14 @@
         },
         {
           "wheel": "NTLRNEA",
-          "text": "The keeper climbed to the {LANTERN} room with the new glass in his arms. The whole village stood {ALERT} on the shore. He worked without a word, like a man who had {LEARNT} every part of the lamp. He said only, 'I will explain {LATER}, my friends. First, the light.' Then the golden beam swept over the water, and every one of us breathed again.",
+          "text": "\"I'll explain it {LATER},\" said Elias. \"First, the light.\" He had new glass with him, and it was exactly the right size. He went up to the {LANTERN} room at the top of the tower, and ten minutes after that the big light was turning again. I was tired, but now I was {ALERT}, and I watched all the faces around me. \"I have {LEARNT} one thing,\" said Dr. Voss, in his best English. \"Never buy a house with a living man in it.\"",
           "words": {
             "LANTERN": { "type": "noun", "def": "The glass room at the top of a lighthouse where the lamp is kept; also a portable light.", "ex": "The keeper climbed up to the lantern room.", "pl": "komora latarni morskiej; latarnia, lampion" },
             "ALERT": { "type": "adjective", "def": "Watching carefully and ready to act.", "ex": "The guard stayed alert all night.", "pl": "czujny, bacznie uważający" },
             "LEARNT": { "type": "verb", "def": "Past tense of learn (British English): gained knowledge or skill.", "ex": "She learnt the poem by heart.", "pl": "nauczył się" },
             "LATER": { "type": "adverb", "def": "At a time after now.", "ex": "I will call you later.", "pl": "później" }
           },
-          "bonus": { "word": "LEARN", "line": "The last thing I needed to learn was on a receipt in the crate: 'One lens glass, cut and packed. Paid by T. Reed for E. Marlow.'", "type": "verb", "def": "To gain knowledge or skill.", "ex": "Children learn quickly when they are curious.", "pl": "uczyć się, dowiadywać się" },
+          "bonus": { "word": "LEARN", "line": "You can learn a lot from shoes, and one man in the crowd had very wet ones.", "type": "verb", "def": "To gain knowledge or skill.", "ex": "Children learn quickly when they are curious.", "pl": "uczyć się, dowiadywać się" },
           "extras": {
             "ANTLER": { "def": "One of the two hard branched horns on a deer's head.", "pl": "róg jelenia, poroże" },
             "RENTAL": { "def": "The act of paying to use something for a time; or the thing rented.", "pl": "wynajem" },
@@ -489,20 +489,19 @@
     }
   ],
   "glossary": {
-    "alibi": { "type": "noun", "def": "Proof that a person was somewhere else when something happened.", "ex": "She had a good alibi: she was at work all day.", "pl": "alibi" },
-    "canoe": { "type": "noun", "def": "A small, light boat that you move with a short paddle.", "ex": "They crossed the lake in a canoe.", "pl": "kajak, kanu" },
-    "dockers": { "type": "noun", "def": "Men who load and unload boats at a port.", "ex": "The dockers carried the boxes off the ship.", "pl": "dokerzy, robotnicy portowi" },
-    "glassworks": { "type": "noun", "def": "A place where glass is made.", "ex": "He found a job at the glassworks near the river.", "pl": "huta szkła" },
-    "harbourmaster": { "type": "noun", "def": "The person who is in charge of a small port and its boats.", "ex": "The harbourmaster wrote down every boat that came in.", "pl": "kapitan portu" },
-    "hull": { "type": "noun", "def": "The main body of a boat, the part that sits in the water.", "ex": "The hull of the old boat was painted blue.", "pl": "kadłub" },
-    "jetty": { "type": "noun", "def": "A small wooden path built out into the water, where boats stop.", "ex": "We sat at the end of the jetty and watched the boats.", "pl": "pomost, molo" },
-    "lens": { "type": "noun", "def": "A thick, curved piece of glass that makes light stronger.", "ex": "The big lens sends the light far out to sea.", "pl": "soczewka" },
-    "logbook": { "type": "noun", "def": "A book where you write down what happens each day.", "ex": "The captain wrote the weather in the logbook.", "pl": "dziennik pokładowy, dziennik" },
-    "mainland": { "type": "noun", "def": "The main part of a country, not the islands near it.", "ex": "A boat takes people from the island to the mainland.", "pl": "ląd stały" },
-    "postmistress": { "type": "noun", "def": "A woman who is in charge of a small post office.", "ex": "The postmistress gave me a stamp for my letter.", "pl": "naczelniczka poczty" },
-    "quay": { "type": "noun", "def": "A stone place by the water where boats stop and people load them.", "ex": "Fishermen sat on the quay and mended their nets.", "pl": "nabrzeże" },
-    "seal": { "type": "noun", "def": "A mark made in soft wax on a letter, so you can see if it was opened.", "ex": "She broke the wax seal and opened the envelope.", "pl": "pieczęć lakowa, lak" },
-    "stubbornness": { "type": "noun", "def": "A strong wish to keep your own way, even when others say you are wrong.", "ex": "His stubbornness made it hard to change his mind.", "pl": "upór" },
-    "surveyor": { "type": "noun", "def": "A person who measures land and makes maps of it.", "ex": "The surveyor walked over the hill with a long tape.", "pl": "geodeta, mierniczy" }
+    "canoe": { "type": "noun", "def": "A light, narrow boat.", "pl": "kanu, czółno" },
+    "mainland": { "type": "noun", "def": "The main part of a country, not the islands.", "pl": "stały ląd" },
+    "lighthouse": { "type": "noun", "def": "A tall tower by the sea with a strong light that helps ships.", "pl": "latarnia morska" },
+    "keeper": { "type": "noun", "def": "A person whose job is to take care of a lighthouse.", "pl": "latarnik" },
+    "straw": { "type": "noun", "def": "Dry yellow grass, used to protect glass in boxes.", "pl": "słoma" },
+    "whiskey": { "type": "noun", "def": "A strong brown alcoholic drink.", "pl": "whiskey" },
+    "harbormaster": { "type": "noun", "def": "The person in charge of a harbor.", "pl": "kapitan portu" },
+    "funeral": { "type": "noun", "def": "A ceremony for a person who has died.", "pl": "pogrzeb" },
+    "footprint": { "type": "noun", "def": "A mark that a foot or shoe leaves on the ground.", "pl": "ślad stopy" },
+    "kidnap": { "type": "verb", "def": "To take a person away and keep them against their will.", "pl": "porwać" },
+    "bay": { "type": "noun", "def": "A part of the sea with land on three sides.", "pl": "zatoka" },
+    "fax machine": { "type": "noun", "def": "An old office machine that sends pages by phone.", "pl": "faks" },
+    "mermaid": { "type": "noun", "def": "In stories, a woman with the tail of a fish.", "pl": "syrena" },
+    "dock": { "type": "noun", "def": "A place where boats stop and people get on and off.", "pl": "przystań, pomost" }
   }
 }

@@ -245,7 +245,7 @@ tests/                node:test unit tests, dev-case.json (small test case, not 
 }
 ```
 
-A case has 4 suspects and 5 nights of 3 pages (the first case, `demo` "The Garden Cup", is a short one-night case of 3 pages so a new player can reach the end in one sitting; the checker accepts 1 to 5 nights, the Plate has 3 layers, and it is exempt from the rising-difficulty warning), each page with 4 blanks, 1 bonus word and 3 to 20 extras. Extras may also carry optional `type` and `ex`; the Lexicon shows them when present.
+A case has 4 suspects and 5 nights of 3 pages (the first case, `demo` "The Pumpkin Cup", is a short one-night case of 3 pages so a new player can reach the end in one sitting; the checker accepts 1 to 5 nights, the Plate has 3 layers, and it is exempt from the rising-difficulty warning), each page with 4 blanks, 1 bonus word and 3 to 20 extras. Extras may also carry optional `type` and `ex`; the Lexicon shows them when present.
 
 `glossary` is optional. Keys are lowercase letters with single spaces or hyphens (multi-word allowed); `def` and `pl` are required, `type` and `ex` optional. A key must occur in the story text and must not be a core or bonus word.
 
