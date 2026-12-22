@@ -81,7 +81,7 @@
 | | |
 |---|---|
 | 🔤 **Letter wheel** | Tap or drag across 6 to 7 letters. It works with a keyboard too. |
-| 🕵️ **14 cosy mysteries** | A lighthouse, a bookshop, a night train, a greenhouse, an orchard, a post office, a pottery studio and more. Five nights each, four suspects, fair clues, and nobody gets hurt. |
+| 🕵️ **36 bedtime mysteries** | A lighthouse, a bookstore, a night train, a greenhouse, an office holiday party and more. Most take five nights: four suspects, fair clues, a real twist and dry humor. There are some crimes and a few murders, but no gore. |
 | 🔍 **Hidden bonus word** | Every page hides one extra word. Find it and a new clue line appears. |
 | ✨ **Extra words** | Other real words from the wheel, even 3-letter ones, are accepted for a little ink. |
 | 📖 **Word cards** | Meaning in simple English, an example, and an accurate Polish translation. |

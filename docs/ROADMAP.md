@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.33.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.34.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -39,10 +39,11 @@ Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-
 
 The app itself is feature-complete for now: wheel, ink economy, word hunt mode (1.28.0, DESIGN.md section 11; not yet checked on a device), Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
 
-**Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, in the list after case 29 (cases 30 and 31 come after them in the file, so the 10-case word gap in the checker counts the winter cases as positions): The Star of Pennyfold Market (`xmasmarket`), The Bell of Frostmere Pond (`icepond`), The Carol Book (`carolchoir`). A winter case shows a "Winter case" label and can be opened from the Cases shelf at any time, whatever the play order (1.24.1; a warning shows if another case is under way, since only one position is saved. Park-and-resume would need a state migration). To verify on a device.
+**Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, in the list after case 29 (cases 30 and 31 come after them in the file, so the 10-case word gap in the checker counts the winter cases as positions): The Star of Pennyfold Market (`xmasmarket`), The Bell of Frostmere Pond (`icepond`), The Carol Book (`carolchoir`), and since 1.34.0 Per My Last Email (`office`, the last entry in the list). A winter case shows a "Winter case" label and can be opened from the Cases shelf at any time, whatever the play order (1.24.1; a warning shows if another case is under way, since only one position is saved. Park-and-resume would need a state migration). To verify on a device.
 
 ## Next up
 
+0. [x] **1.34.0**: new case, Per My Last Email (`office`): an office holiday party murder, the approved style sample as a full case. Flagged as a winter case. Blind test (first letter): 45/48 on 12 pages; pages 3.3, 4.3 and 5.1 were rewritten after the test started and are not tested. Polish to check: RESENT, TERMS, TRADE, TRACED, LINES, NICHE.
 0. [x] **1.33.0**: the last five cases retold. All 35 cases now have the new American voice. Blind tests (first letter given) on six of them: 77% to 90%; the weak pages of the 77% case (tram depot) were edited after the test. Still to do: a native-speaker check of the Polish glossary words added in 1.30.0 to 1.33.0.
 0. [x] **1.32.0**: ten more cases retold (tram depot to cricket pavilion). Five are left: the three winter cases, apiary and boatyard.
 0. [x] **1.31.0**: ten more cases retold (bakery to brass band). Fifteen are left.
