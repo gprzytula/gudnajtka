@@ -446,15 +446,18 @@ function renderBody(fresh) {
   });
   body.append(txt);
 
-  // meaning / translation hints for the other open words (the chosen one is in the clue strip)
+  // meaning (and Polish if bought) of the other open words; tap a line to choose that word
   const target = helpTarget();
   blanksOf(p).filter(w => !f.has(w) && w !== target).forEach(w => {
     const hh = (S.hints[key] && S.hints[key][w]) || {};
-    if (!hh.m && !hh.pl) return;
     const info = p.words[w] || {};
     const line = h('div', 'hintline' + (fresh.hint === w ? ' fresh' : ''));
-    if (hh.m) line.append(`${w.length} letters, ${info.type || 'word'}. ${info.def || ''}`);
+    line.append(`${w.length} letters, ${info.type || 'word'}. ${info.def || ''}`);
     if (hh.pl && info.pl) line.append(h('span', 'plhint', 'Polish: ' + info.pl));
+    line.tabIndex = 0;
+    line.setAttribute('role', 'button');
+    line.onclick = () => { sel = w; redraw({}); };
+    line.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sel = w; redraw({}); } };
     body.append(line);
   });
 
@@ -491,10 +494,6 @@ function renderBody(fresh) {
   renderClue(fresh);
 }
 
-function showMeaning(w) {
-  hintsFor(w).m = 1; save(); sel = w; redraw({ hint: w });
-}
-
 function renderClue(fresh) {
   const clue = $('clue');
   if (!clue) return;
@@ -504,17 +503,11 @@ function renderClue(fresh) {
   if (!w) return;
   const info = infoOf(w);
   const hh = hintOf(w);
-  if (!hh.m) {
-    const b = btn(h('span', '', `Show the meaning of the ${w.length}-letter word`), () => showMeaning(w), 'cluebtn');
-    b.append(h('span', 'clueprice', 'free'));
-    clue.append(b);
-    if (openBlanks().length > 1) clue.append(h('p', 'cluenote', inHunt() ? 'Tap a slot to choose another word.' : 'Tap a blank in the page to choose another word.'));
-    return;
-  }
   const t = h('div', 'cluetext' + (fresh.hint === w ? ' fresh' : ''));
   t.append(h('span', 'cluehead', `${w.length} letters · ${info.type || 'word'}`), ' ', info.def || '');
   if (hh.pl && info.pl) t.append(h('span', 'plhint', 'Polish: ' + info.pl));
   clue.append(t);
+  if (openBlanks().length > 1) clue.append(h('p', 'cluenote', inHunt() ? 'Tap a slot to choose another word.' : 'Tap a blank in the page to choose another word.'));
 }
 
 // Reread: go back to an earlier page. Finished pages render read-only (their words are filled in);
@@ -561,6 +554,11 @@ function submitWord(raw) {
     if (wheel) wheel.clear();
     return foundExtra(word, ex);
   }
+  // no exact match: a typed variation counts as the listed word
+  const rel = hunt.pageRelative(word, p, f);
+  if (rel.kind === 'blank') { pulseWheel(); if (wheel) wheel.clear(); return foundBlank(rel.word, false); }
+  if (rel.kind === 'bonus') { pulseWheel(); if (wheel) wheel.clear(); return foundBonus(); }
+  if (rel.kind === 'extra') { if (wheel) wheel.clear(); return foundExtra(rel.word, p.extras[rel.word]); }
   miss();
 }
 
@@ -756,9 +754,6 @@ function fillHelp() {
     h('div', 'shead', h('h3', '', 'Help'), h('span', 'sbal', `You have ${S.ink} ◆`)),
     h('div', 'target', miniCells(w), h('span', 'tlen', `${w.length} letters`)),
     openBlanks().length > 1 ? h('p', 'snote', inHunt() ? 'Tap another slot to help with a different word.' : 'Tap another blank in the page to help with a different word.') : null,
-    option('Meaning', hh.m ? 'Shown above the letters' : 'Word type, length and definition', hh.m ? 'shown' : 'free', !hh.m, () => {
-      closeSheet(); showMeaning(w);
-    }),
     option('Polish translation', hh.pl ? 'Already shown' : 'The word in Polish',
       hh.pl ? 'shown' : (plCost ? `${plCost} ◆` : 'free'),
       !hh.pl && hasPl && canAfford(S, plCost), () => {
@@ -928,15 +923,16 @@ function renderHunt(fresh) {
 function submitHunt(word) {
   if (huntFinished()) { if (wheel) wheel.clear(); return; }
   const r = hunt.check(word, H.cur, H.page);
-  if (r === 'target') {
+  const rel = r === 'miss' ? hunt.huntRelative(word, H.cur, H.page) : { kind: r, word };
+  if (rel.kind === 'target') {
     pulseWheel();
     if (wheel) wheel.clear();
     lastAlso = '';
-    return foundTarget(word, false);
+    return foundTarget(rel.word, false);
   }
-  if (r === 'also') {   // a real word of this page that earns nothing
+  if (rel.kind === 'also') {   // a real word of this page that earns nothing
     if (wheel) wheel.clear();
-    lastAlso = word;
+    lastAlso = rel.word;
     return renderHunt({});
   }
   miss();

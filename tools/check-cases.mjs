@@ -8,6 +8,7 @@ import { glossKeysIn, KEY_RE } from "../js/gloss.js";
 import { rareWords, storyFields } from "./rare.mjs";
 import { validatePlate, layerCount, MAX_BYTES } from "../js/plate.js";
 import { SEASONS, THEME_IDS } from "../js/haiku.js";
+import { sameFamily } from "../js/family.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
@@ -111,6 +112,12 @@ function checkPage(c, ni, pi, page, seenWords) {
     if (used.has(w)) errs.push(`extra ${w} is also a blank or the bonus`);
     checkEntry(errs, `extra ${w}`, extras[w], ["def", "pl"]);
   }
+  // no two listed words of one page may be the same word family (HELP/HELPS, WRITE/WRITER)
+  const listed = [...used, ...ek.filter((w) => isUpper(w) && !used.has(w))];
+  for (let i = 0; i < listed.length; i++) for (let j = i + 1; j < listed.length; j++)
+    if (sameFamily(listed[i], listed[j])) errs.push(`${listed[i]} and ${listed[j]} are the same word family: keep one (see docs/WRITING-CASES.md)`);
+  const fours = listed.filter((w) => w.length >= 4).length;
+  if (fours < 8) warn(`${c.id} night ${ni + 1} page ${pi + 1}`, `only ${fours} words of 4+ letters (word hunt needs 8)`);
   return errs;
 }
 

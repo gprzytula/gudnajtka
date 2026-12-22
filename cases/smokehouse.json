@@ -139,10 +139,6 @@
               "def": "a story, often one that is told by speaking",
               "pl": "opowieść, historia"
             },
-            "TAPE": {
-              "def": "a thin strip of sticky material used to stick things together",
-              "pl": "taśma klejąca"
-            },
             "DEALT": {
               "def": "past of deal: handled a matter with someone",
               "pl": "załatwił, poradził sobie"
@@ -383,10 +379,6 @@
               "def": "one level in a set of layers",
               "pl": "poziom, piętro"
             },
-            "TIPS": {
-              "def": "useful pieces of advice",
-              "pl": "wskazówki, porady"
-            },
             "TIRE": {
               "def": "To become sleepy or without energy.",
               "pl": "męczyć się, zmęczyć"
@@ -466,10 +458,6 @@
               "def": "Other than the person or thing already mentioned.",
               "pl": "inny, jeszcze (np. nikt inny)"
             },
-            "LEND": {
-              "def": "to give something to someone for a short time",
-              "pl": "pożyczać"
-            },
             "LENS": {
               "def": "A curved piece of clear glass in glasses or a camera.",
               "pl": "soczewka"
@@ -486,33 +474,9 @@
               "def": "a round holder for thread or film; to stagger",
               "pl": "szpula; zataczać się"
             },
-            "SEEN": {
-              "def": "Past participle of see.",
-              "pl": "widziany, widziano"
-            },
-            "SEND": {
-              "def": "To make something go to someone.",
-              "pl": "wysłać"
-            },
             "SLED": {
               "def": "A small vehicle for sliding on snow.",
               "pl": "sanki"
-            },
-            "ELDER": {
-              "def": "An older person who is respected in a village or group.",
-              "pl": "starszy wsi, starsza osoba"
-            },
-            "NEEDS": {
-              "def": "has to have something; must have",
-              "pl": "potrzebuje"
-            },
-            "REEDS": {
-              "def": "tall, thin plants that grow in water or wet ground",
-              "pl": "trzcina, trzciny"
-            },
-            "REELS": {
-              "def": "Round holders that a fishing line is wound on.",
-              "pl": "kołowrotki, szpule"
             },
             "SNEER": {
               "def": "A mean smile or look that shows you do not respect something.",
@@ -622,10 +586,6 @@
               "def": "Rock that contains metal.",
               "pl": "ruda"
             },
-            "FINER": {
-              "def": "Better in quality, or thinner.",
-              "pl": "lepszy; cieńszy"
-            },
             "REGION": {
               "def": "a large area of a country or of the world",
               "pl": "region, obszar"
@@ -702,14 +662,6 @@
               "def": "A metal box for food; a soft grey metal.",
               "pl": "puszka; cyna"
             },
-            "HINT": {
-              "def": "A small piece of help or a clue.",
-              "pl": "wskazówka, podpowiedź"
-            },
-            "KING": {
-              "def": "the male ruler of a country",
-              "pl": "król"
-            },
             "KNIT": {
               "def": "to make clothes from wool with two needles",
               "pl": "robić na drutach"
@@ -745,10 +697,6 @@
             "THIS": {
               "def": "the one here",
               "pl": "ten, ta, to"
-            },
-            "NIGHT": {
-              "def": "the dark time between evening and morning",
-              "pl": "noc"
             },
             "SIGHT": {
               "def": "Something that you see; a view.",
@@ -1215,10 +1163,6 @@
             "PRIDE": {
               "def": "a good feeling you have about something you made or did",
               "pl": "duma"
-            },
-            "PICK": {
-              "def": "to choose one thing from many; or to take a flower or fruit from a plant",
-              "pl": "wybierać; zrywać"
             }
           }
         },
@@ -1291,10 +1235,6 @@
             "TRUE": {
               "def": "Correct, real, and not false.",
               "pl": "prawdziwy, zgodny z prawdą"
-            },
-            "TUNE": {
-              "def": "a short piece of music",
-              "pl": "melodia, nastroić"
             },
             "TURN": {
               "def": "to move in a circle or change direction",
@@ -1407,10 +1347,6 @@
             "NEST": {
               "def": "A home that a bird makes for its eggs.",
               "pl": "gniazdo"
-            },
-            "NODE": {
-              "def": "A small knot or lump in a thread or a stem.",
-              "pl": "węzełek, sęk"
             },
             "NOTE": {
               "def": "A short message or a written word.",
@@ -1663,7 +1599,7 @@
         },
         {
           "wheel": "GOWRNGI",
-          "text": "By noon the crowd was {GROWING} along the quay. The {ROWING} race started at the harbour wall, and the boats were close together. Over the years the smokehouse had {GROWN} into the heart of the quay, and we all loved its old green tin. Joss was {GOING} up the quay with the parcel, straight towards Mr Tidy's table.",
+          "text": "By noon the crowd was {GROWING} along the quay. The {ROWING} race started at the harbour wall, and the boats were close together. Over the years the smokehouse had become the heart of the quay, and we all loved its old green tin. Nothing seemed {WRONG}, and everything was calm. Joss was {GOING} up the quay with the parcel, straight towards Mr Tidy's table.",
           "words": {
             "GROWING": {
               "type": "verb",
@@ -1677,11 +1613,11 @@
               "ex": "Rowing is hard work, but it keeps you fit.",
               "pl": "wiosłowanie"
             },
-            "GROWN": {
-              "type": "verb",
-              "def": "the past form of grow; here, to have come to feel close to something over time",
-              "ex": "The children have grown fond of the old dog.",
-              "pl": "wyrosnąć; tu: zżyć się, przywiązać się"
+            "WRONG": {
+              "type": "adjective",
+              "def": "Not correct, or not as it should be.",
+              "ex": "I took the wrong bus and was late.",
+              "pl": "zły, błędny, niewłaściwy"
             },
             "GOING": {
               "type": "verb",
@@ -1715,10 +1651,6 @@
               "def": "To have something that belongs to you.",
               "pl": "posiadać; własny"
             },
-            "ROW": {
-              "def": "A line of people or things; to move a boat with oars.",
-              "pl": "rząd; wiosłować"
-            },
             "WIN": {
               "def": "to be first or successful in a game or race",
               "pl": "wygrać"
@@ -1734,10 +1666,6 @@
             "GRIN": {
               "def": "a wide smile",
               "pl": "szeroki uśmiech"
-            },
-            "GROW": {
-              "def": "to become bigger or increase in size",
-              "pl": "rosnąć"
             },
             "IRON": {
               "def": "A hard, strong metal, used to make tools and stoves.",
@@ -1758,10 +1686,6 @@
             "WRING": {
               "def": "To twist wet cloth to push the water out.",
               "pl": "wyżymać"
-            },
-            "WRONG": {
-              "def": "not correct",
-              "pl": "zły, błędny"
             }
           }
         }

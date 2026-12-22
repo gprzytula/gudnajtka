@@ -25,6 +25,7 @@ Write exactly three things in `drafts/<id>/`:
 # <Title> — story bible
 ## Voice and tense
 - Intros: second person ("You ..."), present tense, 80-120 words, calm, end settled.
+- One word family per page: no two of the 4 blanks and the bonus may be relatives (WRITE/WRITER, NEAR/NEAREST, TAKE/TAKEN); `wheels.json` from `wordkit plan` already avoids them, keep it so when you swap a word.
 - Page texts: <who writes the logbook>, first person, past tense, 2-5 short sentences with the 4 {BLANKS}.
 - Bonus lines: one short sentence, past tense, a small extra clue or detail.
 - Cliffhangers: one short gentle sentence, present tense.

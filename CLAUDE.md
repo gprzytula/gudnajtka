@@ -51,6 +51,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 | `js/plate.js` | Case picture: validation and pieces earned (pure). |
 | `js/letters.js` | Which wheel letters a word uses, for the "Light the letters" setting (pure). |
 | `js/haiku.js` | Haiku shelf: table, buy, good-night pick (pure). |
+| `js/family.js` | Word families: a typed variation (HELPS) counts as the listed word (HELP) (pure). |
    | `js/gloss.js` | Story glossary matching (tap-to-define words). |
    | `sw.js` | Precache + cache-first service worker, `APP_VERSION`. |
 | `cases/<id>.plate.json` | The case picture: 15 layers of simple shapes (DESIGN.md section 9). |

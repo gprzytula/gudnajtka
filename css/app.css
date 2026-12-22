@@ -123,7 +123,7 @@ button:disabled { opacity: .35; cursor: default; }
 .blank .c.write { animation: inkin 900ms cubic-bezier(.3, .6, .3, 1) both; }
 @keyframes inkin { 0% { opacity: 0; transform: translateY(4px) scale(1.18); filter: blur(2px); } 45% { opacity: .75; filter: blur(.6px); } 100% { opacity: 1; transform: none; filter: none; } }
 
-.hintline { margin-top: 8px; font-size: .92rem; font-style: italic; color: var(--dim); line-height: 1.5; }
+.hintline { margin-top: 8px; min-height: 44px; padding: 6px 4px; cursor: pointer; font-size: .92rem; font-style: italic; color: var(--dim); line-height: 1.5; }
 .hintline.fresh, .bonusline.fresh, .complete.fresh { animation: fade 1200ms ease-out both; }
 .plhint { display: block; color: var(--amber); }
 .bonusline { margin-top: 10px; font-style: italic; color: var(--amber); line-height: 1.6; }
@@ -143,8 +143,6 @@ button:disabled { opacity: .35; cursor: default; }
 .cluetext { padding: 4px 12px; border-left: 2px solid rgba(217, 163, 92, .45); font-size: .92rem; font-style: italic; color: var(--ink); line-height: 1.45; }
 .cluetext.fresh { animation: fade 1200ms ease-out both; }
 .cluehead { font-style: normal; font-size: .8rem; letter-spacing: .08em; color: var(--amber); }
-button.cluebtn { width: 100%; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 16px; font-size: .92rem; text-align: left; border-style: dashed; border-radius: 12px; }
-.clueprice { flex: none; font-size: .8rem; font-style: italic; color: var(--dim); }
 .cluenote { margin: 4px 0 0; font-size: .78rem; font-style: italic; color: var(--dim); text-align: center; }
 .controls { flex: none; padding: 4px 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .building { height: 2.3rem; font-size: 1.55rem; letter-spacing: .3em; color: var(--hi); text-transform: uppercase; display: flex; align-items: center; padding-left: .3em; }
@@ -386,3 +384,5 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .huntbtns { display: flex; flex-direction: column; gap: 8px; align-items: center; }
 button.giveup { display: block; margin: 4px auto 0; min-height: 44px; }
 .huntnote { margin: 12px 0 0; }
+
+.hintline:focus-visible { outline: 1px solid var(--dim); outline-offset: 2px; border-radius: 8px; }

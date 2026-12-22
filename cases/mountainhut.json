@@ -31,8 +31,8 @@
             "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
             "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
             "LUMP": { "def": "a small solid piece of something with no regular shape", "pl": "bryła, grudka" },
-            "MULE": { "def": "an animal that is a mix of a horse and a donkey", "pl": "muł" },
-            "PLUM": { "def": "a sweet, soft fruit with a stone inside", "pl": "śliwka" }
+            "PLUM": { "def": "a sweet, soft fruit with a stone inside", "pl": "śliwka" },
+            "SLUM": { "def": "a poor, crowded part of a town", "pl": "slumsy, nędzna dzielnica" }
           }
         },
         {
@@ -47,10 +47,9 @@
           "bonus": { "word": "RUST", "line": "The old bolt had a little rust, but it was still shut from the inside, so nobody left in the night.", "type": "noun", "def": "A reddish-brown coating that forms on old iron when it gets wet.", "ex": "The old gate had rust on its hinges.", "pl": "rdza" },
           "extras": {
             "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
-            "TUCK": { "def": "to push the loose edge of something into a small space", "pl": "wsunąć, podwinąć" },
             "TUSK": { "def": "a long pointed tooth of an elephant or walrus", "pl": "kieł" },
             "STUCK": { "def": "unable to move or to go on", "pl": "utknięty" },
-            "TRUCKS": { "def": "large heavy vehicles for carrying goods", "pl": "ciężarówki" }
+            "CURT": { "def": "short and not friendly when you speak", "pl": "szorstki, oschły" }
           }
         },
         {
@@ -109,23 +108,20 @@
             "LIST": { "def": "A series of names or things written one under another.", "pl": "lista, spis" },
             "SIGH": { "def": "to breathe out slowly, showing tiredness or sadness", "pl": "westchnąć" },
             "THIS": { "def": "the one here", "pl": "ten, ta, to" },
-            "FIGHT": { "def": "A hard struggle or effort.", "pl": "walka" },
-            "LIGHT": { "def": "The brightness that lets us see; or not heavy.", "pl": "światło; lekki" },
             "SIGHT": { "def": "Something that you see; a view.", "pl": "widok" },
             "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
             "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" },
             "FIST": { "def": "a hand with the fingers folded tightly into the palm", "pl": "pięść" },
             "LIFT": { "def": "to raise something up; a machine that carries people up and down", "pl": "podnieść, winda" },
-            "SLIGHT": { "def": "small in amount or degree", "pl": "lekki, niewielki" },
-            "FLIGHTS": { "def": "trips made by plane", "pl": "loty" }
+            "SLIGHT": { "def": "small in amount or degree", "pl": "lekki, niewielki" }
           }
         },
         {
           "wheel": "EWSRRTI",
-          "text": "Henrik Dahl sat at the table with a cold coffee and his stick. He told me that he still {WRITES} books about mountain walks. He was a retired travel {WRITER}, and his knee was very sore. Hilde was {WISER}, with more sense, than to ask him straight out about the book. He tapped his big watch on his {WRIST} and laughed loudly.",
+          "text": "Henrik Dahl sat at the table with a cold coffee and his stick. He told me that he still {WRITES} books about mountain walks. He was a retired travel writer. His knee was very sore, and the sun was coming up in the east, so the hills in the {WEST} were still dark. Hilde was {WISER}, with more sense, than to ask him straight out about the book. He tapped his big watch on his {WRIST} and laughed loudly.",
           "words": {
             "WRITES": { "type": "verb", "def": "Puts words on paper or a screen to make a book, letter or story.", "ex": "She writes a letter to her grandmother every week.", "pl": "pisze" },
-            "WRITER": { "type": "noun", "def": "A person who writes books, stories or articles.", "ex": "My sister is a writer and works from home.", "pl": "pisarz, autor" },
+            "WEST": { "type": "noun", "def": "The direction where the sun goes down.", "ex": "The sun sets in the west.", "pl": "zachód" },
             "WISER": { "type": "adjective", "def": "More sensible, and better at judging what is right.", "ex": "The wiser choice was to wait until morning.", "pl": "mądrzejszy, rozsądniejszy" },
             "WRIST": { "type": "noun", "def": "The part of your arm between your hand and your lower arm.", "ex": "She wears a red bracelet on her wrist.", "pl": "nadgarstek" }
           },
@@ -143,14 +139,10 @@
             "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
             "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
             "TIRE": { "def": "To become sleepy or without energy.", "pl": "męczyć się, zmęczyć" },
-            "WEST": { "def": "The direction where the sun goes down.", "pl": "zachód" },
             "RITES": { "def": "Special actions that people do at a certain time, often for old customs.", "pl": "obrzędy, rytuały" },
             "TRIES": { "def": "Makes an effort to do something.", "pl": "próbuje, stara się" },
             "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
-            "TIES": { "def": "Fastens things with a knot; strips of cloth worn round the neck.", "pl": "wiąże; krawaty" },
-            "TIRES": { "def": "Becomes sleepy or weak; also rubber rings on wheels.", "pl": "męczy się; opony" },
-            "STEW": { "def": "food cooked slowly in liquid with meat and vegetables", "pl": "gulasz" },
-            "WISE": { "def": "having good judgement from knowledge and experience", "pl": "mądry" }
+            "STEW": { "def": "food cooked slowly in liquid with meat and vegetables", "pl": "gulasz" }
           }
         },
         {
@@ -172,14 +164,11 @@
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
             "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
-            "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
             "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
             "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
-            "SEEN": { "def": "Past participle of see.", "pl": "widziany, widziano" },
             "SENT": { "def": "Past tense of send: made something go to someone.", "pl": "wysłał, wysłała" },
             "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
             "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
-            "TEEN": { "def": "a young person between 13 and 19", "pl": "nastolatek" },
             "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
             "TIRE": { "def": "To become sleepy or without energy.", "pl": "męczyć się, zmęczyć" },
             "TREE": { "def": "A tall plant with a trunk and branches.", "pl": "drzewo" },
@@ -211,14 +200,12 @@
             "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
             "RODE": { "def": "Past tense of ride.", "pl": "jechał, jechała" },
-            "ROPE": { "def": "thick strong string used for pulling or tying", "pl": "lina, sznur" },
             "RUDE": { "def": "not polite; impolite", "pl": "niegrzeczny" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
             "CUP": { "def": "a small container with a handle, used for drinking", "pl": "filiżanka, kubek" },
             "COPE": { "def": "to deal with a difficult situation successfully", "pl": "radzić sobie" },
             "CORD": { "def": "a long thin rope or string", "pl": "sznur, przewód" },
             "DROP": { "def": "to fall, or let something fall; a small amount of liquid", "pl": "upuścić, kropla" },
-            "POUR": { "def": "to make liquid flow out of a container", "pl": "lać, nalewać" },
             "PURE": { "def": "clean, with nothing else mixed in", "pl": "czysty" },
             "CRUDE": { "def": "rough and not finished or refined", "pl": "surowy, prymitywny" },
             "DECOR": { "def": "the style of decoration in a room", "pl": "wystrój, dekoracja" }
@@ -246,7 +233,6 @@
             "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
             "SON": { "def": "A person's male child.", "pl": "syn" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
-            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
             "DENT": { "def": "a small hollow made by a blow", "pl": "wgniecenie" },
             "DONE": { "def": "Finished.", "pl": "skończony, zrobiony" },
             "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
@@ -282,12 +268,9 @@
             "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
             "DIET": { "def": "the food a person usually eats", "pl": "dieta, jadłospis" },
             "PEST": { "def": "An animal or insect that causes trouble.", "pl": "szkodnik" },
-            "POSE": { "def": "To stand or sit in a certain way so that someone can take your photo.", "pl": "pozować" },
             "SIDE": { "def": "One of the flat surfaces of something, or one edge.", "pl": "bok, strona" },
             "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
-            "TIDE": { "def": "the rise and fall of the sea", "pl": "przypływ, odpływ" },
-            "TIED": { "def": "Past tense of tie: fastened with string or a ribbon.", "pl": "zawiązał, związał" },
-            "TOES": { "def": "More than one toe.", "pl": "palce u nóg" }
+            "TIDE": { "def": "the rise and fall of the sea", "pl": "przypływ, odpływ" }
           }
         }
       ]
@@ -355,10 +338,7 @@
             "RUDE": { "def": "not polite; impolite", "pl": "niegrzeczny" },
             "TRUE": { "def": "Correct, real, and not false.", "pl": "prawdziwy, zgodny z prawdą" },
             "TUNE": { "def": "a short piece of music", "pl": "melodia, nastroić" },
-            "TURN": { "def": "to move in a circle or change direction", "pl": "skręcać, obracać" },
-            "URGE": { "def": "to strongly encourage someone to do something", "pl": "nalegać, nakłaniać" },
-            "TUNED": { "def": "adjusted a musical instrument; past tense", "pl": "nastroił, dostroił" },
-            "TUNER": { "def": "a person who tunes musical instruments", "pl": "stroiciel, tuner" }
+            "TURN": { "def": "to move in a circle or change direction", "pl": "skręcać, obracać" }
           }
         },
         {
@@ -424,7 +404,6 @@
             "NOSE": { "def": "The part of your face that you use to smell and breathe.", "pl": "nos" },
             "SENT": { "def": "Past tense of send: made something go to someone.", "pl": "wysłał, wysłała" },
             "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
-            "TOES": { "def": "More than one toe.", "pl": "palce u nóg" },
             "NOISE": { "def": "A sound, often a loud or unwanted one.", "pl": "hałas, hałasy" }
           }
         },
@@ -443,14 +422,10 @@
             "NEW": { "def": "Not old.", "pl": "nowy" },
             "PEN": { "def": "a tool for writing with ink; a small fenced area for animals", "pl": "długopis; zagroda" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
-            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
             "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
             "NEWS": { "def": "Information about recent things that have happened.", "pl": "wiadomości, nowiny" },
-            "PENS": { "def": "Tools for writing, with ink inside.", "pl": "długopisy, pióra" },
-            "SEEN": { "def": "Past participle of see.", "pl": "widziany, widziano" },
             "WHEN": { "def": "at what time; at the time that", "pl": "kiedy" },
-            "WEEP": { "def": "to cry", "pl": "płakać" },
-            "NEPHEW": { "def": "the son of your brother or sister", "pl": "bratanek, siostrzeniec" }
+            "WEEP": { "def": "to cry", "pl": "płakać" }
           }
         },
         {

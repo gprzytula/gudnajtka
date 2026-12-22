@@ -70,7 +70,6 @@
             "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
             "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
             "RED": { "def": "The colour of blood.", "pl": "czerwony" },
-            "AGED": { "def": "Very old.", "pl": "leciwy, bardzo stary" },
             "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
             "DRAG": { "def": "To pull something heavy along the ground.", "pl": "ciągnąć, wlec" },
@@ -171,12 +170,9 @@
             "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
             "STAIR": { "def": "One step in a set of stairs.", "pl": "stopień schodów" },
             "START": { "def": "To begin something.", "pl": "zacząć, rozpocząć" },
-            "TRAIL": { "def": "A line of marks that shows where someone or something has gone.", "pl": "ślad, szlak" },
-            "TRAIT": { "def": "A quality that is part of someone's character.", "pl": "cecha (charakteru)" },
             "ARTIST": { "def": "A person who makes paintings, drawings or other art.", "pl": "artysta, malarz" },
             "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
-            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" },
-            "AIRS": { "def": "A proud way of behaving, to seem more important than you are.", "pl": "wyniosłe maniery, zadzieranie nosa" }
+            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" }
           }
         },
         {
@@ -239,10 +235,8 @@
             "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
             "GOAL": { "def": "the aim you want to reach; a point scored in sport", "pl": "cel, bramka" },
             "LOAN": { "def": "money or an item lent to someone to be given back", "pl": "pożyczka" },
-            "LOGS": { "def": "pieces of cut tree trunk; written records", "pl": "kłody; dzienniki" },
             "LONG": { "def": "great in length or time", "pl": "długi" },
-            "SLANG": { "def": "very informal words used by a particular group", "pl": "slang" },
-            "GALLON": { "def": "a unit of liquid volume, about 4.5 litres in the UK", "pl": "galon" }
+            "SLANG": { "def": "very informal words used by a particular group", "pl": "slang" }
           }
         },
         {
@@ -272,7 +266,6 @@
             "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
             "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
             "SLED": { "def": "A small vehicle for sliding on snow.", "pl": "sanki" },
-            "READS": { "def": "Looks at words and understands them.", "pl": "czyta" },
             "ADD": { "def": "to put one thing with another", "pl": "dodać, dodawać" },
             "DAD": { "def": "father (informal)", "pl": "tata" },
             "DEAD": { "def": "no longer alive", "pl": "martwy" }
@@ -346,9 +339,9 @@
             "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
             "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
-            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
-            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
-            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" }
+            "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" }
           }
         },
         {
@@ -399,14 +392,11 @@
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "SUN": { "def": "the bright star that gives us light and heat", "pl": "słońce" },
             "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
-            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
             "SURE": { "def": "certain; confident", "pl": "pewny" },
             "USER": { "def": "a person who uses something", "pl": "użytkownik" },
             "REINS": { "def": "Long straps used to guide a horse.", "pl": "wodze, lejce" },
             "RESIN": { "def": "A sticky liquid from some trees, like pine. It goes hard when it dries.", "pl": "żywica" },
             "RINSE": { "def": "To wash something quickly with clean water.", "pl": "opłukać, przepłukać" },
-            "SIREN": { "def": "A machine that makes a loud warning sound.", "pl": "syrena" },
-            "RUIN": { "def": "to damage something so badly it is useless; the broken remains of a building", "pl": "zrujnować; ruina" },
             "ISSUE": { "def": "a subject or problem; one copy of a magazine", "pl": "problem, kwestia; numer" }
           }
         }
@@ -419,24 +409,22 @@
       "pages": [
         {
           "wheel": "YNOSEMK",
-          "text": "The white tent on the green is for Mr Finn, who turns eighty tomorrow. His daughter Anna works with {MONKEYS} at a zoo far away, and she posted a present. Everyone on the island gave {MONEY} for the party and kept it a secret. The back deck smelled a little {SMOKY}, like burnt sugar and ginger. No {SMOKE} came from Mr Finn's chimney, because he was already in bed.",
+          "text": "The white tent on the green is for Mr Finn, who turns eighty tomorrow. His daughter Anna works with {MONKEYS} at a zoo far away, and she posted a present. Everyone on the island gave {MONEY} for the party and kept it a secret. The back deck smelled of burnt sugar and ginger, and little Mia, who is very {NOSEY}, wanted to know why. No {SMOKE} came from Mr Finn's chimney, because he was already in bed.",
           "words": {
             "MONKEYS": { "type": "noun", "def": "An animal with a long tail that lives in trees, often in groups.", "ex": "We watched the monkeys play in the park.", "pl": "małpy" },
             "MONEY": { "type": "noun", "def": "Coins and notes that people use to buy things.", "ex": "She saved money for a new bike.", "pl": "pieniądze" },
-            "SMOKY": { "type": "adjective", "def": "Having the smell or look of smoke.", "ex": "The room was smoky after the fire.", "pl": "dymny, pachnący dymem" },
+            "NOSEY": { "type": "adjective", "def": "Always wanting to know about other people and their business.", "ex": "The nosey boy looked into every bag.", "pl": "wścibski, ciekawski" },
             "SMOKE": { "type": "noun", "def": "The grey or white cloud that comes from a fire.", "ex": "Smoke rose from the old chimney.", "pl": "dym" }
           },
-          "bonus": { "word": "NOSE", "line": "Mia said her nose found a ginger smell near the galley door.", "type": "noun", "def": "The part of your face that you use to smell and breathe.", "ex": "She touched her cold nose with one finger.", "pl": "nos" },
+          "bonus": { "word": "SOME", "line": "Mia said she smelled some ginger near the galley door.", "type": "determiner", "def": "A number or an amount of something.", "ex": "I put some sugar in my tea.", "pl": "trochę, kilka" },
           "extras": {
             "MEN": { "def": "More than one man.", "pl": "mężczyźni" },
             "ONE": { "def": "The number 1.", "pl": "jeden" },
             "SON": { "def": "A person's male child.", "pl": "syn" },
             "YES": { "def": "A word you use to agree.", "pl": "tak" },
-            "SOME": { "def": "A number or amount of something.", "pl": "trochę, kilka" },
             "KEY": { "def": "a metal tool for opening a lock; most important", "pl": "klucz; kluczowy" },
             "SKY": { "def": "the space above the earth where the clouds are", "pl": "niebo" },
-            "MONK": { "def": "a man who lives in a religious community", "pl": "mnich" },
-            "MONKEY": { "def": "an animal with a long tail that climbs trees", "pl": "małpa" }
+            "MONK": { "def": "a man who lives in a religious community", "pl": "mnich" }
           }
         },
         {
@@ -464,12 +452,9 @@
             "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
             "SUIT": { "def": "A jacket and trousers or a skirt made from the same cloth.", "pl": "garnitur, kostium" },
             "TILE": { "def": "A flat piece of baked clay used to cover a roof or floor.", "pl": "dachówka, kafelek" },
-            "TILES": { "def": "Flat pieces of baked clay that cover a roof or a floor.", "pl": "dachówki, płytki" },
             "GET": { "def": "To receive or obtain something.", "pl": "dostać, otrzymać" },
             "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
-            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" },
-            "LEGS": { "def": "The parts of the body you walk on.", "pl": "nogi" },
-            "LIES": { "def": "Things that are not true.", "pl": "kłamstwa" }
+            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" }
           }
         },
         {
@@ -485,7 +470,6 @@
           "extras": {
             "HEN": { "def": "A female chicken.", "pl": "kura" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
-            "NEW": { "def": "Not old.", "pl": "nowy" },
             "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
             "NOW": { "def": "At this time.", "pl": "teraz" },
             "ONE": { "def": "The number 1.", "pl": "jeden" },
@@ -497,7 +481,6 @@
             "HERO": { "def": "a brave person who helps others", "pl": "bohater" },
             "WORE": { "def": "Past tense of wear.", "pl": "nosił, miał na sobie" },
             "WORN": { "def": "Damaged or thin because it has been used a lot.", "pl": "zniszczony, wytarty" },
-            "OWNER": { "def": "A person who has something that belongs to them.", "pl": "właściciel" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
             "HOW": { "def": "in what way or to what degree", "pl": "jak" },
             "WHO": { "def": "which person or people", "pl": "kto" },

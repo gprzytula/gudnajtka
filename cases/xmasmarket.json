@@ -347,10 +347,6 @@
               "def": "To relax; the time you relax.",
               "pl": "odpoczywać; odpoczynek"
             },
-            "RISE": {
-              "def": "To go up.",
-              "pl": "wznosić się, rosnąć"
-            },
             "SENT": {
               "def": "past of send: made something go to a person",
               "pl": "wysłał, wysłała"
@@ -375,10 +371,6 @@
               "def": "Long straps held in the hands to guide a horse.",
               "pl": "lejce"
             },
-            "RENTS": {
-              "def": "pays money to use a shop, house or room that belongs to someone else",
-              "pl": "wynajmuje"
-            },
             "RESIN": {
               "def": "A sticky liquid from some trees, like pine. It goes hard when it dries.",
               "pl": "żywica"
@@ -402,13 +394,13 @@
       "pages": [
         {
           "wheel": "RWEISRT",
-          "text": "That morning I wrote down everyone who knew about my grandmother's cutter, because it was precious to me. Ludo, Olive, Bertie and Nadia all knew how precious it was. A newspaper {WRITER} came last week and took a photo of my stall. Olive, who {WRITES} the choir list, had seen the cutter on its hook many times. Ludo's {WRIST} was sore from carrying crates. Still, I did not feel any {WISER}, any more clever, than before.",
+          "text": "That morning I wrote down everyone who knew about my grandmother's cutter, because it was precious to me. Ludo, Olive, Bertie and Nadia all knew how precious it was. A newspaper reporter came last week and took a photo of my stall. Olive, who {WRITES} the choir list, had seen the cutter on its hook many times. Ludo's {WRIST} was sore from carrying crates, and his arms began to {TIRE}. Still, I did not feel any {WISER}, any more clever, than before.",
           "words": {
-            "WRITER": {
-              "type": "noun",
-              "def": "a person whose job is to write for a newspaper, magazine or book",
-              "ex": "The writer asked me three questions about the market.",
-              "pl": "dziennikarz, pisarz"
+            "TIRE": {
+              "type": "verb",
+              "def": "To become tired.",
+              "ex": "Grandpa began to tire on the long walk.",
+              "pl": "męczyć się, nużyć się"
             },
             "WRITES": {
               "type": "verb",
@@ -482,10 +474,6 @@
               "def": "one level in a set of layers",
               "pl": "poziom, piętro"
             },
-            "TIRE": {
-              "def": "To become sleepy or without energy.",
-              "pl": "męczyć się, zmęczyć"
-            },
             "WEST": {
               "def": "the direction where the sun goes down",
               "pl": "zachód"
@@ -494,10 +482,6 @@
               "def": "A long thin piece of metal, like a string.",
               "pl": "drut"
             },
-            "WISE": {
-              "def": "having good judgement from knowledge and experience",
-              "pl": "mądry"
-            },
             "RITES": {
               "def": "Special actions that people do at a certain time, often for old customs.",
               "pl": "obrzędy, rytuały"
@@ -505,14 +489,6 @@
             "TRIES": {
               "def": "Makes an effort to do something.",
               "pl": "próbuje, stara się"
-            },
-            "WRITE": {
-              "def": "To put words on paper with a pen or pencil.",
-              "pl": "pisać, napisać"
-            },
-            "WRITERS": {
-              "def": "people who write books, stories or articles",
-              "pl": "pisarze"
             },
             "ITS": {
               "def": "Belonging to a thing or an animal.",
@@ -578,10 +554,6 @@
               "def": "The back part of the foot or of a shoe.",
               "pl": "pięta, obcas"
             },
-            "HELP": {
-              "def": "to make things easier for someone",
-              "pl": "pomagać"
-            },
             "HERE": {
               "def": "In or to this place.",
               "pl": "tutaj"
@@ -589,22 +561,6 @@
             "PEER": {
               "def": "to look closely, often with difficulty; a person of the same age",
               "pl": "wpatrywać się; rówieśnik"
-            },
-            "REEL": {
-              "def": "a round holder for thread or film; to stagger",
-              "pl": "szpula; zataczać się"
-            },
-            "HEELS": {
-              "def": "the back part of a shoe or boot, under the foot",
-              "pl": "obcas, pięta"
-            },
-            "PEELS": {
-              "def": "takes the skin off fruit",
-              "pl": "obiera"
-            },
-            "PEERS": {
-              "def": "people of the same age or rank; (verb) looks closely",
-              "pl": "rówieśnicy, przygląda się"
             },
             "SHEER": {
               "def": "Complete; nothing but (used to stress how strong something is).",
@@ -617,10 +573,6 @@
             "SPREE": {
               "def": "a short time when you do a lot of one activity",
               "pl": "szał (np. zakupów, pieczenia)"
-            },
-            "HELPERS": {
-              "def": "people who help with a job or an event",
-              "pl": "pomocnicy"
             },
             "EEL": {
               "def": "A long thin fish like a snake.",
@@ -734,17 +686,17 @@
               "def": "The large area of salt water.",
               "pl": "morze"
             },
-            "SET": {
-              "def": "To put something in a place.",
-              "pl": "położyć, ustawić"
+            "ACRE": {
+              "def": "a unit of land area, about 0.4 hectares",
+              "pl": "akr"
             },
-            "TAP": {
-              "def": "to hit lightly; also a water tap",
-              "pl": "stuknąć, kran"
+            "CARE": {
+              "def": "to feel concern about someone; looking after someone",
+              "pl": "troska, troszczyć się"
             },
-            "TEA": {
-              "def": "A hot drink made from leaves.",
-              "pl": "herbata"
+            "CART": {
+              "def": "a simple open vehicle with two wheels, pulled or pushed by hand",
+              "pl": "wózek, taczka, fura"
             }
           }
         }
@@ -861,10 +813,6 @@
               "def": "A hot drink made from leaves.",
               "pl": "herbata"
             },
-            "THE": {
-              "def": "A word used before a noun that is known.",
-              "pl": "rodzajnik określony (w polskim brak odpowiednika)"
-            },
             "ACHE": {
               "def": "a continuous pain in part of the body",
               "pl": "ból"
@@ -872,6 +820,10 @@
             "CAPE": {
               "def": "A loose coat with no sleeves, worn over the shoulders.",
               "pl": "peleryna"
+            },
+            "CASE": {
+              "def": "a box or container for holding things",
+              "pl": "pudełko, walizka"
             }
           }
         },
@@ -949,10 +901,6 @@
               "def": "Not being used or not doing anything.",
               "pl": "bezczynny, nieużywany"
             },
-            "LIVE": {
-              "def": "to be alive; living",
-              "pl": "żyć; żywy"
-            },
             "REED": {
               "def": "a tall grass that grows in water",
               "pl": "trzcina"
@@ -964,14 +912,6 @@
             "RIDE": {
               "def": "To sit on a horse or bike and travel.",
               "pl": "jechać (konno, rowerem)"
-            },
-            "VEIL": {
-              "def": "a thin cloth covering the face or head",
-              "pl": "welon, zasłona"
-            },
-            "DIVER": {
-              "def": "A person who swims deep under water.",
-              "pl": "nurek"
             },
             "DRIVE": {
               "def": "To control a car, van or other vehicle and move it along.",
@@ -1104,10 +1044,6 @@
             "DREW": {
               "def": "made a picture with a pen or pencil",
               "pl": "narysował, rysował"
-            },
-            "LACE": {
-              "def": "thin cloth with patterns of holes",
-              "pl": "koronka"
             }
           }
         }
@@ -1304,10 +1240,6 @@
               "def": "of the sex that does not have babies",
               "pl": "męski, samiec"
             },
-            "MALL": {
-              "def": "A large building with many shops.",
-              "pl": "centrum handlowe"
-            },
             "MARE": {
               "def": "A female horse.",
               "pl": "klacz"
@@ -1343,18 +1275,6 @@
             "LASER": {
               "def": "a thin, very bright beam of light used to point at things",
               "pl": "laser"
-            },
-            "MALES": {
-              "def": "animals or people of the sex that cannot have babies",
-              "pl": "samce, samce (płci męskiej)"
-            },
-            "MEALS": {
-              "def": "the times of day when you eat, or the food eaten at those times",
-              "pl": "posiłki"
-            },
-            "REALM": {
-              "def": "A special place or world of its own.",
-              "pl": "świat, królestwo"
             }
           }
         },
@@ -1503,10 +1423,6 @@
               "def": "The colour of blood.",
               "pl": "czerwony"
             },
-            "TIE": {
-              "def": "A strip of cloth worn round the neck; to fasten with a knot.",
-              "pl": "krawat; wiązać"
-            },
             "DIET": {
               "def": "the food a person usually eats",
               "pl": "dieta, sposób odżywiania"
@@ -1526,14 +1442,6 @@
             "TIER": {
               "def": "one level in a set of layers",
               "pl": "poziom, piętro"
-            },
-            "TIRE": {
-              "def": "To become sleepy or without energy.",
-              "pl": "męczyć się, zmęczyć"
-            },
-            "RIDER": {
-              "def": "A person who rides a horse or bike.",
-              "pl": "jeździec, rowerzysta"
             },
             "TRIED": {
               "def": "made an effort to do something, or tested whether something works",
@@ -1734,10 +1642,6 @@
             "SOLE": {
               "def": "The bottom of a shoe; only.",
               "pl": "podeszwa; jedyny"
-            },
-            "TOES": {
-              "def": "More than one toe.",
-              "pl": "palce u nóg"
             }
           }
         }

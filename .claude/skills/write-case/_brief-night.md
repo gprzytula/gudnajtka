@@ -8,7 +8,7 @@ Gudnajtka is a calm bedtime word-wheel mystery for a Polish adult who reads plai
 3. Run `node tools/wordkit.mjs lint drafts/<id> <N>`. Fix every ERROR (use Edit) and re-run until it prints 0 errors. Warnings about present tense: page texts and bonus lines are past tense (the intro and cliffhanger are present); fix them unless the word is inside quoted speech. "bonus != planned" means you deviated from wheels.json: avoid that, but say so in the report.
 
 Rules in short (the printed WRITING-CASES.md wins):
-- Use exactly the planned wheel, 4 blanks and bonus of each of your 3 pages, and state every clue fact the night plan gives. Leave `extras` empty.
+- Use exactly the planned wheel, 4 blanks and bonus of each of your 3 pages, and state every clue fact the night plan gives. Leave `extras` empty. Do not put a relative of a blank or the bonus word in the text as another listed word (no HELP next to HELPS): if the plan holds such a pair, swap one from its `alt` list.
 - Each blank appears exactly once in its page text as `{WORD}` (uppercase). Do not use a blank word, or the bonus word, anywhere else in that page text. The bonus word must be in the bonus `line`.
 - Intro 80-120 words, second person, present tense, calm, ends settled. Cliffhanger one short gentle sentence, new information (not a repeat of a page).
 - Page text 3-6 short sentences, past tense. **Each blank must be guessable from its own sentence**: cause and effect, its meaning said in the sentence, a strong fixed pair ("the bus {DRIVER}"), a contrast. No filler sentences that only hold a blank. See the anchor table in `.claude/skills/fix-case/_brief-rewrite.md`. Bonus `line`: one short past-tense sentence with a small clue.

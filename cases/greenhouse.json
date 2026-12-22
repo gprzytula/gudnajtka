@@ -42,9 +42,7 @@
             "CHAT": { "def": "to talk in a friendly, informal way", "pl": "gawędzić, pogadać" },
             "RASH": { "def": "done too quickly without thinking", "pl": "pochopny" },
             "SCAR": { "def": "a mark left on the skin after a wound heals", "pl": "blizna" },
-            "STAR": { "def": "A bright light in the night sky.", "pl": "gwiazda" },
-            "CHATS": { "def": "friendly, informal talks", "pl": "pogawędki, rozmowy" },
-            "CHARTS": { "def": "drawings that show information as pictures or graphs", "pl": "wykresy" }
+            "STAR": { "def": "A bright light in the night sky.", "pl": "gwiazda" }
           }
         },
         {
@@ -75,9 +73,7 @@
             "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
             "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
             "LEAN": { "def": "to bend or tilt the body to one side", "pl": "pochylać się, chudy" },
-            "LEND": { "def": "to give something to someone for a short time", "pl": "pożyczać" },
-            "LINE": { "def": "A long thin mark, or a row of people or things.", "pl": "linia, rząd" },
-            "NAIL": { "def": "a small pointed piece of metal; the hard part at the end of a finger", "pl": "gwóźdź, paznokieć" }
+            "LEND": { "def": "to give something to someone for a short time", "pl": "pożyczać" }
           }
         },
         {
@@ -91,7 +87,6 @@
           },
           "bonus": { "word": "STIR", "line": "Nothing seemed to stir, except the cold air from the corner window.", "type": "verb", "def": "To move a little, or to make something move a little.", "ex": "The wind stirred the leaves on the path.", "pl": "poruszyć się, drgnąć" },
           "extras": {
-            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
             "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
@@ -99,9 +94,8 @@
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
             "STAR": { "def": "A bright light in the night sky.", "pl": "gwiazda" },
             "TARTS": { "def": "small pastries with fruit or jam", "pl": "tarty, babeczki" },
-            "TRAITS": { "def": "features of someone's character", "pl": "cechy" },
             "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
-            "AIRS": { "def": "A proud way of behaving, to seem more important than you are.", "pl": "wyniosłe maniery, zadzieranie nosa" }
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" }
           }
         }
       ]
@@ -172,9 +166,9 @@
             "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
             "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
-            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
-            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
-            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" }
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" }
           }
         },
         {
@@ -198,14 +192,9 @@
             "HIGH": { "def": "far above the ground", "pl": "wysoki" },
             "SIGH": { "def": "to breathe out slowly, showing tiredness or sadness", "pl": "westchnąć" },
             "THIS": { "def": "the one here", "pl": "ten, ta, to" },
-            "EIGHT": { "def": "The number after seven.", "pl": "osiem, ósma" },
-            "THIGH": { "def": "the top part of your leg above the knee", "pl": "udo" },
             "HEIGHT": { "def": "how tall something is", "pl": "wysokość, wzrost" },
-            "HEIGHTS": { "def": "high places", "pl": "wysokości" },
-            "HIGHEST": { "def": "the most high", "pl": "najwyższy" },
             "GET": { "def": "To receive or obtain something.", "pl": "dostać, otrzymać" },
-            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
-            "TIES": { "def": "Fastens things with a knot; strips of cloth worn round the neck.", "pl": "wiąże; krawaty" }
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" }
           }
         }
       ]
@@ -224,7 +213,7 @@
             "BRING": { "type": "verb", "def": "To carry something to the place where someone is.", "ex": "Please bring your book to class tomorrow.", "pl": "przynieść, przynosić" },
             "GRAIN": { "type": "noun", "def": "A small seed from plants such as wheat or oats, used as food.", "ex": "Oats are a healthy grain for breakfast.", "pl": "ziarno, zboże" }
           },
-          "bonus": { "word": "BARK", "line": "Thin bark chips from the orchid lay in a line across the floor.", "type": "noun", "def": "The hard outer skin of a tree or plant stem.", "ex": "The old oak had thick, rough bark.", "pl": "kora" },
+          "bonus": { "word": "BAKING", "line": "Thin chips from the orchid pot lay in a line across the floor, and the smell of baking drifted in from the cafe.", "type": "noun", "def": "Cooking bread or cakes in an oven.", "ex": "The smell of baking filled the kitchen.", "pl": "pieczenie" },
           "extras": {
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "BAG": { "def": "a soft container for carrying things", "pl": "torba, torebka" },
@@ -276,9 +265,7 @@
             "START": { "def": "To begin something.", "pl": "zacząć, rozpocząć" },
             "TARTS": { "def": "small pastries with fruit or jam", "pl": "tarty, babeczki" },
             "TRAIT": { "def": "A quality that is part of someone's character.", "pl": "cecha (charakteru)" },
-            "ARTIST": { "def": "A person who makes paintings, drawings or other art.", "pl": "artysta, malarz" },
-            "TRAINS": { "def": "Long vehicles that carry people on railway lines.", "pl": "pociągi" },
-            "TRAITS": { "def": "features of someone's character", "pl": "cechy" }
+            "ARTIST": { "def": "A person who makes paintings, drawings or other art.", "pl": "artysta, malarz" }
           }
         },
         {
@@ -301,8 +288,7 @@
             "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
             "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
             "PRIME": { "def": "Most important; first in importance.", "pl": "główny, najważniejszy" },
-            "SPIRE": { "def": "The tall pointed top of a church tower.", "pl": "iglica, strzelista wieża" },
-            "PIERS": { "def": "Long structures built out over the water where boats can stop.", "pl": "mola, pomosty" }
+            "SPIRE": { "def": "The tall pointed top of a church tower.", "pl": "iglica, strzelista wieża" }
           }
         }
       ]
@@ -334,7 +320,6 @@
             "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
-            "AGED": { "def": "Very old.", "pl": "leciwy, bardzo stary" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
             "DEER": { "def": "A large wild animal with antlers.", "pl": "jeleń, sarna" },
@@ -365,7 +350,6 @@
             "MAD": { "def": "very angry; crazy", "pl": "wściekły, szalony" },
             "RED": { "def": "The colour of blood.", "pl": "czerwony" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
-            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
             "DEER": { "def": "A large wild animal with antlers.", "pl": "jeleń, sarna" },
             "LAME": { "def": "unable to walk well; weak or poor", "pl": "kulawy, słaby" },
@@ -403,11 +387,8 @@
             "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
             "SENT": { "def": "Past tense of send: made something go to someone.", "pl": "wysłał, wysłała" },
             "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
-            "TOES": { "def": "More than one toe.", "pl": "palce u nóg" },
             "STONE": { "def": "A small piece of rock.", "pl": "kamień" },
             "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
-            "TIES": { "def": "Fastens things with a knot; strips of cloth worn round the neck.", "pl": "wiąże; krawaty" },
-            "NOTES": { "def": "Single musical sounds; also short written records.", "pl": "nuty, dźwięki; notatki" },
             "ONSET": { "def": "The beginning of something, usually something unpleasant.", "pl": "początek, nadejście" }
           }
         }
@@ -437,14 +418,11 @@
             "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
             "LIP": { "def": "one of the two soft parts around your mouth", "pl": "warga" },
             "PAY": { "def": "To give money for something.", "pl": "płacić" },
-            "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SAY": { "def": "To speak words.", "pl": "mówić, powiedzieć" },
             "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
             "DIAL": { "def": "the round part of a clock or phone that you turn or press", "pl": "tarcza, pokrętło" },
             "LADY": { "def": "a polite word for a woman", "pl": "pani, dama" },
             "LAID": { "def": "Put something down carefully on a surface. It is the past of lay.", "pl": "położyć, położony" },
-            "LIDS": { "def": "covers for the tops of pots or boxes", "pl": "pokrywki" },
-            "LIPS": { "def": "plural of lip", "pl": "wargi" },
             "PAID": { "def": "gave money for something; past of pay", "pl": "zapłacił" },
             "PAIL": { "def": "a bucket", "pl": "wiadro" },
             "PLAY": { "def": "To take part in a game or have fun.", "pl": "bawić się, grać" },

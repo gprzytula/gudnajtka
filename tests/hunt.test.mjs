@@ -114,3 +114,22 @@ test('hunt state round-trips; bad cur is dropped; done is capped', () => {
   assert.equal(store.sanitise({ v: 4, hunt: { cur: null, done: many } }).hunt.done.length, 600);
   assert.deepEqual(store.sanitise({ v: 4, hunt: 7 }).hunt, { cur: null, done: [] });
 });
+
+import { pageRelative, huntRelative } from '../js/hunt.js';
+
+test('pageRelative: variation of a blank, bonus, extra, else miss', () => {
+  const page = { text: 'A {HELP} and {STONE}.', wheel: 'HELPSTO', words: {}, bonus: { word: 'PLOT', line: 'x' }, extras: { LEST: {} } };
+  assert.deepEqual(pageRelative('HELPS', page, new Set()), { kind: 'blank', word: 'HELP' });
+  assert.equal(pageRelative('HELPS', page, new Set(['HELP'])).kind, 'miss');
+  assert.deepEqual(pageRelative('PLOTS', page, new Set()), { kind: 'bonus', word: 'PLOT' });
+  assert.deepEqual(pageRelative('LESTS', page, new Set()), { kind: 'extra', word: 'LEST' });
+  assert.equal(pageRelative('ZZZ', page, new Set()).kind, 'miss');
+});
+
+test('huntRelative: variation of a target, else of another pool word', () => {
+  const page = { text: '{HELP} {STONE} {PLOT} {LEST}', wheel: 'HELPSTO', words: {}, bonus: { word: 'MOON', line: 'x' }, extras: { TOP: {} } };
+  assert.deepEqual(huntRelative('HELPS', { found: [] }, page), { kind: 'target', word: 'HELP' });
+  assert.equal(huntRelative('HELPS', { found: ['HELP'] }, page).kind, 'also');
+  assert.equal(huntRelative('ZZZZ', { found: [] }, page).kind, 'miss');
+  assert.equal(huntRelative('TOPS', { found: [] }, page).kind, 'also');
+});

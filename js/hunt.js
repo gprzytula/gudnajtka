@@ -1,6 +1,7 @@
 // Word hunt: guess the words of one logbook page from its wheel alone (pure, no DOM).
 import { ECONOMY } from './economy.js';
 import { usedLetters } from './letters.js';
+import { sameFamily } from './family.js';
 
 const KIND_RANK = { blank: 0, bonus: 1, extra: 2 };
 
@@ -74,6 +75,32 @@ export function check(word, hunt, page) {
   const t = targets(page);
   if (t.includes(w)) return found.includes(w) ? 'miss' : 'target';
   return pool(page)[w] && w.length >= 3 ? 'also' : 'miss';
+}
+
+/** Typed word with no exact match on a page: the listed word it is a variation of.
+ *  { kind: 'blank'|'bonus'|'extra'|'miss', word }; found = Set or array of found words. */
+export function pageRelative(word, page, found) {
+  const w = String(word).toUpperCase();
+  const f = found instanceof Set ? found : new Set(found || []);
+  const blanks = [...String(page.text || '').matchAll(/\{(\w+)\}/g)].map(m => m[1].toUpperCase());
+  const b = blanks.find(x => !f.has(x) && sameFamily(w, x));
+  if (b) return { kind: 'blank', word: b };
+  const bonus = page.bonus && page.bonus.word ? String(page.bonus.word).toUpperCase() : '';
+  if (bonus && !f.has(bonus) && sameFamily(w, bonus)) return { kind: 'bonus', word: bonus };
+  const ex = Object.keys(page.extras || {}).find(x => sameFamily(w, x.toUpperCase()));
+  if (ex) return { kind: 'extra', word: ex };
+  return { kind: 'miss', word: w };
+}
+
+/** Hunt, no exact match: 'target' = variation of an unfound target, 'also' = of another pool word. */
+export function huntRelative(word, cur, page) {
+  const w = String(word).toUpperCase();
+  const found = (cur && cur.found) || [];
+  const t = targets(page).find(x => !found.includes(x) && sameFamily(w, x));
+  if (t) return { kind: 'target', word: t };
+  const a = Object.keys(pool(page)).find(x => x.length >= 3 && sameFamily(w, x));
+  if (a) return { kind: 'also', word: a };
+  return { kind: 'miss', word: w };
 }
 
 export function reward(helped) {

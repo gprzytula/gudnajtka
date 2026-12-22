@@ -4,7 +4,7 @@ The rules for every case: story, language, words, wheels and review. A case is o
 
 - **Schema:** `DESIGN.md`, section "Case file format". For a full example, read the first ~80 lines of `cases/bookshop.json`.
 - **Workflow:** the `write-case` skill (`.claude/skills/write-case/SKILL.md`) plans, writes in parallel, assembles and checks.
-- **Tools:** `tools/wordkit.mjs` (`plan`, `story`, `clash`, `names`, `assemble`, `extras`, `rare`, `spell`, `anchors`) and `tools/check-cases.mjs`.
+- **Tools:** `tools/wordkit.mjs` (`plan`, `story`, `clash`, `names`, `assemble`, `extras`, `families`, `rare`, `spell`, `anchors`) and `tools/check-cases.mjs`.
 
 ## Story rules
 
@@ -29,9 +29,10 @@ Every case has a picture (`cases/<id>.plate.json`) and a caption on each night (
 - Pick a 7-letter word or a letter set with many anagrams and sub-words (for example LANTERN gives ALERT, LEARNT, LATER, LEARN). One blank should use the whole wheel (night 2: the longest blank is 6 letters).
 - Blanks: 4 per page, all different within the case. Letters can be reused only as the wheel allows (a letter used twice in the word needs it twice on the wheel).
 - Bonus: 1 per page, 4+ letters, spellable from the wheel, not a blank. It carries a clue line.
-- Extras: 3-20 common words per page (3-letter words included) that can be spelled from the wheel and are not blanks or the bonus. Required: short `def` and `pl`; `type` and `ex` are optional (the Lexicon shows them if present). `tools/wordkit.mjs extras` fills them from the shared `tools/dict.json`. List every common word the wheel allows, so players are not rejected for valid words.
+- Extras: 3-20 common words per page (3-letter words included) that can be spelled from the wheel and are not blanks or the bonus. Required: short `def` and `pl`; `type` and `ex` are optional (the Lexicon shows them if present). `tools/wordkit.mjs extras` fills them from the shared `tools/dict.json`. List every common word the wheel allows, so players are not rejected for valid words, except relatives of a listed word (one family per page; `wordkit families <case.json> --write` removes them and keeps the base form). Aim for at least 8 listed words of 4+ letters per page (the word hunt needs them; the checker warns below that).
 - British spelling. `def` in simple B1 English (short, no harder words than the word being defined). `ex` is one natural sentence. `type` is noun, verb, adjective, adverb...
 - Polish (`pl`): accurate, with diacritics, the sense used in the sentence. Give two short options with a comma when helpful. Flag any doubtful translation for a native speaker.
+- **One word family per page.** No page may list two words of the same family: not HELP and HELPS, not WRITE, WRITES and WRITER, not NEAR and NEAREST, SMOKE and SMOKY, TAKE and TAKEN (core, bonus and extras together; the app counts a typed relative as the listed word, so such pairs are no fun to guess). Different words that only look alike are fine (FLOW and FLOWER, EAR and EARN). Vowel-changed pasts (EAT/ATE, TAKE/TOOK) are separate words. The rules are in `js/family.js` (`sameFamily`, with an `OWN_WORDS` list for look-alikes); `wordkit lint` and the checker fail on a pair, and `wordkit plan` avoids them. Plain page text may contain a relative of a blank ("still dances" next to {DANCER}); it only must not be on the wheel list.
 - A core or bonus word may come back only 10 or more cases later (in play order; the checker enforces it, and seeing an old word again works as review). Extras may repeat freely.
 
 ## Difficulty
@@ -45,7 +46,7 @@ node tools/check-cases.mjs                      # all cases in index.json
 node tools/check-cases.mjs path/to/draft.json   # a draft, cross-checked against the index cases
 ```
 
-Errors give a non-zero exit code, and CI runs the checker before deploying. It checks structure, spellability, blank counts and lengths, duplicates inside a case, rare story words and core words reused within 10 cases, and prints a per-case summary line. List rare words with `node tools/wordkit.mjs rare cases/<id>.json`. It cannot judge story quality, Polish or definitions: review those yourself.
+Errors give a non-zero exit code, and CI runs the checker before deploying. It checks structure, spellability, blank counts and lengths, word families on a page, duplicates inside a case, rare story words and core words reused within 10 cases, and prints a per-case summary line. List rare words with `node tools/wordkit.mjs rare cases/<id>.json`. It cannot judge story quality, Polish or definitions: review those yourself.
 
 ## Review checklist
 

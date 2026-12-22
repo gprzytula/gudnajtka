@@ -45,6 +45,7 @@ Progress is saved after every word, so closing the app mid-page is fine.
 - **Wheel**: 7 letters (6 on night 1).
 - **Blanks**: 4 per page, 4–7 letters each. At least one blank uses every wheel letter, except on night 2, where the longest blank is 6 letters.
 - **Bonus word**: 1 per page, 4+ letters. Finding it reveals an extra clue line.
+- **One word per family on a page**: no wheel lists both HELP and HELPS; a typed variation counts as the listed word (when there is no exact match, `js/family.js` `sameFamily` finds the relative: an unfound blank first, then the bonus, then an extra). Irregular past forms with a changed vowel (EAT/ATE, TAKE/TOOK) stay separate words.
 - **Extra words**: other common English words made from the wheel, 3 letters and up. They are accepted, earn a little ink, and go into the Lexicon. Each page lists its accepted extras in the case file (`extras`, 3 to 20 per page, with short definitions and Polish), so no large word list has to be downloaded or bundled.
 
 Difficulty over a case:
@@ -113,11 +114,10 @@ There are no level-ups, chests or random loot. The rewards are the story moving 
 
 Tap **Help** to open a bottom sheet. You choose a blank first, by tapping it in the text; with no blank chosen, the first open blank is used. The chosen blank is highlighted.
 
-**Clue strip:** between the page and the wheel, always in view. For the chosen blank it shows a one-tap "Show the meaning of the N-letter word · free" button; once used, it shows the word type, length and definition, plus the Polish translation if bought. The free Meaning never needs the Help sheet or scrolling. Meanings shown for other open words appear as lines under the page text.
+**Clue strip:** between the page and the wheel, always in view. For the chosen blank it always shows the length, word type and definition (no tap needed), plus the Polish translation if bought. Meanings of the other open words are always shown as lines under the page text; tapping a line chooses that word, like tapping its blank. Meanings never count as help and are never saved (old saves may carry an `m` hint field, which is ignored).
 
 | Help | Cost | What it does |
 |---|---|---|
-| Meaning | **Free** | Shows the word type, length and definition (the current hint). Free because learning is the point. |
 | Polish translation | 2 ◆ | Shows the Polish word. Often enough for non-native speakers. |
 | Reveal a letter | 3 ◆ | You tap one empty cell in the blank, and that letter is written in. |
 | Reveal the word | 8 ◆ | Fills the whole word and shows the card. Earns no ink for that word. |
@@ -193,6 +193,7 @@ js/economy.js         ECONOMY constants, earn/spend logic
 js/cosmetics.js       Ink shop catalogue, buy/equip rules, case-closed summary
 js/plate.js           case picture: validation, pieces earned (pure)
 js/letters.js         which wheel letters a word uses (pure)
+js/family.js          sameFamily(a, b): word variations (HELP/HELPS/HELPER) (pure)
 js/haiku.js           haiku shelf: table, buy, good-night pick (pure)
 js/store.js           localStorage save/load, migrations, backup parsing
 js/lexicon.js         Lexicon list and spaced-repetition review
@@ -446,8 +447,9 @@ There is **no clock**. The bedtime rules (section 1) forbid timers, so the "race
 
 - Top: "Word hunt", the counter "4 of 10 found", the ◆ balance, and a "Back" link to the title.
 - **Slots**: one row of empty cells per target word (like the logbook blanks, smaller). Tapping a slot chooses it (highlighted, same as choosing a blank). Found words are written in, letter by letter, in the equipped ink colour; bought letters show in the lighter ink.
-- **Clue strip** under the slots, as on a page: for the chosen slot, "Show the meaning of the N-letter word · free"; once used, word type, length and definition (plus Polish if bought).
+- **Clue strip** under the slots, as on a page: for the chosen slot, always the length, word type and definition (plus Polish if bought).
 - The **wheel** and the Clear · Shuffle · Enter · Help buttons, as on a page. The "Light the letters" setting works on the chosen slot.
+- A typed variation of an unfound target counts as that target; a variation of another listed word shows "Also a word" with the listed word.
 - A wrong word: the same gentle "miss" as on a page, no penalty.
 - Finding a target: the word writes into its slot, an ink drop floats to the counter, and the same **word card** opens (word, type, meaning, example, Polish, "★ new in your Lexicon").
 - **Finished**: when every slot is filled, the slots stay on screen, a line reads "All 10 found · +N ◆", and two buttons: "Another hunt" and "Back to the logbook". Nothing starts by itself.
@@ -457,7 +459,6 @@ There is **no clock**. The bedtime rules (section 1) forbid timers, so the "race
 
 | Help | Cost |
 |---|---|
-| Meaning | Free |
 | Polish translation | 2 ◆ (free while "Show Polish" is on) |
 | Reveal a letter | 3 ◆ (safety net: free once per hunt below 3 ◆) |
 | Reveal the word | 8 ◆, no ink for that word |
@@ -480,12 +481,12 @@ Found target words go into the **Lexicon** like page words (`case`, `night` from
 
 | File | Job |
 |---|---|
-| `js/hunt.js` (new, pure) | `pool(page)`, `targets(page, n)`, `eligible(cases, S)` (page keys), `pickNext(keys, S, rnd)`, `check(word, hunt, page)` → `target` / `also` / `miss`, `reward(helped)`. |
+| `js/hunt.js` (new, pure) | `pool(page)`, `targets(page, n)`, `eligible(cases, S)` (page keys), `pickNext(keys, S, rnd)`, `check(word, hunt, page)` → `target` / `also` / `miss`, `pageRelative(word, page, found)` and `huntRelative(word, cur, page)` (a typed variation of a listed word, via `family.js`), `reward(helped)`. |
 | `js/economy.js` | `ECONOMY.hunt = { target: 10, min: 8, word: 2, helped: 1, finish: 3 }`. |
 | `js/app.js` | Title button, `hunt` screen, reuse of wheel, clue strip, Help sheet and word card. |
 | `js/store.js` | v4 state (below). |
 | `tests/hunt.test.mjs` | Targets order and count, eligibility, check, rewards, v3 → v4 migration. |
-| `sw.js`, `pages.yml` | `js/hunt.js` in `CORE` (`js/` is already copied). |
+| `sw.js`, `pages.yml` | `js/hunt.js` and `js/family.js` in `CORE` (`js/` is already copied). |
 
 ### Saved data
 

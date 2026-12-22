@@ -37,7 +37,6 @@
             "GRAND": { "def": "Large and impressive.", "pl": "okazały, wspaniały" },
             "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
-            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "AND": { "def": "A word that joins two things.", "pl": "i, oraz" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
@@ -65,8 +64,6 @@
             "LIAR": { "def": "A person who tells lies.", "pl": "kłamca" },
             "LAIR": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "ORAL": { "def": "Spoken, not written.", "pl": "ustny" },
-            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
-            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
             "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "ALSO": { "def": "As well; too.", "pl": "także, też" },
@@ -87,7 +84,6 @@
             "MOOD": { "def": "The way you feel at a particular time.", "pl": "nastrój" },
             "MODE": { "def": "A way of doing something.", "pl": "tryb, sposób" },
             "RODE": { "def": "Past tense of ride.", "pl": "jechał (przeszły od ride)" },
-            "MOOR": { "def": "A wide area of high, wild land with few trees.", "pl": "wrzosowisko" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
             "RED": { "def": "The colour of blood.", "pl": "czerwony" },
             "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" }
@@ -111,8 +107,6 @@
           },
           "bonus": { "word": "PAIR", "line": "A pair of cups stood clean on the shelf, as if he had shared one last cup of tea with someone.", "type": "noun", "def": "Two things of the same kind that are used together.", "ex": "She bought a new pair of boots.", "pl": "para" },
           "extras": {
-            "PAIRS": { "def": "More than one pair.", "pl": "pary" },
-            "PIERS": { "def": "Long structures built out over the water where boats can stop.", "pl": "mola, pomosty" },
             "RAISE": { "def": "To lift something up.", "pl": "podnosić, unosić" },
             "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
             "REAP": { "def": "To cut and gather a crop.", "pl": "żąć, zbierać plony" },
@@ -154,8 +148,7 @@
             "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
-            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
-            "TREE": { "def": "A tall plant with a trunk and branches.", "pl": "drzewo" }
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" }
           }
         },
         {
@@ -271,12 +264,9 @@
           },
           "bonus": { "word": "LEDGE", "line": "On the window ledge lay a worn rubber and a freshly sharpened pencil, as if someone had stopped to tidy up.", "type": "noun", "def": "A narrow shelf or flat edge that sticks out.", "ex": "A pot of ivy stood on the window ledge.", "pl": "parapet, występ, półka" },
           "extras": {
-            "LEDGER": { "def": "A large book in which a business keeps its accounts.", "pl": "księga rachunkowa" },
             "SLEDGE": { "def": "A vehicle used for sliding over snow.", "pl": "sanie, sanki" },
             "GREED": { "def": "A strong wish for more money or things than you need.", "pl": "chciwość" },
-            "LEGS": { "def": "The parts of the body you walk on.", "pl": "nogi" },
             "SEED": { "def": "A small hard part of a plant from which a new plant grows.", "pl": "nasiono" },
-            "EDGE": { "def": "The outer line or border of something.", "pl": "krawędź, brzeg" },
             "GLEE": { "def": "A feeling of happy excitement.", "pl": "radość, uciecha" },
             "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
@@ -375,7 +365,6 @@
             "THERE": { "def": "In or to that place.", "pl": "tam" },
             "THREE": { "def": "The number after two.", "pl": "trzy" },
             "RESET": { "def": "To set something again, often to the start.", "pl": "zresetować, ustawić ponownie" },
-            "TREES": { "def": "Tall plants with a trunk and branches.", "pl": "drzewa" },
             "HERE": { "def": "In or to this place.", "pl": "tutaj" },
             "HEEL": { "def": "The back part of the foot or of a shoe.", "pl": "pięta, obcas" },
             "STEER": { "def": "To control the direction in which a boat or vehicle moves.", "pl": "sterować, kierować" },
@@ -460,8 +449,7 @@
             "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
             "MORE": { "def": "A larger amount.", "pl": "więcej" },
             "MOST": { "def": "The largest amount or number.", "pl": "najwięcej, większość" },
-            "SOME": { "def": "A number or amount of something.", "pl": "trochę, kilka" },
-            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" }
+            "SOME": { "def": "A number or amount of something.", "pl": "trochę, kilka" }
           }
         },
         {

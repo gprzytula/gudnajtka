@@ -99,17 +99,9 @@
               "def": "a man or boy; of the sex that does not give birth",
               "pl": "mężczyzna, samiec; męski"
             },
-            "MEAL": {
-              "def": "food eaten at one time, such as lunch",
-              "pl": "posiłek"
-            },
             "PALE": {
               "def": "Light in colour; without much colour.",
               "pl": "blady, jasny"
-            },
-            "PEAS": {
-              "def": "Small round green seeds that you can cook and eat.",
-              "pl": "groszek"
             },
             "PLEA": {
               "def": "a strong, urgent request",
@@ -135,21 +127,9 @@
               "def": "A short moment when you forget something or make a small mistake.",
               "pl": "chwilowe zapomnienie, luka w pamięci"
             },
-            "PLEAS": {
-              "def": "Strong, sad requests for help.",
-              "pl": "błagania, prośby"
-            },
             "SLAM": {
               "def": "a loud sound made when a door shuts hard",
               "pl": "trzaśnięcie, huk"
-            },
-            "MALES": {
-              "def": "animals or people of the sex that cannot have babies",
-              "pl": "samce, samce (płci męskiej)"
-            },
-            "LAMP": {
-              "def": "a light that uses electricity, oil or gas",
-              "pl": "lampa"
             }
           }
         },
@@ -227,10 +207,6 @@
               "def": "A tall pole that holds the sails on a boat.",
               "pl": "maszt"
             },
-            "MEAT": {
-              "def": "The flesh of animals that people eat.",
-              "pl": "mięso"
-            },
             "MESS": {
               "def": "a dirty or untidy state",
               "pl": "bałagan"
@@ -239,18 +215,6 @@
               "def": "Not different.",
               "pl": "ten sam, taki sam"
             },
-            "SEAM": {
-              "def": "the line where two pieces of cloth or paper are joined",
-              "pl": "szew"
-            },
-            "SEAT": {
-              "def": "Something you sit on.",
-              "pl": "siedzenie, miejsce"
-            },
-            "SETS": {
-              "def": "A group of things that are used together.",
-              "pl": "zestawy, komplety"
-            },
             "STEM": {
               "def": "The long part of a plant that holds the flowers.",
               "pl": "łodyga"
@@ -258,10 +222,6 @@
             "TEAM": {
               "def": "A group of people who play or work together.",
               "pl": "drużyna, zespół"
-            },
-            "STEAM": {
-              "def": "The hot white cloud that rises from hot water.",
-              "pl": "para (wodna)"
             },
             "ATE": {
               "def": "Past tense of eat.",
@@ -390,18 +350,6 @@
               "def": "A long thin stick or bar.",
               "pl": "pręt, kij"
             },
-            "CODE": {
-              "def": "A secret way of writing.",
-              "pl": "szyfr, kod"
-            },
-            "CORD": {
-              "def": "a long thin rope or string",
-              "pl": "sznur, przewód"
-            },
-            "CORE": {
-              "def": "the centre part of something, such as an apple",
-              "pl": "rdzeń, sedno"
-            },
             "DOSE": {
               "def": "A measured amount of medicine.",
               "pl": "dawka"
@@ -418,10 +366,6 @@
               "def": "Painful.",
               "pl": "obolały, bolesny"
             },
-            "CROSS": {
-              "def": "to go from one side of a space to the other",
-              "pl": "przejść, przeciąć"
-            },
             "DECOR": {
               "def": "the style of decoration in a room",
               "pl": "wystrój, dekoracja"
@@ -430,14 +374,6 @@
               "def": "A piece of clothing for a woman or girl, in one piece.",
               "pl": "sukienka, suknia"
             },
-            "SCORE": {
-              "def": "The number of points someone gets in a game or test.",
-              "pl": "wynik"
-            },
-            "SCORES": {
-              "def": "groups of twenty, or a very large number of things",
-              "pl": "dwudziestki, mnóstwo"
-            },
             "ORE": {
               "def": "Rock that contains metal.",
               "pl": "ruda"
@@ -445,10 +381,6 @@
             "DOES": {
               "def": "The form of 'do' used with he, she and it.",
               "pl": "robi"
-            },
-            "ROSES": {
-              "def": "shrubs with sweet flowers, often red, pink or white",
-              "pl": "róże"
             }
           }
         },
@@ -574,7 +506,7 @@
         },
         {
           "wheel": "LEDSORH",
-          "text": "Water had come through the roof right over the store, so the shelf was wet. The old clog was the {HOLDER}, the thing that holds, for the spare key. Mr Linley said, \"The loft {HOLDS} the old grain, so keep the sacks dry.\" On the wall of the mill hung a faded picture of the {LORDS} of the manor. Everyone in the village had {ROLES} to play at the Harvest Supper.",
+          "text": "Water had come through the roof right over the store, so the shelf was wet. The old clog was the {HOLDER}, the thing that holds, for the spare key, and Mr Linley said it was {OLDER} than he was. He added, \"The loft holds the old grain, so keep the sacks dry.\" On the wall of the mill hung a faded picture of the {LORDS} of the manor. Everyone in the village had {ROLES} to play at the Harvest Supper.",
           "words": {
             "HOLDER": {
               "type": "noun",
@@ -582,11 +514,11 @@
               "ex": "The cup is a holder for my pens.",
               "pl": "uchwyt, pojemnik, schowek"
             },
-            "HOLDS": {
-              "type": "verb",
-              "def": "keeps something inside or in its hands",
-              "ex": "The box holds ten pens.",
-              "pl": "trzyma, mieści"
+            "OLDER": {
+              "type": "adjective",
+              "def": "Having lived or existed for more years.",
+              "ex": "My brother is older than me.",
+              "pl": "starszy"
             },
             "LORDS": {
               "type": "noun",
@@ -618,10 +550,6 @@
               "def": "Past tense of lead.",
               "pl": "prowadził"
             },
-            "OLD": {
-              "def": "Having lived or existed for a long time.",
-              "pl": "stary"
-            },
             "RED": {
               "def": "The colour of blood.",
               "pl": "czerwony"
@@ -650,10 +578,6 @@
               "def": "A long soft pipe that carries water.",
               "pl": "wąż ogrodowy, szlauch"
             },
-            "LORD": {
-              "def": "a man with power or a noble title",
-              "pl": "pan, lord"
-            },
             "LOSE": {
               "def": "To not be able to find something; or to not win.",
               "pl": "zgubić; przegrać"
@@ -661,10 +585,6 @@
             "RODE": {
               "def": "went somewhere on a bicycle or horse by sitting on it",
               "pl": "jechała (rowerem lub konno)"
-            },
-            "ROLE": {
-              "def": "the job or part that a person has",
-              "pl": "rola, funkcja"
             },
             "ROSE": {
               "def": "A flower with a sweet smell; or past tense of rise.",
@@ -877,10 +797,6 @@
               "def": "Other than the person or thing already mentioned.",
               "pl": "inny, jeszcze (np. nikt inny)"
             },
-            "HEEL": {
-              "def": "The back part of the foot or of a shoe.",
-              "pl": "pięta, obcas"
-            },
             "HERE": {
               "def": "In or to this place.",
               "pl": "tutaj"
@@ -905,10 +821,6 @@
               "def": "Clean and cool; not stale or old.",
               "pl": "świeży"
             },
-            "REELS": {
-              "def": "Round holders that a fishing line is wound on.",
-              "pl": "kołowrotki, szpule"
-            },
             "SHEER": {
               "def": "Complete; nothing but (used to stress how strong something is).",
               "pl": "czysty, zwykły (np. upór), całkowity"
@@ -916,14 +828,6 @@
             "EEL": {
               "def": "A long thin fish like a snake.",
               "pl": "węgorz"
-            },
-            "FEEL": {
-              "def": "to touch or sense something; to have an emotion",
-              "pl": "czuć"
-            },
-            "REEFS": {
-              "def": "plural of reef: a ridge of rock or coral near the sea surface",
-              "pl": "rafy"
             }
           }
         },
@@ -993,10 +897,6 @@
               "def": "To speak words.",
               "pl": "mówić, powiedzieć"
             },
-            "BAND": {
-              "def": "a group of musicians; a thin strip",
-              "pl": "zespół, opaska"
-            },
             "STAB": {
               "def": "to push a sharp object into something",
               "pl": "dźgnąć, dźgać"
@@ -1013,9 +913,9 @@
               "def": "Brown skin from the sun.",
               "pl": "opalenizna"
             },
-            "SAND": {
-              "def": "tiny grains of rock on a beach or in a desert",
-              "pl": "piasek"
+            "TABS": {
+              "def": "small flat pieces that stick out, used to pull or hold something",
+              "pl": "języczki, zakładki, uchwyty"
             }
           }
         }
@@ -1144,7 +1044,7 @@
         },
         {
           "wheel": "SDTKEIN",
-          "text": "At dawn I walked the lane and studied the mud with care. There were no wheel marks and no drag marks, so the sack never left the mill. Mr Linley was the {KINDEST} miller I had ever met, and he kept many {KINDS} of flour. Two boys were flying {KITES} on the hill, and they had seen nothing. Miss Dace told me the children's {DIETS} were simple, mostly bread and milk.",
+          "text": "At dawn I walked the lane and studied the mud with care. There were no wheel marks and no drag marks, so the sack never left the mill. Mr Linley was the {KINDEST} miller I had ever met, and he kept many sorts of flour. Two boys were flying {KITES} on the hill, and they had seen nothing. Miss Dace, who {KNITS} warm socks for the whole village, told me the children's {DIETS} were simple, mostly bread and milk.",
           "words": {
             "KINDEST": {
               "type": "adjective",
@@ -1158,11 +1058,11 @@
               "ex": "A healthy diet includes fruit and vegetables.",
               "pl": "dieta, sposób odżywiania"
             },
-            "KINDS": {
-              "type": "noun",
-              "def": "types or sorts of something",
-              "ex": "The shop sells three kinds of bread.",
-              "pl": "rodzaje, gatunki"
+            "KNITS": {
+              "type": "verb",
+              "def": "Makes clothes from wool with two long needles.",
+              "ex": "My aunt knits a scarf every winter.",
+              "pl": "robi na drutach, dzierga"
             },
             "KITES": {
               "type": "noun",
@@ -1232,25 +1132,9 @@
               "def": "a small hollow made by a blow",
               "pl": "wgniecenie"
             },
-            "DIET": {
-              "def": "the food a person usually eats",
-              "pl": "dieta, sposób odżywiania"
-            },
             "DINE": {
               "def": "To eat dinner.",
               "pl": "jeść obiad, jeść kolację"
-            },
-            "KIND": {
-              "def": "Friendly and caring about others.",
-              "pl": "życzliwy, miły"
-            },
-            "KITE": {
-              "def": "A toy that flies in the wind on a long string.",
-              "pl": "latawiec"
-            },
-            "KNIT": {
-              "def": "to make clothes from wool with two needles",
-              "pl": "robić na drutach"
             },
             "NEST": {
               "def": "A home that a bird makes for its eggs.",
@@ -1463,17 +1347,9 @@
               "def": "Better than all the others.",
               "pl": "najlepszy"
             },
-            "CUBE": {
-              "def": "a solid shape with six equal square sides",
-              "pl": "sześcian, kostka"
-            },
             "CUTE": {
               "def": "pretty or sweet in a charming way",
               "pl": "słodki, uroczy"
-            },
-            "TUBE": {
-              "def": "A long, thin container, often soft and made to squeeze.",
-              "pl": "tubka, tuba"
             },
             "TUCK": {
               "def": "to push the loose edge of something into a small space",
@@ -1483,17 +1359,9 @@
               "def": "a long pointed tooth of an elephant or walrus",
               "pl": "kieł"
             },
-            "TUCKS": {
-              "def": "Pushes the end of something into a small, neat place.",
-              "pl": "podwija, podkłada"
-            },
             "BUCK": {
               "def": "a male deer or goat; to jump up suddenly",
               "pl": "samiec jelenia; wierzgać"
-            },
-            "BUCKET": {
-              "def": "a round open container with a handle, for carrying water",
-              "pl": "wiadro"
             }
           }
         },
@@ -1559,14 +1427,6 @@
               "def": "the bottom or main part of something",
               "pl": "podstawa, baza"
             },
-            "BEAN": {
-              "def": "a seed or pod of a plant that you can eat",
-              "pl": "fasola"
-            },
-            "CANE": {
-              "def": "A stick that helps a person to walk.",
-              "pl": "laska"
-            },
             "CASE": {
               "def": "a box or container for holding things",
               "pl": "pudełko, walizka"
@@ -1574,10 +1434,6 @@
             "EASE": {
               "def": "A feeling of comfort, without difficulty.",
               "pl": "łatwość; ulga"
-            },
-            "SEEN": {
-              "def": "Past participle of see.",
-              "pl": "widziany, widziano"
             },
             "SCENE": {
               "def": "A picture or view of a place or an event.",
@@ -1639,14 +1495,6 @@
               "def": "A wild animal with long legs, often with antlers.",
               "pl": "jeleń, sarna"
             },
-            "EDGE": {
-              "def": "The outer line or border of something.",
-              "pl": "krawędź, brzeg"
-            },
-            "REED": {
-              "def": "a tall grass that grows in water",
-              "pl": "trzcina"
-            },
             "SEED": {
               "def": "A small hard part of a plant from which a new plant grows.",
               "pl": "nasiono"
@@ -1654,10 +1502,6 @@
             "DREGS": {
               "def": "The last bits left at the bottom of a cup or bottle.",
               "pl": "fusy, resztki na dnie"
-            },
-            "DEGREE": {
-              "def": "a unit of temperature or angle; a level of study",
-              "pl": "stopień"
             }
           }
         }

@@ -41,6 +41,11 @@
 //   node tools/wordkit.mjs retext <case.json> <rewrite.json> [--write]
 //        replaces page texts / bonus lines from { "1.1": { "text", "bonus" } }, keeping every blank, word and extra;
 //        checks each blank is used once and no blank or bonus word leaks into the text. Writes nothing on error.
+//   node tools/wordkit.mjs families <case.json> [--write]
+//        word families: no page may list two words of one family (HELP/HELPS, WRITE/WRITER; see js/family.js).
+//        Removes extras related to a core or bonus word, and among related extras keeps the base (shortest). Then, only if a
+//        page has fewer than 3 extras or fewer than 8 words of 4+ letters in all (the word hunt needs 8), tops the extras up from
+//        the dictionary, never adding a family member. Prints what it removed/added; core/bonus pairs are only reported (fix by hand).
 //   node tools/wordkit.mjs rare <case.json>
 //        lists story words that are neither common, glossed, nor part of the puzzle (the checker fails on these)
 //
@@ -50,6 +55,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
 import { rareWords } from "./rare.mjs";
+import { sameFamily } from "../js/family.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
@@ -103,6 +109,7 @@ export function ser(v, ind = 0, key) {
     if (v.every(x => x === null || typeof x !== "object")) return JSON.stringify(v);
     return "[\n" + v.map(x => pad + "  " + ser(x, ind + 2)).join(",\n") + "\n" + pad + "]";
   }
+  if (key === "plate" && v && typeof v === "object") return JSON.stringify(v);   // add-plate.mjs writes it compact
   if (v && typeof v === "object") {
     const e = Object.entries(v);
     if (key !== "solution" && e.length && e.every(([, x]) => x === null || typeof x !== "object"))
@@ -118,10 +125,12 @@ function fillExtras(c, dict) {
     const taken = new Set([...Object.keys(p.words || {}), p.bonus && p.bonus.word]);
     const ex = { ...(p.extras || {}) };
     for (const w of Object.keys(ex)) if (taken.has(w)) delete ex[w];
-    const pool = [...new Set([...WORDS, ...Object.keys(dict)])].filter(w => w.length >= 3 && canSpell(w, p.wheel) && !taken.has(w) && !ex[w]);
+    const onPage = () => [...taken, ...Object.keys(ex)];
+    const pool = [...new Set([...WORDS, ...Object.keys(dict)])].filter(w => w.length >= 3 && canSpell(w, p.wheel) && !taken.has(w) && !ex[w]
+      && ![...taken].some(t => sameFamily(t, w)));
     // dictionary words first (already defined and reviewed), shorter and listed-common first
     const known = pool.filter(w => dict[w]).sort((a, b) => (WORDS.includes(b) - WORDS.includes(a)) || a.length - b.length || a.localeCompare(b));
-    for (const w of known) { if (Object.keys(ex).length >= MAX_EXTRAS) break; ex[w] = { def: dict[w].def, pl: dict[w].pl }; }
+    for (const w of known) { if (Object.keys(ex).length >= MAX_EXTRAS) break; if (onPage().some(t => sameFamily(t, w))) continue; ex[w] = { def: dict[w].def, pl: dict[w].pl }; }
     const need = pool.filter(w => !dict[w] && WORDS.includes(w));
     if (need.length && Object.keys(ex).length < MAX_EXTRAS) missing.push(`night ${ni + 1} page ${pi + 1} (${p.wheel}, ${Object.keys(ex).length} extras): ${need.join(" ")}`);
     p.extras = ex;
@@ -136,13 +145,55 @@ function writeCase(c, path, write) {
 }
 
 
+// Rewrites only the "extras" blocks of a case file whose extras changed, in the style the file already uses
+// (cases were written by different tools: entries on one line or spread over several). Everything else stays byte for byte.
+function writeExtrasOnly(c, path, write) {
+  const old = readFileSync(path, "utf8");
+  const before = JSON.parse(old);
+  const pages = [], oldPages = [];
+  c.nights.forEach(n => n.pages.forEach(p => pages.push(p)));
+  before.nights.forEach(n => n.pages.forEach(p => oldPages.push(p)));
+  const multi = /"extras": \{\r?\n\s+"[A-Z]+": \{\r?\n/.test(old);
+  const eol = old.includes("\r\n") ? "\r\n" : "\n";
+  let out = "", pos = 0, i = 0, changed = 0;
+  const re = /"extras": \{/g;
+  let m;
+  while ((m = re.exec(old))) {
+    let d = 0, j = m.index + m[0].length - 1, inStr = false;
+    for (; j < old.length; j++) {
+      const ch = old[j];
+      if (inStr) { if (ch === "\\") j++; else if (ch === '"') inStr = false; }
+      else if (ch === '"') inStr = true;
+      else if (ch === "{") d++;
+      else if (ch === "}" && --d === 0) break;
+    }
+    const page = pages[i], was = oldPages[i];
+    i++;
+    re.lastIndex = j + 1;
+    if (!page || JSON.stringify(page.extras || {}) === JSON.stringify(was.extras || {})) continue;
+    const lineStart = old.lastIndexOf("\n", m.index) + 1, ind = old.slice(lineStart, m.index);
+    const ents = Object.entries(page.extras || {});
+    const body = ents.map(([w, e]) => multi
+      ? ind + "  " + JSON.stringify(w) + ": {" + eol + Object.entries(e).map(([k, x]) => ind + "    " + JSON.stringify(k) + ": " + JSON.stringify(x)).join("," + eol) + eol + ind + "  }"
+      : ind + "  " + JSON.stringify(w) + ": { " + Object.entries(e).map(([k, x]) => JSON.stringify(k) + ": " + JSON.stringify(x)).join(", ") + " }");
+    out += old.slice(pos, m.index) + '"extras": ' + (ents.length ? "{" + eol + body.join("," + eol) + eol + ind + "}" : "{}");
+    pos = j + 1; changed++;
+  }
+  if (i !== pages.length) { console.log(`${path}: found ${i} extras blocks for ${pages.length} pages; nothing written`); return; }
+  out += old.slice(pos);
+  const check = JSON.parse(out);   // must still parse, and only extras may differ
+  check.nights.forEach((n, a) => n.pages.forEach((p, b) => { if (JSON.stringify(p.extras || {}) !== JSON.stringify(c.nights[a].pages[b].extras || {})) throw new Error("extras mismatch"); }));
+  if (write) { writeFileSync(path, out); console.log(`Wrote ${path} (${changed} page(s) changed)`); }
+  else console.log(`(dry run: add --write to save ${path}; ${changed} page(s) would change)`);
+}
+
 /* ---- plan ---- */
 // Same table as DIFFICULTY in check-cases.mjs: [wheel size, min blank, max blank] per night.
 const DIFFICULTY = [[6, 4, 6], [7, 4, 6], [7, 5, 7], [7, 5, 7], [7, 5, 7]];
 const rngFrom = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
 const keyOf = (w) => [...w].sort().join("");
 // SKATE/SKATER, CANDLE/CANDLES: too alike to sit on one page
-const related = (a, b) => { const [x, y] = a.length <= b.length ? [a, b] : [b, a]; return y.startsWith(x) && y.length - x.length <= 2; };
+const related = (a, b) => { const [x, y] = a.length <= b.length ? [a, b] : [b, a]; return (y.startsWith(x) && y.length - x.length <= 2) || sameFamily(a, b); };
 const shuffled = (arr, rng) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 function caseAvgs() {
@@ -315,7 +366,52 @@ if (cmd === "anchors") {
   const { dict } = loadCases(c.id);
   const missing = fillExtras(c, dict);
   if (missing.length) { console.log("Common words with no def/pl yet (add them to the page's extras by hand if wanted):"); missing.forEach(m => console.log("  " + m)); }
-  writeCase(c, pos[0], write);
+  writeExtrasOnly(c, pos[0], write);
+} else if (cmd === "families" && pos[0]) {
+  const c = JSON.parse(readFileSync(pos[0], "utf8"));
+  const { dict } = loadCases(c.id);
+  let removed = 0, added = 0, pairs = 0;
+  c.nights.forEach((n, ni) => n.pages.forEach((p, pi) => {
+    const at = `${c.id} ${ni + 1}.${pi + 1}`;
+    const fixed = [...Object.keys(p.words || {}), ...(p.bonus ? [p.bonus.word] : [])];
+    for (let a = 0; a < fixed.length; a++) for (let b = a + 1; b < fixed.length; b++)
+      if (sameFamily(fixed[a], fixed[b])) { pairs++; console.log(`${at}  CORE/BONUS PAIR (fix by hand): ${fixed[a]} ${fixed[b]}`); }
+    const ex = p.extras || {};
+    const kept = {};
+    for (const w of Object.keys(ex).sort((x, y) => x.length - y.length || x.localeCompare(y))) {
+      const clash = fixed.find(t => t === w || sameFamily(t, w)) || Object.keys(kept).find(t => sameFamily(t, w));
+      if (clash) { removed++; console.log(`${at}  - ${w} (related to ${clash})`); } else kept[w] = ex[w];
+    }
+    // keep the original order of the surviving extras
+    const out = {};
+    for (const w of Object.keys(ex)) if (kept[w]) out[w] = ex[w];
+    const fours = () => [...fixed, ...Object.keys(out)].filter(w => w.length >= 4).length;
+    if (Object.keys(out).length < 3 || fours() < 8) {
+      const taken = new Set(fixed);
+      const pool = Object.keys(dict).filter(w => w.length >= 3 && canSpell(w, p.wheel) && !taken.has(w) && !out[w])
+        .sort((a, b) => ((b.length >= 4) - (a.length >= 4)) || (WORDS.includes(b) - WORDS.includes(a)) || a.length - b.length || a.localeCompare(b));
+      for (const w of pool) {
+        if (Object.keys(out).length >= 3 && fours() >= 8) break;
+        if (fixed.some(t => sameFamily(t, w))) continue;
+        const rel = Object.keys(out).filter(t => sameFamily(t, w));
+        if (rel.length) {   // a 4+ letter word may replace its 3-letter base (LOW -> LOWER) when the page is short
+          if (w.length < 4 || fours() >= 8 || rel.some(t => t.length >= 4)) continue;
+          for (const t of rel) { delete out[t]; console.log(`${at}  - ${t} (replaced by ${w})`); }
+        }
+        if (Object.keys(out).length >= MAX_EXTRAS) {   // full: a 4+ letter word replaces a 3-letter one
+          const short = Object.keys(out).filter(x => x.length < 4).pop();
+          if (w.length < 4 || !short) continue;
+          delete out[short]; console.log(`${at}  - ${short} (room for a longer word)`);
+        }
+        out[w] = { def: dict[w].def, pl: dict[w].pl }; added++;
+        console.log(`${at}  + ${w}`);
+      }
+      if (Object.keys(out).length < 3 || fours() < 8) console.log(`${at}  still short: ${Object.keys(out).length} extras, ${fours()} words of 4+ letters`);
+    }
+    p.extras = out;
+  }));
+  console.log(`${c.id}: removed ${removed} extra(s), added ${added}, core/bonus pairs left: ${pairs}`);
+  writeExtrasOnly(c, pos[0], write);
 } else if (cmd === "rare" && pos[0]) {
   const c = JSON.parse(readFileSync(pos[0], "utf8"));
   const found = new Map();
@@ -451,6 +547,9 @@ if (cmd === "anchors") {
         if (Object.keys(bc).some(k => (bc[k] || 0) > (wc[k] || 0))) E(`${at} bonus ${bw} is not spellable from wheel ${p.wheel}`);
         for (const k of ["type", "def", "ex", "pl", "line"]) if (!p.bonus[k]) E(`${at} bonus has no ${k}`);
       }
+      const listed = [...Object.keys(p.words || {}), ...(bw ? [bw] : [])];
+      for (let a = 0; a < listed.length; a++) for (let b = a + 1; b < listed.length; b++)
+        if (sameFamily(listed[a], listed[b])) E(`${at} ${listed[a]} and ${listed[b]} are the same word family: pick another word`);
       const all = [text, p.bonus?.line || ""].join(" ");
       for (const m of all.matchAll(US)) W(`${at} US spelling? "${m[0]}"`);
       const bare = text.replace(/"[^"]*"|“[^”]*”/g, "");

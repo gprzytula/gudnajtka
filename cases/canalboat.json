@@ -46,8 +46,7 @@
             "EARLY": { "def": "Before the usual or expected time.", "pl": "wcześnie" },
             "LAYER": { "def": "A flat covering or thickness of something.", "pl": "warstwa" },
             "PEARL": { "def": "A small, round, shiny jewel from the sea.", "pl": "perła" },
-            "RELAY": { "def": "To pass news or a message from one person to another.", "pl": "przekazać, przekazywać" },
-            "PLAYER": { "def": "A person who takes part in a game.", "pl": "gracz" }
+            "RELAY": { "def": "To pass news or a message from one person to another.", "pl": "przekazać, przekazywać" }
           }
         },
         {
@@ -63,9 +62,9 @@
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "RED": { "def": "The colour of blood.", "pl": "czerwony" },
-            "DIVE": { "def": "To jump into water head first.", "pl": "nurkować, skakać do wody" },
-            "DRIVE": { "def": "To make a car or bus move.", "pl": "prowadzić (samochód), jechać" },
-            "RIDER": { "def": "A person who rides a horse or bike.", "pl": "jeździec, rowerzysta" }
+            "DIRE": { "def": "very bad or serious", "pl": "tragiczny, fatalny" },
+            "ERR": { "def": "to make a mistake", "pl": "mylić się, popełniać błąd" },
+            "RID": { "def": "to make a place free of something you do not want", "pl": "pozbyć się, uwolnić od" }
           }
         },
         {
@@ -95,7 +94,6 @@
             "LEAP": { "def": "To jump high or far.", "pl": "skakać, skok" },
             "PALE": { "def": "Light in colour; without much colour.", "pl": "blady, jasny" },
             "PAST": { "def": "the time before now", "pl": "przeszłość, przeszły" },
-            "PEAS": { "def": "small round green seeds eaten as vegetables", "pl": "groszek, groszki" },
             "PEST": { "def": "An animal or insect that causes trouble.", "pl": "szkodnik" },
             "SALT": { "def": "A white powder that you put on food to give it taste.", "pl": "sól" },
             "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" }
@@ -137,8 +135,7 @@
             "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
             "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
             "ISLE": { "def": "An island.", "pl": "wyspa" },
-            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
-            "LIST": { "def": "A series of names or things written one under another.", "pl": "lista, spis" }
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" }
           }
         },
         {
@@ -264,7 +261,6 @@
             "VENT": { "def": "A small opening that lets air in or out.", "pl": "otwór wentylacyjny" },
             "ENTER": { "def": "To go into a place.", "pl": "wejść" },
             "NEVER": { "def": "Not at any time.", "pl": "nigdy" },
-            "TUNER": { "def": "a person who tunes musical instruments", "pl": "stroiciel, tuner" },
             "TERN": { "def": "A white sea bird with a forked tail.", "pl": "rybitwa" }
           }
         },
@@ -282,14 +278,11 @@
             "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
-            "NICE": { "def": "Pleasant or kind.", "pl": "miły, ładny" },
             "RICE": { "def": "small white grains that people eat", "pl": "ryż" },
             "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
-            "SEEN": { "def": "Past participle of see.", "pl": "widziany, widziano" },
             "NIECE": { "def": "The daughter of your brother or sister.", "pl": "siostrzenica, bratanica" },
             "REINS": { "def": "Long straps used to guide a horse.", "pl": "wodze, lejce" },
             "RINSE": { "def": "To wash something quickly with clean water.", "pl": "opłukać, przepłukać" },
-            "RISEN": { "def": "Past participle of rise: gone up.", "pl": "wzeszło, wzrosło" },
             "SCENE": { "def": "A place where something happens; a part of a play.", "pl": "scena, miejsce zdarzenia" },
             "SINCE": { "def": "From a time in the past until now.", "pl": "od (czasu)" },
             "SIREN": { "def": "A machine that makes a loud warning sound.", "pl": "syrena" }
@@ -311,7 +304,7 @@
             "FEATS": { "type": "noun", "def": "Brave or skilful things that people do.", "ex": "Finishing the race was a real feat.", "pl": "wyczyny, osiągnięcia" },
             "RAISE": { "type": "verb", "def": "To collect money for a purpose.", "ex": "The school wants to raise money for new books.", "pl": "zebrać (pieniądze), zbierać" }
           },
-          "bonus": { "word": "FAIR", "line": "She had a stall at the town craft fair from Saturday to Monday morning.", "type": "noun", "def": "A big event where people sell things, show their work and have fun.", "ex": "We bought jam at the village fair.", "pl": "targi, kiermasz" },
+          "bonus": { "word": "RATE", "line": "She paid a low rate for a stall at the craft show, from Saturday to Monday morning.", "type": "noun", "def": "The price that you pay for something.", "ex": "The hotel has a low rate for children.", "pl": "stawka, opłata" },
           "extras": {
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -358,9 +351,7 @@
             "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
             "LOG": { "def": "a thick piece of a cut tree trunk", "pl": "kłoda, pień" },
-            "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
             "OLD": { "def": "Having lived or existed for a long time.", "pl": "stary" },
-            "BOIL": { "def": "To heat water until it bubbles.", "pl": "gotować, wrzeć" },
             "BOLD": { "def": "Brave and confident.", "pl": "śmiały, odważny" },
             "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
             "GLOBE": { "def": "A round model of the Earth.", "pl": "globus, kula ziemska" },
@@ -387,7 +378,6 @@
             "SAW": { "def": "Past tense of see; or a tool for cutting wood.", "pl": "zobaczył; piła" },
             "SAY": { "def": "To speak words.", "pl": "mówić, powiedzieć" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
-            "WAR": { "def": "Fighting between countries.", "pl": "wojna" },
             "WAS": { "def": "The past form of 'be' used with I, he, she and it.", "pl": "był, była" },
             "YES": { "def": "A word you use to agree.", "pl": "tak" },
             "EASY": { "def": "Not difficult.", "pl": "łatwy" },
@@ -396,8 +386,7 @@
             "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
             "WEAR": { "def": "To have clothes or shoes on your body.", "pl": "nosić, mieć na sobie" },
             "YEAR": { "def": "Twelve months.", "pl": "rok" },
-            "EARLY": { "def": "Before the usual or expected time.", "pl": "wcześnie" },
-            "LAYER": { "def": "A flat covering or thickness of something.", "pl": "warstwa" }
+            "EARLY": { "def": "Before the usual or expected time.", "pl": "wcześnie" }
           }
         }
       ]
@@ -431,8 +420,7 @@
             "SELF": { "def": "Who you are as a person.", "pl": "jaźń, (samego) siebie" },
             "SLIM": { "def": "Thin in a nice way.", "pl": "szczupły" },
             "SHELF": { "def": "A flat board on a wall to put things on.", "pl": "półka" },
-            "SLIME": { "def": "Something wet, thick and sticky.", "pl": "szlam, śluz" },
-            "LIES": { "def": "Things that are not true.", "pl": "kłamstwa" }
+            "SLIME": { "def": "Something wet, thick and sticky.", "pl": "szlam, śluz" }
           }
         },
         {
@@ -497,8 +485,7 @@
             "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
             "PART": { "def": "a piece or section of a whole", "pl": "część" },
             "PAST": { "def": "the time before now", "pl": "przeszłość, przeszły" },
-            "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
-            "PEAS": { "def": "small round green seeds eaten as vegetables", "pl": "groszek, groszki" }
+            "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" }
           }
         }
       ]

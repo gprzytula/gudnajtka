@@ -35,8 +35,6 @@
             "RED": { "def": "The colour of blood.", "pl": "czerwony" },
             "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
             "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
-            "WILD": { "def": "Living in nature, not looked after by people.", "pl": "dziki" },
-            "WIRE": { "def": "A long thin piece of metal, like a string.", "pl": "drut" },
             "WEIRD": { "def": "Strange and not normal.", "pl": "dziwny" },
             "DEW": { "def": "Tiny drops of water on grass in the morning.", "pl": "rosa" }
           }
@@ -59,7 +57,6 @@
             "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" },
             "CASH": { "def": "Money in notes and coins.", "pl": "gotówka" },
             "HARM": { "def": "Damage or pain to a person or thing.", "pl": "szkoda, krzywda" },
-            "CHARM": { "def": "A pleasant quality that makes people like you.", "pl": "urok, wdzięk" },
             "CRASH": { "def": "A loud sound of something breaking or falling.", "pl": "huk, trzask" }
           }
         },
@@ -78,8 +75,7 @@
             "TOO": { "def": "also; more than needed", "pl": "też; zbyt" },
             "MOOR": { "def": "A wide area of high, wild land with few trees.", "pl": "wrzosowisko" },
             "ROOT": { "def": "the part of a plant under the ground", "pl": "korzeń" },
-            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
-            "MOTOR": { "def": "The part of a machine that makes it move.", "pl": "silnik" }
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" }
           }
         }
       ]
@@ -117,9 +113,9 @@
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
             "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
             "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
-            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
-            "DATE": { "def": "The day, month and year of something.", "pl": "data" }
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "DART": { "def": "to move quickly and suddenly", "pl": "przemknąć, śmignąć" }
           }
         },
         {
@@ -143,7 +139,6 @@
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
             "RED": { "def": "The colour of blood.", "pl": "czerwony" },
-            "AGED": { "def": "Very old.", "pl": "leciwy, bardzo stary" },
             "BARE": { "def": "Empty, with nothing covering it.", "pl": "goły, nagi" },
             "BEAR": { "def": "A large, furry animal; also a soft toy shaped like one.", "pl": "niedźwiedź, miś" },
             "BRAG": { "def": "to talk proudly about yourself", "pl": "chwalić się" },
@@ -215,7 +210,6 @@
             "MALL": { "def": "A large building with many shops.", "pl": "centrum handlowe" },
             "ORAL": { "def": "Spoken, not written.", "pl": "ustny" },
             "ROAM": { "def": "to walk or travel around with no fixed plan", "pl": "wędrować, włóczyć się" },
-            "MORAL": { "def": "about what is right and wrong", "pl": "moralny" },
             "RALLY": { "def": "To come together to help or support someone.", "pl": "zjednoczyć się, zebrać się (do pomocy)" }
           }
         },
@@ -306,7 +300,6 @@
             "AID": { "def": "Help.", "pl": "pomoc" },
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
-            "DAY": { "def": "Twenty-four hours; or the time when it is light.", "pl": "dzień" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DRY": { "def": "Not wet.", "pl": "suchy" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
@@ -386,9 +379,9 @@
             "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
             "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
-            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
-            "GATE": { "def": "A door in a fence or wall outside.", "pl": "brama, furtka" }
+            "GATE": { "def": "A door in a fence or wall outside.", "pl": "brama, furtka" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" }
           }
         }
       ]
@@ -407,7 +400,7 @@
             "THIGH": { "type": "noun", "def": "the top part of your leg, between your knee and your hip", "ex": "The cat rested against my thigh.", "pl": "udo" },
             "EIGHT": { "type": "number", "def": "the number 8", "ex": "There are eight apples in the bowl.", "pl": "osiem" }
           },
-          "bonus": { "word": "HIGH", "line": "The hook was high above the floor.", "type": "adjective", "def": "far above the ground", "ex": "The kite flew high in the sky.", "pl": "wysoki, wysoko" },
+          "bonus": { "word": "SIGHT", "line": "It was a strange sight: the hook was far above the floor, and the stool was far too low.", "type": "noun", "def": "Something that you see.", "ex": "The sunrise was a lovely sight.", "pl": "widok" },
           "extras": {
             "HIS": { "def": "Belonging to him.", "pl": "jego" },
             "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
@@ -420,13 +413,8 @@
             "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
             "THIS": { "def": "the one here", "pl": "ten, ta, to" },
             "HEIST": { "def": "A bold plan to steal something valuable.", "pl": "skok, napad" },
-            "SIGHT": { "def": "Something that you see; a view.", "pl": "widok" },
-            "EIGHTH": { "def": "Number eight in a list or order.", "pl": "ósmy" },
-            "THIGHS": { "def": "The top part of your leg, between your hip and your knee.", "pl": "uda" },
-            "HEIGHTS": { "def": "high places", "pl": "wysokości" },
             "GET": { "def": "To receive or obtain something.", "pl": "dostać, otrzymać" },
-            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
-            "TIES": { "def": "Fastens things with a knot; strips of cloth worn round the neck.", "pl": "wiąże; krawaty" }
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" }
           }
         },
         {
@@ -491,7 +479,6 @@
             "RARE": { "def": "Not often seen or found.", "pl": "rzadki" },
             "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
             "REAR": { "def": "The back part of something.", "pl": "tył, tylna część" },
-            "ROAR": { "def": "a long, loud, deep sound, like a lion", "pl": "ryk" },
             "ROBE": { "def": "a long, loose outer garment", "pl": "szata" }
           }
         }

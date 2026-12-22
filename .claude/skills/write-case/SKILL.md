@@ -19,7 +19,7 @@ Tools (plain Node, no packages):
 - `node tools/wordkit.mjs split drafts/<id>` / `brief drafts/<id> N`: `split` cuts `plan.md` into `bible.md` + `night-N.plan.md`; `brief` prints everything one night agent needs (rules, case.json, bible, that night's plan and wheels, JSON template) in one call.
 - `node tools/wordkit.mjs lint drafts/<id> [N]`: mechanical checks of the night files (wheels/blanks/bonus vs `wheels.json`, each blank once, bonus in its line, intro length, def/ex/pl present, US spelling, present tense). Night agents run it themselves; run it again before the review.
 - `node tools/wordkit.mjs assemble drafts/<id> --write`: joins the parts into `cases/<id>.json`, fills extras from the shared dictionary, lists undefined common words.
-- `node tools/wordkit.mjs rare cases/<id>.json`, `extras cases/<id>.json --write`, `node tools/check-cases.mjs`, `node --test tests/*.test.mjs`.
+- `node tools/wordkit.mjs rare cases/<id>.json`, `extras cases/<id>.json --write` (then `families cases/<id>.json --write`: one word family per page, no HELP and HELPS), `node tools/check-cases.mjs`, `node --test tests/*.test.mjs`.
 
 ## Step 1: plan
 
