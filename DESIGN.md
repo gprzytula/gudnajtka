@@ -84,9 +84,20 @@ Each reward is soft and short (under 1.5 s). There are no sounds or bright flash
 
 1. The word **writes itself into the blank**, letter by letter in ink (about 60 ms per letter).
 2. A small **ink drop floats** from the blank to the ◆ counter, which ticks up with a gentle glow.
-3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. It stays until the player taps "Got it", so there is time to read the meaning and the Polish. A second button, "Too simple, skip Lexicon", marks the word as too simple: it leaves the Lexicon list, count and review, and is never added again (the entry stays with `hidden: true`, so no state migration). The Lexicon screen has a "Too simple, hide" button per word and a "Hidden simple words" list with "Bring back".
+3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. It stays until the player taps "Got it" or anywhere outside the card (that tap still counts, so a drag on the wheel can start at once), so there is time to read the meaning and the Polish. **Extra words get no card**: one small line above the wheel shows the word, its Polish and a "★" if it is new, until the next letter; tapping the line opens the full card. A second button, "Too simple, skip Lexicon", marks the word as too simple: it leaves the Lexicon list, count and review, and is never added again (the entry stays with `hidden: true`, so no state migration). The Lexicon screen has a "Too simple, hide" button per word and a "Hidden simple words" list with "Bring back".
 4. Bonus word: the extra clue line fades in under the page, and the logbook gets a "stamped" mark in the corner.
 5. Finished page: the page curls slightly and the summary line reads "Page complete · +9 ◆".
+
+### Hint for the wheel
+
+There is no tutorial. A hint shows above the wheel only when a player who has never found a word gets stuck with the wheel itself (`js/wheelhint.js`):
+
+| What happens | Hint |
+|---|---|
+| Two tries of one or two letters by dragging, or two empty Enters | "Slide your finger from letter to letter without lifting it. A word has 3 letters or more." |
+| Two tries of one or two letters with Enter; letters cleared twice without Enter; or tapped letters left waiting for 8 seconds | "Tap the letters in order, then tap Enter." |
+
+A wrong guess never counts. Sending any word of 3 or more letters, right or wrong, shows that the player knows the wheel: the hint goes and does not come back. Nothing is saved for this.
 
 ### Story glossary (tap to define)
 
@@ -178,6 +189,8 @@ A new night unlocks at the first **5:00 in the morning, local time**, after the 
 - Big tap targets (48 px or more), and the wheel fits a 360 px wide screen.
 - Each page dims about 8% more than the last. A setting controls this.
 - Keeps working when the phone's system font size is large.
+- **Short screens** (up to 700 px high): Clear and Shuffle sit left of the wheel, Enter and Help right of it, the clue strip is smaller, and its "Tap a blank" note goes after the first finished page. At 360x640 with Large text the story area is about 305 px high (203 px before). Screens narrower than 340 px keep the buttons in one row.
+- **Pinch zoom** works on every screen except the page and the word hunt, where it is locked so that a drag on the wheel never moves the page. Each new screen starts at normal size (`setZoom()` in `js/app.js` changes the viewport tag).
 - Full screen when installed (`display: standalone`, dark `theme_color`), and the status bar matches the background.
 - App icon: a simple lighthouse beam / open book in amber on black.
 
@@ -200,6 +213,7 @@ js/plate.js           case picture: validation, pieces earned (pure)
 js/letters.js         which wheel letters a word uses (pure)
 js/family.js          sameFamily(a, b): word variations (HELP/HELPS/HELPER) (pure)
 js/night.js           when the next night opens (pure)
+js/wheelhint.js       hint for a new player who is stuck with the wheel (pure)
 js/back.js            Android Back button: history in step with the open screen, card or sheet
 js/haiku.js           haiku shelf: table, buy, good-night pick (pure)
 js/store.js           localStorage save/load, migrations, backup parsing

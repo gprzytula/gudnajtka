@@ -10,6 +10,7 @@ import * as hk from './haiku.js';
 import * as hunt from './hunt.js';
 import { nextOpening } from './night.js';
 import { createBack } from './back.js';
+import { createWheelHint, IDLE_MS } from './wheelhint.js';
 
 // ---------------------------------------------------------------- setup
 const params = new URLSearchParams(location.search);
@@ -29,6 +30,7 @@ let cases = [];
 let view = 'title';
 let sel = null;            // chosen blank on the page screen
 let wheel = null;
+let wheelHint = null;      // hints for a new player who is stuck with the wheel (js/wheelhint.js)
 let shownInk = 0;
 let timers = [];
 let cardEl = null;
@@ -196,6 +198,7 @@ function render() {
   timers.forEach(clearTimeout); timers = [];
   glossOverride = null;
   if (view !== 'hunt') H = null;
+  setZoom();
   $layer.replaceChildren();
   cardEl = sheetEl = scrimEl = null;
   if (wheel) { wheel.destroy(); wheel = null; }
@@ -223,6 +226,20 @@ const back = createBack(window, {
 });
 // Waits until the current handler is done, so closing one card to open the next is not seen as a change.
 function syncBack() { queueMicrotask(back.sync); }
+
+// Pinch zoom works on the reading screens. The wheel screens lock it, so a drag never moves the page.
+// Every change of screen starts at normal size: a short lock makes the browser zoom back out.
+const VIEWPORT = 'width=device-width, initial-scale=1, viewport-fit=cover';
+let zoomView = null;
+function setZoom() {
+  if (zoomView === view) return;
+  zoomView = view;
+  const m = document.querySelector('meta[name="viewport"]');
+  m.content = VIEWPORT + ', maximum-scale=1, user-scalable=no';
+  if (view === 'page' || view === 'hunt') return;
+  const v = view;
+  setTimeout(() => { if (view === v) m.content = VIEWPORT; }, 150);
+}
 
 function screen(cls) { return h('main', 'screen ' + (cls || '')); }
 
@@ -392,13 +409,19 @@ function wheelControls(s, letters, ready) {
   building.id = 'building';
   building.setAttribute('aria-live', 'polite');
   const host = h('div', 'wheelwrap');
+  if (!wheelHint) wheelHint = createWheelHint(Object.values(S.found).some(a => a.length > 0));
+  const hintEl = h('p', 'wheelhint');
+  hintEl.id = 'wheelhint';
+  hintEl.hidden = true;
+  hintEl.setAttribute('role', 'status');
+  let idleTimer = 0;
   const rb = h('div', 'rowbtns',
-    btn('Clear', () => wheel && wheel.clear()),
+    btn('Clear', () => { if (wheel) { showWheelHint(wheelHint.cleared(wheel.word().length)); wheel.clear(); } }),
     btn('Shuffle', () => wheel && wheel.shuffle()),
     btn('Enter', () => wheel && submitWord(wheel.word())),
     btn('Help', openHelp));
   rb.lastChild.id = 'helpbtn';
-  c.append(building, host, rb);
+  c.append(building, hintEl, host, rb);
   s.append(c);
 
   // the wheel needs to be in the document before it measures anything
@@ -406,11 +429,26 @@ function wheelControls(s, letters, ready) {
     if (!host.isConnected) return;
     wheel = createWheel(host, {
       letters,
-      onChange: (w) => { building.classList.remove('also'); building.textContent = w; },
+      onChange: (w) => {
+        building.classList.remove('also');
+        building.textContent = w;
+        clearTimeout(idleTimer);
+        if (w && !wheelHint.known) {
+          idleTimer = setTimeout(() => showWheelHint(wheelHint.idle(w.length)), IDLE_MS);
+          timers.push(idleTimer);   // a new screen cancels it
+        }
+      },
       onSubmit: submitWord
     });
     ready();
   });
+}
+
+function showWheelHint(text) {
+  const e = $('wheelhint');
+  if (!e) return;
+  if (e.textContent !== (text || '')) e.textContent = text || '';
+  e.hidden = !text;
 }
 
 function blankEl(w, fresh) {
@@ -520,6 +558,7 @@ function renderClue(fresh) {
   const clue = $('clue');
   if (!clue) return;
   clue.replaceChildren();
+  clue.classList.toggle('taught', Object.keys(S.pageDone).length > 0);   // small screens then drop the note below
   const w = helpTarget();
   clue.hidden = !w;
   if (!w) return;
@@ -554,8 +593,9 @@ function miss() {
   later(() => { if (wheel) wheel.clear(); b.classList.remove('miss'); }, 600);
 }
 
-function submitWord(raw) {
+function submitWord(raw, dragged) {
   const word = (raw || '').toUpperCase();
+  showWheelHint(wheelHint.submitted(word.length, !!dragged));
   if (word.length < 3) { if (word.length) miss(); else if (wheel) wheel.clear(); return; }
   if (inHunt()) return submitHunt(word);
   const p = curPage(), f = foundSet();
@@ -647,8 +687,20 @@ function foundExtra(word, ex) {
   save();
   const from = $('building');
   if (gained) later(() => flyDrop(from), 150);
-  later(() => showCard(word, ex, isNew), 450);
   renderBody({});
+  extraNote(word, ex, isNew);
+}
+
+/** An extra word gets one small line above the wheel, not a card. Tap it for the full card. */
+function extraNote(word, ex, isNew) {
+  const b = $('building');
+  if (!b) return;
+  const line = h('button', 'extranote', h('span', 'xword', word), ex.pl ? h('span', '', ` · ${ex.pl}`) : null, isNew ? ' ★' : null);
+  line.type = 'button';
+  line.setAttribute('aria-label', `${word}${ex.pl ? ', ' + ex.pl : ''}${isNew ? ', new in your Lexicon' : ''}. Show the card.`);
+  line.onclick = () => showCard(word, ex, false);
+  b.classList.add('also');
+  b.replaceChildren(line);
 }
 
 function checkPageDone() {
@@ -1576,6 +1628,7 @@ function settingsScreen() {
     }
     clearTimeout(armTimer);
     S = store.reset(); S.case = cases[0].id; save();
+    wheelHint = null;
     sel = null; go('title');
   });
   box.append(h('div', 'setrow col', h('div', 'settext', h('span', 'otitle', 'Reset'), h('span', 'odesc', 'Erases ink, words and the saved night on this phone.')), reset));
@@ -1619,6 +1672,8 @@ window.addEventListener('beforeinstallprompt', (e) => {
   installEvent = e;
   if (view === 'title' && cases.length) render();
 });
+// A tap outside the word card closes it. The tap still counts, so the player can go straight on to the wheel.
+document.addEventListener('pointerdown', (e) => { if (cardEl && !sheetEl && !cardEl.contains(e.target)) dismissCard(); }, true);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSheet(); dismissCard(); } });
 
 // ---------------------------------------------------------------- updates

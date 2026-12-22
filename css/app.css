@@ -147,6 +147,10 @@ button:disabled { opacity: .35; cursor: default; }
 .controls { flex: none; padding: 4px 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .building { height: 2.3rem; font-size: 1.55rem; letter-spacing: .3em; color: var(--hi); text-transform: uppercase; display: flex; align-items: center; padding-left: .3em; }
 .building.also { font-size: .92rem; font-style: italic; letter-spacing: .02em; text-transform: none; color: var(--dim); padding-left: 0; animation: fade 900ms ease-out both; }
+.extranote { display: block; max-width: calc(100vw - 28px); min-height: 0; height: 100%; padding: 0 16px; border: none; font-size: inherit; font-style: inherit; color: var(--amber); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.extranote .xword { color: var(--hi); font-style: normal; border-bottom: 1px dotted var(--dim); }
+.wheelhint { max-width: 24em; padding: 0 6px 2px; text-align: center; font-size: .92rem; font-style: italic; line-height: 1.4; color: var(--ink); animation: fade 1200ms ease-out both; }
+.wheelhint[hidden] { display: none; }
 .building.miss { animation: dimout 600ms ease-out both; }
 @keyframes dimout { 0% { opacity: 1; transform: none; } 100% { opacity: .08; transform: translateY(4px); } }
 .rowbtns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; max-width: 360px; }
@@ -260,9 +264,28 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
   .title .glow { opacity: .8; }
   .candle i { opacity: .8; }
 }
-@media (max-height: 640px) {
+/* short screens: the buttons move beside the wheel, and the story gets the space */
+@media (max-height: 700px) {
   .pagetext { font-size: 1rem; line-height: 1.7; }
-  .building { height: 2rem; font-size: 1.35rem; }
+  .pagebox { padding: 10px 18px 12px; margin-top: 0; }
+  .clue { max-height: 6em; }
+  .cluetext { font-size: .86rem; line-height: 1.35; padding: 2px 10px; }
+  .clue.taught .cluenote { display: none; }
+  .controls { padding: 2px 14px 8px; gap: 2px; }
+  .building { height: 1.7rem; font-size: 1.25rem; }
+}
+@media (max-height: 700px) and (min-width: 340px) {
+  .controls { display: grid; grid-template-columns: 1fr auto 1fr; grid-template-rows: auto auto 1fr 1fr; column-gap: 6px; justify-items: center; }
+  .building, .wheelhint { grid-column: 1 / -1; }
+  .building { grid-row: 1; }
+  .wheelhint { grid-row: 2; }
+  .wheelwrap { grid-column: 2; grid-row: 3 / 5; }
+  .rowbtns { display: contents; }
+  .rowbtns button { width: 100%; max-width: 84px; padding: 4px 0; font-size: min(.94rem, 15px); }
+  .rowbtns button:nth-child(-n+2) { grid-column: 1; justify-self: start; }
+  .rowbtns button:nth-child(n+3) { grid-column: 3; justify-self: end; }
+  .rowbtns button:nth-child(odd) { grid-row: 3; align-self: start; }
+  .rowbtns button:nth-child(even) { grid-row: 4; align-self: end; }
 }
 
 /* backup / restore (Settings > Your progress) */

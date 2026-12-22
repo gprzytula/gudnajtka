@@ -94,7 +94,7 @@ export function createWheel(host, { letters, onChange, onSubmit }) {
   const end = () => {
     if (!dragging) return;
     dragging = false;
-    if (dragAdded > 0 && onSubmit) onSubmit(word());
+    if (dragAdded > 0 && onSubmit) onSubmit(word(), true);   // true: sent by lifting the finger
   };
   el.addEventListener('pointerup', end);
   el.addEventListener('pointercancel', () => { dragging = false; });

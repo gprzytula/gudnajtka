@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.35.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.36.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -43,7 +43,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
 
 ## Player experience plan (review of 1.34.0, Dec 2026)
 
-From reading the code and playing the demo as a new player in a phone-size browser (not on a real phone). The aim is less friction, not more content. Releases in order; Release 1 is built.
+From reading the code and playing the demo as a new player in a phone-size browser (not on a real phone). The aim is less friction, not more content. Releases in order; Releases 1 and 2 are built.
 
 **Release 1: fix what hurts now (1.35.0)**
 - [x] **Night unlock:** a night finished at 00:20 locked the whole next evening (it opened at the following midnight). The next night now opens at 5:00 (`js/night.js`).
@@ -51,11 +51,11 @@ From reading the code and playing the demo as a new player in a phone-size brows
 - [x] **Android Back button:** the app never used browser history, so Back closed it. Back now closes the card or Help sheet first, then goes to the menu (`js/back.js`). Tested in a desktop browser only; see the device list below.
 - [x] **Last cliffhanger after the solution:** the final night's hook now shows at the top of the accusation screen, and the good-night screen of a solved case ends on a calm closing line.
 
-**Release 2: a smoother page**
-- [ ] **Teach the wheel only when needed:** no tutorial up front. When a player fails a few times to use the wheel properly, show one short, calm hint that fits the problem (drag across the letters; or tap them, then Enter). To decide: what counts as a failure (for example letters tapped but never entered, or several one- or two-letter tries), so that a wrong guess alone does not trigger it.
-- [ ] **Lighter word card:** it covers most of the wheel and needs "Got it" every time, even for an extra already found. Keep the full card for blanks and the hidden word, a small line for extras, and let a tap outside close it.
-- [ ] **More room for the story:** at 360x640 with Large text only 178 of 652 px of the page is visible. Shrink the clue strip and wheel there.
-- [ ] **Pinch zoom** on reading screens (now disabled in `index.html`).
+**Release 2: a smoother page (1.36.0)**
+- [x] **Teach the wheel only when needed:** one short hint after two tries of one or two letters, two Clears without Enter, or tapped letters left waiting for 8 seconds, and only until the player has sent a word of 3+ letters (DESIGN.md section 4, `js/wheelhint.js`).
+- [x] **Lighter word card:** full card for blanks and the hidden word, one small line for extras (tap it for the card), and a tap outside closes the card.
+- [x] **More room for the story:** on screens up to 700 px high the four buttons sit beside the wheel, and the clue strip is smaller. The wheel keeps its size. At 360x640 with Large text the story area grew from 203 to about 305 px.
+- [x] **Pinch zoom** on the reading screens (not on the page and word hunt, because of the wheel).
 
 **Release 3: learning that sticks**
 - [ ] **Review backlog:** every found word is due at once (13 after the demo), five per review. Make new words due the next day, and keep easy extras out of review unless the player adds them.
@@ -145,6 +145,8 @@ Releases A and B shipped together as 1.12.0.
 
 ## To verify on a real Android device
 
+- [ ] 1.36.0, pinch zoom: works on the intro, solution and Lexicon, is off on the page screen, and a zoomed-in screen goes back to normal size on the next screen.
+- [ ] 1.36.0: tapping outside the word card closes it without surprises, the line for extras is easy to tap, and on a small phone the buttons beside the wheel are not hit while dragging.
 - [ ] 1.35.0, Back button in the installed app: it closes the Help sheet, then the word card, then goes to the menu, and closes the app only from the title screen. Also try it right after opening the app into a half-done page, before touching anything: Chrome may ignore history entries made before the first tap, so Back may close the app there (no progress is lost).
 - [ ] 1.35.0: "Also a word" is easy to notice but calm, at bedtime brightness.
 - 1.29.0: meanings always visible (clue strip and lines under the page text, tap a line to choose a word); typed variations (HELPS for HELP) count as the listed word. Check on a phone. To do: `docs/screenshots/help.png` in the README still shows the old Meaning option.

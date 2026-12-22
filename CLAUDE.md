@@ -53,6 +53,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 | `js/haiku.js` | Haiku shelf: table, buy, good-night pick (pure). |
 | `js/family.js` | Word families: a typed variation (HELPS) counts as the listed word (HELP) (pure). |
 | `js/night.js` | When the next night opens: 5:00 local time (pure). |
+| `js/wheelhint.js` | When a new player who is stuck with the wheel gets a hint (pure). |
 | `js/back.js` | Android Back button: keeps browser history in step with the open screen, card or sheet (no DOM). |
    | `js/gloss.js` | Story glossary matching (tap-to-define words). |
    | `sw.js` | Precache + cache-first service worker, `APP_VERSION`. |

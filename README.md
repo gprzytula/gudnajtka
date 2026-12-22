@@ -72,7 +72,7 @@
 
 1. **Read the scene.** A short recap of last night's cliffhanger.
 2. **Open the logbook.** Each torn page has 4 blanks and a wheel of letters. Slide your finger across the letters (or tap them) to spell the missing words.
-3. **Learn as you go.** Every word you find slides up as a card: what it means, an example sentence and the Polish translation.
+3. **Learn as you go.** Every missing word you find slides up as a card: what it means, an example sentence and the Polish translation. Extra words show the Polish in one small line; tap it for the card.
 4. **Name a suspect.** After the last page, pick who you think did it. On the fifth night you make the final accusation.
 5. **Sleep tight.** A one-line cliffhanger, and the screen slowly goes dark. The next chapter opens at 5 in the morning, ready for the next evening.
 
