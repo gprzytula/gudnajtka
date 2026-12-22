@@ -1,32 +1,32 @@
 {
   "id": "apiary",
-  "title": "The Honey Jar of Bellingford",
+  "title": "The Honey Jar",
   "suspects": [
-    { "id": "oswin", "name": "Mr Oswin Prout", "line": "The village dentist, who keeps six hives in his garden." },
-    { "id": "fenella", "name": "Fenella Kemp", "line": "She runs the village shop, and her honey always comes second." },
-    { "id": "maisie", "name": "Maisie Gale", "line": "A young helper who hopes to win the junior prize." },
-    { "id": "ludwik", "name": "Ludwik Sobel", "line": "A retired baker who judges the honey every year." }
+    { "id": "oswin", "name": "Oswin Prout", "line": "The dentist, who keeps bees and always knows a little too much about you." },
+    { "id": "fenella", "name": "Fenella Kemp", "line": "The shop owner, whose honey has come second for fourteen years." },
+    { "id": "maisie", "name": "Maisie Gale", "line": "A teenager with six hives, who says old men shouldn't win everything." },
+    { "id": "ludwik", "name": "Ludwik Sobel", "line": "The honey judge, who once took $50 from someone and still feels bad." }
   ],
   "solution": {
     "suspect": "oswin",
-    "text": "Oswin Prout took the jar, and he meant only to help his old friend. Mr Tull's honey had gone cloudy in the cold hall, and Class 1 allows only clear jars. Mr Tull was too proud to ask for help. Oswin keeps hives, and he knew that warm water makes cloudy honey clear again. He took the spare key from the nail before midnight, and warmed the jar all night in his yoghurt box. His kitchen light was on until midnight, and the smell of warm honey was at his gate. The others are cleared. Maisie was at home with her father all evening. Fenella was in her shop with the van driver and a neighbour until midnight. Ludwik waited at the station for his sister's train until midnight. On Saturday, Oswin brought the jar back, clear and golden, and Mr Tull said thank you with a smile."
+    "text": "Oswin took the jar, because there was a microphone in it.\n\nOswin is the only dentist in Bellingford. He's cheap, he's gentle, and he always finds one more tooth to fill. In every filling there is a tiny microphone. He made the first one in 2015, for a joke. Now there are 340 of them.\n\nAt night he puts on his headphones and listens to the town. He knows who is in love, who is in debt and who hates his own cooking. Then he writes a letter: “I know what you said on Tuesday. $200, please.”\n\nBut on Wednesday old Hank Tull was tasting his best honey for the contest, and one of his fillings fell out. He looked for it everywhere. He came to Oswin and said, “I think I ate it. Or it's in the jar.”\n\nIn the jar! And on Saturday Ludwik was going to hold it up to the light, in front of 200 people.\n\nThe honey was cloudy, and you couldn't see into it. So Oswin took it home on Thursday night, warmed it, fished out his microphone and brought it back as clear as glass.\n\nMaisie was with her father. Fenella was in her shop. Ludwik was at the station.\n\n“I only wanted to make it clear for Hank,” said Oswin.\n\nHank won first prize. The whole town has to go to a new dentist now. It's a good one. He's in the next state, and he's completely deaf."
   },
   "nights": [
     {
-      "intro": "You step off the bus in Bellingford, and the sun is warm on the old stone walls. Behind the village hall, the apiary hums with bees. Hilda Cobb, the show secretary, meets you at the door with a cup of tea. Tomorrow at two o'clock is the honey show, but this morning one jar is missing from the entries table. Four people were near the hall on Thursday: a dentist, a shopkeeper, a young helper and the judge. You sit down with Hilda by the window. There is no hurry. The morning is quiet and bright, and you have time to look, one small step at a time. Let's open the logbook and begin.",
-      "cliffhanger": "On the entries table, a small clean circle shows exactly where the jar stood.",
-      "plate": {"title":"The village hall","text":"The village hall stands on a green lawn, with a dark roof and a soft morning sun above it. The grass is short and the lane is calm. Nothing is out of place yet. Take a slow breath and look at the hall first. The morning feels bright and easy."},
+      "intro": "You are a private detective from Nashville, and you came to Bellingford, Tennessee, for one reason. Somebody here is sending letters. “I know what you said to your sister. $200, please.” “I know what you call your boss. $200, please.” Eleven people have paid you to find out who it is. They all swear that they only said those things at home, with the door shut. You arrived on Friday morning, and the town was very upset. But it wasn't about the letters. Somebody had stolen a jar of honey. Tomorrow is the big Honey Show, and old Hank Tull had the best jar of all. You said that you were busy. Then you saw his face.",
+      "cliffhanger": "“That's odd,” said Hank. “I only told my wife that I was going to win this year. The next day there was a letter: DON'T BE SO SURE.”",
+      "plate": {"title":"The village hall","text":"The hall stands on a green lawn with a dark roof, and the sun is soft and warm. The grass is short, and nobody is hurrying. It looks like a place without secrets. But you've been doing this for twenty years. The towns that look like that have the most, and they keep them behind the nicest curtains."},
       "pages": [
         {
           "wheel": "RBNISA",
-          "text": "The spring {RAINS}, the days of wet weather, came late that year, so the show was planned in a hurry. It took all my {BRAINS}, all my clever thinking, to make enough space. Spare tables were kept in the old {BARNS} behind the hall. On Thursday I washed the cups in the hall {BASIN}, set out twelve jars and locked the front door at nine.",
+          "text": "The spring {RAINS} were over, and the whole town smelled of flowers. I washed my face in an old stone {BASIN} behind the hall. Two big {BARNS} on the hill had the same sign: “BELLINGFORD HONEY. WE DON'T TALK, WE BEE.” That was a joke, I think. “You have {BRAINS},” Hank said to me, “and I have a jar. Had a jar.” He's 81, and he has won the Honey Show nine times. He says that a bee never lies. He couldn't say the same about his neighbors.",
           "words": {
             "RAINS": { "type": "noun", "def": "water that falls from the clouds in many drops over a period of time", "ex": "The rains stopped just before the picnic started.", "pl": "deszcze" },
             "BRAINS": { "type": "noun", "def": "the ability to think, plan and learn well", "ex": "She used her brains to solve the puzzle in minutes.", "pl": "rozum, pomysłowość" },
             "BARNS": { "type": "noun", "def": "large buildings on a farm, used to store hay or equipment", "ex": "The old barns at the farm are painted red.", "pl": "stodoły" },
             "BASIN": { "type": "noun", "def": "a bowl that holds water, used for washing hands or dishes", "ex": "He filled the basin with warm water and soap.", "pl": "umywalka, miska" }
           },
-          "bonus": { "word": "BRAN", "line": "Fenella brought bran biscuits for the helpers on Thursday.", "type": "noun", "def": "the hard outer layer of grain, often eaten with milk or in biscuits", "ex": "Bran is good for your digestion, my doctor said.", "pl": "otręby" },
+          "bonus": { "word": "BRAN", "line": "He had been eating bran with honey for breakfast, and he told me about every tooth that it had cost him.", "type": "noun", "def": "the hard outer layer of grain, often eaten with milk or in biscuits", "ex": "Bran is good for your digestion, my doctor said.", "pl": "otręby" },
           "extras": {
             "BAR": { "def": "a long piece of wood or metal; a place to buy drinks", "pl": "drąg, bar" },
             "BIN": { "def": "a container for rubbish", "pl": "kosz, pojemnik" },
@@ -38,14 +38,14 @@
         },
         {
           "wheel": "FHSTGI",
-          "text": "I came for the early {SHIFT}, my working time, at seven. The {SIGHT} of the entries table stopped me. Eleven jars stood in a row, but Mr Tull's was gone. The prize was a small cup and some {GIFTS}, so nobody {FIGHTS}, struggles, hard for it.",
+          "text": "It was a sad {SIGHT}, nine labels and only eight jars. Fenella had the last {SHIFT} in the hall on Thursday, and she says that she locked up at eight. She {FIGHTS} every year for the first prize, and every year she gets a small silver spoon. She has fourteen of those. The winner's table was already full of {GIFTS}: a cake, a ham and a new toaster. The thief hadn't touched the ham. That tells you a lot about a person. I would have taken the ham.",
           "words": {
             "SHIFT": { "type": "noun", "def": "a fixed period of time that a person works", "ex": "The nurse finished her night shift at dawn.", "pl": "zmiana (praca)" },
             "SIGHT": { "type": "noun", "def": "something that you see, or the act of seeing it", "ex": "The sight of the sea made us smile.", "pl": "widok" },
             "GIFTS": { "type": "noun", "def": "things that you give to someone, often as a present", "ex": "We wrapped the gifts in bright paper.", "pl": "prezenty, nagrody" },
             "FIGHTS": { "type": "verb", "def": "tries hard to win against someone or something", "ex": "The team fights hard in every game.", "pl": "walczy" }
           },
-          "bonus": { "word": "FIST", "line": "Mr Tull made a tight fist when he heard the news.", "type": "noun", "def": "a hand with the fingers closed tightly together", "ex": "She held up her fist and laughed.", "pl": "pięść" },
+          "bonus": { "word": "FIST", "line": "She hit the table with her fist when I said his name, and all the lids jumped.", "type": "noun", "def": "a hand with the fingers closed tightly together", "ex": "She held up her fist and laughed.", "pl": "pięść" },
           "extras": {
             "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
             "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
@@ -60,20 +60,20 @@
         },
         {
           "wheel": "ENDTUR",
-          "text": "I {TURNED} the hall over, looking {UNDER}, not on top of, the table and behind the curtains. The old radio was {TUNED}, set to a station, to quiet music. It was {TRUE}, a fact, that both hall doors were locked in the morning. But the spare key hung on a nail by the back door, and everybody in the club knows it.",
+          "text": "We {TURNED} the whole hall upside down, and I looked {UNDER} every table. I found gum, two buttons and a love letter. Somebody had {TUNED} the old radio to a station that nobody knew. There was no music on it. There was only a woman's voice, quite far away, and she was saying that the soup needed salt. “That sounds like my wife,” said the pastor. He laughed. Then he stopped. It can't be {TRUE}, I thought, and I pulled out the plug. Old radios do strange things.",
           "words": {
             "TURNED": { "type": "verb", "def": "moved things around to search, so that they face another way", "ex": "He turned the pockets of his coat inside out.", "pl": "przetrząsnęłam" },
             "TUNED": { "type": "verb", "def": "set a radio so that it receives a particular station", "ex": "My father tuned the radio to the news every morning.", "pl": "nastawione" },
             "UNDER": { "type": "preposition", "def": "below something, or covered by something", "ex": "The cat slept under the warm blanket.", "pl": "pod" },
             "TRUE": { "type": "adjective", "def": "correct, and not false", "ex": "The story was true, every word of it.", "pl": "prawdziwe, prawda" }
           },
-          "bonus": { "word": "TEND", "line": "Mr Tull, 79, used to tend six hives behind the hall.", "type": "verb", "def": "to look after something or someone with care", "ex": "My grandmother tends her roses every evening.", "pl": "opiekować się" },
+          "bonus": { "word": "TEND", "line": "The people here tend to whisper, even when they only want the milk.", "type": "verb", "def": "to look after something or someone with care", "ex": "My grandmother tends her roses every evening.", "pl": "opiekować się" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "END": { "def": "The last part of something.", "pl": "koniec" },
             "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
             "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "DENT": { "def": "a small hollow made by a blow", "pl": "wgniecenie" },
@@ -87,20 +87,20 @@
       ]
     },
     {
-      "intro": "You walk round the side of Bellingford village hall to the apiary. Six club hives stand in a row, and the bees hum softly in the late morning sun. Mr Humphrey Tull is sitting on a wooden bench with a cup of tea. He is the oldest member of the club, and he is polite and quiet this morning. He looks tired, and his hands are a little shaky around the cup. Mr Tull says that the show is tomorrow afternoon. You nod and say that you will help however you can. He gives you a small smile, and the morning feels calm and slow.",
-      "cliffhanger": "Mr Tull looks at his hands and says nothing more.",
-      "plate": {"title":"Six hives in a row","text":"Six small wooden hives stand in a neat row beside the hall. Their pointed roofs catch the light, and a few bees drift in the air above them. The apiary is busy but peaceful. Each hive belongs to the club, and each one hums softly."},
+      "intro": "It is Friday, a bit later. You have a deal with Hank: you find his honey, and he tells you all the gossip. His jar was on the table in the hall on Thursday at eight. At seven in the morning there was only a sticky ring. The spare key was on a nail by the back door. It wasn't even the clearest honey, he admitted. It had gone cloudy in the cold. You couldn't see through it at all. “So why steal it?” you asked. He didn't know. He put his tongue into a hole in one of his teeth, and he made a face. “It's been a bad week,” he said. “I lost a filling, too.”",
+      "cliffhanger": "There were nine jars on that table, and seven of them were clear and golden. The thief took the only one that nobody could look into.",
+      "plate": {"title":"The hives","text":"Six small wooden hives stand in a row next to the hall, and a few bees are flying around them. It's a friendly sound. Bees know everything about each other, Hank told you. They can't keep a secret for one minute. You look at the houses on the other side of the lane. You think about the letters, and you close your mouth."},
       "pages": [
         {
           "wheel": "LSNPATE",
-          "text": "On Thursday I saw that Mr Tull's honey had gone cloudy in the cold hall. Class 1 jars had to be clear, and they were judged on white {PLATES}, flat dishes, under the high glass {PANELS} of the hall. In other years his honey shone like a little {PLANET}, a round world in the sky. This year his bees could visit only wild {PLANTS}, the flowers and grass, in the cold spring.",
+          "text": "The garden behind the hall is full of {PLANTS}, and Maisie was watering them. She's sixteen, and she has blue hair. “Hank lives on another {PLANET},” she said. “He thinks girls only come to the show for the cake.” There were dirty {PLATES} in the grass, and the bees were cleaning them. On Thursday she was at home all evening with her dad. They argued about her hair, and the next day she got a letter about it. She showed it to me through the glass {PANELS} of the door. She doesn't talk about it aloud.",
           "words": {
             "PLATES": { "type": "noun", "def": "a flat dish that you put food on", "ex": "She put the cake on a white plate.", "pl": "talerz, talerzyk" },
             "PANELS": { "type": "noun", "def": "a flat piece of glass or wood in a window, wall or door", "ex": "One glass panel in the door was cracked.", "pl": "tafla szkła, panel" },
             "PLANET": { "type": "noun", "def": "a large round object in space that moves around a star", "ex": "Venus is a bright planet in the evening sky.", "pl": "planeta" },
             "PLANTS": { "type": "noun", "def": "living things that grow from seeds and have leaves", "ex": "Bees visit the flowers of many plants.", "pl": "rośliny" }
           },
-          "bonus": { "word": "NEAT", "line": "His label was written in neat blue ink, as always.", "type": "adjective", "def": "tidy and carefully done", "ex": "She kept her desk neat and clean.", "pl": "schludny, staranny" },
+          "bonus": { "word": "NEAT", "line": "The letter was very neat, with no name on it, and it smelled a little of mint.", "type": "adjective", "def": "tidy and carefully done", "ex": "She kept her desk neat and clean.", "pl": "schludny, staranny" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -126,14 +126,14 @@
         },
         {
           "wheel": "HRRFAET",
-          "text": "On Thursday Maisie helped us until six, and then her {FATHER} took her home. I would {RATHER} not doubt her, but I had to be sure. At home she held the ladder all evening while he mended a roof {RAFTER}, a long wooden beam under the roof. Her boots still had {EARTH} on them from the garden, and a neighbour saw her in the garden after supper, handing tools to the old man next door.",
+          "text": "Maisie's {FATHER} is a big man with a small voice. “I'd {RATHER} not talk in the house,” he said, and we went into the field. He put his ear on the {EARTH} and listened, and then he shook his head. “We've looked everywhere,” he told me. “I even took down the {RAFTER} in the kitchen.” The ceiling is a bit low there now. He smiled at me, in a tired way. He had very white teeth, and one of them, at the back, was a tiny bit blue in the sun.",
           "words": {
             "FATHER": { "type": "noun", "def": "a man who is someone's dad", "ex": "My father drives a blue van.", "pl": "ojciec, tata" },
             "RATHER": { "type": "adverb", "def": "used to say that you prefer one thing to another", "ex": "I would rather walk than take the bus.", "pl": "raczej, wolałbym" },
             "RAFTER": { "type": "noun", "def": "a long wooden beam that holds up a roof", "ex": "The old rafter creaked under the heavy snow.", "pl": "krokiew, belka dachowa" },
             "EARTH": { "type": "noun", "def": "the soil on the ground where plants grow", "ex": "The gardener pushed her hands into the wet earth.", "pl": "ziemia, gleba" }
           },
-          "bonus": { "word": "HARE", "line": "Maisie draws a small hare on every label.", "type": "noun", "def": "an animal like a large rabbit with long ears and long legs", "ex": "A hare ran across the field.", "pl": "zając" },
+          "bonus": { "word": "HARE", "line": "A hare was sitting in the grass, and he waited until it was gone before he went on.", "type": "noun", "def": "an animal like a large rabbit with long ears and long legs", "ex": "A hare ran across the field.", "pl": "zając" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -159,14 +159,14 @@
         },
         {
           "wheel": "PELADSE",
-          "text": "Mr Tull said the jar lid was {SEALED} tight, and he had not touched it since six. I offered to help, and my heart {LEAPED}, jumped up, with hope. He shook his head, and said he {DEALS}, handles things, with his own troubles. I heard his {PEDALS} squeak as he cycled home at half past six.",
+          "text": "I read all the letters, and each one had been {SEALED} with yellow wax. It's bees' wax, so it could be anybody here. A cat {LEAPED} onto the table and sat down on “I know what you did with the turkey.” The mailman {DEALS} with them every morning, and he hates it. He {PEDALS} up the hill, and people look at him as if he were a snake. “I got one, too,” he said. “I'd only told it to my mirror.”",
           "words": {
             "SEALED": { "type": "adjective", "def": "closed so that nothing can get in or out", "ex": "The letter was sealed in an envelope.", "pl": "szczelnie zamknięty, zapieczętowany" },
             "LEAPED": { "type": "verb", "def": "jumped up or forward quickly", "ex": "The cat leaped onto the wall.", "pl": "skoczył, podskoczył" },
             "PEDALS": { "type": "noun", "def": "the parts you push with your feet to make a bicycle move", "ex": "He pushed the pedals hard up the hill.", "pl": "pedały" },
             "DEALS": { "type": "verb", "def": "handles or manages something, such as a problem", "ex": "The nurse deals with many problems each day.", "pl": "radzi sobie z, załatwia" }
           },
-          "bonus": { "word": "PALED", "line": "His face paled when I said we might ask the judge about the cloudy honey.", "type": "verb", "def": "became lighter in colour, often from shock or fear", "ex": "Her face paled when she heard the bad news.", "pl": "zbladł, zbladła" },
+          "bonus": { "word": "PALED", "line": "His face paled when a car went by, and he put a finger on his lips.", "type": "verb", "def": "became lighter in color, often from shock or fear", "ex": "Her face paled when she heard the bad news.", "pl": "zbladł, zbladła" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "LAD": { "def": "a boy or young man", "pl": "chłopak" },
@@ -178,7 +178,7 @@
             "DEEP": { "def": "going far down or far in", "pl": "głęboki" },
             "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
             "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
-            "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
             "PEEL": { "def": "to take the skin off fruit", "pl": "obierać" },
             "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
             "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
@@ -188,20 +188,20 @@
       ]
     },
     {
-      "intro": "It is Friday evening, and you walk slowly through Bellingford with Hilda's list in your bag. The lanes are quiet now. The air smells of cut grass, and the shop lights on Market Lane glow yellow in the dusk. Hilda has asked you to speak with the people who entered honey this year, so tonight you will meet them one by one. Each conversation is short and friendly. Nobody seems upset, and nobody hides anything from you. The day has been long, and your feet are tired. Still, you feel calm. The village is settling down for the night, and so are you. Take your time. Nothing more needs to be solved before you rest.",
-      "cliffhanger": "A neighbour says a kitchen light on Mill Road was still on until midnight.",
-      "plate": {"title":"Lights in the hall","text":"Two windows of the hall now glow gold, and the front door stands open onto the path. Flower beds line the stones, and a wooden bench waits in front. A small cup sits on the bench. Someone has been sitting here, and the tea may still be warm."},
+      "intro": "It is Friday afternoon. You are talking to people on their porches, and they all speak very softly. Some of them write things down on paper and burn it afterward. One lady only talks when the water is running. They've tried everything, they told you. They have looked under the lamps, behind the pictures and inside the dog. There are no microphones in the houses. But he always knows. The strange thing is what else they have in common. They all have beautiful teeth. You wrote it down as a joke. You ate a piece of honey cake at the shop, and it was so sweet that one of your own teeth began to hurt.",
+      "cliffhanger": "“My husband says there's music in my mouth at night,” an old woman whispered. “Very soft. Last week it was the weather report.”",
+      "plate": {"title":"A cup of tea","text":"Two windows of the hall are gold in the evening sun, and the door is open. A bench is waiting in front of it, between the flowers. Somebody has left a small cup there, and the tea is still warm. People here sit down together, but they don't talk much anymore. They look at each other and drink."},
       "pages": [
         {
           "wheel": "DNSTITE",
-          "text": "I met Mr Oswin Prout by the hall gate. He was our village {DENTIST}, and he kept six hives at home. He once did a long {STINT} as club chairman. His round glasses were {TINTED} brown, and he told his patients to watch their {DIETS}.",
+          "text": "Six people told me the same thing, so I began to make a list. The {DENTIST} did it for almost nothing. After that they had pain for a day, and then it was fine. He had a short {STINT} in the army once, with radios, somebody said. He keeps his windows {TINTED}, because of the sun. He tells everybody that he's worried about their {DIETS}. “You eat too much chocolate in bed,” he said to the mayor's wife. She does. She's never told anyone. She only does it when the lights are off.",
           "words": {
             "DENTIST": { "type": "noun", "def": "a doctor who looks after people's teeth", "ex": "The dentist told me to brush twice a day.", "pl": "dentysta, dentystka" },
             "STINT": { "type": "noun", "def": "a period of time spent doing a particular job", "ex": "She had a short stint as a shop assistant.", "pl": "okres pracy, przerwa w pracy" },
-            "TINTED": { "type": "adjective", "def": "slightly coloured, not clear", "ex": "The tinted windows kept the sun out of the car.", "pl": "przyciemniany, lekko zabarwiony" },
+            "TINTED": { "type": "adjective", "def": "slightly colored, not clear", "ex": "The tinted windows kept the sun out of the car.", "pl": "przyciemniany, lekko zabarwiony" },
             "DIETS": { "type": "noun", "def": "the kinds of food a person usually eats", "ex": "Many people change their diets in the new year.", "pl": "dieta, sposób odżywiania" }
           },
-          "bonus": { "word": "SIDE", "line": "His garden is on the sunny side of Mill Road.", "type": "noun", "def": "one of the two parts on the left or right of something", "ex": "The house has a garden at the side.", "pl": "strona, bok" },
+          "bonus": { "word": "SIDE", "line": "There's always one side of the mouth, she said, where she can hear the baseball game.", "type": "noun", "def": "one of the two parts on the left or right of something", "ex": "The house has a garden at the side.", "pl": "strona, bok" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
@@ -211,7 +211,7 @@
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
             "TEN": { "def": "The number 10.", "pl": "dziesięć" },
             "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "DENT": { "def": "a small hollow made by a blow", "pl": "wgniecenie" },
             "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
             "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
@@ -225,14 +225,14 @@
         },
         {
           "wheel": "DRVETAS",
-          "text": "Fenella Kemp runs the village shop, and her honey always came second to Mr Tull's. The judges {RATED} her honey very high, but the first prize never came to her. She {STARED}, looked without moving her eyes, at the empty place on the table for a long time. She often felt {STARVED}, left without any, of luck, yet she {SAVED} every second-prize ribbon in a drawer.",
+          "text": "Ludwik judges the honey. He was a baker, he's from Poland, and he's honest to the bone. “I {RATED} Hank's jar for the smell alone, nine out of ten,” he said. He {STARED} at the empty place on the table. On Thursday he was waiting for his sister's train, and it came at midnight. The man at the station {SAVED} him a chair. I was {STARVED}, so he gave me a piece of apple cake. “On Saturday I'll hold each jar up to a strong lamp,” he explained. “I look for hair, wings, anything small.”",
           "words": {
             "RATED": { "type": "verb", "def": "gave something a score to show how good it is", "ex": "The guests rated the meal five stars.", "pl": "ocenił, ocenić" },
             "STARED": { "type": "verb", "def": "looked at something for a long time without moving your eyes", "ex": "The cat stared at the bird through the window.", "pl": "patrzył wytrzeszczając oczy, gapił się" },
             "STARVED": { "type": "adjective", "def": "very hungry, or without enough of something you need", "ex": "The plants looked starved of water after the hot week.", "pl": "wygłodzony, pozbawiony" },
             "SAVED": { "type": "verb", "def": "kept something so that you can use it later", "ex": "I saved the old letters in a box.", "pl": "zachował, zachować, odłożył" }
           },
-          "bonus": { "word": "RAVE", "line": "Her regular customers used to rave about her honey cake.", "type": "verb", "def": "to talk about something with great praise and enthusiasm", "ex": "My friends rave about that little café.", "pl": "zachwycać się, wychwalać" },
+          "bonus": { "word": "RAVE", "line": "People rave about his cake, and somebody had sent him a letter about the butter in it.", "type": "verb", "def": "to talk about something with great praise and enthusiasm", "ex": "My friends rave about that little café.", "pl": "zachwycać się, wychwalać" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -240,7 +240,7 @@
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
@@ -257,14 +257,14 @@
         },
         {
           "wheel": "DLAREYA",
-          "text": "The dairy van was {ALREADY}, even before noon, late on Thursday, and the long {DELAY} kept Fenella in her shop. The driver and a neighbour helped her unpack the boxes until midnight, so she was never alone. I was {READY}, prepared, to doubt her, but the signed delivery sheet agreed with them. Fenella went to bed {EARLY} that Friday.",
+          "text": "It was still {EARLY}, but the shop was {ALREADY} full. Fenella was selling pens and paper like never before. She was in the shop on Thursday with the van driver and a neighbor, because of a {DELAY} with the sugar. They stayed until midnight. “Are you {READY} for the big day?” I asked her. She wrote her answer on a piece of paper: “YES. HIS JAR WAS CLOUDY ANYWAY. YOU CAN'T WIN WITH THAT.” Then she ate the paper. I've never seen that before.",
           "words": {
             "ALREADY": { "type": "adverb", "def": "before the time you expected, or before now", "ex": "The bus had already gone when I reached the stop.", "pl": "już, wcześniej" },
             "DELAY": { "type": "noun", "def": "a period of time when something happens later than planned", "ex": "The train had a delay because of the snow.", "pl": "opóźnienie, zwłoka" },
             "READY": { "type": "adjective", "def": "prepared and able to do something now", "ex": "Dinner is ready, so please sit down.", "pl": "gotowy, przygotowany" },
             "EARLY": { "type": "adverb", "def": "before the usual or expected time", "ex": "We arrived early, so we had time for coffee.", "pl": "wcześnie, wcześniej" }
           },
-          "bonus": { "word": "DEAL", "line": "There was a great deal of stock for such a small shop.", "type": "noun", "def": "a large amount of something", "ex": "She spent a great deal of time in the garden.", "pl": "dużo, sporo" },
+          "bonus": { "word": "DEAL", "line": "She gave me a good deal on some mint candy, and I bit on it, and that was a mistake.", "type": "noun", "def": "a large amount of something", "ex": "She spent a great deal of time in the garden.", "pl": "dużo, sporo" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "DAY": { "def": "Twenty-four hours; or the time when it is light.", "pl": "dzień" },
@@ -275,12 +275,12 @@
             "LAY": { "def": "To put something down gently.", "pl": "położyć" },
             "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
             "RAY": { "def": "A thin line of light.", "pl": "promień" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "AREA": { "def": "A piece of land, or a part of a place.", "pl": "obszar, okolica" },
             "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
             "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
             "LADY": { "def": "a polite word for a woman", "pl": "pani, dama" },
-            "LEAD": { "def": "to guide or show the way; a soft grey metal", "pl": "prowadzić; ołów" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
             "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
             "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
             "RELY": { "def": "to depend on someone or something", "pl": "polegać" },
@@ -291,24 +291,24 @@
       ]
     },
     {
-      "intro": "It is Saturday morning, and the mist is still lying low over the apiary behind the village hall. You can hear the bees before you see them, a slow, sleepy hum from the six hives. Men are putting up the bunting, and the show is at two o'clock. You sit at the table with your tea and the logbook open in front of you. The jar is still missing, but the air is cool and quiet, and you have time to think. Each page brings you a little closer to the answer. For now you take a deep breath, and you let the morning settle around you.",
-      "cliffhanger": "The old club book lies open on the kitchen table.",
-      "plate": {"title":"A house on the lane","text":"A tall tree stands beside the hives, and a small cottage with a dark roof sits at the far end of the lane. A low wooden fence runs along the garden. Each part of the village is in its place. The cottage is quiet, and its door is closed for the night."},
+      "intro": "It is Friday evening. Your tooth is really hurting now, so you asked where the dentist lives. “Oh, Oswin's wonderful!” they all said. “He takes almost nothing. You don't feel a thing.” He was working in his garden with his bees, but he helped you at once. He looked into your mouth for a long time. “You're a detective,” he said. You hadn't told him. “And you don't like the bed at your hotel.” You had said that on the phone to your wife, in the car, with the window up. Well, he had probably heard it from the hotel. He wanted to put in a filling right away. You took an aspirin instead.",
+      "cliffhanger": "A sweet, warm smell was coming from his kitchen. “Yogurt,” he said. “I make my own.” But it smelled of flowers, and of summer.",
+      "plate": {"title":"The lane","text":"A tall tree stands next to the hives, and at the end of the lane is a small house with a dark roof. A low wooden fence goes around the garden. It's quiet, and the door is closed. Everybody in this town has sat in a chair in that house, with their mouth wide open. It's the only place where they couldn't say a word."},
       "pages": [
         {
           "wheel": "HCSARTC",
-          "text": "Ludwik Sobel, the judge, came in early, his coat stiff with {STARCH}, the powder used on shirts. He had waited at the station from nine on Thursday, because his sister was due to {CATCH} the last train from the city. The train was late, and the station master saw him there until midnight. When he heard the jar was gone, he dropped a cup with a loud {CRASH}, a big noise, and gave his head a quick {SCRATCH}, rubbing with his nails. He said it would be sad to turn away an old friend's honey.",
+          "text": "There was a loud {CRASH}, and Oswin had dropped a tray of little tools. He's a small, neat man in a white coat, with {STARCH} in the collar. “Do you want to {CATCH} the last train tonight?” he asked me. “I'd understand that.” I hadn't thought of it. I had to {SCRATCH} my head. On his desk was a row of tiny glass boxes with names on them. He put a newspaper on top. “Old teeth,” he said. “People like to keep them.” I looked at his big gray headphones.",
           "words": {
             "STARCH": { "type": "noun", "def": "a white powder that you mix with water to make cloth stiff", "ex": "She used starch on the collars of his shirts.", "pl": "krochmal" },
             "CATCH": { "type": "verb", "def": "to get on a train, bus or plane in time", "ex": "We ran to catch the last bus home.", "pl": "zdążyć na, złapać" },
             "CRASH": { "type": "noun", "def": "a loud sound of something breaking or falling", "ex": "There was a crash when the cup hit the floor.", "pl": "trzask, hałas" },
             "SCRATCH": { "type": "noun", "def": "a quick rub with your nails to stop an itch", "ex": "The cat gave its ear a quick scratch.", "pl": "drapnięcie, drapanie" }
           },
-          "bonus": { "word": "CAST", "line": "Ludwik cast a long look at the empty table where the jar had stood.", "type": "verb", "def": "to throw or send something, such as a look or a shadow", "ex": "The tall tree cast a long shadow over the lawn.", "pl": "rzucić (spojrzenie, cień)" },
+          "bonus": { "word": "CAST", "line": "He'd cast a quick look into my mouth, and he already knew what I had said about the food here.", "type": "verb", "def": "to throw or send something, such as a look or a shadow", "ex": "The tall tree cast a long shadow over the lawn.", "pl": "rzucić (spojrzenie, cień)" },
           "extras": {
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
-            "ASH": { "def": "the grey powder left after something burns", "pl": "popiół" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
             "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
             "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
             "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
@@ -327,16 +327,16 @@
         },
         {
           "wheel": "CSEORSP",
-          "text": "I found a page about cloudy honey in the old club book. The {PROCESS} was slow: you had to stand the jar in warm water, never hot, for many hours. The {PROSE}, the way it was written, was old and a little stiff, but the idea was clear. Judges gave high {SCORES} only to clear jars, so I did not {PRESS} Mr Tull with questions.",
+          "text": "“It's a slow {PROCESS},” Oswin told me about his yogurt. “You keep it warm all night, not hot. If you {PRESS} it, you ruin it.” He likes to talk about his work, and his {PROSE} is as clean as his hands. On the wall hung the {SCORES} of every Honey Show since 1990. His own honey has never won anything. “I don't mind,” he said. “I just like to listen to them.” “To the bees?” I asked. He was quiet for a second. “Yes,” he said. “To the bees.”",
           "words": {
             "PROCESS": { "type": "noun", "def": "a series of steps that you follow to make or change something", "ex": "Brewing beer is a long process.", "pl": "proces, sposób" },
             "PROSE": { "type": "noun", "def": "ordinary written language, not poetry", "ex": "The novel is written in clear, simple prose.", "pl": "proza" },
             "SCORES": { "type": "noun", "def": "the number of points that judges give in a contest", "ex": "The final scores were written on the board.", "pl": "noty, wyniki" },
-            "PRESS": { "type": "verb", "def": "to keep asking someone to do or say something", "ex": "She pressed me to stay for lunch.", "pl": "nalegać, naciskać" }
+            "PRESS": { "type": "verb", "def": "to push something hard", "ex": "Press the lemon to get the juice out.", "pl": "ściskać, naciskać" }
           },
-          "bonus": { "word": "COPE", "line": "Mr Tull could not cope with a cloudy jar, and he hoped nobody would see it.", "type": "verb", "def": "to deal with a difficult situation well enough", "ex": "I can cope with a busy day at work.", "pl": "radzić sobie" },
+          "bonus": { "word": "COPE", "line": "I couldn't cope with the pain anymore, so I sat down in his waiting room and read a magazine from 2009.", "type": "verb", "def": "to deal with a difficult situation well enough", "ex": "I can cope with a busy day at work.", "pl": "radzić sobie" },
           "extras": {
-            "CORE": { "def": "the centre part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
             "CROP": { "def": "A plant that a farmer grows, or the amount picked at one time.", "pl": "plon, zbiory" },
             "POSE": { "def": "To stand or sit in a certain way so that someone can take your photo.", "pl": "pozować" },
             "ROPE": { "def": "thick strong string used for pulling or tying", "pl": "lina, sznur" },
@@ -345,20 +345,20 @@
             "CROSS": { "def": "to go from one side of a space to the other", "pl": "przejść, przeciąć" },
             "PORES": { "def": "Very small holes in skin or in paper.", "pl": "pory" },
             "SCOPE": { "def": "the range of what something can cover or include", "pl": "zasięg, zakres" },
-            "SPORE": { "def": "A tiny cell that grows into a new mould or fungus.", "pl": "zarodnik" },
+            "SPORE": { "def": "A tiny cell that grows into a new mold or fungus.", "pl": "zarodnik" },
             "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
           }
         },
         {
           "wheel": "NREGTSA",
-          "text": "At eight o'clock the men built the {STAGE} for the show in the hall. The old curtain {GEARS}, the wheels with teeth, creaked as they pulled it across. The hall was free that day, thanks to the council's {GRANTS}. On my walk home down Mill Road, a {STRANGE}, not usual, smell of warm honey hung in the air outside Mr Prout's house.",
+          "text": "The men were building a {STAGE} in front of the hall for the winners. The town gets {GRANTS} for the show, and most of it goes into flags. My old car has bad {GEARS}, so I walked. At eleven I went past the dentist's garden. There was a light in the kitchen, and he was sitting there with his back to the window. It was {STRANGE}. He was holding a very long, thin spoon, and in front of him stood a pot of warm water. He was fishing for something, like a man on a lake.",
           "words": {
             "STAGE": { "type": "noun", "def": "a raised floor where people perform for an audience", "ex": "The children stood on the stage.", "pl": "scena, estrada" },
             "GEARS": { "type": "noun", "def": "toothed wheels that fit together and make a machine move", "ex": "The old clock has many small gears inside.", "pl": "koła zębate, przekładnie" },
             "GRANTS": { "type": "noun", "def": "money or help that an authority gives for a purpose", "ex": "The school won two grants for new books.", "pl": "dotacje, dofinansowania" },
             "STRANGE": { "type": "adjective", "def": "not usual, odd or surprising", "ex": "I heard a strange sound in the night.", "pl": "dziwny, obcy" }
           },
-          "bonus": { "word": "GATE", "line": "Mr Prout's gate was open, and a damp towel hung over the fence.", "type": "noun", "def": "a door in a fence or wall that you open to go through", "ex": "Please close the gate behind you.", "pl": "furtka, brama" },
+          "bonus": { "word": "GATE", "line": "I stopped at the gate, and I heard my own voice from the kitchen, and it said: “I hate that bed.”", "type": "noun", "def": "a door in a fence or wall that you open to go through", "ex": "Please close the gate behind you.", "pl": "furtka, brama" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
@@ -385,20 +385,20 @@
       ]
     },
     {
-      "intro": "It is Saturday noon, and the honey show begins at two. You walk with Hilda along Mill Road, past the hedges where the bees are busy in the warm sun. The air smells of flowers and cut grass. Hilda carries the logbook under her arm and talks happily about the prize ribbons. You have one last question to ask, and you feel calm about it. The lane is quiet, and a dog barks once, far away. You can feel that the answer is close now. Nobody is in a hurry, and the bees do not mind your slow steps.",
-      "cliffhanger": "The hall doors open at two, and the honey will be on show.",
-      "plate": {"title":"The last small light","text":"A key hangs on a nail beside the hall's back door. In the cottage, one lamp glows in the kitchen window, and a towel hangs over the sill. On the bench, a jar shines gold in the warm light. Everything is now in its place, and the answer is close."},
+      "intro": "It is Saturday, the day of the show. The jar is back! It was standing on the table when they opened the hall, and it isn't cloudy anymore. It's as clear as a window, and it glows like the sun. Hank kissed it. “It's a miracle,” he said. The judge says that you can do that if you warm honey very slowly, all night long. So somebody has stolen a jar, made it perfect and brought it back. You're sitting in the last row, and your cheek is as big as an apple. You think about what a person can do with clear honey that he can't do with cloudy honey. He can see what's in it.",
+      "cliffhanger": "“Did you ever find your filling?” I asked Hank. “No,” he said. “I told Oswin that it was in the honey, and he spilled his coffee.”",
+      "plate": {"title":"The golden jar","text":"A key is hanging on a nail by the back door of the hall. In the small house a lamp is on in the kitchen, and a towel is drying at the window. The jar stands on the bench in the warm light, and it's full of gold. You can see right through it. There's nothing in there at all. Not anymore."},
       "pages": [
         {
           "wheel": "YOTRUHG",
-          "text": "We knocked at Mr Prout's kitchen door, because we {OUGHT} to ask him about the sweet smell. On his table stood a small warm box for making {YOGHURT}, and the label spelled it {YOGURT}. He said he had learned honey tricks from his father in his {YOUTH}.",
+          "text": "I had an old aunt who said that you {OUGHT} to brush your teeth and shut your mouth. In my {YOUTH} I thought that those were two different things. In the dentist's trash there were two empty cups. On one it said {YOGHURT}, with an H, because it was from Canada. On the other it said {YOGURT}, from our own store. So he buys it. He doesn't make it. I sat down on the wall and looked at them, and my whole head was beating like a drum. Then what was in the pot?",
           "words": {
             "OUGHT": { "type": "verb", "def": "should; it is right or good to do something", "ex": "You ought to wear a coat in the cold.", "pl": "powinien, powinna" },
-            "YOGHURT": { "type": "noun", "def": "a thick, creamy food made from milk", "ex": "She ate plain yoghurt with fresh fruit for breakfast.", "pl": "jogurt" },
-            "YOGURT": { "type": "noun", "def": "another spelling of yoghurt, the same creamy food", "ex": "The shop sells plain yogurt in large pots.", "pl": "jogurt" },
+            "YOGHURT": { "type": "noun", "def": "a thick, creamy food made from milk", "ex": "She ate plain yogurt with fresh fruit for breakfast.", "pl": "jogurt" },
+            "YOGURT": { "type": "noun", "def": "another spelling of yogurt, the same creamy food", "ex": "The shop sells plain yogurt in large pots.", "pl": "jogurt" },
             "YOUTH": { "type": "noun", "def": "the time of your life when you are young", "ex": "He played football every week in his youth.", "pl": "młodość" }
           },
-          "bonus": { "word": "HOUR", "line": "The little box kept the water gently warm, hour after hour.", "type": "noun", "def": "a period of sixty minutes", "ex": "The train was late by an hour.", "pl": "godzina" },
+          "bonus": { "word": "HOUR", "line": "In one hour they would open the show, and I still didn't have a name that I could say out loud.", "type": "noun", "def": "a period of sixty minutes", "ex": "The train was late by an hour.", "pl": "godzina" },
           "extras": {
             "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
             "HUG": { "def": "To hold someone close in your arms.", "pl": "przytulać; uścisk" },
@@ -422,14 +422,14 @@
         },
         {
           "wheel": "HEDETCA",
-          "text": "Mr Prout said nobody had {CHEATED}, played unfairly, because warm water only makes honey clear, and it was still the same honey. A damp towel and a pan stood by his sink, and the pan was still warm, so the water had been {HEATED} all night. He said he {HATED} seeing an old friend lose, and he would gladly {TEACH} anyone the trick.",
+          "text": "“Somebody {HEATED} it,” said Ludwik, and he turned the golden jar in his hands. “Very slowly. It's perfect work.” Fenella said that Hank had {CHEATED}. Everyone has always {HATED} that moment of the show, he told me, when they start to shout. “You can {TEACH} bees more easily.” But this year nobody shouted. They only looked at each other with closed lips. 200 people were standing there, and all I could hear was the clock. I put my hand on my cheek. I thought of a row of little glass boxes.",
           "words": {
             "CHEATED": { "type": "verb", "def": "did something dishonest to win or to get something", "ex": "He cheated at cards and lost his friends.", "pl": "oszukał, oszukiwał" },
             "HEATED": { "type": "verb", "def": "made something warm or hot", "ex": "She heated the soup in a small pan.", "pl": "podgrzał, podgrzała" },
             "HATED": { "type": "verb", "def": "felt very strongly that you do not like something", "ex": "I hated waiting in the cold rain.", "pl": "nienawidził, nie znosił" },
             "TEACH": { "type": "verb", "def": "to show someone how to do something", "ex": "My grandmother will teach me to knit.", "pl": "uczyć, nauczyć" }
           },
-          "bonus": { "word": "ACHE", "line": "Mr Tull's hands began to ache in the cold hall.", "type": "verb", "def": "to feel a steady pain", "ex": "My legs ache after a long walk.", "pl": "boleć" },
+          "bonus": { "word": "ACHE", "line": "There's no worse ache than the one that you get when you suddenly understand something.", "type": "verb", "def": "to feel a steady pain", "ex": "My legs ache after a long walk.", "pl": "boleć" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
@@ -448,14 +448,14 @@
         },
         {
           "wheel": "SOGRNAE",
-          "text": "On his shelf, beside a bowl of {ORANGES}, stood a jar that glowed clear and gold. It had a neat blue label, and it was Mr Tull's. Mr Prout said he had a good {REASON}, and his old dog began to {SNORE}, breathe loudly in sleep, by the stove. There was no {SNARE}, no trap, in that kitchen, only a kind wish to help his friend.",
+          "text": "Boxes of {ORANGES} stood by the door for the children. I went from person to person, and I wrote my question on a piece of paper: “WHO FILLED YOUR TEETH?” They all wrote the same name. An old man had started to {SNORE} in the front row, and somewhere in the hall, very softly, a small machine was snoring, too. So that was the {REASON} for everything. I decided to set a {SNARE}. I went up to Hank and said, right into his open mouth: “We've found it. It's in my car. Nobody is watching it.”",
           "words": {
             "ORANGES": { "type": "noun", "def": "round fruits with thick orange skin", "ex": "She peeled three oranges for the children.", "pl": "pomarańcze" },
             "REASON": { "type": "noun", "def": "a fact or cause that explains why something happened", "ex": "There was no reason to be scared.", "pl": "powód" },
             "SNORE": { "type": "verb", "def": "to breathe loudly while you are asleep", "ex": "My brother can snore loudly at night.", "pl": "chrapać" },
-            "SNARE": { "type": "noun", "def": "a hidden trap that catches someone by surprise", "ex": "The rumour was a snare to catch the thief.", "pl": "pułapka" }
+            "SNARE": { "type": "noun", "def": "a hidden trap that catches someone by surprise", "ex": "The rumor was a snare to catch the thief.", "pl": "pułapka" }
           },
-          "bonus": { "word": "SOAR", "line": "Hilda felt her heart soar with relief.", "type": "verb", "def": "to rise high into the air", "ex": "The birds soar over the green hills.", "pl": "szybować, wznosić się" },
+          "bonus": { "word": "SOAR", "line": "I saw the hopes of the town soar, and I saw one man in a white coat get up and leave.", "type": "verb", "def": "to rise high into the air", "ex": "The birds soar over the green hills.", "pl": "szybować, wznosić się" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
@@ -483,11 +483,18 @@
     }
   ],
   "glossary": {
-    "apiary": { "type": "noun", "def": "a place where bees are kept, usually in wooden boxes", "pl": "pasieka" },
     "judge": { "type": "noun", "def": "a person who decides the winner of a contest", "pl": "sędzia" },
-    "hive": { "type": "noun", "def": "a wooden box where bees live and make honey", "pl": "ul" },
-    "chairman": { "type": "noun", "def": "the person who leads a club or a meeting", "pl": "przewodniczący, prezes" },
-    "dairy": { "type": "adjective", "def": "connected with milk and the food made from milk", "pl": "mleczarski, mleczny" },
-    "bunting": { "type": "noun", "def": "a line of small flags hung up for a party or show", "pl": "girlanda z chorągiewek" }
+    "microphone": { "type": "noun", "def": "A small machine that catches sound.", "pl": "mikrofon" },
+    "microphones": { "type": "noun", "def": "Small machines that catch sound.", "pl": "mikrofony" },
+    "filling": { "type": "noun", "def": "What a dentist puts into a hole in your tooth.", "pl": "plomba" },
+    "fillings": { "type": "noun", "def": "What a dentist puts into holes in your teeth.", "pl": "plomby" },
+    "hives": { "type": "noun", "def": "Boxes where bees live.", "pl": "ule" },
+    "cloudy": { "type": "adjective", "def": "Not clear, so you can't see through it.", "pl": "mętny" },
+    "gossip": { "type": "noun", "def": "Talk about other people's private lives.", "pl": "plotki" },
+    "porches": { "type": "noun", "def": "Covered places in front of houses where people sit.", "pl": "ganki" },
+    "aspirin": { "type": "noun", "def": "A medicine against pain.", "pl": "aspiryna" },
+    "spare": { "type": "adjective", "def": "Extra, for when you lose the first one.", "pl": "zapasowy" },
+    "headphones": { "type": "noun", "def": "Things you wear on your ears to listen to sound.", "pl": "słuchawki" },
+    "debt": { "type": "noun", "def": "Money that you have to pay back.", "pl": "dług" }
   }
 }

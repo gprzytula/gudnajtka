@@ -1,32 +1,32 @@
 {
   "id": "boatyard",
-  "title": "The Compass of Wexcombe Boatyard",
+  "title": "The Boat to Portugal",
   "suspects": [
-    { "id": "piotr", "name": "Piotr Zawada", "line": "The young apprentice, who studies at the town college." },
-    { "id": "brigid", "name": "Brigid Sorley", "line": "The sailmaker, who works in the old stable loft." },
-    { "id": "aldous", "name": "Aldous Reeve", "line": "A retired sailor who sits on the quay and plays his flute." },
-    { "id": "leonie", "name": "Leonie Varela", "line": "The painter, who is painting the boat's name on the stern." }
+    { "id": "piotr", "name": "Piotr Zawada", "line": "The young worker, who goes to college at night and won't say what he's studying." },
+    { "id": "brigid", "name": "Brigid Sorley", "line": "The sail maker, who carries a big bag on her bike and never lets you look in it." },
+    { "id": "aldous", "name": "Aldous Reeve", "line": "An old sailor, who sees everything from his bench and says that he saw nothing." },
+    { "id": "leonie", "name": "Leonie Varela", "line": "The painter, who hides her work under a sheet when you come in." }
   ],
   "solution": {
     "suspect": "brigid",
-    "text": "Brigid Sorley took the compass, and she meant only to help the old boat. On Sunday she saw a thin crack in the glass, and Edith could not pay for a new one this year. So on Monday Brigid put the compass in her sail bag and cycled to Mr Tolliver's shop in town, as she does every Monday. He fitted new glass, and she paid with her own money. She kept it secret because she wanted it to be a surprise. Piotr was on the bus from quarter past twelve until ten past five. Leonie held the tape for the judge all afternoon, and Aldous played his flute on the quay with the divers. Brigid put the compass back in its place before dawn on Friday."
+    "text": "Brigid took the compass, because it told the truth.\n\nEdith is 88. In 1961 her husband Frank promised to sail with her to Portugal. They built the boat together, and then there were children, and work, and bills. Frank died in 1989. Edith has begun to forget things now. But she has never forgotten Portugal. This spring she packed her bag and said, “I'm going on Saturday.”\n\nThe boat would sink in an hour on the real ocean. Nobody could tell her that.\n\nSo they found another way. The lagoon behind the town is eleven miles long, and it has an old empty beach at the end. Leonie painted signs. Piotr learned Portuguese at the college. Aldous practiced sad songs on his flute. The bakers and the bus driver got costumes.\n\nThere was only one problem. Edith can read a compass. She would see that they were going around in a circle.\n\nSo on Monday Brigid took it to an old man in town, and he fixed it. Now it always says “East.”\n\n“I only wanted to clean the glass,” said Brigid. That was the last lie that I heard in that town.\n\nThey sailed for nine hours. At sunset Edith saw white houses made of paper, and forty people were waving and shouting “Bem-vinda!” She stood there in her good hat.\n\nI was the officer at the border. I looked at her passport for a long time. Then I stamped it.\n\n“You're late,” I told her. “Frank called. He said that you would come.”"
   },
   "nights": [
     {
-      "intro": "You walk down a narrow road on Monday evening, past a green valley. The air smells of wood and oil. At the end of the road you reach Wexcombe Boatyard. Edith Marlow, the owner, is waiting for you by the shed. She is warm, though she looks tired, and she thanks you for coming. Out in the yard stands the old wooden boat Curlew. The race is on Saturday. Something has gone missing, and she is worried about it. For now, the yard is quiet, and the lamps glow softly. You take a slow breath. Tonight, you only need to find a quiet seat and rest.",
-      "cliffhanger": "The yard lamps go out one by one, and a dog barks far off beyond the river.",
-      "plate": { "title": "The shed by the river", "text": "A low shed stands at the edge of the yard, under a sloping roof. Its wooden door is shut, and one small window glows warm in the dusk. A sign hangs on the wall. Beyond the yard, the river Wex moves slowly, and its water shines in the last light. Everything is still and calm." },
+      "intro": "You are a border officer in North Carolina, and you look for things that people hide in boats. Whiskey, money, birds, a cousin. This week your boss sent you to Wexcombe, a tiny town on the coast. “Something's going on there,” he said. “They're buying strange things. Everybody is whispering.” There is a small boatyard by the water, and an old wooden boat. On Monday somebody stole the brass compass from it. You thought that it was a good reason to ask questions. You said good morning to eleven people today. All of them smiled, and all of them hid something behind their backs. You have a very good feeling about this place. You'll need a bigger notebook.",
+      "cliffhanger": "The compass was old, and the glass had a crack. On the back somebody had written with a nail: “FRANK AND EDITH. PORTUGAL OR NOTHING.”",
+      "plate": {"title":"The boatyard","text":"A low shed stands at the edge of the yard with one warm window. A sign is hanging on the wall. Beyond the yard the water goes by slowly, and the last light is on it. It's very peaceful here. In your job, that's usually when you call for more men. You decide to wait. You haven't had dinner yet."},
       "pages": [
         {
           "wheel": "ANGLSE",
-          "text": "I came down the lane in the last of the light. Curlew, the old wooden boat, would race on Saturday. The roof beams of the shed met at sharp {ANGLES}, like the corners of a triangle. A carved {ANGEL} with white wings hung over her cabin door, for good luck at sea. The workers used a funny {SLANG} for their tools, special words that only the yard people knew. Edith's note said the brass compass was missing. Curlew had come safely through many storms and {GALES} in her long life.",
+          "text": "At the front of the boat there's a small wooden {ANGEL} with a broken nose. “She's been through all the {GALES} since 1961,” said Piotr, “in the shed.” He's building a new door for the cabin, and he measured all the {ANGLES} twice. He's from Poland, he's twenty, and he knows more American {SLANG} than I do. “This boat's a total banger,” he said. I asked if that was good. When I turned around, he was learning words from a little card. He put it into his mouth.",
           "words": {
             "ANGLES": { "type": "noun", "def": "the shape made where two lines or surfaces meet, measured in degrees", "ex": "The roof has steep angles, so the snow slides off.", "pl": "kąty" },
             "ANGEL": { "type": "noun", "def": "a spirit with wings, often shown in pictures and carvings", "ex": "A golden angel sat on top of the Christmas tree.", "pl": "anioł" },
             "SLANG": { "type": "noun", "def": "informal words that a group of people use in everyday talk", "ex": "Teenagers often use slang that adults do not understand.", "pl": "slang, gwara" },
             "GALES": { "type": "noun", "def": "very strong winds, often at sea", "ex": "The gales knocked down a tree in the park last night.", "pl": "silne wiatry, wichury" }
           },
-          "bonus": { "word": "GLEN", "line": "The yard lay at the end of a green glen, and only one gate led in from the lane.", "type": "noun", "def": "a narrow valley, often with a stream running through it", "ex": "We walked up the glen to see the waterfall.", "pl": "dolina, wąwóz" },
+          "bonus": { "word": "GLEN", "line": "There's a green glen behind the town, and somebody had hidden four hundred plastic lemons in it.", "type": "noun", "def": "a narrow valley, often with a stream running through it", "ex": "We walked up the glen to see the waterfall.", "pl": "dolina, wąwóz" },
           "extras": {
             "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
             "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
@@ -36,7 +36,7 @@
             "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
             "LEAN": { "def": "to bend or tilt the body to one side", "pl": "pochylać się, chudy" },
             "LENS": { "def": "A curved piece of clear glass in glasses or a camera.", "pl": "soczewka" },
-            "SAGE": { "def": "a grey-green herb used to flavour food or make tea", "pl": "szałwia" },
+            "SAGE": { "def": "a gray-green herb used to flavor food or make tea", "pl": "szałwia" },
             "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
             "SANG": { "def": "Past tense of sing.", "pl": "śpiewał" },
             "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" }
@@ -44,14 +44,14 @@
         },
         {
           "wheel": "LTSABE",
-          "text": "I walked into the shed and looked around. Edith had chalked the day's jobs on a {SLATE} board by the door. Piotr had oiled the {BELTS} that turn the wheels of the old lathe. The compass had sat on the {TABLE} by the window, where Edith left it for polishing. She last saw it there at half past twelve, and found it gone at five. Brigid sewed sails in the old {STABLE} across the yard, where horses once lived.",
+          "text": "The boatyard used to be a {STABLE}, and it still smells of horses when it rains. Two old leather {BELTS} turn the big saw. On a piece of {SLATE} by the door they write the jobs for the day. Someone had rubbed it out with a sleeve, but I could still read the last line: “Practice crying.” The empty place of the compass was next to the steering wheel, a clean round circle. I put my hat on the {TABLE}, and a woman moved it at once. There was a drawing under it. She said that it was a fish.",
           "words": {
             "STABLE": { "type": "noun", "def": "a building where horses are kept", "ex": "The horses rest in the stable at night.", "pl": "stajnia" },
-            "SLATE": { "type": "noun", "def": "a flat grey stone, or a small board used for writing", "ex": "She wrote the shopping list on a slate in the kitchen.", "pl": "łupek, tabliczka" },
+            "SLATE": { "type": "noun", "def": "a flat gray stone, or a small board used for writing", "ex": "She wrote the shopping list on a slate in the kitchen.", "pl": "łupek, tabliczka" },
             "TABLE": { "type": "noun", "def": "a piece of furniture with a flat top and legs", "ex": "We ate breakfast together at the kitchen table.", "pl": "stół" },
             "BELTS": { "type": "noun", "def": "long strips of leather or rubber that carry power round the wheels of a machine", "ex": "The fan belt on the old car snapped in the heat.", "pl": "paski napędowe, pasy" }
           },
-          "bonus": { "word": "BEAT", "line": "The lunch bell gave one slow beat, and everyone walked off to eat.", "type": "noun", "def": "one hit or sound in a series that repeats, like a heartbeat", "ex": "I could hear the steady beat of rain on the roof.", "pl": "takt, uderzenie" },
+          "bonus": { "word": "BEAT", "line": "My heart beat a little faster, because I love it when people lie to me.", "type": "noun", "def": "one hit or sound in a series that repeats, like a heartbeat", "ex": "I could hear the steady beat of rain on the roof.", "pl": "takt, uderzenie" },
           "extras": {
             "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
             "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
@@ -76,14 +76,14 @@
         },
         {
           "wheel": "HWEIRT",
-          "text": "Nothing was broken, so whoever took the compass had lifted it off with care. The red flowers by the door had begun to {WITHER}, because nobody had watered them. I took out my pen to {WRITE} down the four people who worked near the boat: Piotr, Brigid, Aldous and Leonie. Curlew's side was painted snow {WHITE}, and it glowed in the evening light. Edith picked up an old cloth and {THREW} it over the empty box.",
+          "text": "Edith's flowers never {WITHER}, because somebody waters them at night. She thinks that she does it. I took out my pen to {WRITE} a report, and a boy {THREW} a ball at me and shouted something in Portuguese. His mother pulled him into the house. The boat had just been painted {WHITE}. “When did you last see the compass?” I asked. “On Sunday,” said everybody, together, like a choir. They must have practiced that. One man had said “Saturday,” and his wife looked at him.",
           "words": {
             "WITHER": { "type": "verb", "def": "to become dry and weak because there is no water", "ex": "Without rain, the grass will wither in the summer heat.", "pl": "więdnąć, usychać" },
-            "WHITE": { "type": "adjective", "def": "the colour of snow or milk", "ex": "She wore a white shirt to the wedding.", "pl": "biały" },
+            "WHITE": { "type": "adjective", "def": "the color of snow or milk", "ex": "She wore a white shirt to the wedding.", "pl": "biały" },
             "WRITE": { "type": "verb", "def": "to make letters or words on paper or a screen", "ex": "Please write your name at the top of the page.", "pl": "pisać, napisać" },
             "THREW": { "type": "verb", "def": "past tense of throw: sent something through the air with the hand", "ex": "He threw the ball to his dog across the garden.", "pl": "rzucił, rzuciła" }
           },
-          "bonus": { "word": "WIRE", "line": "A thin wire hung loose beside the empty box.", "type": "noun", "def": "a thin, long piece of metal, like a string", "ex": "The fence is held up by wire.", "pl": "drut, przewód" },
+          "bonus": { "word": "WIRE", "line": "There was no wire cut, no screw lost, so somebody who loves boats had taken it out.", "type": "noun", "def": "a thin, long piece of metal, like a string", "ex": "The fence is held up by wire.", "pl": "drut, przewód" },
           "extras": {
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
             "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
@@ -101,20 +101,20 @@
       ]
     },
     {
-      "intro": "It is Tuesday morning, and a soft grey mist lies over the boatyard. You hold a warm cup of tea and walk slowly past the boats. Edith is waiting for you by the shed, with her notebook open. She wants to know where everyone was after lunch on Monday, and so do you. So you go round the yard, one person at a time, and you listen carefully to each answer. Nobody is angry with you. Everyone seems a little sad about the missing compass. You write every answer in your logbook, and slowly the morning feels calm again.",
-      "cliffhanger": "Down on the quay, a small flute starts to play.",
-      "plate": { "title": "A boat on the quay", "text": "A wooden boat rests on the quay beside the shed. Her hull sits low, and a tall mast rises from her deck. Her small cabin has one window, and it glows softly. A lamp on a thin post lights the yard. The race is near, and the boat is ready to be seen." },
+      "intro": "It is the second evening. The boat belongs to Edith. She is 88, very small and always elegant, and she sat on the deck in a big hat and offered you a cookie. “You must be the new captain,” she said. You explained that you're from the government. “That's fine, dear,” she said. “I'm leaving on Saturday. I'm going to Portugal.” You looked at the boat. You looked at the ocean. There was a mushroom growing on the mast. Behind her, four people were shaking their heads at you, very hard, with their fingers on their lips. You said that Portugal is lovely this time of year. All four of them breathed out.",
+      "cliffhanger": "“There's a race on Saturday,” the painter told me quickly. “A boat race! That's all.” I asked who else was in it. She thought for a very long time. “The wind,” she said.",
+      "plate": {"title":"The old boat","text":"The boat is lying next to the shed with her tall mast and her small cabin. A lamp is shining on her from a post. She's sixty years old, and she has never been farther than the gas station. Somebody has painted her name again, white on blue: PROMISE. It's a good name. It's also a bit sad, if you think about it."},
       "pages": [
         {
           "wheel": "IETSLFR",
-          "text": "Edith told me where everyone went after lunch on Monday. Piotr took the bus at quarter past twelve, and he tried to {STIFLE} a yawn as he talked. Brigid cycled to town at quarter past one with her big cloth bag, as she does every Monday. Leonie had poured two {LITRES} of white paint from a big tin for the back of the boat. A few {FLIES} buzzed round a jam jar on the quay. Aldous sat on the quay bench with a cup of tea, and a used paper {FILTER} lay beside him.",
+          "text": "In the shed I found three big cans of fuel from Canada, 60 {LITRES} each, with the English and the French label. That's enough for a day on the water, but not for an ocean. The coffee ran through a paper {FILTER} into a pot without a handle. There were {FLIES} on the four hundred burned cakes. I couldn't {STIFLE} a laugh when the bus driver came in, because half of his mustache was on his cheek. “Good evening,” he said, in a very strong accent. I've known him since Tuesday. He's from Ohio.",
           "words": {
             "STIFLE": { "type": "verb", "def": "to stop yourself from showing a feeling or doing something", "ex": "She tried to stifle a laugh during the quiet meeting.", "pl": "powstrzymać, stłumić" },
-            "LITRES": { "type": "noun", "def": "units for measuring liquid; one litre is a thousand millilitres", "ex": "The jug holds one litre of fresh milk.", "pl": "litry" },
+            "LITRES": { "type": "noun", "def": "units for measuring liquid; one liter is a thousand millilitres", "ex": "The jug holds one liter of fresh milk.", "pl": "litry" },
             "FLIES": { "type": "noun", "def": "small insects with two wings that buzz around food", "ex": "Flies gathered around the open box of biscuits.", "pl": "muchy" },
             "FILTER": { "type": "noun", "def": "a thin paper or cloth that lets liquid through and keeps solid bits back", "ex": "Put a new filter in the coffee machine before you start.", "pl": "filtr, sączek" }
           },
-          "bonus": { "word": "LIFE", "line": "Aldous said that Curlew had a long life, and he had sailed her as a boy.", "type": "noun", "def": "the time from birth to death, or the time that something lasts", "ex": "The old radio had a long life before it broke.", "pl": "życie" },
+          "bonus": { "word": "LIFE", "line": "“It's the trip of her life,” he said, and then he hit himself on the mouth.", "type": "noun", "def": "the time from birth to death, or the time that something lasts", "ex": "The old radio had a long life before it broke.", "pl": "życie" },
           "extras": {
             "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
@@ -140,14 +140,14 @@
         },
         {
           "wheel": "ALNOGSO",
-          "text": "I checked the cabin, the {SALOON} where people sat and ate on Curlew, and the door was not forced. The key hung on a nail in the shed, and everyone knew where it was. A banner tied to the shed wall had a bright painted {SLOGAN} for the regatta. Beyond the quay, the calm and shallow {LAGOON} by the sea lay empty. I walked {ALONG} the quay, past the bench, to ask the others.",
+          "text": "The main room of a boat is called the {SALOON}. Edith's has a lamp, two cups and a blue sofa for people without legs. On the wall there's an old poster with a {SLOGAN}: “PORTUGAL! THE SUN IS WAITING FOR YOU!” It has been waiting for a while. I walked {ALONG} the water with a map in my hand. Behind the town there's a big quiet {LAGOON}, and no ship ever goes there. But there were fresh tire tracks on the old sand road. I like tire tracks.",
           "words": {
             "SALOON": { "type": "noun", "def": "the main room in a boat, where people sit and eat", "ex": "We had lunch together in the saloon of the old ferry.", "pl": "salon, kajuta" },
             "SLOGAN": { "type": "noun", "def": "a short, catchy phrase used to advertise something", "ex": "The shop's slogan is easy to remember.", "pl": "hasło reklamowe" },
             "LAGOON": { "type": "noun", "def": "a calm, shallow area of water, often next to the sea", "ex": "We swam in the warm lagoon near the island.", "pl": "laguna" },
             "ALONG": { "type": "preposition", "def": "from one end of something to the other, following its length", "ex": "We walked along the beach at sunset.", "pl": "wzdłuż" }
           },
-          "bonus": { "word": "LOGS", "line": "A pile of oak logs stood in the shed, and only the cat's small prints crossed the floor.", "type": "noun", "def": "thick pieces of a cut tree, used for wood or a fire", "ex": "The campers carried dry logs to the fire.", "pl": "kłody, polana" },
+          "bonus": { "word": "LOGS", "line": "There were logs across the road, and a sign: “DANGER! NOTHING TO SEE HERE!”", "type": "noun", "def": "thick pieces of a cut tree, used for wood or a fire", "ex": "The campers carried dry logs to the fire.", "pl": "kłody, polana" },
           "extras": {
             "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
             "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
@@ -166,17 +166,17 @@
         },
         {
           "wheel": "DISVRER",
-          "text": "The bus {DRIVER} told me that Piotr got on at quarter past twelve. He came back on the ten past five bus, so he was not at the yard between those times. Two small {RIVERS} join near the yard and flow down to the sea. Only a few {RIDERS} got on the bus at the yard stop. A team of {DIVERS} came for the race, and their black swimming suits hung on the door of the van.",
+          "text": "The bus {DRIVER} remembers every passenger. On Monday Piotr was one of his {RIDERS}, from a quarter past twelve until ten past five. He sat in the back and repeated, “Where is the train station?” in a foreign language. Two {DIVERS} are staying at the hotel, and they've been cleaning the old beach. “Of what?” I asked. “Of America,” said one of them. The other one kicked him. All the {RIVERS} around here run into the lagoon, slowly, as if they didn't want to go any farther. I understood them.",
           "words": {
             "DRIVER": { "type": "noun", "def": "a person who drives a car, bus or other vehicle", "ex": "The taxi driver waited with the engine running.", "pl": "kierowca" },
             "RIVERS": { "type": "noun", "def": "large natural streams of water that flow into the sea or a lake", "ex": "Two rivers join in the middle of the town.", "pl": "rzeki" },
             "RIDERS": { "type": "noun", "def": "people who travel on a bus, horse or bike", "ex": "The bus had only a few riders that morning.", "pl": "pasażerowie" },
             "DIVERS": { "type": "noun", "def": "people who swim under water, often with special equipment", "ex": "The divers found an old anchor under the sea.", "pl": "nurkowie" }
           },
-          "bonus": { "word": "RISE", "line": "He said the road began to rise just after the yard stop, so he remembered who got on there.", "type": "verb", "def": "to go up or get higher", "ex": "The water will rise after the heavy rain.", "pl": "wznosić się, podnosić się" },
+          "bonus": { "word": "RISE", "line": "I saw a big white thing rise behind the trees, and it looked like a church made of paper.", "type": "verb", "def": "to go up or get higher", "ex": "The water will rise after the heavy rain.", "pl": "wznosić się, podnosić się" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "SIDE": { "def": "one of the two parts on the left or right of something", "pl": "strona, bok" },
             "DRIER": { "def": "More dry; with less water on it.", "pl": "suchszy" },
@@ -186,20 +186,20 @@
       ]
     },
     {
-      "intro": "The yard is quiet tonight. You sit on the step of the shed with a mug of tea that has gone cold. The river Wex moves slowly past the quay, and the sea makes a soft sound beyond the wall. Sawdust covers the work table, and the air smells of wood and oil. Edith has gone home to rest, and Aldous is somewhere near the gate. You open your logbook and read your notes from the day before. The compass is still missing, but the small facts are starting to fit together. You are not in a hurry. You take a slow breath, let your shoulders drop, and feel calm and settled again.",
-      "cliffhanger": "Far away, a church clock strikes eleven, and the yard falls silent.",
-      "plate": { "title": "A bench and some logs", "text": "A bench waits on the quay in front of the boat, and a neat pile of logs rests against the shed wall. A small flag flies at the top of the mast. The boat's name is painted on her side. The yard is busy but calm, and everyone seems to know their place." },
+      "intro": "It is the third evening, and your list is getting very strange. Somebody has ordered 200 orange trees made of plastic. The bakery is practicing a small cake with egg cream in it, and they have burned four hundred of them. A bus driver was walking up and down behind the church in a big mustache, and he was talking to himself in a foreign language. You know a lot of smugglers. They are usually better at it. When you ask, people say “for the race,” and then they run away. You called your boss, and he wanted to know what they're bringing into the country. You looked at the notebook. “I think they're bringing in a country,” you said.",
+      "cliffhanger": "In the painter's trash there was half of a big white sign. It said: “BEM-VINDA A...” The rest was missing.",
+      "plate": {"title":"The bench","text":"There's a bench by the water, and a pile of wood is lying at the wall of the shed. A small flag is flying from the mast. It isn't ours. It's green and red, and somebody has sewn it by hand. Edith is sitting on the bench in the sun. She's waving at a ship that you can't see. You wave, too. It seems polite."},
       "pages": [
         {
           "wheel": "PHRAYTE",
-          "text": "Aldous was polishing the brass at the shed table. He said polishing brass was his {THERAPY}, because it kept him calm. Edith had seen a thin crack in the compass glass since Sunday, and she had hoped to get money for new glass. She wished she could {REPAY} Brigid one day for all the sails she had sewn. Aldous gave a big, warm, {HEARTY} laugh. We talked about the {PARTY} after the race on Saturday, with food and music.",
+          "text": "Leonie calls her painting {THERAPY}. She paints the boat's name again and again, and then she paints something else, under a sheet. On Monday afternoon she was holding the tape for the town judge, for four hours. “It's for the {PARTY},” she said. “The race! I meant the race.” A big man gave me a {HEARTY} slap on the back, and I lost my gum. “Edith taught me to read,” he said. “She taught all of us. You can't {REPAY} a thing like that. But you can try.” Then he ran away, too.",
           "words": {
             "THERAPY": { "type": "noun", "def": "an activity that helps you feel calm and well again", "ex": "Gardening is my therapy after a long day.", "pl": "terapia, odprężenie" },
             "REPAY": { "type": "verb", "def": "to give back money or help to someone who helped you", "ex": "I will repay you for the coffee tomorrow.", "pl": "odwdzięczyć się, oddać" },
             "HEARTY": { "type": "adjective", "def": "loud, warm and full of energy", "ex": "She gave a hearty laugh at the joke.", "pl": "serdeczny, donośny" },
             "PARTY": { "type": "noun", "def": "a social event where people eat, dance and celebrate", "ex": "We are having a birthday party on Friday.", "pl": "przyjęcie, impreza" }
           },
-          "bonus": { "word": "REAP", "line": "Edith said that hard work would reap a fine race on Saturday.", "type": "verb", "def": "to gather a crop from the fields, or get the good result of hard work", "ex": "If you plant seeds now, you will reap a harvest in autumn.", "pl": "zbierać (plony), zbierać owoce" },
+          "bonus": { "word": "REAP", "line": "People reap what they plant, my grandmother used to say, and I began to think that Edith had a very large garden.", "type": "verb", "def": "to gather a crop from the fields, or get the good result of hard work", "ex": "If you plant seeds now, you will reap a harvest in autumn.", "pl": "zbierać (plony), zbierać owoce" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -225,14 +225,14 @@
         },
         {
           "wheel": "UFLEART",
-          "text": "Leonie stood on the staging and painted the name on the stern. She made one wrong letter, and she was almost {TEARFUL} about it. Mr Okoro measured the stern from half past twelve until five, and Leonie held the other end of the tape. She saw a {FAULT} in the letter M, and she fixed it at once. Aldous played a tune on his tin {FLUTE} on the quay, and the notes carried across the water. Mr Okoro said he would come back {LATER}, when the paint had dried.",
+          "text": "Aldous sits on his bench and plays the {FLUTE}. On Monday he played it all day for the divers, and they asked him to stop. It was always the same song, slow and {TEARFUL}. “It's Portuguese,” he said. “It's about the sea, and someone who doesn't come back. They're all about that.” I asked who had taken the compass. “It wasn't her {FAULT},” he said. Then he shut his eyes. I had only asked for a name, and he'd given me a “her.” I decided to come back {LATER}, with cake.",
           "words": {
             "TEARFUL": { "type": "adjective", "def": "close to crying, with tears in the eyes", "ex": "The child looked tearful after the fall.", "pl": "zapłakany, bliski łez" },
             "FAULT": { "type": "noun", "def": "a mistake or a problem that stops something working well", "ex": "The fault was in the wiring, not in the lamp.", "pl": "błąd, wada" },
             "FLUTE": { "type": "noun", "def": "a long thin musical instrument that you play by blowing across a hole", "ex": "She learned to play the flute when she was a child.", "pl": "flet" },
             "LATER": { "type": "adverb", "def": "at a time after now", "ex": "I will call you later this evening.", "pl": "później" }
           },
-          "bonus": { "word": "FATE", "line": "Mr Okoro said that fate had kept Leonie at the stern all afternoon.", "type": "noun", "def": "the power that some people believe decides what happens in life", "ex": "Some people believe that fate decides who we meet.", "pl": "los, przeznaczenie" },
+          "bonus": { "word": "FATE", "line": "“You can't change fate,” he said, “but you can put up some nice scenery.”", "type": "noun", "def": "the power that some people believe decides what happens in life", "ex": "Some people believe that fate decides who we meet.", "pl": "los, przeznaczenie" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -257,14 +257,14 @@
         },
         {
           "wheel": "IABEDSR",
-          "text": "Brigid had seen the crack in the compass glass on Sunday, and she told me so. She had sewn veils each winter for {BRIDES} on their wedding day. She kept glass {BEADS} for necklaces in small jars on the shelf. A white {SEABIRD} called from the roof, after a long flight over the sea. Earlier I saw Aldous walk past, his long white {BEARD} blowing in the wind.",
+          "text": "A {SEABIRD} was sitting on the mast with one of the little cakes. In the window of the church hall stood two old men in long white dresses, like {BRIDES}, with colored {BEADS} around their necks. One had a gray {BEARD}. “We're dancers,” he said. “From the north. Of... of there.” His friend turned around, and I saw a price from the costume store on his back. I'm trained to look for bad people. I walked all around this town for three days, and I couldn't find one.",
           "words": {
             "BRIDES": { "type": "noun", "def": "a woman on the day she gets married", "ex": "The bride wore a long white dress.", "pl": "panna młoda" },
             "BEADS": { "type": "noun", "def": "small pieces of glass or wood with a hole in the middle, often put on a string", "ex": "She threaded the beads onto a long string.", "pl": "koraliki, paciorki" },
-            "SEABIRD": { "type": "noun", "def": "a bird that lives by the sea and eats fish", "ex": "A seabird circled over the harbour.", "pl": "ptak morski" },
-            "BEARD": { "type": "noun", "def": "the hair that grows on a man's chin and cheeks", "ex": "My grandfather has a long grey beard.", "pl": "broda" }
+            "SEABIRD": { "type": "noun", "def": "a bird that lives by the sea and eats fish", "ex": "A seabird circled over the harbor.", "pl": "ptak morski" },
+            "BEARD": { "type": "noun", "def": "the hair that grows on a man's chin and cheeks", "ex": "My grandfather has a long gray beard.", "pl": "broda" }
           },
-          "bonus": { "word": "RAISE", "line": "Brigid said Edith could not raise enough money for new glass this year.", "type": "verb", "def": "to collect money for a purpose", "ex": "The school hopes to raise money for new books.", "pl": "zebrać (pieniądze), zbierać" },
+          "bonus": { "word": "RAISE", "line": "They had to raise $6,000 for all of it, and they did it in one evening.", "type": "verb", "def": "to collect money for a purpose", "ex": "The school hopes to raise money for new books.", "pl": "zebrać (pieniądze), zbierać" },
           "extras": {
             "AID": { "def": "Help.", "pl": "pomoc" },
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
@@ -276,7 +276,7 @@
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "RIB": { "def": "one of the curved bones around your chest", "pl": "żebro" },
             "SAD": { "def": "Unhappy.", "pl": "smutny" },
             "SEA": { "def": "The large area of salt water.", "pl": "morze" },
@@ -290,20 +290,20 @@
       ]
     },
     {
-      "intro": "You walk down to the quay as the light goes soft over the river Wex. The divers have lit a small fire beside their van, and the air smells of smoke and salt. Hana waves you over and hands you a warm paper plate. She is friendly and quick to laugh, and she tells you the divers have been at the quay all week. You sit on an upturned box and eat slowly while the fire crackles. The boats rock gently on the tide, and the water makes a soft, steady sound. Hana talks about cold water and crabs, and you let her stories carry you along. Your shoulders drop, and the day feels far away.",
-      "cliffhanger": "On the back of the pink ticket, a few faint words are written in pencil.",
-      "plate": { "title": "Fire on the quay", "text": "A small fire burns on the quay, and a thin line of smoke rises into the air. Above the shed, a little loft window glows late into the evening. A small rowing boat rests on the river. The fire is warm, and the air smells of smoke and salt." },
+      "intro": "It is the fourth evening. Tonight there was a fire on the beach, and they were grilling little fish. They gave you a plate and some red wine. It was really good. Edith told you about Frank. He was a tall man with big hands, and he couldn't dance. “He asked me to marry him on this boat,” she said. “It didn't have a floor yet. He said: first the floor, Edie, and then Portugal.” She laughed. A minute later she asked you if you had seen him anywhere. It was very quiet around the fire. “He's getting the tickets,” said the old sailor. “Ah,” said Edith. “Good.” Somebody gave you a napkin, and you needed it.",
+      "cliffhanger": "“When she's out there, she always looks at the compass,” Aldous told me. “Frank taught her. You can fool her about the year. You can't fool her about east.”",
+      "plate": {"title":"Late light","text":"A small fire is burning by the water, and the smoke goes straight up. Over the shed, one little window is still lit. That's where the sails are made. A machine is running up there, and you can hear it through the wall. It's midnight. Everybody in this town is tired, and nobody is getting paid for anything. You've never had a case like that."},
       "pages": [
         {
           "wheel": "SGANICT",
-          "text": "Hana was {ACTING} as cook for the divers this week, doing the job while their usual cook was away. She stirred a {GIANT} pan of fish over the fire, big enough to feed twenty people. Earlier she had been {CASTING} a fishing net into the water off the quay. She told me Aldous sat on the quay bench from half past twelve until five. She heard his tin flute all afternoon, so she gave him a hot plate of fish. 'The regatta {GAINS} new crews every year, so it grows bigger,' she said.",
+          "text": "Billy is only the {ACTING} mayor, because the real one is in the hospital. On Saturday he'll be a waiter. A few men were {CASTING} their nets for small silver fish. A {GIANT} moon came up over the trees. “You'd have to arrest all of us,” Billy said to me. “I don't know what for. I looked it up.” He {GAINS} nothing from this, not one vote. Edith can't vote anymore. She pulled him by the ear, and she asked him if he had done his homework.",
           "words": {
             "ACTING": { "type": "verb", "def": "doing the job of someone else, for a time", "ex": "He is acting as manager while the boss is away.", "pl": "pełnić rolę tymczasowo, zastępować" },
             "GIANT": { "type": "adjective", "def": "very big", "ex": "A giant wave hit the side of the boat.", "pl": "olbrzymi, ogromny" },
             "CASTING": { "type": "verb", "def": "throwing a net or a line out into the water", "ex": "He is casting his line into the river.", "pl": "zarzucać (sieć, wędkę)" },
             "GAINS": { "type": "verb", "def": "gets more of something, such as visitors or money", "ex": "The small shop gains new customers every spring.", "pl": "zyskuje, zdobywa" }
           },
-          "bonus": { "word": "SCAN", "line": "Hana used her binoculars to scan the lane from the quay.", "type": "verb", "def": "looking carefully at every part of something", "ex": "The guard scans the crowd for anyone lost.", "pl": "przeglądać, badać wzrokiem" },
+          "bonus": { "word": "SCAN", "line": "I made a quick scan of the faces around the fire, and I saw that they were all afraid of the same thing: me.", "type": "verb", "def": "looking carefully at every part of something", "ex": "The guard scans the crowd for anyone lost.", "pl": "przeglądać, badać wzrokiem" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "CAN": { "def": "to be able to do something; a metal container for food", "pl": "móc; puszka" },
@@ -313,7 +313,7 @@
             "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
             "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
             "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
-            "TIN": { "def": "A metal box for food; a soft grey metal.", "pl": "puszka; cyna" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
             "SANG": { "def": "Past tense of sing.", "pl": "śpiewał" },
             "SIGN": { "def": "A mark or signal that shows that something is there.", "pl": "ślad, oznaka" },
             "SING": { "def": "To make music with your voice.", "pl": "śpiewać" },
@@ -326,14 +326,14 @@
         },
         {
           "wheel": "DILGRLE",
-          "text": "From the quay, Hana had a clear view of the lane and the gate. A {DRILL} whined in the shed before lunch, making holes in a board, and then it went quiet. Piotr rode out on the bus at quarter past twelve, and Brigid cycled off at one fifteen with her big bag. While the fish was {GRILLED} over the flames, a small {GLIDER} flew over with no engine and no sound. It crossed the green {RIDGE} of the hill above the yard. Nobody else came or went.",
+          "text": "I had eleven {GRILLED} fish, and I'm not sorry. Far away, over the {RIDGE} of the hills, a {GLIDER} was turning in the last light without a sound. “If you turn slowly enough,” said Edith, “you don't even feel it.” She was talking about the plane. Next to me sat Brigid, the sail maker. She stopped chewing. On Monday she took her bike to town, as always, with her big bag. From the workshop came the noise of a {DRILL}. “She can read the stars, too,” said Brigid quietly. “We're hoping for clouds.”",
           "words": {
             "GRILLED": { "type": "adjective", "def": "cooked on a grill over a fire", "ex": "We ate grilled vegetables with fresh bread.", "pl": "grillowany, pieczony na ruszcie" },
             "GLIDER": { "type": "noun", "def": "a light plane with no engine, which flies on the wind", "ex": "A glider floated over the hills all afternoon.", "pl": "szybowiec" },
             "RIDGE": { "type": "noun", "def": "a long, high line along the top of some hills", "ex": "We walked along the ridge to see the sea.", "pl": "grzbiet (wzgórza)" },
             "DRILL": { "type": "noun", "def": "a tool that makes holes in wood, metal or walls", "ex": "He used a drill to hang the new shelf.", "pl": "wiertarka" }
           },
-          "bonus": { "word": "GIRL", "line": "The girl from the lane told me Brigid came back at four with a lighter bag.", "type": "noun", "def": "a young female child", "ex": "The girl kicked a ball across the park.", "pl": "dziewczynka" },
+          "bonus": { "word": "GIRL", "line": "“When I was a girl,” said Edith, “I thought that Portugal was only behind that hill.”", "type": "noun", "def": "a young female child", "ex": "The girl kicked a ball across the park.", "pl": "dziewczynka" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "DIG": { "def": "to make a hole in the ground", "pl": "kopać" },
@@ -341,7 +341,7 @@
             "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
             "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "GRID": { "def": "A pattern of straight lines that cross each other, like squares.", "pl": "siatka, kratka" },
             "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
             "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" }
@@ -349,14 +349,14 @@
         },
         {
           "wheel": "ASEESCR",
-          "text": "I climbed into the loft slowly, so I would not {SCARE} her. Brigid switched off the sewing machine, and its noise began to slow down and {CEASE}. In a dark {RECESS} in the wall under the roof, a pink paper ticket stuck out of a tin of pins. Beside it, a soft cloth with deep {CREASES} lay folded, as if it had wrapped something square.",
+          "text": "I didn't want to {SCARE} anybody, so I took off my badge and put it into my pocket. On the boat there's a small {RECESS} in the wall by the bed. In it was a letter, and it had so many {CREASES} that it was almost cloth. “Dear Edie, next summer, I promise. Frank.” It was from 1974. There were eleven more. The music on the beach didn't {CEASE} until two. I put the letters back exactly as I had found them. I'm an officer of the United States. I had smoke in my eyes.",
           "words": {
             "SCARE": { "type": "verb", "def": "to make someone suddenly afraid", "ex": "The loud bang did not scare the dog.", "pl": "przestraszyć, wystraszyć" },
             "CEASE": { "type": "verb", "def": "to stop", "ex": "The rain will cease before the end of the morning.", "pl": "ustać, przestać" },
             "RECESS": { "type": "noun", "def": "a small space set back into a wall", "ex": "The cat slept in a recess beside the warm fire.", "pl": "wnęka, nisza" },
             "CREASES": { "type": "noun", "def": "lines pressed into cloth or paper by folding", "ex": "The shirt had sharp creases down the sleeves.", "pl": "zagniecenia, załamania" }
           },
-          "bonus": { "word": "RACE", "line": "Brigid said all her work in the loft was for the race on Saturday.", "type": "noun", "def": "a contest to see who is fastest", "ex": "The runners waited at the start of the race.", "pl": "wyścig, bieg" },
+          "bonus": { "word": "RACE", "line": "It isn't a race, of course, and I think I had known that since the mushroom.", "type": "noun", "def": "a contest to see who is fastest", "ex": "The runners waited at the start of the race.", "pl": "wyścig, bieg" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -376,20 +376,20 @@
       ]
     },
     {
-      "intro": "You wake early, before the gulls start calling over the river. The yard is still quiet, and the grey cat sleeps on the staging. You put your logbook in your coat and walk down the lane to the bus stop. The river Wex turns silver as the town slowly wakes. In your pocket is a small pink ticket with one line written on it: Tolliver, Quay Street. You do not know yet what you will find there. Still, you feel calm, and you are ready to listen. The bus rolls past green fields, and the morning light grows softer and warmer. Whatever the day brings, you will take it one step at a time.",
-      "cliffhanger": "Over the gate, the sky grows pale.",
-      "plate": { "title": "Morning over the yard", "text": "The sky turns pale over the yard, and the sun rises slowly in the corner. Gulls circle above the flag, and a soft cloud drifts by. By the lane, a bicycle leans with a canvas bag on its frame. Nothing is broken, and the yard is ready for a new day." },
+      "intro": "It is Friday, and the compass is back. It was in its place on the boat this morning, with new glass, as bright as a coin. Edith put her hand on it and smiled. “East,” she said. “There we go.” Your boss called and asked for your report. You told him that you need one more day. You have a yellow map in front of you on the hotel bed. There is the town, there is the lagoon, and at the end of the lagoon there's an old beach where nobody goes. Trucks went there all night, without lights. You drove after them. You stood behind a tree for a long time.",
+      "cliffhanger": "I took the compass in my hand and turned to the left. East. I turned to the right. East. I turned all the way around, slowly, on one foot. It said east, and east, and east.",
+      "plate": {"title":"Early morning","text":"The sky is getting light over the yard, and the sun is coming up in the corner. White birds are flying in circles over the flag. A bicycle is leaning at the lane with a big sail bag on it. The bag is empty now. Tomorrow is Saturday. Everything is ready, and everybody knows their lines."},
       "pages": [
         {
           "wheel": "RADEHCE",
-          "text": "After the long bus ride, I {REACHED} the shop on Quay Street just after nine. The pink ticket said only 'Tolliver, Quay Street', and a football poster in the window showed a player scoring a goal with a {HEADER}. Mr Tolliver gave a loud, happy {CHEER}. He told me a sailmaker had brought him an old brass compass last Monday. He fitted new glass. The sailmaker had paid in advance with her own money and asked him to keep it a surprise. I {HEARD} a clock chime ring out while he talked.",
+          "text": "I {REACHED} the old beach at three in the morning. There were white houses there, made of wood and paper, and a café with six tables. Men on ladders were hanging up a sky. Somebody took a {HEADER} into the cold water, and there was a {CHEER}, and then they all said “Shhh!” I {HEARD} a woman practicing: “Welcome to Portugal. Welcome to Portugal.” She couldn't say it without crying. “Again,” said Leonie. “From the top. And smile.” I was standing behind a plastic orange tree, and I didn't breathe.",
           "words": {
             "REACHED": { "type": "verb", "def": "arrived at a place", "ex": "We reached the top of the hill before lunch.", "pl": "dotarłem, dotarłam (dotrzeć)" },
             "HEADER": { "type": "noun", "def": "a dive into the water, head first", "ex": "The boy did a header off the pier.", "pl": "skok do wody głową" },
             "CHEER": { "type": "noun", "def": "a loud shout of joy or support", "ex": "The crowd gave a loud cheer when the boat crossed the line.", "pl": "okrzyk radości, wiwat" },
             "HEARD": { "type": "verb", "def": "took in a sound with your ears (past of hear)", "ex": "She heard the door close softly.", "pl": "słyszałem, słyszałam (słyszeć)" }
           },
-          "bonus": { "word": "REED", "line": "A reed basket on the counter was full of old ticket stubs.", "type": "noun", "def": "a tall grass with long thin stems that grows near water", "ex": "The wind moved the reeds by the river.", "pl": "trzcina" },
+          "bonus": { "word": "REED", "line": "A reed was moving in the wind, and I hid behind it, which is stupid for a man of my size.", "type": "noun", "def": "a tall grass with long thin stems that grows near water", "ex": "The wind moved the reeds by the river.", "pl": "trzcina" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
@@ -397,7 +397,7 @@
             "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
             "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
             "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
             "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
             "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" },
@@ -415,14 +415,14 @@
         },
         {
           "wheel": "ARHCNMO",
-          "text": "Mr Tolliver showed me a tin box with an old {MONARCH} wearing a crown, painted on the lid. A heavy brass ship's {ANCHOR} hung on the wall. He said his shop was once part of a {MANOR}, the big house of a rich family. The woman who brought the compass had once worked on a sheep {RANCH}, he told me. She said it was a gift, asked him to keep quiet, and would collect it on Thursday evening.",
+          "text": "There was a poster of the last {MONARCH} of Portugal in the paper café. Somebody had looked it all up. The {ANCHOR} was cleaned, the bags were packed, and the big old {MANOR} on the hill had given all its lamps. A man had even come from a {RANCH} in Texas with two donkeys. He had been in her class in 1968. “I couldn't spell my own name,” he told me. “She stayed after school with me for a year.” Then he looked at my uniform. “Are you going to stop it?” he asked.",
           "words": {
             "MONARCH": { "type": "noun", "def": "a king or queen who rules a country", "ex": "The monarch waved to the crowd from the balcony.", "pl": "monarcha, władca" },
             "ANCHOR": { "type": "noun", "def": "a heavy metal hook that holds a boat in place", "ex": "The sailors dropped the anchor in the bay.", "pl": "kotwica" },
             "MANOR": { "type": "noun", "def": "a large old country house", "ex": "We visited a manor with a garden full of roses.", "pl": "dwór, rezydencja" },
             "RANCH": { "type": "noun", "def": "a large farm where animals such as sheep or cattle are kept", "ex": "My cousin works on a cattle ranch in the hills.", "pl": "ranczo, farma hodowlana" }
           },
-          "bonus": { "word": "MARCH", "line": "Last week I saw a band march along the quay past the shop.", "type": "verb", "def": "to walk in step with others, as a group", "ex": "The children march to school in a line.", "pl": "maszerować" },
+          "bonus": { "word": "MARCH", "line": "“They have a border there,” I said, “and on Saturdays in March, somebody has to check the passports.”", "type": "verb", "def": "to walk in step with others, as a group", "ex": "The children march to school in a line.", "pl": "maszerować" },
           "extras": {
             "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
             "CAN": { "def": "to be able to do something; a metal container for food", "pl": "móc; puszka" },
@@ -445,14 +445,14 @@
         },
         {
           "wheel": "PRTNAEL",
-          "text": "I waited by the gate while the sky was still dark. A clay {PLANTER} full of soil and red flowers stood beside the post. A painted board by the gate said 'Bicycles for {RENTAL}, by the hour'. It was a joke that Aldous had painted for the yard. Over the sea the sky turned a soft {PEARL} grey, like the shine inside a shell. On the bench lay Piotr's wooden {PLANE} for smoothing wood. He had forgotten to take it home.",
+          "text": "Somebody had put real flowers into a {PLANTER} by the paper church. The costumes are a {RENTAL}, and they have to go back on Monday. Piotr was smoothing the last door with his {PLANE}, and he was saying the words under his breath. Edith was already awake. She was sitting on the deck with her bag on her knees, in her good hat, with one {PEARL} in each ear. “Do I look all right?” she asked me. “It's a long way.” “You look wonderful,” I said. “Do you have your passport?”",
           "words": {
             "PLANTER": { "type": "noun", "def": "a pot or box that holds growing plants", "ex": "She put a small herb in the planter by the door.", "pl": "donica" },
             "RENTAL": { "type": "noun", "def": "the act of paying to use something for a short time", "ex": "The rental of a boat costs twenty pounds an hour.", "pl": "wynajem" },
             "PEARL": { "type": "noun", "def": "a hard white or pink shiny ball made by some shellfish", "ex": "She wore a necklace of small pearls.", "pl": "perła" },
             "PLANE": { "type": "noun", "def": "a hand tool with a flat blade that smooths wood", "ex": "He used a plane to make the table top smooth.", "pl": "strug" }
           },
-          "bonus": { "word": "LANE", "line": "Down the lane I saw a bicycle with a big canvas bag and a square bundle in soft cloth strapped on top.", "type": "noun", "def": "a narrow road or path, often in the country", "ex": "We walked down the lane behind the farm.", "pl": "wąska droga, uliczka" },
+          "bonus": { "word": "LANE", "line": "The whole lane was full of people who were pretending not to look, and the wind was coming from the west.", "type": "noun", "def": "a narrow road or path, often in the country", "ex": "We walked down the lane behind the farm.", "pl": "wąska droga, uliczka" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -480,18 +480,15 @@
     }
   ],
   "glossary": {
-    "compass": { "type": "noun", "def": "a small tool that always shows which way is north", "pl": "kompas" },
-    "lathe": { "type": "noun", "def": "a machine that turns wood or metal round and round so it can be shaped", "pl": "tokarka" },
-    "quay": { "type": "noun", "def": "a hard edge of land beside water, where boats tie up", "pl": "nabrzeże, keja" },
-    "staging": { "type": "noun", "def": "a raised platform of boards that workers stand on", "pl": "rusztowanie" },
-    "apprentice": { "type": "noun", "def": "a young person who learns a job by working with an expert", "pl": "uczeń, praktykant" },
-    "sailmaker": { "type": "noun", "def": "a person who makes and mends sails for boats", "pl": "żaglomistrz" },
-    "loft": { "type": "noun", "def": "a room just under the roof of a building", "pl": "strych, poddasze" },
-    "stern": { "type": "noun", "def": "the back end of a boat", "pl": "rufa" },
-    "regatta": { "type": "noun", "def": "a day of boat races, often with many small boats", "pl": "regaty" },
-    "canvas": { "type": "noun", "def": "strong thick cloth used for sails, tents and bags", "pl": "płótno żaglowe, brezent" },
-    "banner": { "type": "noun", "def": "a long piece of cloth with words or a picture on it", "pl": "transparent, baner" },
-    "veils": { "type": "noun", "def": "thin cloths that women wear over the face or head, for example at a wedding", "pl": "welony" },
-    "sawdust": { "type": "noun", "def": "the tiny pieces of wood that fall when you cut wood", "pl": "trociny" }
+    "compass": { "type": "noun", "def": "A tool that shows you where north is.", "pl": "kompas" },
+    "border": { "type": "noun", "def": "The line between two countries.", "pl": "granica" },
+    "sail": { "type": "noun", "def": "The big cloth that moves a boat with the wind.", "pl": "żagiel" },
+    "mast": { "type": "noun", "def": "The tall pole on a boat that holds the sails.", "pl": "maszt" },
+    "smugglers": { "type": "noun", "def": "People who secretly bring things into a country.", "pl": "przemytnicy" },
+    "boatyard": { "type": "noun", "def": "A place where boats are built and repaired.", "pl": "warsztat szkutniczy, stocznia jachtowa" },
+    "cabin": { "type": "noun", "def": "A small room in a boat.", "pl": "kajuta" },
+    "shed": { "type": "noun", "def": "A small simple building for work or tools.", "pl": "szopa" },
+    "grilling": { "type": "verb", "def": "Cooking over a fire.", "pl": "grillowali" },
+    "accent": { "type": "noun", "def": "The way a person from another place says words.", "pl": "akcent" }
   }
 }

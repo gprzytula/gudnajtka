@@ -35,7 +35,7 @@ Find the next case: the first row marked "to fix" in the local log `drafts/fix-c
 The plan since Dec 2026: every old case gets modern American English and a real twist. Keep the culprit, the clue objects, the wheels, the blanks and the picture; change the motive.
 
 1. Read `node tools/wordkit.mjs story cases/<id>.json` and write a short twist sheet, `drafts/twists/<id>.md` (motive, the lie, the clue that exposes it, alibis). Do not name or accuse the culprit in the night 5 pages or cliffhanger: the player guesses after them.
-2. **The main agent writes `drafts/retell/<id>.json` itself**, by the rules and the format in `_brief-retell.md`. Pilot result: a Haiku agent only swapped names in the old sentences, lost the humor and used far more tokens.
+2. **The main agent writes `drafts/retell/<id>.json` itself** (one Write call per case; `wordkit bones <case>...` prints the ids, blanks, meanings and captions it must keep), by the rules and the format in `_brief-retell.md`. Pilot result: a Haiku agent only swapped names in the old sentences, lost the humor and used far more tokens.
 3. `node tools/wordkit.mjs retext cases/<id>.json drafts/retell/<id>.json --write`, then `node tools/wordkit.mjs american cases/<id>.json --write`.
 4. Read the 60 definitions against the new sentences: a word may have a new meaning (SPEAR: beam of light, now a weapon). Update the title in `cases/index.json`.
 5. Checker, tests, one Haiku blind test, then fix the misses.
