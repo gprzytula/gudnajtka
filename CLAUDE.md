@@ -10,7 +10,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 - **No network at runtime** except the app's own files. No analytics, no backend, no API keys in the app. New stories are written ahead of time as JSON.
 - **CSP** in `index.html` (`script-src 'self'`, `style-src 'self'`): no inline scripts, no `style=""` attributes. Set `element.style` from JS or use classes.
 - **Case text goes in via `textContent` / DOM building**, never `innerHTML` with data.
-- **Bedtime feel**: no timers, scores against others, streaks, sounds or flashing. Animations are slow (400-1200 ms), opacity/transform only, and instant under `prefers-reduced-motion`. Each page dims a bit more. One chapter per night (unlocks after local midnight).
+- **Bedtime feel**: no timers, scores against others, streaks, sounds or flashing. Animations are slow (400-1200 ms), opacity/transform only, and instant under `prefers-reduced-motion`. Each page dims a bit more. One chapter per night (the next one unlocks at 5:00 local time).
 - **Never break saved progress.** The localStorage key is `nightlog.v1` and the cache prefix is `nightlog-` (old working name, keep both). Changing the state shape needs a migration in `js/store.js` (bump `v`) and a test.
 - **UI text is English** (the game language). Polish appears only as translations.
 - **Keep the repo clean and public-safe.** No secrets, personal data or machine-specific paths in any file or commit message. Check before committing.
@@ -29,7 +29,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
    node tools/check-cases.mjs                      # all cases (or pass one draft path)
    node tools/wordkit.mjs rare cases/<id>.json     # rare story words: simplify or add to glossary
    ```
-7. Word list tooling lives in `tools/wordkit.mjs` (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint, blind, score, retext). Shared data: `tools/words.txt` (word list), `tools/dict.json` (shared extras definitions), `tools/known-words.txt` (plain B1 words allowed in story text).
+7. Word list tooling lives in `tools/wordkit.mjs` (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint, blind, score, retext). After adding words to `tools/words.txt` or `tools/known-words.txt`, run `node tools/also.mjs` (it updates `data/also-words.txt`; the checker fails if you forget). Shared data: `tools/words.txt` (word list), `tools/dict.json` (shared extras definitions), `tools/known-words.txt` (plain B1 words allowed in story text).
 8. **Delegation:** the main agent plans and reviews; Sonnet agents plan; Haiku agents write nights, review them and fill the dictionary (briefs in `.claude/skills/write-case/_brief-*.md`). Keep batches small (a few agents at a time) and verify results before committing.
 9. **Release** (content changes are cache-first, so a version bump is required): add the case to `cases/index.json` (order = play order), bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit, push to `main`.
 
@@ -52,10 +52,13 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 | `js/letters.js` | Which wheel letters a word uses, for the "Light the letters" setting (pure). |
 | `js/haiku.js` | Haiku shelf: table, buy, good-night pick (pure). |
 | `js/family.js` | Word families: a typed variation (HELPS) counts as the listed word (HELP) (pure). |
+| `js/night.js` | When the next night opens: 5:00 local time (pure). |
+| `js/back.js` | Android Back button: keeps browser history in step with the open screen, card or sheet (no DOM). |
    | `js/gloss.js` | Story glossary matching (tap-to-define words). |
    | `sw.js` | Precache + cache-first service worker, `APP_VERSION`. |
 | `cases/<id>.plate.json` | The case picture: 15 layers of simple shapes (DESIGN.md section 9). |
 | `data/haiku.json` | The haiku book (DESIGN.md section 10). |
+| `data/also-words.txt` | Ordinary words answered with "Also a word" (DESIGN.md section 3). |
 
 3. **A new JS/CSS/icon/data file must be added to `CORE` in `sw.js`** and to the `cp` line in `.github/workflows/pages.yml` (it copies `index.html css js cases data icons sw.js manifest`), or it will not work offline or on Pages. Case picture files are cached automatically with their case.
 4. **Run locally:** `node tools/serve.mjs`, then http://127.0.0.1:8765/. With `?case=tests/dev-case.json`, progress is stored under `nightlog.dev`, so real progress is not touched.
@@ -69,8 +72,8 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 ```
 index.html  css/  js/  sw.js  manifest.webmanifest  icons/   the app (deployed)
 cases/                  index.json + one JSON per case + one <id>.plate.json picture per case (deployed)
-data/                   haiku.json, the haiku book (deployed)
-tools/                  check-cases, wordkit, add-plate, plate-sheet.html, rare, serve, word lists (dev only)
+data/                   haiku.json (the haiku book) and also-words.txt (accepted ordinary words) (deployed)
+tools/                  check-cases, wordkit, also, add-plate, plate-sheet.html, rare, serve, word lists (dev only)
 tests/                  node:test unit tests + dev-case.json (dev only)
 docs/                   ROADMAP.md, WRITING-CASES.md, banner + screenshots
 .claude/skills/         write-case and write-haiku skills, agent briefs (_brief-plan, _brief-night, _brief-review, _brief-plate)

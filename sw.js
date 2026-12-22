@@ -1,11 +1,11 @@
 // Release an update by bumping APP_VERSION. The app applies a new version
 // the next time it shows the title screen (never in the middle of a page).
-const APP_VERSION = '1.34.0';
+const APP_VERSION = '1.35.0';
 const CACHE = 'nightlog-' + APP_VERSION;
 
 const CORE = [
   './', 'index.html', 'css/app.css',
-  'js/app.js', 'js/wheel.js', 'js/economy.js', 'js/store.js', 'js/lexicon.js', 'js/gloss.js', 'js/cosmetics.js', 'js/plate.js', 'js/letters.js', 'js/haiku.js', 'js/hunt.js', 'js/family.js', 'data/haiku.json',
+  'js/app.js', 'js/wheel.js', 'js/economy.js', 'js/store.js', 'js/lexicon.js', 'js/gloss.js', 'js/cosmetics.js', 'js/plate.js', 'js/letters.js', 'js/haiku.js', 'js/hunt.js', 'js/family.js', 'js/night.js', 'js/back.js', 'data/haiku.json', 'data/also-words.txt',
   'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'
 ];

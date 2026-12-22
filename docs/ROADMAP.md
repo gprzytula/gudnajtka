@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.34.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.35.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -40,6 +40,36 @@ Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-
 The app itself is feature-complete for now: wheel, ink economy, word hunt mode (1.28.0, DESIGN.md section 11; not yet checked on a device), Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
 
 **Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, in the list after case 29 (cases 30 and 31 come after them in the file, so the 10-case word gap in the checker counts the winter cases as positions): The Star of Pennyfold Market (`xmasmarket`), The Bell of Frostmere Pond (`icepond`), The Carol Book (`carolchoir`), and since 1.34.0 Per My Last Email (`office`, the last entry in the list). A winter case shows a "Winter case" label and can be opened from the Cases shelf at any time, whatever the play order (1.24.1; a warning shows if another case is under way, since only one position is saved. Park-and-resume would need a state migration). To verify on a device.
+
+## Player experience plan (review of 1.34.0, Dec 2026)
+
+From reading the code and playing the demo as a new player in a phone-size browser (not on a real phone). The aim is less friction, not more content. Releases in order; Release 1 is built.
+
+**Release 1: fix what hurts now (1.35.0)**
+- [x] **Night unlock:** a night finished at 00:20 locked the whole next evening (it opened at the following midnight). The next night now opens at 5:00 (`js/night.js`).
+- [x] **Ordinary words rejected as wrong:** LOVE fails on the first demo page; 247 of 528 pages reject at least one word from `tools/known-words.txt` (TEAR, RATE, SEAT, READ, TEA). Now answered with a soft "Also a word", as in Word hunt, with no ink or Lexicon entry. Built with one shared list (`data/also-words.txt`) instead of a list per page.
+- [x] **Android Back button:** the app never used browser history, so Back closed it. Back now closes the card or Help sheet first, then goes to the menu (`js/back.js`). Tested in a desktop browser only; see the device list below.
+- [x] **Last cliffhanger after the solution:** the final night's hook now shows at the top of the accusation screen, and the good-night screen of a solved case ends on a calm closing line.
+
+**Release 2: a smoother page**
+- [ ] **Teach the wheel only when needed:** no tutorial up front. When a player fails a few times to use the wheel properly, show one short, calm hint that fits the problem (drag across the letters; or tap them, then Enter). To decide: what counts as a failure (for example letters tapped but never entered, or several one- or two-letter tries), so that a wrong guess alone does not trigger it.
+- [ ] **Lighter word card:** it covers most of the wheel and needs "Got it" every time, even for an extra already found. Keep the full card for blanks and the hidden word, a small line for extras, and let a tap outside close it.
+- [ ] **More room for the story:** at 360x640 with Large text only 178 of 652 px of the page is visible. Shrink the clue strip and wheel there.
+- [ ] **Pinch zoom** on reading screens (now disabled in `index.html`).
+
+**Release 3: learning that sticks**
+- [ ] **Review backlog:** every found word is due at once (13 after the demo), five per review. Make new words due the next day, and keep easy extras out of review unless the player adds them.
+- [ ] **Practise recall:** sometimes show the Polish or a sentence with a gap, instead of always English to meaning.
+- [ ] **Hear a word:** a small button on the word card using the phone's own voice, off by default. Needs a decision first: it bends the "no sounds" rule.
+- [ ] Before this release, watch one or two new players do the demo night without help.
+
+**Release 4: a better detective story**
+- [ ] **Reread closed cases:** the case-closed page says "the whole truth is in the logbook", but a closed case cannot be opened.
+- [ ] **Case notebook:** suspects, bonus clues found and earlier suspicions, available while solving.
+- [ ] **Keep your place when switching cases:** opening a winter case restarts the other one from night 1. Needs a state migration.
+- [ ] **Choice of next case:** pick from two or three, each with a one-line teaser.
+
+**Held back:** more regular cases, more Ink shop looks (until ink is seen to pile up), more languages, and streaks, reminders or scores.
 
 ## Next up
 
@@ -115,6 +145,8 @@ Releases A and B shipped together as 1.12.0.
 
 ## To verify on a real Android device
 
+- [ ] 1.35.0, Back button in the installed app: it closes the Help sheet, then the word card, then goes to the menu, and closes the app only from the title screen. Also try it right after opening the app into a half-done page, before touching anything: Chrome may ignore history entries made before the first tap, so Back may close the app there (no progress is lost).
+- [ ] 1.35.0: "Also a word" is easy to notice but calm, at bedtime brightness.
 - 1.29.0: meanings always visible (clue strip and lines under the page text, tap a line to choose a word); typed variations (HELPS for HELP) count as the listed word. Check on a phone. To do: `docs/screenshots/help.png` in the README still shows the old Meaning option.
 - Word card (1.27.0): stays until "Got it"; check it does not get in the way of the wheel, and that "Too simple, skip Lexicon" and the Lexicon "Hidden simple words" list work.
 - Rereading pages (1.15.1): "Previous page" on the page screen and "Reread the pages" on the suspects screen; check no ink is granted twice.

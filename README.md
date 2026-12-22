@@ -74,7 +74,7 @@
 2. **Open the logbook.** Each torn page has 4 blanks and a wheel of letters. Slide your finger across the letters (or tap them) to spell the missing words.
 3. **Learn as you go.** Every word you find slides up as a card: what it means, an example sentence and the Polish translation.
 4. **Name a suspect.** After the last page, pick who you think did it. On the fifth night you make the final accusation.
-5. **Sleep tight.** A one-line cliffhanger, and the screen slowly goes dark. The next chapter opens after midnight.
+5. **Sleep tight.** A one-line cliffhanger, and the screen slowly goes dark. The next chapter opens at 5 in the morning, ready for the next evening.
 
 ## 🍯 What's inside
 
@@ -83,7 +83,7 @@
 | 🔤 **Letter wheel** | Tap or drag across 6 to 7 letters. It works with a keyboard too. |
 | 🕵️ **36 bedtime mysteries** | A lighthouse, a bookstore, a night train, a greenhouse, an office holiday party and more. Most take five nights: four suspects, fair clues, a real twist and dry humor. There are some crimes and a few murders, but no gore. |
 | 🔍 **Hidden bonus word** | Every page hides one extra word. Find it and a new clue line appears. |
-| ✨ **Extra words** | Other real words from the wheel, even 3-letter ones, are accepted for a little ink. |
+| ✨ **Extra words** | Other real words from the wheel, even 3-letter ones, are accepted for a little ink. An ordinary word that is not on the page's list gets a soft "Also a word", never a "wrong". |
 | 📖 **Word cards** | Meaning in simple English, an example, and an accurate Polish translation. |
 | 📜 **Reread pages** | Go back to earlier logbook pages any time, from "Previous page" or on the suspects screen. Nothing is paid twice. |
 | 🔖 **Tap-to-define story** | Hard words in the story have a dotted underline. Tap one to see what it means. |
@@ -95,7 +95,7 @@
 | 🔎 **Word hunt** | A side mode with no story: one letter wheel from a night you have already read, and 8 to 10 hidden words to find from the letters alone. The same always-visible meanings, Polish and letter hints as the logbook, and no clock. |
 | 🔁 **Review words** | An optional little warm-up of up to 5 words. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |
 | 🕯️ **Dimming pages** | Every page is a bit darker than the last, with slow, gentle animations. They switch off if your phone asks for reduced motion. |
-| 🌌 **One chapter a night** | The next night unlocks after local midnight, so there is no "one more". |
+| 🌌 **One chapter a night** | The next night unlocks at 5:00 in the morning, so there is no "one more". |
 | 💾 **Backup and restore** | Save a backup file or copy a code, and move your progress to a new phone. |
 | ⚙️ **Settings** | Text size, dimming strength, Polish on by default, and an "I'm not sleeping, play next" switch. |
 | 📴 **Works offline** | A real installable app (PWA). It updates quietly and never reloads in the middle of a page. |

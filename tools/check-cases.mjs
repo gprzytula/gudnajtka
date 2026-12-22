@@ -9,6 +9,7 @@ import { rareWords, storyFields } from "./rare.mjs";
 import { validatePlate, layerCount, MAX_BYTES } from "../js/plate.js";
 import { SEASONS, THEME_IDS } from "../js/haiku.js";
 import { sameFamily } from "../js/family.js";
+import { alsoWords, missingAlso, isSkipped } from "./also.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
@@ -231,6 +232,16 @@ function checkHaiku() {
   console.log(`HAIKU: ${book.haiku.length} slips`);
 }
 
+// data/also-words.txt: ordinary words the app answers softly
+function checkAlso() {
+  const words = alsoWords();
+  if (!words.length) { fail("also-words.txt", "missing or empty: run node tools/also.mjs"); return; }
+  for (const w of words) if (!/^[a-z]{3,7}$/.test(w) || isSkipped(w)) fail("also-words.txt", `"${w}" is not a plain 3-7 letter word`);
+  const miss = missingAlso(new Set(words));
+  if (miss.length) fail("also-words.txt", `${miss.length} word(s) missing (${miss.slice(0, 5).join(", ")}): run node tools/also.mjs`);
+  console.log(`ALSO: ${words.length} accepted words`);
+}
+
 const draftArg = process.argv[2];
 const results = [];
 if (index) {
@@ -249,6 +260,7 @@ if (index) {
   }
 }
 checkHaiku();
+checkAlso();
 if (draftArg) {
   const c = readJson(resolve(draftArg));
   if (c) {

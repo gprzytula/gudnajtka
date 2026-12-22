@@ -146,6 +146,7 @@ button:disabled { opacity: .35; cursor: default; }
 .cluenote { margin: 4px 0 0; font-size: .78rem; font-style: italic; color: var(--dim); text-align: center; }
 .controls { flex: none; padding: 4px 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .building { height: 2.3rem; font-size: 1.55rem; letter-spacing: .3em; color: var(--hi); text-transform: uppercase; display: flex; align-items: center; padding-left: .3em; }
+.building.also { font-size: .92rem; font-style: italic; letter-spacing: .02em; text-transform: none; color: var(--dim); padding-left: 0; animation: fade 900ms ease-out both; }
 .building.miss { animation: dimout 600ms ease-out both; }
 @keyframes dimout { 0% { opacity: 1; transform: none; } 100% { opacity: .08; transform: translateY(4px); } }
 .rowbtns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; max-width: 360px; }

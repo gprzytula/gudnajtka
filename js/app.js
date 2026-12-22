@@ -8,6 +8,8 @@ import * as cos from './cosmetics.js';
 import * as plate from './plate.js';
 import * as hk from './haiku.js';
 import * as hunt from './hunt.js';
+import { nextOpening } from './night.js';
+import { createBack } from './back.js';
 
 // ---------------------------------------------------------------- setup
 const params = new URLSearchParams(location.search);
@@ -35,6 +37,7 @@ let installEvent = null;
 let lexQ = '', lexSort = 'new';
 let rev = { words: [], i: 0, shown: false };
 let haikuData = [];          // data/haiku.json (empty if it failed to load)
+let alsoWords = new Set();   // data/also-words.txt: ordinary words answered softly (empty if it failed to load)
 let slipId = null, glossOverride = null, tonight = null;
 let H = null;                // word hunt in view: { cur, page, c, night, targets, pool } (see huntScreen)
 let lastAlso = '';           // the last accepted non-target word, shown softly under the hunt slots
@@ -131,7 +134,6 @@ const openBlanks = () => {
 const meta = () => ({ case: S.case, night: S.night });
 
 function unlocked() { return S.settings.override || !S.unlockAt || Date.now() >= S.unlockAt; }
-function nextMidnight() { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1, 0, 0, 0).getTime(); }
 function nightInk() {
   const k = nk();
   return Object.entries(S.earned).reduce((s, [key, v]) => s + (key === k || key.startsWith(k + '/') ? v : 0), 0);
@@ -142,6 +144,11 @@ async function getJSON(path) {
   const r = await fetch(path);
   if (!r.ok) throw new Error(path + ' ' + r.status);
   return r.json();
+}
+async function loadAlsoWords() {
+  const r = await fetch('data/also-words.txt');
+  if (!r.ok) throw new Error('also-words ' + r.status);
+  return new Set((await r.text()).toUpperCase().split(/\s+/).filter(Boolean));
 }
 async function loadCases() {
   if (devCase) return [await getJSON(devCase)];
@@ -200,7 +207,22 @@ function render() {
   const cd = $app.querySelector('.candle');
   if (cd) cd.style.opacity = (Math.max(0.3, 1 - dimLevel() * 0.13)).toFixed(2);
   if (view === 'goodnight') startVeil();
+  syncBack();
 }
+
+// ---- Android Back: closes the Help sheet or card first, then leads to the menu (js/back.js)
+const SCREEN_DEPTH = { title: 0, slip: 2 };   // a haiku slip sits above its shelf; every other screen sits above the title
+const back = createBack(window, {
+  depth: () => (SCREEN_DEPTH[view] ?? 1) + (cardEl ? 1 : 0) + (sheetEl ? 1 : 0),
+  closeTop() {
+    if (sheetEl) return closeSheet();
+    if (cardEl) return dismissCard();
+    if (view === 'hunt') sel = null;
+    go(view === 'slip' ? 'haiku' : 'title');
+  }
+});
+// Waits until the current handler is done, so closing one card to open the next is not seen as a change.
+function syncBack() { queueMicrotask(back.sync); }
 
 function screen(cls) { return h('main', 'screen ' + (cls || '')); }
 
@@ -265,7 +287,7 @@ function caseStatus() {
     if (unlocked()) {
       return { note: `Night ${S.night + 2} of ${total}`, btn: 'Begin the next night', act: advanceNight };
     }
-    return { note: `Night ${S.night + 1} of ${total} is closed`, sub: 'The next chapter opens after midnight.' };
+    return { note: `Night ${S.night + 1} of ${total} is closed`, sub: 'The next chapter opens at 5 in the morning.' };
   }
   return { note: `Night ${S.night + 1} of ${total}`, btn: 'Continue', act: () => go(S.screen) };
 }
@@ -384,7 +406,7 @@ function wheelControls(s, letters, ready) {
     if (!host.isConnected) return;
     wheel = createWheel(host, {
       letters,
-      onChange: (w) => { building.textContent = w; },
+      onChange: (w) => { building.classList.remove('also'); building.textContent = w; },
       onSubmit: submitWord
     });
     ready();
@@ -559,7 +581,17 @@ function submitWord(raw) {
   if (rel.kind === 'blank') { pulseWheel(); if (wheel) wheel.clear(); return foundBlank(rel.word, false); }
   if (rel.kind === 'bonus') { pulseWheel(); if (wheel) wheel.clear(); return foundBonus(); }
   if (rel.kind === 'extra') { if (wheel) wheel.clear(); return foundExtra(rel.word, p.extras[rel.word]); }
+  if (alsoWords.has(word)) return alsoNote(word);
   miss();
+}
+
+/** An ordinary word this page does not list: a soft answer in place of the typed letters. No ink, no Lexicon. */
+function alsoNote(word) {
+  if (wheel) wheel.clear();
+  const b = $('building');
+  if (!b) return;
+  b.classList.add('also');
+  b.textContent = `Also a word: ${word}`;
 }
 
 function pulseWheel() {
@@ -666,11 +698,13 @@ function showCard(word, info, isNew) {
   c.append(row);
   $layer.append(c);
   cardEl = c;
+  syncBack();
 }
 function dismissCard(instant) {
   const c = cardEl;
   if (!c) return;
   cardEl = null;
+  syncBack();
   if (instant || reduce()) { c.remove(); return; }
   c.classList.add('out');
   setTimeout(() => c.remove(), 520);
@@ -693,6 +727,7 @@ function openHelp() {
   sheetEl.setAttribute('aria-label', 'Help');
   sheetEl.addEventListener('keydown', trapTab);
   $layer.append(scrimEl, sheetEl);
+  syncBack();
   fillHelp();
   void sheetEl.offsetWidth;
   scrimEl.classList.add('in');
@@ -713,6 +748,7 @@ function closeSheet(instant) {
   const sh = sheetEl, sc = scrimEl;
   sheetEl = scrimEl = null;
   if (!sh) return;
+  syncBack();
   const hb = $('helpbtn');
   if (hb && !hb.disabled && sh.contains(document.activeElement)) hb.focus({ preventScroll: true });
   if (instant || reduce()) { sh.remove(); if (sc) sc.remove(); return; }
@@ -923,14 +959,15 @@ function renderHunt(fresh) {
 function submitHunt(word) {
   if (huntFinished()) { if (wheel) wheel.clear(); return; }
   const r = hunt.check(word, H.cur, H.page);
-  const rel = r === 'miss' ? hunt.huntRelative(word, H.cur, H.page) : { kind: r, word };
+  let rel = r === 'miss' ? hunt.huntRelative(word, H.cur, H.page) : { kind: r, word };
+  if (rel.kind === 'miss' && alsoWords.has(word) && !H.cur.found.includes(word)) rel = { kind: 'also', word };
   if (rel.kind === 'target') {
     pulseWheel();
     if (wheel) wheel.clear();
     lastAlso = '';
     return foundTarget(rel.word, false);
   }
-  if (rel.kind === 'also') {   // a real word of this page that earns nothing
+  if (rel.kind === 'also') {   // a real word that earns nothing here
     if (wheel) wheel.clear();
     lastAlso = rel.word;
     return renderHunt({});
@@ -1092,6 +1129,8 @@ function theoryScreen() {
   const last = isLastNight();
   const key = nk();
   s.append(h('p', 'kicker', last ? 'The final accusation' : 'The case so far'));
+  // on the last night the hook comes before the answer, as the final clue
+  if (last) s.append(paras(curNight().cliffhanger, 'story cliff', new Set()));
   s.append(h('h2', '', last ? 'Who did it?' : 'Who do you suspect?'));
   s.append(h('p', 'story small', last
     ? 'Name the person you believe is responsible. You cannot change it afterwards.'
@@ -1148,7 +1187,7 @@ function finishNight() {
       S.unlockAt = null;
       S.closed[S.case] = cos.caseSummary(S, curCase(), S.suspects[key]);
       stamp = true;
-    } else S.unlockAt = nextMidnight();
+    } else S.unlockAt = nextOpening();
   }
   S.screen = stamp ? 'closed' : 'goodnight';
   save();
@@ -1180,13 +1219,15 @@ function closedScreen() {
 }
 
 // ---------------------------------------------------------------- good night
+// A solved case ends quietly: its last hook was already shown before the accusation.
+const CLOSING_LINE = 'The logbook is closed, and every question has its answer. There is nothing left to solve tonight.';
 function goodnightScreen() {
   const s = screen('center goodnight');
   const n = curNight();
-  s.append(paras(n.cliffhanger, 'story cliff', new Set()));
+  const closed = S.done.includes(S.case);
+  s.append(closed ? h('p', 'story cliff', CLOSING_LINE) : paras(n.cliffhanger, 'story cliff', new Set()));
   s.append(h('h2', '', 'Good night.'));
   s.append(h('p', 'ink-tonight', `Ink earned tonight: +${nightInk()} ◆`));
-  const closed = S.done.includes(S.case);
   s.append(h('p', 'kicker', closed ? 'The case is closed.' : 'Next chapter tomorrow.'));
   if (closed) {
     s.append(h('p', 'sub', nextCase() ? 'Another case is waiting on the shelf, whenever you are ready.' : 'That was the last case for now. More are being written.'));
@@ -1520,7 +1561,7 @@ function settingsScreen() {
     choice('Dimming', 'How much each page dims as the night goes on.', 'dim', [[0, 'Off'], [0.5, 'Gentle'], [1, 'Normal']]),
     toggle('Light the letters of a word', 'Tap a blank and the wheel lights the letters it uses. Other letters fade.', 'letters'),
     haikuData.length > 0 && toggle('Haiku at good night', 'Shows one of your unsealed haiku on the last screen of the night.', 'haiku'),
-    toggle('I am not sleeping, play next', 'Opens the next night before midnight.', 'override'));
+    toggle('I am not sleeping, play next', 'Opens the next night right away.', 'override'));
 
   box.append(inkShop());
   box.append(backupSection());
@@ -1566,6 +1607,7 @@ async function init() {
   const c = curCase();
   S.night = Math.max(0, Math.min(S.night, c.nights.length - 1));
   S.page = Math.max(0, Math.min(S.page, c.nights[S.night].pages.length - 1));
+  try { alsoWords = await loadAlsoWords(); } catch (e) { /* unlisted words then count as a miss */ }
   try { const hj = await getJSON('data/haiku.json'); if (Array.isArray(hj.haiku)) haikuData = hj.haiku; } catch (e) { /* the haiku shelf stays hidden */ }
   save();
   view = ['intro', 'page', 'plate', 'theory', 'solution', 'closed'].includes(S.screen) ? S.screen : 'title';

@@ -28,8 +28,8 @@ Intro scene ─► Page 1 ─► Page 2 ─► Page 3 ─► Theory ─► Good 
 
 1. **Intro**: a short scene (80–120 words) that recaps the previous night's cliffhanger.
 2. **Pages 1–3**: each torn logbook page has 4 blanks, 1 hidden bonus word and one 7-letter wheel.
-3. **Theory**: pick a suspect or "Not sure yet". Night 5 is the final accusation, followed by the solution.
-4. **Good night**: a one-line cliffhanger, the ink earned tonight, then the screen fades to black.
+3. **Theory**: pick a suspect or "Not sure yet". Night 5 is the final accusation, followed by the solution. That night's cliffhanger is shown at the top of the accusation screen, as the last clue.
+4. **Good night**: a one-line cliffhanger, the ink earned tonight, then the screen fades to black. Once the case is solved, a fixed calm closing line takes the cliffhanger's place.
 
 After the final night's solution there is one extra step, the **case-closed page**, before Good night (see section 4).
 
@@ -47,6 +47,7 @@ Progress is saved after every word, so closing the app mid-page is fine.
 - **Bonus word**: 1 per page, 4+ letters. Finding it reveals an extra clue line.
 - **One word per family on a page**: no wheel lists both HELP and HELPS; a typed variation counts as the listed word (when there is no exact match, `js/family.js` `sameFamily` finds the relative: an unfound blank first, then the bonus, then an extra). Irregular past forms with a changed vowel (EAT/ATE, TAKE/TOOK) stay separate words.
 - **Extra words**: other common English words made from the wheel, 3 letters and up. They are accepted, earn a little ink, and go into the Lexicon. Each page lists its accepted extras in the case file (`extras`, 3 to 20 per page, with short definitions and Polish), so no large word list has to be downloaded or bundled.
+- **Other ordinary words**: a word that the page does not list but `data/also-words.txt` holds is not "wrong". "Also a word: LOVE" appears softly where the typed letters were, until the next letter. It earns no ink and does not go into the Lexicon. The check comes last, after listed words and their variations. The list is one shared file (about 6,700 words of 3 to 7 letters, so no per-page data): `node tools/also.mjs` fills it from `tools/words.txt` and `tools/known-words.txt`, words added by hand stay, and the checker fails if it is out of date. If the file cannot be loaded, such words count as a miss.
 
 Difficulty over a case:
 
@@ -156,14 +157,18 @@ A screen reached from the title screen, listing every word you have found:
 | Plate | After page 3, when the case has a picture: the picture, the 3 new pieces fading in, a short caption, "Turn the page" (section 9). Saved as screen `plate`. |
 | Haiku shelf / Slip | Section 10. Reached from the title screen. |
 | Case closed | Final night only, after the solution: case file ledger and the CASE CLOSED stamp (section 4). |
-| Good night | Cliffhanger, ink earned tonight, fade. "Next chapter tomorrow." |
+| Good night | Cliffhanger (after the solution: the closing line), ink earned tonight, fade. "Next chapter tomorrow." |
 | Lexicon / Review | See section 5. |
 | Word hunt | Section 11: wheel, word slots, clue strip, Help, word card. |
 | Settings | Show Polish while solving (on/off), text size, dimming strength, "Light the letters of a word" (default off: tapping a blank fades the wheel letters it does not use), "Haiku at good night" (default off), "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
 
+### Back button
+
+Android's Back closes the Help sheet or word card first, then goes to the menu (a haiku slip goes to its shelf first), and leaves the app only from the title screen. `js/back.js` keeps one browser history entry per open level (title 0, a screen 1, a slip 2, plus 1 for a card or sheet); the app's own buttons take those entries away again. Progress is saved after every word, so Back never loses anything.
+
 ### Next night
 
-A new night unlocks **after midnight local time** following the finished night, so you can't binge. An "I'm not sleeping, play next" override sits in Settings, off by default.
+A new night unlocks at the first **5:00 in the morning, local time**, after the finished night (`nextOpening()` in `js/night.js`), so you can't binge. A night finished at 00:20 still belongs to the evening before, and the coming evening is not locked. An "I'm not sleeping, play next" override sits in Settings, off by default.
 
 ---
 
@@ -194,6 +199,8 @@ js/cosmetics.js       Ink shop catalogue, buy/equip rules, case-closed summary
 js/plate.js           case picture: validation, pieces earned (pure)
 js/letters.js         which wheel letters a word uses (pure)
 js/family.js          sameFamily(a, b): word variations (HELP/HELPS/HELPER) (pure)
+js/night.js           when the next night opens (pure)
+js/back.js            Android Back button: history in step with the open screen, card or sheet
 js/haiku.js           haiku shelf: table, buy, good-night pick (pure)
 js/store.js           localStorage save/load, migrations, backup parsing
 js/lexicon.js         Lexicon list and spaced-repetition review
@@ -205,10 +212,12 @@ cases/index.json      list of cases, in play order
 cases/<id>.json       one file per case (5 nights; the demo case has 1)
 cases/<id>.plate.json optional picture for a case (section 9)
 data/haiku.json       the haiku book (section 10)
+data/also-words.txt   ordinary words accepted softly (section 3)
 
 tools/                dev only, plain Node, no packages
   check-cases.mjs     content validator (also run in CI)
   wordkit.mjs         case-writing helper (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint, anchors)
+  also.mjs            updates data/also-words.txt from the two word lists
   add-plate.mjs       joins a case picture's captions into the case file and the index
   plate-sheet.html    contact sheet to look at the pictures (open via serve.mjs)
   rare.mjs            rare-story-word finder shared by the checker and wordkit
@@ -439,7 +448,7 @@ There is **no clock**. The bedtime rules (section 1) forbid timers, so the "race
 - A hunt is one logbook page: its `wheel`, and the pool of its `words` (blanks), `bonus.word` and `extras`, each with `def`, `pl` and optional `type`/`ex`.
 - **Targets**: up to `ECONOMY.hunt.target` (10) words of 4 or more letters from that pool, chosen in this order: words that use every wheel letter, then blanks, then the bonus word, then extras from longest to shortest, ties A-Z. Shown sorted by length, then A-Z.
 - A page is eligible only if it gives at least `ECONOMY.hunt.min` (8) targets; then the hunt asks for that many (8, 9 or 10).
-- Other pool words (3-letter words, or 4+ letter words past the target count) are still accepted: "Also a word: TEA" appears softly under the slots. They earn nothing, fill no slot and are not added to the Lexicon.
+- Other pool words (3-letter words, or 4+ letter words past the target count) and the ordinary words of `data/also-words.txt` are still accepted: "Also a word: TEA" appears softly under the slots. They earn nothing, fill no slot and are not added to the Lexicon.
 - Spoilers: only pages from nights the player has already finished (`S.nightClosed`) or from closed cases (`S.done`) are used, so a hunt never shows words from a story not yet read. A new player who has finished no night sees the button disabled with "Finish your first night to open the word hunt."
 - The next hunt is picked at random among eligible pages not yet hunted (`S.hunt.done`); when all are done, the list starts over.
 
