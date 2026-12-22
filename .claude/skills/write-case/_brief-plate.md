@@ -1,4 +1,4 @@
-# Brief: draw the picture of ONE case (Step 3b of the write-case skill)
+# Brief: draw the picture of ONE case (Step 4 of the write-case skill)
 
 Gudnajtka is a calm bedtime word-puzzle mystery for a Polish adult who reads plain B1 English. Each case may have a small line drawing that grows by one layer per page (15 layers for a 5-night case), and each night has a short caption under it.
 

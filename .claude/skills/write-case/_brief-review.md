@@ -1,4 +1,4 @@
-# Brief: read-through review of one Gudnajtka case (Step 3.1)
+# Brief: read-through review of one Gudnajtka case (Step 3 of the write-case skill)
 
 Run `node tools/wordkit.mjs lint drafts/<id>` first (mechanical problems are already listed there; do not repeat them), then `node tools/wordkit.mjs story drafts/<id>` and read `drafts/<id>/bible.md` and `drafts/<id>/case.json`. Open a night file only to check a definition or Polish.
 

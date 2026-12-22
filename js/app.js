@@ -943,7 +943,7 @@ function buyLetter(w, i) {
 // a word found on a page, or a target found in a word hunt
 function foundWord(w, revealed) { return inHunt() ? foundTarget(w, revealed) : foundBlank(w, revealed); }
 
-// ---------------------------------------------------------------- word hunt (DESIGN.md section 11)
+// ---------------------------------------------------------------- word hunt (DESIGN.md, "Word hunt")
 // One logbook page's wheel, with the page's words as empty slots. It reuses the page's wheel, clue strip,
 // Help sheet, blanks, word card and ink drop; the hunt's own state lives in S.hunt.cur.
 let holdFin = false;   // the finished line waits a moment after the last word, like "Page complete"

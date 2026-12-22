@@ -1,527 +1,250 @@
-# Gudnajtka: design
+# Gudnajtka: app design
 
-The spec for the app: flow, economy, screens, data and security. A calm bedtime word-puzzle mystery for Android, installed as a PWA. Each night you solve letter wheels to fill the torn pages of a detective case, learn the words you find, and end on a cliffhanger. It has no ads, no account, no server and no npm packages.
+The spec for the app: screens, look, rules of play, ink, saved data, offline. It describes how things are now; change it together with the code. Case, picture and haiku file formats are in [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md).
 
-Other docs: [README](README.md) (overview, install), [docs/WRITING-CASES.md](docs/WRITING-CASES.md) (story and language rules), [docs/ROADMAP.md](docs/ROADMAP.md) (what is next).
+Contents: [1 Principles](#1-principles) · [2 One night](#2-one-night) · [3 Where things live](#3-where-things-live) · [4 Screens](#4-screens) · [5 Look and feel](#5-look-and-feel) · [6 Playing a page](#6-playing-a-page) · [7 Ink](#7-ink) · [8 Lexicon and review](#8-lexicon-and-review) · [9 Case order and the 5:00 lock](#9-case-order-and-the-500-lock) · [10 Side features](#10-side-features) · [11 Saved data](#11-saved-data) · [12 Offline and security](#12-offline-and-security) · [13 How to](#13-how-to)
 
----
+## 1. Principles
 
-## 1. Goals and rules
-
-| Goal | What it means in the app |
-|---|---|
-| Helps you fall asleep | No timers, scores against others, streaks, sounds or flashing. The screen gets dimmer as the night goes on. |
-| Feels productive | Every word comes with its meaning, an example and a Polish translation. Words you find go into your personal Lexicon. |
-| Not repetitive | Each case is a new story with its own words. Difficulty rises over the 5 nights of a case. A new player begins with a short one-night demo case. |
-| Has an ending | One chapter per night. After the last page there's a good-night screen, and the app doesn't offer "one more". |
-| Low maintenance and secure | Plain HTML, CSS and JS with 0 dependencies. A static site on GitHub Pages. No network calls at runtime besides loading its own files. |
-| Fair for non-native speakers | Free meaning hints, letters you can buy, and a safety net so you are never stuck. |
-
----
+- **Helps you fall asleep.** No timers, scores against others, streaks, sounds, flashing, random loot or "one more". The screen gets dimmer through the night.
+- **Never stuck.** Meanings are always free and visible, help costs a little ink, and a safety net gives a free letter.
+- **Never "wrong" without reason.** Ordinary words get a soft answer, a miss just fades.
+- **Learning is the reward**, with the story moving on and the Lexicon growing.
+- **Nothing to maintain.** Static files, no packages, no server.
 
 ## 2. One night
 
 ```
-Intro scene ─► Page 1 ─► Page 2 ─► Page 3 ─► Theory ─► Good night (fade out)
-  ~1 min          (~3–4 min each)            ~1 min      ~10 s
+Intro ─► Page 1 ─► Page 2 ─► Page 3 ─► Plate ─► Theory ─► Good night
 ```
 
-1. **Intro**: a short scene (80–120 words) that recaps the previous night's cliffhanger.
-2. **Pages 1–3**: each torn logbook page has 4 blanks, 1 hidden bonus word and one 7-letter wheel.
-3. **Theory**: pick a suspect or "Not sure yet". Night 5 is the final accusation, followed by the solution. That night's cliffhanger is shown at the top of the accusation screen, as the last clue.
-4. **Good night**: a one-line cliffhanger, the ink earned tonight, then the screen fades to black. Once the case is solved, a fixed calm closing line takes the cliffhanger's place.
+- Each page: 4 blanks, 1 hidden bonus word, one wheel (6 letters on night 1, then 7).
+- Plate: the case picture grows by 3 pieces. Skipped if the case has no picture.
+- Theory: pick a suspect or "Not sure yet". On the last night it is the final accusation: that night's cliffhanger shows at the top as the last clue, then Solution, then Case closed.
+- Good night: the cliffhanger (a fixed closing line once the case is solved), ink earned tonight, fade to black.
 
-After the final night's solution there is one extra step, the **case-closed page**, before Good night (see section 4).
+Progress is saved after every word, so the app can be closed at any time.
 
-*Built in 1.12.0 (section 9):* a quiet read-only **Plate** screen between page 3 and Theory, where the case's picture grows by three pieces each night.
+## 3. Where things live
 
-Progress is saved after every word, so closing the app mid-page is fine.
-
----
-
-## 3. Words and difficulty
-
-- English words; the meaning, example sentence and **Polish translation** are shown for each.
-- **Wheel**: 7 letters (6 on night 1).
-- **Blanks**: 4 per page, 4–7 letters each. At least one blank uses every wheel letter, except on night 2, where the longest blank is 6 letters.
-- **Bonus word**: 1 per page, 4+ letters. Finding it reveals an extra clue line.
-- **One word per family on a page**: no wheel lists both HELP and HELPS; a typed variation counts as the listed word (when there is no exact match, `js/family.js` `sameFamily` finds the relative: an unfound blank first, then the bonus, then an extra). Irregular past forms with a changed vowel (EAT/ATE, TAKE/TOOK) stay separate words.
-- **Extra words**: other common English words made from the wheel, 3 letters and up. They are accepted, earn a little ink, and go into the Lexicon. Each page lists its accepted extras in the case file (`extras`, 3 to 20 per page, with short definitions and Polish), so no large word list has to be downloaded or bundled.
-- **Other ordinary words**: a word that the page does not list but `data/also-words.txt` holds is not "wrong". "Also a word: LOVE" appears softly where the typed letters were, until the next letter. It earns no ink and does not go into the Lexicon. The check comes last, after listed words and their variations. The list is one shared file (about 6,700 words of 3 to 7 letters, so no per-page data): `node tools/also.mjs` fills it from `tools/words.txt` and `tools/known-words.txt`, words added by hand stay, and the checker fails if it is out of date. If the file cannot be loaded, such words count as a miss.
-
-Difficulty over a case:
-
-| Night | Wheel | Blank lengths | Word rarity |
-|---|---|---|---|
-| 1 | 6 | 4–6 | Everyday |
-| 2 | 7 | 4–6 | Everyday + 1 less common |
-| 3 | 7 | 5–7 | Mixed |
-| 4 | 7 | 5–7 | Mixed, 2 less common |
-| 5 | 7 | 5–7 | Hardest, the case vocabulary (e.g. *ledger*, *alibi*) |
-
----
-
-## 4. Rewards and the ink currency
-
-The currency is **ink drops** (◆). It fits the logbook and works for any case.
-
-### Earning
-
-| Action | Ink |
+| File | Job |
 |---|---|
-| Find a blank word | +2 |
-| Find a blank word with no help (no hint, no bought letters) | +1 extra |
-| Find the bonus word | +4 |
-| Find an extra word (first time ever) | +1 |
-| Finish a page | +1 |
-| Finish the night | +4 |
+| `index.html` | Shell and CSP. `#app` (screen), `#layer` (card, sheet), `#dimmer`, `#veil` (good-night fade) |
+| `css/app.css` | All styles, one commented section per screen or part (`/* help sheet */`) |
+| `js/app.js` | All screens, navigation, rewards, sheets, settings, updates. Sections marked `// ------- name` |
+| `js/wheel.js` | Letter wheel input: tap, drag, keyboard |
+| `js/economy.js` | `ECONOMY` (all prices and rewards), earn and spend |
+| `js/store.js` | `defaults()`, save, load, migrations, backup parsing |
+| `js/lexicon.js` | Word list, review schedule and questions |
+| `js/progress.js` | Place in each case, switching cases, choices for the next case |
+| `js/night.js` | When the next night opens |
+| `js/family.js` | Word families: HELPS counts as HELP |
+| `js/hunt.js` | Word hunt: targets, eligible pages, checking, reward |
+| `js/haiku.js` | Haiku shelf: table, buy, good-night pick |
+| `js/plate.js` | Case picture: validation, pieces earned |
+| `js/cosmetics.js` | Ink shop catalogue, buy and equip, case-closed summary |
+| `js/notebook.js` | What the Notes sheet shows |
+| `js/gloss.js` | Finds glossary words in story text |
+| `js/letters.js` | Which wheel letters a word uses |
+| `js/wheelhint.js` | When a stuck new player gets a hint |
+| `js/back.js` | Android Back button and browser history |
+| `sw.js` | Service worker, `APP_VERSION`, `CORE` file list |
 
-A typical night earns about 44 ◆. You start with **15 ◆**.
+Only `app.js` and `wheel.js` build page elements. The rest is plain logic, with tests in `tests/`.
 
-### The small reward after each word
+**How `app.js` works:** `S` is the saved state, `view` the current screen. `go('name')` switches screen; `render()` rebuilds it by calling the function in `SCREENS`, which returns a DOM node. `h(tag, class, ...children)` and `btn(label, onclick, class)` build elements. Call `save()` after changing `S`. Timers go through `later()`, so a new screen cancels them. `openSheet(label, fill)` opens a bottom sheet, `showCard()` a word card. Story text goes through `paras()` or `glossText()`, which make glossary words tappable.
 
-Each reward is soft and short (under 1.5 s). There are no sounds or bright flashes, and with `prefers-reduced-motion` they become an instant change.
+## 4. Screens
 
-1. The word **writes itself into the blank**, letter by letter in ink (about 60 ms per letter).
-2. A small **ink drop floats** from the blank to the ◆ counter, which ticks up with a gentle glow.
-3. The **word card** slides up: word, word type, meaning, example and Polish translation, with a small "★ new in your Lexicon" mark the first time. It stays until the player taps "Got it" or anywhere outside the card (that tap still counts, so a drag on the wheel can start at once), so there is time to read the meaning and the Polish. **Extra words get no card**: one small line above the wheel shows the word, its Polish and a "★" if it is new, until the next letter; tapping the line opens the full card, with an "Add to review" switch (section 5). A second button, "Too simple, skip Lexicon", marks the word as too simple: it leaves the Lexicon list, count and review, and is never added again (the entry stays with `hidden: true`, so no state migration). The Lexicon screen has a "Too simple, hide" button per word and a "Hidden simple words" list with "Bring back".
-4. Bonus word: the extra clue line fades in under the page, and the logbook gets a "stamped" mark in the corner.
-5. Finished page: the page curls slightly and the summary line reads "Page complete · +9 ◆".
-
-### Hint for the wheel
-
-There is no tutorial. A hint shows above the wheel only when a player who has never found a word gets stuck with the wheel itself (`js/wheelhint.js`):
-
-| What happens | Hint |
-|---|---|
-| Two tries of one or two letters by dragging, or two empty Enters | "Slide your finger from letter to letter without lifting it. A word has 3 letters or more." |
-| Two tries of one or two letters with Enter; letters cleared twice without Enter; or tapped letters left waiting for 8 seconds | "Tap the letters in order, then tap Enter." |
-
-A wrong guess never counts. Sending any word of 3 or more letters, right or wrong, shows that the player knows the wheel: the hint goes and does not come back. Nothing is saved for this.
-
-### Story glossary (tap to define)
-
-Hard words in the story text (suspect lines, intros, page text, bonus lines, cliffhangers, solution) that are not wheel words are listed in the case's optional `glossary`. In the story the first occurrence of each glossary word on a screen gets a dotted underline. Tapping it (or Enter/Space) opens the same word card as for puzzle words, and adds the word to the Lexicon marked "From the story". No ink is earned or spent. Inside the suspect buttons on the theory screen the word is a plain underlined span (no nested button): tapping it shows the card and does not select the suspect. Matching lives in `js/gloss.js` (case-insensitive, whole word, plural/possessive forms, longest key first).
-
-### Case closed (the stamp)
-
-After the final night's solution, "Close the logbook" opens a **case file page** (screen `closed`, saved so a reload returns to it): the case title, a short ledger that fades in line by line (nights, new Lexicon words from this case, ink earned on this case, who you named and whether you were right), then a rust-red **CASE CLOSED** stamp with the date fading and scaling in over about 1.2 s (instant under `prefers-reduced-motion`). Below it: "Well read, detective." or, after a wrong accusation, "The clues pointed the other way this time. The whole truth is in the logbook." The button "Put it on the shelf" continues to Good night. The summary is written once into `S.closed[caseId]` by `caseSummary()` in `js/cosmetics.js`. Closed cases on the case shelf carry a small stamp in the player's chosen style.
-
-### The Ink shop (Settings)
-
-Spare ink buys how the logbook looks. It never changes the puzzles, hints or difficulty, and each look is bought once.
-
-| Look | Options | Price |
+| `view` | Function | Contents |
 |---|---|---|
-| Ink colour (the letters you write into blanks) | Sepia (free, default), Moon blue, Sage green, Plum rose | 20 ◆ each |
-| Stamp style (case-closed page and shelf) | Plain (free, default), Round seal, Double frame | 25 ◆ each |
+| `title` | `titleScreen` | Owl, current case and night, Begin / Continue, "Choose the next case" (after a closed case), Lexicon, Review words (when due), Word hunt, Cases, Haiku, Settings, Install app, ◆ balance |
+| `choose` | `chooseScreen` | Begun cases, then up to 3 new ones with a teaser |
+| `shelf` | `shelfScreen` | All cases with state, picture so far, stamp, "Reread the logbook" on closed ones |
+| `intro` | `introScreen` | Scene text, "Open the logbook" |
+| `page` | `pageScreen` | Top bar: Menu, Previous page (from page 2), Notes, ◆. Then page text, clue strip, current word, wheel, Clear · Shuffle · Enter · Help |
+| `plate` | `plateScreen` | The picture with 3 new pieces fading in, caption, "Turn the page" |
+| `theory` | `theoryScreen` | Suspects, "Reread the pages", Notes; last night: Accuse |
+| `solution` | `solutionScreen` | Who it was and why |
+| `closed` | `closedScreen` | Ledger (nights, words, ink, who you named), CASE CLOSED stamp, full picture, "Put it on the shelf", "Reread the logbook" |
+| `goodnight` | `goodnightScreen` | Closing text, ink tonight, optional haiku, fade |
+| `read` | `readScreen` | A closed case, read-only: one part per night, then the answer. Clues not found are marked "A clue you missed". Earns nothing |
+| `lexicon` | `lexiconScreen` | Section 8 |
+| `review` | `reviewScreen` | Section 8 |
+| `hunt` | `huntScreen` | Section 10 |
+| `haiku`, `slip` | `haikuScreen`, `slipScreen` | Section 10 |
+| `settings` | `settingsScreen` | Show Polish while solving, text size, dimming, light the letters, haiku at good night, "I am not sleeping, play next", Ink shop, backup, reset (two taps), version |
 
-Tapping a look you own equips it. Tapping one you do not own shows a preview (sample text, or a small stamp) and a "Buy ... for N ◆" button, disabled with "You need N more ◆" when short. Prices live in `ECONOMY.cosmetic`, the catalogue and buy/equip rules in `js/cosmetics.js`.
+Over a screen, in `#layer`:
 
-There are no level-ups, chests or random loot. The rewards are the story moving forward, the Lexicon growing, a stamped case file and ink to spend.
-
-*Built in 1.12.0 (section 10):* a second, bigger sink: unsealing **haiku slips** (20 ◆ each) that show a classic Japanese haiku with an English and Polish reading and a short interpretation.
-
-### Spending (the Help sheet)
-
-Tap **Help** to open a bottom sheet. You choose a blank first, by tapping it in the text; with no blank chosen, the first open blank is used. The chosen blank is highlighted.
-
-**Clue strip:** between the page and the wheel, always in view. For the chosen blank it always shows the length, word type and definition (no tap needed), plus the Polish translation if bought. Meanings of the other open words are always shown as lines under the page text; tapping a line chooses that word, like tapping its blank. Meanings never count as help and are never saved (old saves may carry an `m` hint field, which is ignored).
-
-| Help | Cost | What it does |
+| Part | Function | Notes |
 |---|---|---|
-| Polish translation | 2 ◆ | Shows the Polish word. Often enough for non-native speakers. |
-| Reveal a letter | 3 ◆ | You tap one empty cell in the blank, and that letter is written in. |
-| Reveal the word | 8 ◆ | Fills the whole word and shows the card. Earns no ink for that word. |
+| Word card | `showCard` | Word, type, meaning, example, Polish, "★ new". Stays until "Got it", Escape or a tap outside (that tap still counts). "Too simple, skip Lexicon" hides the word for good; extras also have "Add to review" |
+| Help sheet | `openHelp`, `fillHelp` | The 3 kinds of help (section 7) for the chosen blank |
+| Notes sheet | `openNotes` | Clues found, earlier suspicions, suspects. Never says which clues are missing |
 
-Rules:
-- Revealed letters stay after reloads. Bought letters show in a lighter ink, so you can see what you found yourself.
-- The bonus word cannot be bought. It stays a reward.
-- **Safety net:** if you have less than 3 ◆, "Reveal a letter" is free once per page. You are never stuck at night.
-- Costs and rewards live in one `ECONOMY` object, so they are easy to tune.
+**Back button:** closes the sheet, then the card, then goes to the menu (`slip` goes to the shelf, `read` to where it was opened), and leaves the app only from the title. `SCREEN_DEPTH` in `app.js` holds the depth of each screen: title 0, `slip` and `read` 2, all others 1.
 
----
+## 5. Look and feel
 
-## 5. Lexicon
+A candle-lit detective's logbook: near-black warm ground, amber and sepia ink, paper with a torn edge, a sleepy owl on the title screen.
 
-A screen reached from the title screen, listing every word you have found:
+### Tokens (`:root` in `css/app.css`, use these and add no new colours)
 
-- Word, meaning, Polish translation, the case and night it came from.
-- Sort by newest, A–Z or "By night" (grouped by case and night), with a search field.
-- Marks for "found yourself", "helped" or "From the story" (words tapped in the story text; shown quieter, same review rules), and a "learned" mark (manual, or automatic after 5 correct reviews in a row).
-- **Review words** (title screen, only when words are due): an optional warm-up of up to 5 words. After the answer: "I remembered" or "Not yet". Remembered words return after 1, 3, 7, 14, 30 days; a missed word returns after 6 hours. No scores or streaks. Review data (`rev`, `due`, `learned`) lives on each Lexicon entry.
-  - **When a word starts:** a new word is first due the next day at 5:00 (`nextOpening()`), never on the evening it was found.
-  - **Extras stay out:** extra words are listed in the Lexicon but not reviewed, unless the player taps "Add to review" on the word card or in the Lexicon (tap again to take it out). An extra that is found later as a blank, a bonus word or a tapped story word joins the review by itself, with the fuller entry.
-  - **What is asked** (`prompt()` in `js/lexicon.js`) depends on how many times in a row the word was remembered: first the English word (think of the meaning), then in turn the Polish translation and the example sentence with a gap (think of the English word, first letter given). After "Not yet" it starts again with the English word. If the sentence does not hold the exact word, or the Polish is the same as the English, the other question is used.
-
----
-
-## 6. Screens
-
-| Screen | Contents |
+| Token | Use |
 |---|---|
-| Title | Owl, current case and night, "Begin" / "Continue", Lexicon, Review words (when due), Word hunt (section 11), Cases, Settings, ◆ balance. |
-| Case shelf | All cases with their state. A new regular case opens only after the current one is closed: the three choices of the "next case" screen, and any case skipped earlier (`canOpen()` in `js/progress.js`). An index entry with `"season": "winter"` is a seasonal case: it shows a "Winter case" label, can be opened at any time, and does not move the play order. A case that was begun and left shows "Go on with this case" and continues at the same place, with its own 5:00 lock. Closed cases have "Reread the logbook". A new player starts with `cases[0]`, the one-night demo. |
-| Next case | "Choose the next case" on the title screen, once a case is closed: first the cases already begun, then up to 3 new ones, each with a one-line teaser. The new ones are the next regular cases after the furthest one begun, then skipped earlier ones, then winter cases (`choices()` in `js/progress.js`). |
-| Reread | A closed case, read-only, from the shelf or the case-closed page: one part per night (intro, the pages with their words filled in, the clue of each page, the cliffhanger) and "The answer". Clues the player did not find are marked "A clue you missed". Story words can be tapped. Nothing is earned, and the place is not saved. |
-| Notes | The case notebook, a sheet like Help, opened from the page and the theory screen: clues found so far (bonus lines, with night and page), whom the player suspected on earlier nights, and the suspects (`js/notebook.js`). It never says which clues are missing. |
-| Intro | Scene text, "Open the logbook". |
-| Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. From page 2 on, a "Previous page" link lets the player reread earlier pages (read-only: finished pages show their words filled in, rewards are keyed per page so nothing is granted twice). |
-| Help sheet | The 4 options from section 4, with costs and the balance. |
-| Word card | As in section 4. |
-| Theory | Suspects, choice saved. Night 5 is the final accusation (no "Not sure yet"). A "Reread the pages" link returns to page 1 of the night. |
-| Solution | After the accusation: who it was and why. |
-| Plate | After page 3, when the case has a picture: the picture, the 3 new pieces fading in, a short caption, "Turn the page" (section 9). Saved as screen `plate`. |
-| Haiku shelf / Slip | Section 10. Reached from the title screen. |
-| Case closed | Final night only, after the solution: case file ledger and the CASE CLOSED stamp (section 4). |
-| Good night | Cliffhanger (after the solution: the closing line), ink earned tonight, fade. "Next chapter tomorrow." |
-| Lexicon / Review | See section 5. |
-| Word hunt | Section 11: wheel, word slots, clue strip, Help, word card. |
-| Settings | Show Polish while solving (on/off), text size, dimming strength, "Light the letters of a word" (default off: tapping a blank fades the wheel letters it does not use), "Haiku at good night" (default off), "I am not sleeping, play next", Ink shop (ink colour, stamp style), backup / restore of progress, reset progress (two taps), installed version. |
+| `--bg` | Near-black background, same as `theme_color` |
+| `--paper`, `--paper2` | Page and card gradient |
+| `--ink` | Headings, page text, button labels |
+| `--hi` | Highlight: found words, the word being built |
+| `--amber` | Story text, primary border, focus ring |
+| `--dim` | Secondary text, normal button border |
+| `--bought` | Letters the player bought |
+| `--line` | Thin borders |
+| `--write` | Colour of written letters, set by the bought ink look (`html.ink-*`) |
+| `--serif` | Georgia stack, the only font |
 
-### Back button
+### Buttons
 
-Android's Back closes the Help sheet or word card first, then goes to the menu (a haiku slip or a reread case goes back to the screen it came from first), and leaves the app only from the title screen. `js/back.js` keeps one browser history entry per open level (title 0, a screen 1, a slip or a reread case 2, plus 1 for a card or sheet); the app's own buttons take those entries away again. Progress is saved after every word, so Back never loses anything.
-
-### Next night
-
-A new night unlocks at the first **5:00 in the morning, local time**, after the finished night (`nextOpening()` in `js/night.js`), so you can't binge. A night finished at 00:20 still belongs to the evening before, and the coming evening is not locked. An "I'm not sleeping, play next" override sits in Settings, off by default.
-
----
-
-## 7. Visual design
-
-- Near-black background (`#0b0a08`), amber/sepia ink (`#e8c48a`), slightly lighter paper for pages, and a serif font stack (Georgia).
-- Big tap targets (48 px or more), and the wheel fits a 360 px wide screen.
-- Each page dims about 8% more than the last. A setting controls this.
-- Keeps working when the phone's system font size is large.
-- **Short screens** (up to 700 px high): Clear and Shuffle sit left of the wheel, Enter and Help right of it, the clue strip is smaller, and its "Tap a blank" note goes after the first finished page. At 360x640 with Large text the story area is about 305 px high (203 px before). Screens narrower than 340 px keep the buttons in one row.
-- **Pinch zoom** works on every screen except the page and the word hunt, where it is locked so that a drag on the wheel never moves the page. Each new screen starts at normal size (`setZoom()` in `js/app.js` changes the viewport tag).
-- Full screen when installed (`display: standalone`, dark `theme_color`), and the status bar matches the background.
-- App icon: a G that is also a crescent moon, with its crossbar as a candle holder and a lit flame above it, amber on near-black. Source: `icons/icon.svg`. The maskable PNG uses a smaller scale (see the comment in the SVG) so a round crop never cuts it. The sleepy owl stays as the mascot on the title screen.
-
----
-
-## 8. Technology
-
-**Plain PWA, no framework, no build step, 0 npm packages.** It is hosted on GitHub Pages and deployed by GitHub Actions, with no packages to update and no security alerts.
-
-### Files
-
-```
-index.html            app shell and CSP (all screens are rendered by JS)
-css/app.css
-js/app.js             screens, navigation, rewards, Help sheet, backup UI, SW registration
-js/wheel.js           letter wheel input (tap + drag, pointer events, keyboard)
-js/economy.js         ECONOMY constants, earn/spend logic
-js/cosmetics.js       Ink shop catalogue, buy/equip rules, case-closed summary
-js/plate.js           case picture: validation, pieces earned (pure)
-js/letters.js         which wheel letters a word uses (pure)
-js/family.js          sameFamily(a, b): word variations (HELP/HELPS/HELPER) (pure)
-js/night.js           when the next night opens (pure)
-js/wheelhint.js       hint for a new player who is stuck with the wheel (pure)
-js/back.js            Android Back button: history in step with the open screen, card or sheet
-js/progress.js        the place in each case, switching cases, choices for the next case (pure)
-js/notebook.js        what the Notes sheet shows (pure)
-js/haiku.js           haiku shelf: table, buy, good-night pick (pure)
-js/store.js           localStorage save/load, migrations, backup parsing
-js/lexicon.js         Lexicon list and spaced-repetition review
-js/gloss.js           story glossary matching
-sw.js                 service worker: precache, cache-first, APP_VERSION
-manifest.webmanifest
-icons/                icon.svg (source), 192, 512 and maskable PNGs
-cases/index.json      list of cases, in play order (id, file, title, teaser, optional plate and season)
-cases/<id>.json       one file per case (5 nights; the demo case has 1)
-cases/<id>.plate.json optional picture for a case (section 9)
-data/haiku.json       the haiku book (section 10)
-data/also-words.txt   ordinary words accepted softly (section 3)
-
-tools/                dev only, plain Node, no packages
-  check-cases.mjs     content validator (also run in CI)
-  wordkit.mjs         case-writing helper (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint, anchors)
-  also.mjs            updates data/also-words.txt from the two word lists
-  add-plate.mjs       joins a case picture's captions into the case file and the index
-  plate-sheet.html    contact sheet to look at the pictures (open via serve.mjs)
-  rare.mjs            rare-story-word finder shared by the checker and wordkit
-  serve.mjs           static dev server
-  words.txt           word list (about 5,800 words)
-  dict.json           shared definitions and Polish for extras
-  known-words.txt     plain B1 words allowed in story text
-tests/                node:test unit tests, dev-case.json (small test case, not deployed)
-.github/workflows/pages.yml
-```
-
-### Case file format
-
-```json
-{
-  "id": "lighthouse",
-  "title": "The Lighthouse Keeper",
-  "suspects": [{ "id": "mara", "name": "Mara Venn", "line": "The supply boat captain." }],
-  "solution": { "suspect": "mara", "text": "..." },
-  "glossary": { "postmistress": { "def": "A woman who runs a small post office.", "pl": "naczelniczka poczty", "type": "noun", "ex": "..." } },
-  "nights": [{
-    "intro": "...",
-    "cliffhanger": "...",
-    "pages": [{
-      "wheel": "TLEDGRE",
-      "text": "The {LEDGER} lay open ...",
-      "words": {
-        "LEDGER": { "type": "noun", "def": "A book of records or accounts.", "ex": "...", "pl": "księga rachunkowa" }
-      },
-      "bonus": { "word": "GREET", "line": "...", "type": "verb", "def": "...", "ex": "...", "pl": "..." },
-      "extras": { "TREE": { "def": "A tall plant with a trunk.", "pl": "drzewo" } }
-    }]
-  }]
-}
-```
-
-A case has 4 suspects and 5 nights of 3 pages (the first case, `demo` "The Pumpkin Cup", is a short one-night case of 3 pages so a new player can reach the end in one sitting; the checker accepts 1 to 5 nights, the Plate has 3 layers, and it is exempt from the rising-difficulty warning), each page with 4 blanks, 1 bonus word and 3 to 20 extras. Extras may also carry optional `type` and `ex`; the Lexicon shows them when present.
-
-`teaser` in `cases/index.json` is required: one or two short sentences (at most 25 words, plain B1), taken from the first night only, shown when the player chooses a case.
-
-`glossary` is optional. Keys are lowercase letters with single spaces or hyphens (multi-word allowed); `def` and `pl` are required, `type` and `ex` optional. A key must occur in the story text and must not be a core or bonus word.
-
-### Saved data (localStorage key `nightlog.v1`)
-
-Abridged example; the full shape and defaults are in `defaults()` in `js/store.js`.
-
-```json
-{ "v": 6, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
-  "found": { "lighthouse/0/0": ["ALERT"] }, "bought": { "lighthouse/0/0": { "TALE": [0, 2] } },
-  "extras": ["RATE"], "lexicon": { "ALERT": { "case": "lighthouse", "night": 0, "self": true } },
-  "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 },
-  "closed": { "lighthouse": { "nights": 5, "words": 38, "ink": 240, "right": true, "named": "Mara", "at": 1797596205506 } },
-  "cosmetics": { "owned": ["stamp:round"], "ink": "sepia", "stamp": "round" },
-  "plates": { "lighthouse": 6 }, "haiku": { "owned": ["h01"], "lastShown": [] },
-  "parked": { "office": { "night": 1, "page": 2, "screen": "page", "unlockAt": null } } }
-```
-
-The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. **v3** (1.12.0) added `plates` and `haiku` (and `settings.haiku`); v1 and v2 saves and backups upgrade the same way. **v4** (1.28.0) added `hunt` (section 11). **v5** (1.37.0) added `extra` (an extra word, left out of review) and `practise` (the player added it) to Lexicon entries; for older saves, entries with no example sentence that are not story words are marked `extra`, because only extras have none. **v6** (1.38.0) added `parked`: the place of every case that was begun and left (`case`, `night`, `page`, `screen` and `unlockAt` always describe the current case). A case left before v6 has no entry; `placeOf()` in `js/progress.js` works out its place from the finished pages. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
-
-### Offline and updates
-
-- The service worker caches all files on install (cache name includes `APP_VERSION`). It serves cache-first, and on a new version it updates in the background and applies on the next launch, so the app never reloads mid-page.
-- Releasing an update = bump `APP_VERSION` in `sw.js` and push (also for content-only changes, since cases are cache-first). Settings shows the installed version.
-
-### Security
-
-- No backend, login, analytics or third-party scripts and fonts. Nothing leaves the phone.
-- Strict CSP in a `<meta>` tag: `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'`.
-- All text from case files goes in with `textContent`, never `innerHTML`.
-- **No AI API key in the app.** New cases are written ahead of time (by Claude) as JSON files and committed.
-- The GitHub Actions workflow only uploads files (`actions/upload-pages-artifact` + `actions/deploy-pages`, versions pinned) with minimal permissions (`pages: write`, `id-token: write`).
-
-### Content checks (`tools/check-cases.mjs`)
-
-Run before committing a case (`node tools/check-cases.mjs`, CI runs it too):
-- every blank and bonus word can be spelled from its wheel
-- every blank appears exactly once in the page text
-- every word has `type`, `def`, `ex`, `pl`
-- word lengths and wheel size match the difficulty table
-- every `extras` word can be spelled from its wheel and is not a blank or the bonus
-- `glossary` entries are well formed, occur in the story text and are not core or bonus words
-- **rare story words**: every word in the story text must be common (`tools/known-words.txt`, plus inflections), a glossary word, a wheel word of the case, a suspect name or a proper noun. Anything else fails, so each hard word is either simplified or glossed. `node tools/wordkit.mjs rare <case.json>` lists them
-- **across cases**: a core or bonus word may come back only 10 or more cases later; a later case whose average core word length is below an earlier one's gets a harmless WARN
-
----
-
-## 9. The case picture (Plates)
-
-**Status: built in 1.12.0**, every case has a picture (all 13 since 1.13.0, and each new case ships with one). Gives each case a calm read-only moment and a visible sense of progress, and breaks the "same wheel, 15 times" feel without adding a new puzzle.
-
-### What the player sees
-
-Each case has one small line-art picture (a jetty, a bakery window, a night train), drawn in the logbook's amber ink on dark paper. It starts blank. Finishing a puzzle page earns one **piece** of it (15 pieces per case, 3 per night).
-
-**The Plate screen** is a new read-only step after page 3 of every night, before Theory:
-
-1. The picture appears with the pieces from earlier nights already drawn.
-2. The 3 new pieces fade in one after another (about 900 ms each, opacity only, instant under `prefers-reduced-motion`).
-3. A title and a short caption (40 to 70 words, plain B1) sit below, tied to tonight's story. Glossary words in it work as in the story. Nothing to solve, no ink, no timer. One button: "Turn the page".
-
-The picture also appears: on the case shelf (a small thumbnail of the pieces so far), and under the stamp on the case-closed page (complete).
-
-A case with no `plate` file skips the Plate step, so old cases keep working until they get a picture.
-
-### Case files
-
-`cases/index.json` entries gain an optional `"plate": "<id>.plate.json"`. The picture lives in its own file so the case file stays small:
-
-```json
-{
-  "viewBox": "0 0 300 200",
-  "layers": [
-    [ { "t": "path", "d": "M0 150 L300 150", "c": "ink" } ],
-    [ { "t": "circle", "cx": 240, "cy": 40, "r": 14, "c": "wash" } ]
-  ]
-}
-```
-
-- Exactly **15 layers**, in reveal order (layer 1 = night 1 page 1). Each layer is a list of shapes.
-- Shapes are only `path`, `circle`, `ellipse`, `rect`, `line`, `polyline`, `polygon`, with numeric attributes. `c` names a class: `ink` (bright stroke, no fill), `ink2` (dim solid fill), `wash` (faint fill), `glow` (bright warm fill). An optional `"sw"` sets the stroke width of an `ink` shape (default 1.8, up to 20). A `rect` uses `x`, `y`, `w`, `h` (width and height). The classes are in `css/app.css`, so the files hold no colours, no `style=""`, no scripts and no text.
-- The app builds the picture with `document.createElementNS` from this list. It never parses or inserts markup, so the CSP and the `textContent`/DOM rule hold.
-- Size limit: 8 KB per picture.
-
-Each night in the case file gains an optional `"plate": { "title": "...", "text": "..." }` (the caption). Night captions are checked like story text (rare-word check, glossary).
-
-### Code
-
-| File | Job |
+| Class | Use |
 |---|---|
-| `js/plate.js` (new, pure) | `piecesEarned(S, caseId, caseData)` counts finished pages (a page is finished when all 4 blanks are found); `validatePlate(obj)`; no DOM. |
-| `js/app.js` | Plate screen, thumbnails, shelf and case-closed placement, the DOM builder for shapes. |
-| `css/app.css` | `.plate`, `.ink`, `.ink2`, `.wash`, `.glow`, fade classes. |
-| `tools/check-cases.mjs` | Validates plate file and captions (layer count, whitelist, size, caption length and rare words). |
-| `sw.js` | The plate file is precached with its case (the existing case loop also adds `c.plate`). |
+| (none) | Normal pill button |
+| `primary` | The one main action of a screen |
+| `link` | Quiet underlined action. `link menu` = "‹ Menu" in the top bar |
+| `chip` | A choice in a row (sort, text size), `on` when chosen |
+| `opt` | A row in the Help sheet: title, note, price; `off` when it cannot be bought |
 
-### Saved data
+- Buttons are at least 48 px high (chips 44). Labels are short, plain, in sentence case.
+- Too little ink: disabled, or "You need N more ◆". Never a pop-up.
+- Something irreversible takes two taps on the same button (Reset, Give up).
 
-State version **3** adds `plates: { "<caseId>": <number of pieces already shown> }`. It is only for the fade-in: which pieces are new tonight. The pieces themselves are derived from `found`, so nothing can get out of sync. `sanitise()` fills `plates: {}` for v1 and v2 saves and backups (migration and test required).
+### Layout
 
-### Authoring
+- Base size 375x812. The wheel must fit 360 px width.
+- Up to 700 px high: Clear and Shuffle sit left of the wheel, Enter and Help right, and the clue strip is smaller. Under 340 px wide the buttons stay in one row.
+- Text size Small / Medium / Large sets `html.s0/s1/s2`; use `rem` and `em` so everything follows. Tall centred screens must scroll (`safe center`).
+- Pinch zoom works everywhere except `page` and `hunt`, where a drag must never move the page (`setZoom()`).
 
-Pictures are drawn once per case by a model and checked by eye. The `write-case` skill gets a "picture" step after assembly; plan the 15 layers as a story of what appears (ground, building, light, door, boat...), so the last pieces are the detail that matches the solution. The first picture (lighthouse) is made by the main agent as a quality bar before any cheaper agent is asked to draw (SVG shapes from Haiku may need a retry). Cases 2 to 12 and the demo were backfilled in 1.13.0.
+### Motion and dimming
 
----
+- Calm and slow, about 400 to 1200 ms, opacity and transform. No loops that catch the eye.
+- Under `prefers-reduced-motion` everything is instant: CSS does it globally, JS checks `reduce()`.
+- Each step of the night dims about 8% more (`dimLevel()`), scaled by the Dimming setting. The good-night veil starts after 6 seconds and takes 14.
 
-## 10. The Haiku shelf
+### Accessibility
 
-**Status: built in 1.12.0** with 35 haiku, 58 since 1.13.0 (the Japanese and Polish still need a native check). A long-term ink sink that is also learning: a collection of classic Japanese haiku, each with its meaning, so spare ink turns into something to read at bedtime.
+Focus rings stay visible, sheets trap focus, wheel letters work from the keyboard, and live text (clue, current word) uses `aria-live`. No special TalkBack work is planned.
 
-### What it is
+### Icon
 
-About 60 haiku slips. Each is a small sealed strip of paper. Spend **20 ◆** to unseal one (`ECONOMY.haiku.price`; tune after real play). A slip, once unsealed, shows:
+A crescent-moon G holding a candle flame. Source: `icons/icon.svg`; the maskable PNG uses a smaller scale (see the comment in the SVG).
 
-1. The haiku in Japanese (`lang="ja"`, system font), and its romaji.
-2. A natural **English** reading in 3 lines.
-3. A **Polish** reading in 3 lines.
-4. **What it may mean**: a short interpretation (2 to 4 sentences, plain B1) and the season word (kigo) if there is one.
-5. The poet and a one-line note about them (for example "Matsuo Bashō, 1644 to 1694").
+## 6. Playing a page
 
-Hard words in the English reading and interpretation work as tap-to-define, the same as the story glossary (`js/gloss.js`, a `glossary` per haiku or a shared one).
+**What a typed word can be**, checked in this order (`submitWord()`):
 
-### Rules
-
-- **Never required.** Haiku have no effect on puzzles, hints, difficulty or the story. They are only for spending and reading.
-- **No randomness, no pressure.** Six sealed slips are on the table at a time: the next unowned slip of each of the six themes, in the file's order. Buying one brings the next slip of the same theme into its place. A theme with nothing left is skipped and its place goes to a second slip of another theme. The season and the phone's date play no part. No timers, no "daily slip", no limited offers.
-- **Sealed slips show only the theme** ("Stillness"), so the player chooses by mood, not by looking up a poem. The six themes (`THEMES` in `js/haiku.js`): Roads and journeys, Stillness, Small creatures, Kind and funny, Moon, rain and sky, Last things (gentle endings only).
-- **Bought once.** Owning a slip means it can be read again at any time.
-- **Not enough ink:** the button reads "You need N more ◆" (same pattern as the Ink shop).
-- **Optional good-night haiku (setting "Haiku at good night", default off):** the Good night screen shows one owned haiku, English only, under the cliffhanger. It rotates and never repeats within 7 nights; with fewer than 8 owned, the one shown longest ago comes back (so the line is never empty once a haiku is owned). It does not restart the fade.
-
-### Screens
-
-| Screen | Contents |
+| Word | Result |
 |---|---|
-| Haiku shelf (new `haiku`) | Reached from the title screen (quiet link, shown from the start) and from the Ink shop. Top: the ◆ balance. Middle: up to 6 sealed slips. Below: "Your haiku" list of unsealed ones, newest first. |
-| Slip view | The unsealed slip as in "What it is". A soft unseal animation (the seal fades, about 900 ms, opacity only; instant under `prefers-reduced-motion`). |
+| Blank | Writes itself in, ink drop, word card, Lexicon |
+| Bonus word | The same, and a clue line and a stamp appear on the page |
+| Listed extra | One small line above the wheel (word, Polish, ★ if new). Tap it for the card. Lexicon |
+| Variation of a listed word (HELPS for HELP) | Counts as that word: an open blank first, then the bonus, then an extra |
+| In `data/also-words.txt` | "Also a word: LOVE" until the next letter. No ink, no Lexicon |
+| Anything else | The letters fade. No penalty |
 
-### Data
+**Clue strip** (between page and wheel): for the chosen blank, its length, type and meaning, plus the Polish if bought. The meanings of the other open blanks are lines under the page text; tapping a line chooses that blank. With no blank chosen, Help uses the first open one.
 
-`data/haiku.json`, deployed and precached:
+**Light the letters** (setting, off by default): choosing a blank fades the wheel letters it does not use.
 
-```json
-{ "haiku": [{
-  "id": "h01", "season": "spring", "theme": "still",
-  "ja": ["古池や", "蛙飛びこむ", "水の音"],
-  "romaji": ["furuike ya", "kawazu tobikomu", "mizu no oto"],
-  "en": ["An old pond.", "A frog jumps in.", "The sound of water."],
-  "pl": ["Stary staw.", "Żaba wskakuje.", "Plusk wody."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694",
-  "kigo": "frog (spring)",
-  "meaning": "The pond is still and silent. One small sound makes the silence feel deeper. ...",
-  "glossary": { "pond": { "def": "A small area of still water.", "pl": "staw" } }
-}] }
-```
+**Wheel hint:** there is no tutorial. A player who has never found a word gets one short hint after two tries of 1 or 2 letters, two Clears without Enter, or 8 idle seconds with letters waiting. Any word of 3+ letters ends the hints for good (`js/wheelhint.js`).
 
-- Only haiku by poets who died long ago (Bashō, Buson, Issa, Shiki and similar) are used, so the Japanese originals are in the public domain. **The English and Polish readings and the interpretations are written for this app**, never copied from a published translation.
-- Japanese text and romaji must be checked against a reliable source before release (listed in the roadmap as a native-speaker check).
+**Story glossary:** the first glossary word of its kind on a screen has a dotted underline. A tap opens the word card and adds the word to the Lexicon as "From the story". Inside a suspect button it is a plain span, so a tap does not choose the suspect.
 
-### Code
+**Earlier pages** are read-only, and rewards are keyed per page, so nothing pays twice.
 
-| File | Job |
+## 7. Ink
+
+Ink drops (◆) are the only currency. All numbers live in `ECONOMY` in `js/economy.js`.
+
+| Earn | ◆ | | Spend | ◆ |
+|---|---|---|---|---|
+| Blank | 2 | | Polish translation (free while "Show Polish" is on) | 2 |
+| Blank with no help | +1 | | Reveal a letter (the player picks the cell) | 3 |
+| Bonus word | 4 | | Reveal the word (no ink for it) | 8 |
+| Extra word, first time ever | 1 | | Unseal a haiku | 20 |
+| Page finished | 1 | | Ink colour | 20 |
+| Night finished | 4 | | Stamp style | 25 |
+
+- Start: 15 ◆. A typical night earns about 44 ◆.
+- **Safety net:** below 3 ◆, one letter per page (or per hunt) is free.
+- The bonus word cannot be bought. Meanings never count as help. Bought letters stay, in a paler ink.
+- **Ink shop** (Settings): only the look changes, never the puzzle. Ink colours: Sepia (free), Moon blue, Sage green, Plum rose. Stamps: Plain (free), Round seal, Double frame. A look is bought once; tapping an owned one equips it, tapping another shows a preview and the price.
+
+## 8. Lexicon and review
+
+**Lexicon:** every word found, with meaning, Polish, case and night. Search; sort by newest, A-Z or by night. Marks: found yourself, helped, "From the story", "From a word hunt", learned. "Too simple, hide" moves a word to "Hidden simple words", from where it can be brought back.
+
+**Review words:** an optional warm-up of up to 5 due words. Answers: "I remembered" or "Not yet".
+
+- A new word is first due the next day at 5:00. Then after 1, 3, 7, 14 and 30 days; a missed word after 6 hours. Five in a row = learned.
+- Extras are not reviewed unless the player taps "Add to review". An extra found later as a blank, bonus or story word joins by itself.
+- Question: first the English word (think of the meaning), then in turn the Polish and a sentence with a gap (think of the word, first letter given). "Not yet" starts over (`prompt()`).
+
+## 9. Case order and the 5:00 lock
+
+- The next night opens at the first **5:00 local time** after the finished one (`nextOpening()`). "I am not sleeping, play next" in Settings turns the lock off.
+- A new player starts with the first case in the index (`demo`, one night).
+- After closing a case the player chooses from up to 3 new ones: the next regular cases, then skipped ones, then winter cases (`choices()`). A new regular case opens only when the current one is closed (`canOpen()`).
+- A **winter case** can be opened at any time and does not move the play order.
+- Every begun case keeps its night, page, screen and own lock while another is played (`S.parked`).
+
+## 10. Side features
+
+None of these is ever needed for the story.
+
+### Case picture (Plate)
+
+Each finished page earns one of 15 layers. The picture shows on the Plate screen (new pieces fade in one after another), as a thumbnail on the shelf, and complete on the case-closed page. It is built with `createElementNS` from the shape list, never from markup. Colours come from the classes `ink`, `ink2`, `wash`, `glow`.
+
+### Haiku shelf
+
+Classic Japanese haiku to unseal with ink. Six sealed slips lie on the table, one per theme (Roads and journeys, Stillness, Small creatures, Kind and funny, Moon, rain and sky, Last things); a bought one is replaced by the next of its theme. A sealed slip shows only its theme. An open slip shows Japanese, romaji, English, Polish, "What it may mean" and the poet, and can be read again at any time. No randomness, no daily offers. With "Haiku at good night" on, one owned haiku shows on the good-night screen, with no repeat within 7 nights if enough are owned.
+
+### Word hunt
+
+One wheel and empty slots, no story: "4 of 10 found". It reuses the page's wheel, clue strip, Help sheet and card.
+
+- Words come from one logbook page of a night already finished, so nothing is spoiled. Before the first finished night the button is disabled.
+- 8 to 10 targets of 4+ letters. Other real words get "Also a word".
+- Pays 2 ◆ per word, 1 with help, 3 for finishing. Found words join the Lexicon.
+- "Give up" (two taps) fills the rest and pays nothing for them. At the end: "Another hunt" or "Back to the logbook"; nothing starts by itself.
+- Its state is `S.hunt.cur`, apart from logbook pages.
+
+## 11. Saved data
+
+localStorage key `nightlog.v1` (`nightlog.dev` with `?case=`). The full shape, with a comment per field, is `defaults()` in `js/store.js`. Page keys look like `lighthouse/0/2` (case/night/page, from 0). `case`, `night`, `page`, `screen` and `unlockAt` describe the current case; other begun cases are in `parked`.
+
+- `v` is the state version. `load()` and backups both go through `sanitise()`, which accepts every older version, fills missing fields with defaults and drops broken ones.
+- **Changing the shape:** add the field to `defaults()`, raise `v`, `VERSION` and `VERSIONS`, clean the field in `sanitise()`, and test the upgrade from an old save and from an old backup in `tests/store.test.mjs`.
+- **Backup:** a file `gudnajtka-backup-YYYY-MM-DD.json`, or the same JSON as a base64 code. Restore is checked by `parseBackup()` (2 MB limit), shows a summary, and replaces progress only after a confirmation.
+
+## 12. Offline and security
+
+- The service worker stores all files at install and serves cache-first. The cache name holds `APP_VERSION`, so **no change reaches an installed app without a version bump**.
+- A new version loads in the background and is switched on only on the title screen, never in the middle of a page.
+- Strict CSP (`default-src 'self'`, no inline script or style). All case text goes in as text, never as markup.
+- Nothing leaves the phone. The deploy workflow only copies files, with minimal permissions.
+
+## 13. How to
+
+| Change | Steps |
 |---|---|
-| `js/haiku.js` (new, pure) | Load and validate the list; `table(S, data)` returns the 6 slips on the table (one per theme); `canBuy`/`buy` (price from `ECONOMY.haiku`); good-night pick. |
-| `js/economy.js` | `ECONOMY.haiku = { price: 20, table: 6 }`. |
-| `js/app.js` | Shelf, slip view, title link, good-night line. |
-| `js/store.js` | v3 state (below). |
-| `tools/check-cases.mjs` | Also validates `data/haiku.json`: unique ids, 3 lines in each of `ja`, `romaji`, `en`, `pl`, a valid season and theme, `meaning` at most 60 words, rare-word check on `en` and `meaning` against `known-words.txt` and the haiku glossary. |
-| `sw.js`, `pages.yml` | `data/haiku.json` in `CORE`; add `data` to the `cp` line. |
+| Button on a screen | Find the screen function (section 4), use `btn()` with a class from section 5, `save()` if it changes `S` |
+| Button in the page or hunt controls | `wheelControls()` and `.rowbtns` in the CSS, also the short-screen block (`max-height: 700px`) |
+| New screen | Function returning `screen(...)`, entry in `SCREENS`, depth in `SCREEN_DEPTH` if not 1, `dimLevel()` if used at night. If a reload should return to it: the list in `init()` and `PLACES` in `js/progress.js` |
+| New setting | Default in `settings` in `defaults()` (missing ones fill in by themselves, no version bump), `toggle()` or `choice()` in `settingsScreen()` |
+| Price or reward | `ECONOMY`, its test, section 7 |
+| New look in the Ink shop | `CATALOG` in `js/cosmetics.js`, a CSS class |
+| New JS, CSS, icon or data file | Add it to `CORE` in `sw.js`. A new top-level folder also goes in the `cp` line of `.github/workflows/pages.yml` |
 
-### Saved data
-
-State version **3** (the same bump as Plates) adds `haiku: { owned: ["h01", ...], lastShown: [ids] }`; `lastShown` is for the good-night rotation and keeps at most 7. `sanitise()` drops unknown ids and fills defaults for v1 and v2 saves and backups.
-
-### Budget check
-
-A typical night earns about 44 ◆ and 60 haiku (58 written so far) cost about 1200 ◆, so a player who buys only haiku would need about 27 full nights to see them all. That is about 5.5 cases: the sink lasts well past the first cases without forcing a purchase. If real play shows ink still piling up, add a second tier (see the roadmap).
-
-
----
-
-## 11. Word hunt (a second way to play)
-
-### What it is
-
-A quiet side mode reached from the title screen. You get one letter wheel and a row of empty word slots: "Find 10 words". There is no story around the words, so you guess them from the letters alone. It reuses the wheels of the logbook pages, whose words already have meanings, examples and Polish, so it needs no new content.
-
-There is **no clock**. The bedtime rules (section 1) forbid timers, so the "race" is only against the count of words left ("4 of 10 found"). There is no score, no streak and no "best time".
-
-### Where the words come from
-
-- A hunt is one logbook page: its `wheel`, and the pool of its `words` (blanks), `bonus.word` and `extras`, each with `def`, `pl` and optional `type`/`ex`.
-- **Targets**: up to `ECONOMY.hunt.target` (10) words of 4 or more letters from that pool, chosen in this order: words that use every wheel letter, then blanks, then the bonus word, then extras from longest to shortest, ties A-Z. Shown sorted by length, then A-Z.
-- A page is eligible only if it gives at least `ECONOMY.hunt.min` (8) targets; then the hunt asks for that many (8, 9 or 10).
-- Other pool words (3-letter words, or 4+ letter words past the target count) and the ordinary words of `data/also-words.txt` are still accepted: "Also a word: TEA" appears softly under the slots. They earn nothing, fill no slot and are not added to the Lexicon.
-- Spoilers: only pages from nights the player has already finished (`S.nightClosed`) or from closed cases (`S.done`) are used, so a hunt never shows words from a story not yet read. A new player who has finished no night sees the button disabled with "Finish your first night to open the word hunt."
-- The next hunt is picked at random among eligible pages not yet hunted (`S.hunt.done`); when all are done, the list starts over.
-
-### The screen (`hunt`)
-
-- Top: "Word hunt", the counter "4 of 10 found", the ◆ balance, and a "Back" link to the title.
-- **Slots**: one row of empty cells per target word (like the logbook blanks, smaller). Tapping a slot chooses it (highlighted, same as choosing a blank). Found words are written in, letter by letter, in the equipped ink colour; bought letters show in the lighter ink.
-- **Clue strip** under the slots, as on a page: for the chosen slot, always the length, word type and definition (plus Polish if bought).
-- The **wheel** and the Clear · Shuffle · Enter · Help buttons, as on a page. The "Light the letters" setting works on the chosen slot.
-- A typed variation of an unfound target counts as that target; a variation of another listed word shows "Also a word" with the listed word.
-- A wrong word: the same gentle "miss" as on a page, no penalty.
-- Finding a target: the word writes into its slot, an ink drop floats to the counter, and the same **word card** opens (word, type, meaning, example, Polish, "★ new in your Lexicon").
-- **Finished**: when every slot is filled, the slots stay on screen, a line reads "All 10 found · +N ◆", and two buttons: "Another hunt" and "Back to the logbook". Nothing starts by itself.
-- "Give up" (a quiet link, two taps like reset): fills the remaining slots in light ink, earns nothing for them, and marks the hunt finished.
-
-### Help (the same sheet as on a page)
-
-| Help | Cost |
-|---|---|
-| Polish translation | 2 ◆ (free while "Show Polish" is on) |
-| Reveal a letter | 3 ◆ (safety net: free once per hunt below 3 ◆) |
-| Reveal the word | 8 ◆, no ink for that word |
-
-Prices are the existing `ECONOMY.cost` values. A hunt's help state lives under the key `hunt` (not a page key), so it never mixes with logbook pages.
-
-### Rewards
-
-| Action | Ink |
-|---|---|
-| Find a target word with no help | +2 (`ECONOMY.hunt.word`) |
-| Find a target word after a hint or bought letter | +1 (`ECONOMY.hunt.helped`) |
-| Finish the hunt (all slots, without "Give up") | +3 (`ECONOMY.hunt.finish`) |
-
-Kept smaller than a logbook night (a full hunt is about 20-23 ◆), so the story stays the main source of ink. Each hunt pays once.
-
-Found target words go into the **Lexicon** like page words (`case`, `night` from the source page, `self` true unless helped), with `hunt: true`; a word already in the Lexicon is not changed. The Lexicon shows "From a word hunt" for such entries, like "From the story".
-
-### Code
-
-| File | Job |
-|---|---|
-| `js/hunt.js` (new, pure) | `pool(page)`, `targets(page, n)`, `eligible(cases, S)` (page keys), `pickNext(keys, S, rnd)`, `check(word, hunt, page)` → `target` / `also` / `miss`, `pageRelative(word, page, found)` and `huntRelative(word, cur, page)` (a typed variation of a listed word, via `family.js`), `reward(helped)`. |
-| `js/economy.js` | `ECONOMY.hunt = { target: 10, min: 8, word: 2, helped: 1, finish: 3 }`. |
-| `js/app.js` | Title button, `hunt` screen, reuse of wheel, clue strip, Help sheet and word card. |
-| `js/store.js` | v4 state (below). |
-| `tests/hunt.test.mjs` | Targets order and count, eligibility, check, rewards, v3 → v4 migration. |
-| `sw.js`, `pages.yml` | `js/hunt.js` and `js/family.js` in `CORE` (`js/` is already copied). |
-
-### Saved data
-
-State version **4** adds `hunt: { cur: null | { key: "case/night/page", found: [WORD], bought: { WORD: [cell] }, hints: { WORD: { m, pl, l } }, free: false, gaveUp: false, paid: false }, done: ["case/night/page"] }`. `sanitise()` fills the default `{ cur: null, done: [] }` for v1-v3 saves and backups, and drops a `cur` whose fields have the wrong types. `done` keeps at most 600 keys.
+Then: tests, a look at 375x812 and 360x640 with Large text and with reduced motion, this file, `APP_VERSION`.

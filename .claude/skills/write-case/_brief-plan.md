@@ -2,9 +2,8 @@
 
 Gudnajtka is a calm bedtime word-wheel mystery app for a Polish adult who reads plain B1 English. One case = 5 nights x 3 pages. Each page has a letter wheel; the 4 blank words of the page are found on the wheel and fill `{BLANK}`s in a short logbook text. Each page also has a bonus word whose `line` gives an extra clue.
 
-Read first:
+Read first (nothing else):
 - `docs/WRITING-CASES.md` (all story and language rules; follow them strictly).
-- `.claude/skills/write-case/SKILL.md`, section "Step 1: plan" (the plan.md structure).
 - `drafts/<id>/wheels.json` (YOUR wheels: 15 pages, each with wheel, 4 blanks, bonus, alt). Do not open other drafts or full case files.
 - For format only, glance at the first ~40 lines of `cases/bookshop.json` (suspects and solution).
 
@@ -31,7 +30,7 @@ Write exactly three things in `drafts/<id>/`:
 - Cliffhangers: one short sentence, present tense.
 ## Characters   (name — one line; the "victim"/owner, the 4 suspects, any helpers)
 ## Places       (each location — one line)
-## The mystery  (what is missing/strange, what really happened, the culprit's kind reason)
+## The mystery  (what is missing/strange, what really happened, the culprit's selfish reason and the lie)
 ## Timeline     (night 1..5: what the player knows after that night)
 ## Cleared-suspect schedule  (suspect — night/page — clearing fact)
 ## Glossary words (hard story words the night writers may need, with a B1 meaning)

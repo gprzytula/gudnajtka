@@ -5,7 +5,7 @@ description: Add classic Japanese haiku to the Gudnajtka haiku book (data/haiku.
 
 # Adding haiku to the haiku book
 
-The haiku shelf (DESIGN.md section 10) draws from `data/haiku.json`. The book is real classic poetry, so **accuracy matters more than volume**. The plan is about 60 to 80 with every season well covered (the checker prints the count).
+The haiku shelf (DESIGN.md, "Haiku shelf") draws from `data/haiku.json`. The book is real classic poetry, so **accuracy matters more than volume**.
 
 ## Rules
 
@@ -15,7 +15,7 @@ The haiku shelf (DESIGN.md section 10) draws from `data/haiku.json`. The book is
 - **No duplicates.** Check the existing `en` first lines: `node -e "require('./data/haiku.json').haiku.forEach(h=>console.log(h.id,h.season,h.poet,'|',h.en.join(' / ')))"`.
 - Do the work with the main agent or one careful agent. Haiku (the model) agents are fine for drafting English and Polish, but the Japanese, romaji and poet attribution must be checked by the main agent.
 
-## The entry
+## The entry (limits: `docs/CASE-FORMAT.md`)
 
 ```json
 {
@@ -37,7 +37,7 @@ The haiku shelf (DESIGN.md section 10) draws from `data/haiku.json`. The book is
 
 ## After adding
 
-1. Update the counts in `docs/ROADMAP.md`, `README.md` (haiku shelf row) and DESIGN.md section 10 / the economy note (60 haiku cost about 900 ◆).
+1. Update the count in `README.md` (haiku shelf row).
 2. Bump `APP_VERSION` in `sw.js` (`data/haiku.json` is cached cache-first).
-3. Add the new Japanese and Polish to the native-speaker check list in the roadmap (they are still unverified until a native speaker reads them).
+3. Tell the user which Japanese or Polish lines you are unsure of.
 4. Quick browser check: Haiku shelf at 375x812, unseal one, read the slip.

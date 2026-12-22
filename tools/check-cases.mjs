@@ -14,7 +14,7 @@ import { alsoWords, missingAlso, isSkipped } from "./also.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const casesDir = join(root, "cases");
 
-// Difficulty table from DESIGN.md section 3: [wheel size, min blank, max blank]
+// Difficulty table from docs/CASE-FORMAT.md: [wheel size, min blank, max blank]
 const DIFFICULTY = [
   [6, 4, 6],
   [7, 4, 6],

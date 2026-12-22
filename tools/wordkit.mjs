@@ -41,7 +41,7 @@
 //   node tools/wordkit.mjs retext <case.json> <rewrite.json> [--write]
 //        replaces page texts / bonus lines from { "1.1": { "text", "bonus" } }, keeping every blank, word and extra;
 //        checks each blank is used once and no blank or bonus word leaks into the text. Writes nothing on error.
-//        Optional whole-story keys (fix-case/_brief-retell.md): "title", "solution": "text",
+//        Optional whole-story keys: "title", "solution": "text",
 //        "suspects": { "<id>": { "name", "line" } }, "nights": { "1": { "intro", "cliffhanger", "caption": { "title", "text" } } },
 //        "glossary": { "word": { "type", "def", "pl" } } (added to the old one). Prints rare words and length problems of the result.
 //   node tools/wordkit.mjs bones <case.json>...

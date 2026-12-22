@@ -32,7 +32,7 @@
     <td align="center"><b>Word card</b><br>meaning, example, Polish</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/help.png" alt="The Help sheet with meaning, Polish, reveal a letter and reveal the word" width="200"></td>
+    <td align="center"><img src="docs/screenshots/help.png" alt="The Help sheet with Polish, reveal a letter and reveal the word" width="200"></td>
     <td align="center"><img src="docs/screenshots/page-complete.png" alt="A finished page with the page complete message" width="200"></td>
     <td align="center"><img src="docs/screenshots/theory.png" alt="Choose which suspect you think did it" width="200"></td>
   </tr>
@@ -127,7 +127,7 @@ node tools/check-cases.mjs       # check every case
 
 ## 🕯️ Add a case
 
-Cases are plain JSON files that are written ahead of time, so the app itself never needs a server or an API key. The rules (a fair twist, fair clues, simple B1 American English, accurate Polish) are in [docs/WRITING-CASES.md](docs/WRITING-CASES.md), and the schema is in [DESIGN.md](DESIGN.md). A checker (`tools/check-cases.mjs`) catches broken puzzles before they go live, and Claude Code skills speed up the work: [`write-case`](.claude/skills/write-case/SKILL.md) writes a whole case (story, picture and captions), and [`write-haiku`](.claude/skills/write-haiku/SKILL.md) adds poems to the haiku book.
+Cases are plain JSON files that are written ahead of time, so the app itself never needs a server or an API key. The rules (a fair twist, fair clues, simple B1 American English, accurate Polish) are in [docs/WRITING-CASES.md](docs/WRITING-CASES.md), and the file format is in [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md). A checker (`tools/check-cases.mjs`) catches broken puzzles before they go live, and Claude Code skills speed up the work: [`write-case`](.claude/skills/write-case/SKILL.md) writes a whole case (story, picture and captions), and [`write-haiku`](.claude/skills/write-haiku/SKILL.md) adds poems to the haiku book.
 
 ## 🫖 Behind the scenes
 
@@ -135,8 +135,9 @@ Plain HTML, CSS and JavaScript. No framework, no build step and no npm packages,
 
 | Read | For |
 |---|---|
-| [DESIGN.md](DESIGN.md) | How it works: flow, ink economy, screens, saved data, security |
+| [DESIGN.md](DESIGN.md) | How the app works: screens, look, ink, saved data, offline |
 | [docs/WRITING-CASES.md](docs/WRITING-CASES.md) | How to write a case |
+| [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md) | JSON formats of cases, pictures and haiku |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | What is next |
 | [CLAUDE.md](CLAUDE.md) | Guide for working on this repo with Claude Code |
 
