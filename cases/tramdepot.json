@@ -1,32 +1,32 @@
 {
   "id": "tramdepot",
-  "title": "The Bell of Tram Nine at Pennerby Depot",
+  "title": "The Bell of Tram Nine",
   "suspects": [
-    { "id": "ivor", "name": "Mr Ivor Banks", "line": "The tram driver, who wears a grey bowler hat." },
-    { "id": "rosalind", "name": "Mrs Rosalind Haldane", "line": "The costume maker, who keeps her room locked." },
-    { "id": "juno", "name": "Ms Juno Castell", "line": "The dance teacher, whose class meets in the depot hall." },
-    { "id": "quentin", "name": "Mr Quentin Alder", "line": "The engineer, who looks after the old tram batteries." }
+    { "id": "ivor", "name": "Ivor Banks", "line": "The tram driver, who has had three accidents and blames the tram." },
+    { "id": "rosalind", "name": "Rosalind Haldane", "line": "The new costume maker, who keeps her room locked and has a bad back." },
+    { "id": "juno", "name": "Juno Castell", "line": "The dance teacher, who says the bell ruins her music." },
+    { "id": "quentin", "name": "Quentin Alder", "line": "The engineer, who wants to sell the old trams to a restaurant." }
   ],
   "solution": {
     "suspect": "rosalind",
-    "text": "Rosalind Haldane took the bell, and she did it for Mr Kettle. It was his last Open Day after forty years, and she wanted to give him a bright bell with a brass plate that says thank you. She had a key to the side door, and only she had a key to the costume room. At quarter past nine on Thursday, the night porter saw a lamp at the side door and a woman with a round blue hat box. She hid the bell in the locked costume room and polished it there. Ivor was on his bus to his sister's at quarter past seven. Juno left in the minibus at quarter past eight and has no key. Quentin signed the hotel key book at ten to nine."
+    "text": "Rosalind took the bell, because she wanted to be hit by a tram.\n\nIt was her job. In Denver she was an old man with a beard, and she got $80,000. In Portland she was a nun. In Memphis she was a mailman, and he got $120,000 and a fruit basket. She always chose old, slow trams, because they don't hurt much. She always fell well. She used to be a dancer.\n\nBut there was one problem. If the driver rings the bell, the accident is your own fault. If there is no bell, the city pays.\n\nSo she got a job at the depot as a costume maker, and she took the bell in a round hat box. On Open Day, with a TV camera there, she would step onto the tracks and ask for two million.\n\nIvor was on a bus. Juno has no key. Quentin was at the hotel, and he signed the book.\n\nOn Sunday morning an old lady with a cane walked in front of Tram Nine. The tram was going four miles an hour. Mr. Kettle, the boss, was sitting next to the driver. He had no bell, so he put his head out of the window and shouted, “DING DING!”\n\nHe has done that job for forty years. They heard him at the airport.\n\nThe old lady jumped six feet to the side, like a cat. “I only wanted to clean it,” said Rosalind, under the wig."
   },
   "nights": [
     {
-      "intro": "You walk into Pennerby Tram Depot on a bright, cold Friday morning. The old brick shed smells of oil and tea, and three tram tracks shine in the light from the open doors. Mr Kettle, the curator, waits for you by the hall. Tomorrow is Open Day, and it is his last one after forty years. He asks if you can help him, because something is missing and he is worried. You can hear the clock chime in the hall, but the trams are quiet today. You take a deep breath, sit down with a cup of tea, and listen to his story. The morning is calm, and you feel ready to help.",
-      "cliffhanger": "Outside, the side door by the costume room is shut, and its lock shows no mark.",
-      "plate": {"title":"The depot at morning","text":"A long brick shed stands beside the tram tracks. Its pitched roof sits low over the yard, and the cold morning light falls across the stones. Nothing has gone wrong yet. The depot waits quietly for its Open Day, and the air smells of oil and tea."},
+      "intro": "You work for an insurance company in Ohio. When somebody falls down the stairs, you go and look at the stairs. People don't like you very much, and you have a cat. This week your boss sent you to the tram depot in Pennerby. On Sunday they have an Open Day, and people can ride in the old trams for free. But on Friday morning the big brass bell of Tram Nine was gone. “It's worth $300,” said your boss. “Why should I go there?” you asked. He looked out the window. “Because a tram without a bell,” he said, “is the most expensive thing in the world.”",
+      "cliffhanger": "The bell weighs fifteen pounds. The thief had walked past a box with $900 in it, and hadn't even opened it.",
+      "plate": {"title":"The depot","text":"A long brick building stands next to the tram tracks, and it smells of oil and old coffee. The cold light falls on the stones. You take photos of everything: the tracks, the steps, a banana on the floor. Somebody could fall there. You see the world like that. It isn't a gift, but it pays the rent."},
       "pages": [
         {
           "wheel": "PERITM",
-          "text": "I came in early and saw the Open Day {PERMIT}, the paper that says the town allows it, pinned to the wall by the door. A kitchen {TIMER} ticked on the tea table while Mr Kettle sat with his cup. He told me the bell of Tram 9 was gone, the only {ITEM} missing from the depot. Open Day was set for Saturday at ten, and it was going to be his last after a long {TERM} of forty years.",
+          "text": "To drive a tram in the street, you need a {PERMIT} from the city, a paper with nine stamps on it. The bell is the first {ITEM} on the safety list, before the brakes. Mr. Kettle showed me a red egg {TIMER} on the wall. “When it rings, the driver goes home!” he shouted. He himself never does. His {TERM} as boss of this place began in 1986, and he hasn't been sick for one day. “I was too loud for the hospital,” he said. I moved my chair back.",
           "words": {
             "PERMIT": { "type": "noun", "def": "an official paper that allows you to do something", "ex": "You need a permit to park in this street.", "pl": "pozwolenie, zezwolenie" },
             "TIMER": { "type": "noun", "def": "a clock that counts down time for you", "ex": "The timer rang when the eggs were ready.", "pl": "minutnik, timer" },
             "ITEM": { "type": "noun", "def": "one thing from a set or a list", "ex": "Each item on the list was checked twice.", "pl": "przedmiot, rzecz" },
             "TERM": { "type": "noun", "def": "a fixed period of time spent doing a job", "ex": "She had a three-year term as mayor.", "pl": "kadencja, okres" }
           },
-          "bonus": { "word": "TRIM", "line": "The green paint trim on the empty bell frame still looked bright.", "type": "noun", "def": "a decorative edge or border", "ex": "The dress had a trim of gold lace.", "pl": "wykończenie, lamówka, obramowanie" },
+          "bonus": { "word": "TRIM", "line": "He likes a trim mustache and a trim tram, and he had oil on both.", "type": "noun", "def": "a decorative edge or border", "ex": "The dress had a trim of gold lace.", "pl": "wykończenie, lamówka, obramowanie" },
           "extras": {
             "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
             "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
@@ -46,14 +46,14 @@
         },
         {
           "wheel": "WOELBR",
-          "text": "Mr Ivor Banks, who drives Tram 9, lifted his grey {BOWLER} to say good morning. He rested his {ELBOW} on the tram door and said the bell had hung on the tram for years. A cold wind began to {BLOW} through the hall, so I shut the big doors. A long red {ROBE}, a long loose coat like a king wears, hung by the costume room door, and that room was locked.",
+          "text": "Ivor, the driver, always wears a round black {BOWLER} hat, even in bed, people say. He put his {ELBOW} on the window and looked at the empty frame. “I don't need a bell,” he said. “I can {BLOW} into my hands like an owl.” He showed me. It sounded like a sick owl. Then a man in a long white {ROBE} walked past us. He was only the painter, trying on his costume for Sunday. I'm not used to places where people are happy.",
           "words": {
             "BOWLER": { "type": "noun", "def": "a round hard hat with a low top", "ex": "The old man wore a black bowler to church.", "pl": "melonik, kapelusz melonik" },
             "ELBOW": { "type": "noun", "def": "the joint in the middle of your arm", "ex": "He hurt his elbow when he fell off his bike.", "pl": "łokieć" },
             "BLOW": { "type": "verb", "def": "to move air in a strong, steady way", "ex": "The wind began to blow across the field.", "pl": "dmuchać, wiać" },
             "ROBE": { "type": "noun", "def": "a long, loose piece of clothing", "ex": "She put on a long robe after her bath.", "pl": "szata, długi strój" }
           },
-          "bonus": { "word": "BREW", "line": "Mr Kettle made a brew of strong tea, and he said the bell was the oldest part of Tram 9.", "type": "noun", "def": "a drink made by soaking leaves in hot water", "ex": "The herbal brew smelled sweet and warm.", "pl": "napar, zaparzona herbata" },
+          "bonus": { "word": "BREW", "line": "I drank a cup of their brew, and I still can't say if it was coffee or something for the wheels.", "type": "noun", "def": "a drink made by soaking leaves in hot water", "ex": "The herbal brew smelled sweet and warm.", "pl": "napar, zaparzona herbata" },
           "extras": {
             "LOW": { "def": "not high; near the ground", "pl": "niski" },
             "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
@@ -69,14 +69,14 @@
         },
         {
           "wheel": "ETLLAB",
-          "text": "A poster on the wall advertised the {BALLET} class of Ms Juno Castell, which met in the hall on Thursdays. On the display {TABLE} lay some old photos, and a small paper {LABEL} gave the name of Tram 9. The {BELL} itself was missing, and only its empty frame hung on the tram.",
+          "text": "On the {TABLE} in the hall stood a glass box with a small {LABEL}: “Please don't feed the engineer.” The dance class meets there in the evening, and Juno teaches {BALLET} to nine little girls and one very serious plumber. “That {BELL} was so ugly,” she said. “Ding, ding, and all my swans fell over.” On Thursday she left in the minibus at a quarter past eight, with all ten of them. They sang the whole way. The driver wants extra money for it.",
           "words": {
             "BALLET": { "type": "noun", "def": "a style of dance with graceful, careful movements", "ex": "She went to ballet class every Thursday.", "pl": "balet" },
             "TABLE": { "type": "noun", "def": "a piece of furniture with a flat top and legs", "ex": "We ate dinner at the kitchen table.", "pl": "stół, stolik" },
             "LABEL": { "type": "noun", "def": "a small piece of paper or card with words on it", "ex": "The jar had a label that said honey.", "pl": "etykieta, metka" },
             "BELL": { "type": "noun", "def": "a metal object that rings when it is hit", "ex": "The church bell rang at noon.", "pl": "dzwon, dzwonek" }
           },
-          "bonus": { "word": "ABLE", "line": "Mr Kettle was able to find only two small metal screws on the floor.", "type": "adjective", "def": "having the skill, time or power to do something", "ex": "I am able to swim across the lake.", "pl": "zdolny, w stanie" },
+          "bonus": { "word": "ABLE", "line": "Nobody was able to say when they had last seen it, because everybody only hears it.", "type": "adjective", "def": "having the skill, time or power to do something", "ex": "I am able to swim across the lake.", "pl": "zdolny, w stanie" },
           "extras": {
             "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
             "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
@@ -97,20 +97,20 @@
       ]
     },
     {
-      "intro": "The mist is lifting from the yard of Pennerby Tram Depot, and the Friday afternoon is grey and quiet. You are here to help, and now you have four people to ask about the missing bell. Mr Kettle has gone to sit in his small office, tired after the morning's searching. Outside, the tram lines shine in the thin light. You take out your notebook and start with the simplest question: who saw the bell last? The answer is not as simple as it sounds, but you have time. Nobody is hurrying you. The old clock on the wall ticks slowly above the hall, and each answer you find brings a little more calm.",
-      "cliffhanger": "Behind the costume room door, you hear a soft tap, tap, tap, and then it stops.",
-      "plate": {"title":"The arched doorway","text":"A wide arched doorway opens in the side of the shed. The brick lines run along the wall, neat and even. Across the road, a small hotel stands with its windows dark. Nobody is at its desk yet. Everything is calm, except the bell that is still missing."},
+      "intro": "It is the second evening. The boss of the depot is Mr. Kettle, a small man with an enormous voice. When he says good morning, the birds leave. He has worked here for forty years, and Sunday is his last day. “The tram will drive on Sunday,” he shouted, “bell or no bell!” You explained the rules to him. If a tram doesn't ring and somebody gets hurt, the city has to pay. He said that nobody has been hurt here since 1962, and that was a goose. You wrote down “goose.” Four people have worked late this week. You have their names, and you have a headache from his voice.",
+      "cliffhanger": "The hotel guard across the street had seen something on Thursday, at a quarter past nine: a woman with a round hat box. She walked as if it were full of stones.",
+      "plate": {"title":"The door","text":"A big round doorway opens in the side of the building, and there are clean lines of brick around it. Across the road is a small hotel with dark windows. The guard sits there all night with a crossword puzzle. He sees everybody, and he remembers their shoes. He doesn't remember one single name."},
       "pages": [
         {
           "wheel": "ECISMHT",
-          "text": "Tess, a ballet pupil of about eight, told me the bell was on the tram that Thursday. She rang it once, just after the clock's {CHIMES} struck eight. 'This wool {ITCHES} my neck,' she said, pulling at her collar. Then the class packed up, and the depot went quiet. Her coat lay folded in a small {CHEST} by the tram step, and the last of the {MIST} was lifting over the tracks.",
+          "text": "The clock on the tower {CHIMES} every fifteen minutes, and it's always a little late. There was a cold {MIST} over the tracks, so thick that I walked into a horse. In the hall stands a big wooden {CHEST} full of old uniforms. I put one on, to be polite. The wool {ITCHES} so much that I danced for a minute. Under the uniforms was an empty space, round and clean, as big as a bell. Somebody had hidden it here first, and then moved it.",
           "words": {
             "CHIMES": { "type": "noun", "def": "the ringing sound that a clock or bell makes", "ex": "The chimes of the church clock could be heard across the village.", "pl": "dźwięk dzwonów, bicie zegara" },
             "ITCHES": { "type": "verb", "def": "makes your skin feel rough and annoying, so you want to scratch it", "ex": "The label inside my shirt itches when I get hot.", "pl": "swędzi, swędzić" },
             "CHEST": { "type": "noun", "def": "a large box with a lid, used to store things", "ex": "The spare blankets are kept in a wooden chest at the end of the bed.", "pl": "skrzynia, kufer" },
             "MIST": { "type": "noun", "def": "a thin cloud of tiny drops of water, close to the ground", "ex": "A thin mist covered the fields at dawn.", "pl": "mgiełka, lekka mgła" }
           },
-          "bonus": { "word": "THEM", "line": "Tess left with them at quarter past eight, and the bell was still on the tram.", "type": "pronoun", "def": "the people or things we have already talked about", "ex": "I gave them the tickets at the gate.", "pl": "ich, im" },
+          "bonus": { "word": "THEM", "line": "There were four people in the building after eight, and I asked them all to stay in town.", "type": "pronoun", "def": "the people or things we have already talked about", "ex": "I gave them the tickets at the gate.", "pl": "ich, im" },
           "extras": {
             "HIM": { "def": "Used for a man or boy after a verb.", "pl": "jego, jemu, go" },
             "HIS": { "def": "Belonging to him.", "pl": "jego" },
@@ -135,14 +135,14 @@
         },
         {
           "wheel": "ECOSTLH",
-          "text": "Mr Quentin Alder, a visiting engineer, stayed at the Crown Hotel, because all the town's {HOTELS} were full. He called across the depot hall, and an {ECHO} came back from the walls. He said the bell was loose and should be taken off the tram. Mrs Haldane had planned to {CLOTHE} the volunteers in old uniforms. He was sorry about the {LOST} bell.",
+          "text": "There are two {HOTELS} in town, a good one and mine. In the big hall every word has an {ECHO}, so when Mr. Kettle talks, you hear him four times. “My bell isn't {LOST}!” he shouted. “It was stolen! Stolen! Stolen! Stolen!” Rosalind has to {CLOTHE} sixty people before Sunday, and she worked until late on Thursday, alone. Her room is always locked. “There are needles everywhere,” she said. “I wouldn't want anybody to get hurt.” She smiled when she said it.",
           "words": {
             "HOTELS": { "type": "noun", "def": "buildings where you pay to sleep for a night or more", "ex": "The hotels near the station were all booked for the weekend.", "pl": "hotele" },
             "ECHO": { "type": "noun", "def": "a sound that comes back to you after it hits a wall or a hill", "ex": "Her voice made an echo in the empty church.", "pl": "echo" },
             "CLOTHE": { "type": "verb", "def": "to put clothes on someone; to dress someone", "ex": "The school will clothe the children for the cold winter.", "pl": "ubierać, ubrać (kogoś)" },
             "LOST": { "type": "adjective", "def": "not in the place where it should be; you cannot find it", "ex": "She found her lost gloves under the bench.", "pl": "zagubiony, zgubiony" }
           },
-          "bonus": { "word": "COST", "line": "A new bell would cost a lot, and Mr Kettle wanted the old one.", "type": "verb", "def": "to need a certain amount of money to buy or make something", "ex": "A ticket to the city centre costs two pounds.", "pl": "kosztować" },
+          "bonus": { "word": "COST", "line": "A new bell would cost $300, but it takes six weeks, and Sunday is in two days.", "type": "verb", "def": "to need a certain amount of money to buy or make something", "ex": "A ticket to the city center costs two pounds.", "pl": "kosztować" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
@@ -167,14 +167,14 @@
         },
         {
           "wheel": "BTETYRA",
-          "text": "Mr Kettle and Mr Alder locked the main doors at half past eight that Thursday. The history panel in the hall described the old {TREATY} of 1893 between the town and the tram company. Mr Banks said he would never {BETRAY} the depot to anyone. A donkey in the next field began to {BRAY}, and rain {BEAT} on the tin roof.",
+          "text": "Quentin, the engineer, wants to sell the trams to a pizza restaurant. He and Mr. Kettle have signed a {TREATY}: they never talk about it before noon. “I wouldn't {BETRAY} him,” Quentin said. “I like the old man. My ears don't.” Then he began to {BEAT} on a pipe with a hammer, and outside a donkey started to {BRAY}. They do it every day, he told me, like a duet. On Thursday at ten to nine he took his key at the hotel, and he signed for it.",
           "words": {
             "TREATY": { "type": "noun", "def": "a formal written agreement between two groups", "ex": "The two clubs signed a treaty to share the sports field.", "pl": "traktat, układ" },
             "BETRAY": { "type": "verb", "def": "to harm someone who trusts you, by being disloyal or secret", "ex": "A good friend would never betray your secrets.", "pl": "zdradzić, zdradzać" },
             "BRAY": { "type": "verb", "def": "to make the loud, harsh cry of a donkey", "ex": "The donkey began to bray when it saw the carrots.", "pl": "ryczeć (o osiołku)" },
             "BEAT": { "type": "verb", "def": "to hit something again and again", "ex": "Waves beat against the rocks all night.", "pl": "bić, uderzać" }
           },
-          "bonus": { "word": "BATTERY", "line": "Mr Alder said his battery trolley ran flat, so he stayed late until half past eight.", "type": "noun", "def": "a box that stores electricity to power a machine or vehicle", "ex": "The electric bike needs a new battery.", "pl": "bateria, akumulator" },
+          "bonus": { "word": "BATTERY", "line": "He was sitting on a big battery with his sandwich, and all his hair was standing up.", "type": "noun", "def": "a box that stores electricity to power a machine or vehicle", "ex": "The electric bike needs a new battery.", "pl": "bateria, akumulator" },
           "extras": {
             "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
             "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
@@ -201,20 +201,20 @@
       ]
     },
     {
-      "intro": "The tram yard is quiet in the gold light of late afternoon. You stand by the old brick wall and let your thoughts settle, one at a time. Somewhere a clock chimes, slow and round, and the sound fills the shed. You do not need to hurry tonight. Each person you met today had a reason to be here, and each has told you a small part of the story. You look at the green and cream tram, and at the empty frame where its bell should be. The pieces are starting to fit together. Your shoulders drop, and your breathing slows. It is a good time to sit still and let the day go quiet.",
-      "cliffhanger": "Across the road, the night porter of the Crown Hotel switches on his desk lamp and waits for you.",
-      "plate": {"title":"Tram Nine waits","text":"Tram Nine stands on the rails in front of the arched doorway. It is green and cream, with a row of windows along its side. Behind it, the clock tower rises over the High Street, its round face quiet in the grey light. The tram is ready to go, but it is not going anywhere today."},
+      "intro": "It is the third evening, and you have watched a rehearsal. For Open Day everybody at the depot will wear old costumes, so it will look like 1920. The new costume maker, Rosalind, made all of them. She came here in the spring, and she is very talented. In ten minutes she turned you into a baker with a mustache. Your own boss walked past you and didn't say hello. You asked her where she learned that. “Here and there,” she said. “I've lived in a lot of cities.” Then she held her back and sat down slowly. She had an accident once, she told you. You always notice that word.",
+      "cliffhanger": "I called my office about old trams. In six years there were five accidents in five cities. Every time, the driver swore that the bell was broken.",
+      "plate": {"title":"Tram Nine","text":"Tram Nine is standing on the rails, green and cream, with a row of windows. Behind it you can see the clock tower. She is a hundred and four years old, and her top speed is that of an angry grandmother. It would be quite hard to be hit by her. You would have to really want it."},
       "pages": [
         {
           "wheel": "HPCTADE",
-          "text": "Mr Banks's coat was {PATCHED} at the elbow, and his grey bowler hat sat on his knee. He had taken the 7:15 bus to his sister's on Thursday, and he came back at eight on Friday. The ticket stub was still in his coat pocket. His brown hat box was {CHEAP}, not costly, and light, with a dented lid. Mr Kettle {PACED} beside the tram pit and measured its {DEPTH} with a long stick.",
+          "text": "Ivor {PACED} up and down between the tracks, ten steps there and ten steps back. “On Thursday I was on the bus to my sister's, at a quarter past seven,” he said. He was wearing a {PATCHED} old jacket with six colors. “It's not {CHEAP}, it's a costume,” he told me. It wasn't. There is a hole under the tram for the workers, and I measured the {DEPTH}, because I measure everything. Five feet. It's a very good place to fall into.",
           "words": {
             "PATCHED": { "type": "adjective", "def": "mended with a piece of cloth", "ex": "The old towel was patched in three places.", "pl": "załatany, połatany" },
             "CHEAP": { "type": "adjective", "def": "low in price, not expensive", "ex": "She bought a cheap pair of shoes.", "pl": "tani, tania" },
             "PACED": { "type": "verb", "def": "walked up and down many times, often when worried", "ex": "She paced the room while she waited for the call.", "pl": "chodził tam i z powrotem, krążył" },
-            "DEPTH": { "type": "noun", "def": "how deep something is, from the top to the bottom", "ex": "The depth of the lake is ten metres.", "pl": "głębokość" }
+            "DEPTH": { "type": "noun", "def": "how deep something is, from the top to the bottom", "ex": "The depth of the lake is ten meters.", "pl": "głębokość" }
           },
-          "bonus": { "word": "HEAD", "line": "At quarter past seven, he stood at the head of the bus queue.", "type": "noun", "def": "the front part of a line of people", "ex": "He stood at the head of the queue.", "pl": "czoło, przód (kolejki)" },
+          "bonus": { "word": "HEAD", "line": "He hit his head on Tram Nine twice while we were talking, and he said sorry to her.", "type": "noun", "def": "the front part of a line of people", "ex": "He stood at the head of the queue.", "pl": "czoło, przód (kolejki)" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
@@ -240,14 +240,14 @@
         },
         {
           "wheel": "MUTCEOS",
-          "text": "Mrs Haldane unlocked the room, and she showed me a dress from an old {COSTUME} parade. The children had painted {COMETS}, bright stars with long tails, across the ceiling. It was the {CUSTOM}, the old yearly habit, for everyone to dress up on Open Day, she said. She kept her hats in round blue boxes, and only her key opened the room. Three keys opened the side door, and a paper {MOUSE}, a small grey animal with a long tail, sat on the shelf.",
+          "text": "It's a {CUSTOM} here that the workers dress up once a year. Rosalind had made a {COSTUME} for everybody, and there was a gold one with stars and {COMETS} for the mayor. While she measured my arms, I looked around. On the shelf was a row of heads with hair on them: blond, red, black and gray. A little {MOUSE} made of cloth sat between them. “For luck,” she said. “I had it in Denver.” Then she put a pin into my leg. I'm sure it was an accident.",
           "words": {
             "COSTUME": { "type": "noun", "def": "clothes that someone wears to look like a character", "ex": "She wore a pirate costume to the party.", "pl": "strój, kostium" },
             "COMETS": { "type": "noun", "def": "bright objects in space with a long tail of light", "ex": "We watched a comet cross the night sky.", "pl": "komety" },
             "CUSTOM": { "type": "noun", "def": "something that people in a place have always done", "ex": "It is the custom to bring flowers to a wedding.", "pl": "zwyczaj" },
             "MOUSE": { "type": "noun", "def": "a small animal with a long tail, or a toy like one", "ex": "A mouse ran under the kitchen table.", "pl": "mysz" }
           },
-          "bonus": { "word": "CUTE", "line": "Mrs Haldane smiled at a cute little toy and said that she and Mr Alder each had a key too.", "type": "adjective", "def": "pretty or sweet in a charming way", "ex": "The kitten was so cute.", "pl": "słodki, uroczy" },
+          "bonus": { "word": "CUTE", "line": "“You look so cute with a beard,” she said, and for a second I believed her.", "type": "adjective", "def": "pretty or sweet in a charming way", "ex": "The kitten was so cute.", "pl": "słodki, uroczy" },
           "extras": {
             "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
             "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
@@ -269,14 +269,14 @@
         },
         {
           "wheel": "TRWEKON",
-          "text": "Ms Castell showed me an old {NETWORK} map of the tram lines on the hall wall. A brass {TOKEN} from the tram company sat in the glass case below it. Mr Kettle had been {WOKEN}, pulled out of sleep, very early on Friday, and he looked tired. From the yard, I could see the clock {TOWER} over the High Street. Ms Castell had no key to the side door, and her minibus left at quarter past eight with all the children.",
+          "text": "Once there was a big {NETWORK} of trams here, with 14 lines. Today there's one line, and it goes to the {TOWER} and back. You pay with an old brass {TOKEN}, and you get it back at the end. I was {WOKEN} at two in the morning by a phone call from my office. “We found something,” they said. “All five cities had a new worker that summer. She was good with a needle.” “What was her name?” I asked. They gave me five different names.",
           "words": {
             "NETWORK": { "type": "noun", "def": "a system of lines or routes that connect many places", "ex": "The bus network reaches every village.", "pl": "sieć (np. linii)" },
             "TOKEN": { "type": "noun", "def": "a small metal coin or piece used instead of money", "ex": "He put a token in the machine to ride the bus.", "pl": "żeton" },
             "WOKEN": { "type": "verb", "def": "made to wake up from sleep", "ex": "The baby was woken by the thunder.", "pl": "obudzony" },
             "TOWER": { "type": "noun", "def": "a tall, narrow building, often part of a church or castle", "ex": "The castle tower has a view of the sea.", "pl": "wieża" }
           },
-          "bonus": { "word": "TOWN", "line": "The minibus took the class back to town at quarter past eight.", "type": "noun", "def": "a place with houses, shops and a centre, smaller than a city", "ex": "We walked into town to buy bread.", "pl": "miasto, miasteczko" },
+          "bonus": { "word": "TOWN", "line": "Half the town will ride on Sunday, and the other half will stand at the tracks and wave.", "type": "noun", "def": "a place with houses, shops and a center, smaller than a city", "ex": "We walked into town to buy bread.", "pl": "miasto, miasteczko" },
           "extras": {
             "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
             "NEW": { "def": "Not old.", "pl": "nowy" },
@@ -303,20 +303,20 @@
       ]
     },
     {
-      "intro": "The evening settles over Pennerby. Lamps come on along the High Street, and the air smells of rain and wet leaves. You walk beside the clerk across the road to the Crown Hotel, where the desk lamp is warm and the clock ticks softly on the wall. A quiet man with kind eyes sits behind the desk, and he has watched the depot for many years. You take a slow breath and let your shoulders drop. Nothing here is rushed. The worries of the day grow smaller in the warm light, and you feel ready to listen.",
-      "cliffhanger": "Back in the hall, a faint smell of brass polish drifts from the costume room.",
-      "plate": {"title":"The empty bell frame","text":"Tram Nine has a bell frame at its front end, and the frame is empty. Two posts and a bar stand where the bell should hang. A small door waits in the side of the tram, and the wheels rest on the rails. A lamp post stands near the depot, unlit for now."},
+      "intro": "It is the fourth evening. Your office has sent you the files about the five accidents, and you have put them on the bed in your hotel. An old man in Denver. A nun in Portland. A mailman in Memphis. A pregnant woman in Tucson, and a priest in Little Rock. They are all different, and they have nothing in common. That's what the police said, too. They all got a lot of money, and then they moved away, and they never wrote. You look at the photos for a long time. There's something about them, but you can't see it yet. You eat the chocolate from the pillow and look again.",
+      "cliffhanger": "In all five photos the person is lying next to a tram with one arm over their face. And they are all wearing the same left shoe.",
+      "plate": {"title":"The empty frame","text":"There is an iron frame at the front of Tram Nine, where the bell should be. It's empty. The driver has a small handle on a string, and when he pulls it now, there is only a sad little click. You stand on the tracks in front of it, just to see how it feels. It feels expensive."},
       "pages": [
         {
           "wheel": "ROACLSL",
-          "text": "I crossed the road to the Crown Hotel and spoke to Mr Pomfrey at the desk. A pile of clean shirt {COLLARS}, the bands that go round the neck, lay on the counter beside him. A small {SOLAR} lamp on the sill had soaked up the sun all day. A gift basket tied with a {CORAL} pink ribbon sat near the door. He was reading the {LOCAL} paper, and he looked up at every passing car.",
+          "text": "I called the people from the old files, one after another. The nun's doctor had sold her two neck {COLLARS}, one for the hospital and one for the photos. The mailman had bought a house with {SOLAR} panels on the roof, for cash. The {LOCAL} newspaper in Tucson had written a nice story. The priest had sent the driver a {CORAL} pink card with a fish on it: “I forgive you. My lawyer doesn't.” All five numbers were dead by the evening. I liked the card.",
           "words": {
             "COLLARS": { "type": "noun", "def": "the part of a shirt that goes round the neck", "ex": "He buttoned the collars of the clean shirts.", "pl": "kołnierze, kołnierzyki" },
             "SOLAR": { "type": "adjective", "def": "using the light and heat of the sun", "ex": "The garden path has solar lights that glow at night.", "pl": "słoneczny, solarny" },
-            "CORAL": { "type": "adjective", "def": "a pinkish orange colour", "ex": "She wore a coral necklace to the party.", "pl": "koralowy, koralowo-różowy" },
+            "CORAL": { "type": "adjective", "def": "a pinkish orange color", "ex": "She wore a coral necklace to the party.", "pl": "koralowy, koralowo-różowy" },
             "LOCAL": { "type": "adjective", "def": "from or about the town or area where you live", "ex": "The local shop sells fresh bread every morning.", "pl": "lokalny, miejscowy" }
           },
-          "bonus": { "word": "COAL", "line": "The old coal store hid the lane, but not the side door.", "type": "noun", "def": "a black rock that burns and gives heat", "ex": "We filled the bucket with coal for the winter fire.", "pl": "węgiel" },
+          "bonus": { "word": "COAL", "line": "Tram Nine doesn't need coal, or gas, or a reason, but she does need a bell.", "type": "noun", "def": "a black rock that burns and gives heat", "ex": "We filled the bucket with coal for the winter fire.", "pl": "węgiel" },
           "extras": {
             "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
             "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
@@ -332,14 +332,14 @@
         },
         {
           "wheel": "ENFDEID",
-          "text": "I read the key book, which lay open on the desk. The rules were clearly {DEFINED}, explained in detail, on its first page. Mr Alder had signed the book at ten to nine on Thursday, and the time was {INDEED}, yes, really, written neatly. Late guests were {FINED} if they came back after the gate was shut. Mr Alder had no reason to {DEFEND} himself, because his name was written there.",
+          "text": "The rule is very clearly {DEFINED}, on page one of my big book. The driver has to ring. If he rings, I can {DEFEND} the city, and nobody gets a cent. If he doesn't, the city is {FINED}, and then it pays for the leg, the arm, the pain and the cat. “So a tram without a bell is a gold mine,” said Quentin. “{INDEED},” I said. I use that word when I'm nervous. We both looked at the empty frame. He had stopped chewing.",
           "words": {
             "DEFINED": { "type": "adjective", "def": "stated clearly and exactly", "ex": "The job has clearly defined rules for every shift.", "pl": "określone, jasno zdefiniowane" },
             "INDEED": { "type": "adverb", "def": "really or in fact; used to add emphasis", "ex": "It was indeed a long and tiring day.", "pl": "rzeczywiście, istotnie" },
             "DEFEND": { "type": "verb", "def": "to protect someone or something from attack or blame", "ex": "The lawyer tried to defend her client in court.", "pl": "bronić, bronić się" },
             "FINED": { "type": "verb", "def": "made to pay money as a punishment", "ex": "He was fined for parking on the yellow line.", "pl": "ukarany grzywną, ukarana grzywną" }
           },
-          "bonus": { "word": "FIND", "line": "Mr Pomfrey could find the right page in a moment.", "type": "verb", "def": "to see or get something you were looking for", "ex": "I cannot find my keys anywhere.", "pl": "znaleźć, odnaleźć" },
+          "bonus": { "word": "FIND", "line": "“Find that bell,” my boss wrote, “or stand in front of that tram and don't let anybody near it.”", "type": "verb", "def": "to see or get something you were looking for", "ex": "I cannot find my keys anywhere.", "pl": "znaleźć, odnaleźć" },
           "extras": {
             "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
@@ -355,14 +355,14 @@
         },
         {
           "wheel": "LWTHSEI",
-          "text": "Mr Pomfrey told me what he saw at quarter past nine. He had been sorting the coloured shirts from the {WHITES}, the white clothes, when the kettle began to {WHISTLE}. He turned back to the window, and a lamp was shining at the depot side door. A woman with a round blue hat box stood in the light, but he could not make out her face. He watched her {WHILST}, during the time that, she stood there, and after a {WHILE} she walked away.",
+          "text": "Rosalind washes the {WHITES} on Fridays, all the shirts and the baker's hats. It takes a {WHILE}, so we talked. “Please {WHISTLE} before you come in,” said the sign on her door, and under it, in small letters: “No visitors {WHILST} I am working.” “Only the English say it like that,” I said. “I was English for two years,” she said. Then she laughed and said that it was a joke. I had three more questions, but she suddenly had to lie down. It was her back.",
           "words": {
             "WHISTLE": { "type": "verb", "def": "to make a high sound by blowing air through the lips or a small opening", "ex": "The kettle began to whistle when the water boiled.", "pl": "gwizdać, gwizdnąć" },
-            "WHILST": { "type": "conjunction", "def": "during the time that something else happens", "ex": "She sang softly whilst she cooked the soup.", "pl": "podczas gdy, podczas kiedy" },
+            "WHILST": { "type": "conjunction", "def": "during the time that something else happens", "ex": "She sang softly while she cooked the soup.", "pl": "podczas gdy, podczas kiedy" },
             "WHITES": { "type": "noun", "def": "white clothes or sheets that are washed together", "ex": "Wash the whites on a hot setting.", "pl": "białe pranie, białe rzeczy" },
             "WHILE": { "type": "noun", "def": "a period of time", "ex": "Please wait a while before you open the box.", "pl": "chwila, jakiś czas" }
           },
-          "bonus": { "word": "TILE", "line": "She stepped on a loose tile by the side step, and the lamp swung.", "type": "noun", "def": "a flat square piece of clay or stone used to cover floors or roofs", "ex": "The kitchen floor has blue and white tiles.", "pl": "płytka, dachówka" },
+          "bonus": { "word": "TILE", "line": "One tile in her floor was loose, and there was a black mark on it from something round and heavy.", "type": "noun", "def": "a flat square piece of clay or stone used to cover floors or roofs", "ex": "The kitchen floor has blue and white tiles.", "pl": "płytka, dachówka" },
           "extras": {
             "HIS": { "def": "Belonging to him.", "pl": "jego" },
             "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
@@ -389,23 +389,23 @@
       ]
     },
     {
-      "intro": "It is Saturday morning, and Open Day has finally come. You sit at the clerk's table in the depot hall, with a warm cup of tea beside the logbook. The smell of cake drifts across the room. Drivers in old uniforms walk past you, talking quietly. Mr Kettle moves slowly between the tables, shaking hands with everyone. Today is his last Open Day after forty years. The bell of Tram 9 is still missing, but the morning feels gentle and calm. You take a slow breath and write the date at the top of the page. Nothing needs to be rushed. Everything is in its place, and you feel ready for whatever the day will bring.",
-      "cliffhanger": "At ten to ten, someone knocks softly on the costume room door.",
-      "plate": {"title":"Lamp by the side door","text":"At the far end of the shed is a small side door. A little lamp glows above it, warm and low. Across the road, one hotel window is now lit. The costume room is out of sight, and the hall is quiet on Open Day morning. The night is calm, and every light is steady."},
+      "intro": "It is Saturday night, and tomorrow is Open Day. There will be 2,000 people, free ice cream and a man from TV. Mr. Kettle polished the tram himself, and then he put his hand on it and didn't move for a while. He doesn't want any big goodbye, he shouted. You told him what you think will happen tomorrow. You don't know who it is, not for sure. You only know that somebody is going to step in front of that tram, and you don't know what they will look like. It could be anyone: a clown, a bride, a police officer. “Don't worry,” said Mr. Kettle. It was the first time you had heard him speak quietly.",
+      "cliffhanger": "In the trash behind the depot I found a bill from a costume store: “1 gray wig, 1 cane, 1 old lady's coat. Pick up: Saturday.”",
+      "plate": {"title":"The side door","text":"At the far end of the building is a small side door, with a warm little lamp over it. In the hotel across the road one window is lit, and that's yours. Nobody is in the hall now. Tram Nine is waiting in the dark without a voice. Tomorrow somebody will have to lend her one."},
       "pages": [
         {
           "wheel": "RRSIDVE",
-          "text": "Mr Kettle had checked every room in the depot, except the locked costume room. The {DRIVERS} arrived early, dressed in old tram uniforms. The {RIDERS} queued outside in the cold, waiting for the first tram. A map on the wall showed the {RIVERS} that the trams once crossed. One poster showed a pool full of {DIVERS} jumping from the board.",
+          "text": "My job is like looking into deep, dark {RIVERS}: you never know what's on the bottom. Tonight I called all the five cities. {DRIVERS} remember everything. “She fell so beautifully,” said the man from Memphis. “Like a leaf.” The {RIDERS} hadn't felt a thing. The man had been a mailman, but his hands were soft, and his mustache was on the pavement. Two {DIVERS} once found a bag in the river in Portland. In it were a nun's dress and a very old tram bell.",
           "words": {
             "DRIVERS": { "type": "noun", "def": "people who drive a vehicle, such as a tram or a bus", "ex": "The drivers checked the brakes before the first trip.", "pl": "motorniczowie, kierowcy" },
             "RIDERS": { "type": "noun", "def": "people who travel on a bus, train or tram", "ex": "The riders sat by the window and watched the town go past.", "pl": "pasażerowie, podróżni" },
             "RIVERS": { "type": "noun", "def": "large streams of fresh water that flow into a lake or the sea", "ex": "The rivers in the north are wide and slow.", "pl": "rzeki" },
             "DIVERS": { "type": "noun", "def": "people who swim under water, often with special equipment", "ex": "The divers went down into the clear blue water.", "pl": "nurkowie, płetwonurkowie" }
           },
-          "bonus": { "word": "SIDE", "line": "The costume room was at the SIDE of the hall, behind its own lock.", "type": "noun", "def": "a part of something that is not the front or the back", "ex": "They parked the car at the side of the road.", "pl": "bok, strona" },
+          "bonus": { "word": "SIDE", "line": "“Always look at the other side of the street,” he told me, “because that's where she waits.”", "type": "noun", "def": "a part of something that is not the front or the back", "ex": "They parked the car at the side of the road.", "pl": "bok, strona" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
-            "RED": { "def": "The colour of blood.", "pl": "czerwony" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
             "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
             "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
             "DRIER": { "def": "More dry; with less water on it.", "pl": "suchszy" },
@@ -414,14 +414,14 @@
         },
         {
           "wheel": "RSPLPEI",
-          "text": "Tess had dropped one pink ballet {SLIPPER} by Tram 9. Her giggle sent a {RIPPLE} of laughter across the hall. Quentin had left his small {PLIERS}, a tool for holding and bending wire, on the battery trolley. Mr Kettle said the bell was not in {PERIL}, in no danger, but he still looked worried.",
+          "text": "There was a {SLIPPER} under the bench in the hall, a soft gray one for the left foot, with a thick sole. I put it next to the five photos. A cold little {RIPPLE} went down my back. Next to the tram I found some {PLIERS} with green paint on them, so that's how the bell came off. “Are we in {PERIL}?” Quentin asked. “No,” I said. “We're in a costume.” I'm not good at jokes. But he laughed, and then he checked the brakes again.",
           "words": {
             "SLIPPER": { "type": "noun", "def": "a soft, light shoe worn for dancing or indoors", "ex": "She put on a soft ballet slipper before the class started.", "pl": "pantofelek, but baletowy" },
             "RIPPLE": { "type": "noun", "def": "a small wave on the surface of water, or a small movement that spreads out", "ex": "A small ripple moved across the pond when the duck landed.", "pl": "fala, zmarszczka" },
             "PLIERS": { "type": "noun", "def": "a hand tool with two handles, used for holding or bending small things", "ex": "He used a pair of pliers to fix the loose wire.", "pl": "szczypce, kombinerki" },
             "PERIL": { "type": "noun", "def": "great danger", "ex": "The climbers were in great peril when the fog came down.", "pl": "niebezpieczeństwo, zagrożenie" }
           },
-          "bonus": { "word": "SLIP", "line": "The slip from Dunne's, the jeweller, was signed R. H., for a brass plate.", "type": "noun", "def": "a small piece of paper with writing on it", "ex": "She signed the slip and gave it back to the clerk.", "pl": "kwitek, karteczka" },
+          "bonus": { "word": "SLIP", "line": "It's hard to slip and fall by accident, I know that now, and it's an art to do it on purpose.", "type": "noun", "def": "a small piece of paper with writing on it", "ex": "She signed the slip and gave it back to the clerk.", "pl": "kwitek, karteczka" },
           "extras": {
             "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
             "LIP": { "def": "one of the two soft parts around your mouth", "pl": "warga" },
@@ -440,14 +440,14 @@
         },
         {
           "wheel": "ESATTSF",
-          "text": "Tess was the {FASTEST} runner in the yard, and she won a sticker. Mr Kettle said the lemon cake {TASTES} sweet, he said, and he took a slice. Every year the town held big {FEASTS} in the hall. The clerk counted the visitors and wrote the {STATS}, such as how many people came, in the logbook. A faint smell of brass polish still drifted from the costume room.",
+          "text": "I know the {STATS}. An old lady costs the most, then a nun, and then a child. A man with a beard is the cheapest. The {FASTEST} that Tram Nine has ever gone is nine miles an hour, down a hill, with the wind. Before Open Day there are always two big {FEASTS} for the workers, and I sat there with my plate. The potato salad {TASTES} of oil, like everything here. All four of them were at the table, and one of them wasn't eating. You don't eat before you dance.",
           "words": {
             "FASTEST": { "type": "adjective", "def": "quickest, moving in the least time", "ex": "She is the fastest swimmer in our class.", "pl": "najszybszy" },
-            "TASTES": { "type": "verb", "def": "has a certain flavour when you eat or drink it", "ex": "This soup tastes better with a little salt.", "pl": "smakuje" },
+            "TASTES": { "type": "verb", "def": "has a certain flavor when you eat or drink it", "ex": "This soup tastes better with a little salt.", "pl": "smakuje" },
             "FEASTS": { "type": "noun", "def": "big meals with a lot of food, often for a special day", "ex": "The king held great feasts in the hall.", "pl": "uczty" },
             "STATS": { "type": "noun", "def": "short for statistics: numbers that show facts, such as how many people came", "ex": "The stats show that more visitors came this year.", "pl": "statystyki" }
           },
-          "bonus": { "word": "SAFE", "line": "Mrs Haldane said the costume room was a SAFE place for her hat boxes.", "type": "adjective", "def": "not in danger, and free from harm", "ex": "Keep the spare keys in a safe place.", "pl": "bezpieczny" },
+          "bonus": { "word": "SAFE", "line": "“You'll be safe with me!” Mr. Kettle shouted in my good ear, and he passed me the bread.", "type": "adjective", "def": "not in danger, and free from harm", "ex": "Keep the spare keys in a safe place.", "pl": "bezpieczny" },
           "extras": {
             "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
             "FAT": { "def": "oily substance in food; not thin", "pl": "tłuszcz, gruby" },
@@ -468,14 +468,20 @@
     }
   ],
   "glossary": {
-    "curator": { "type": "noun", "def": "a person who looks after the things in a museum", "pl": "kustosz" },
-    "depot": { "type": "noun", "def": "a building where vehicles like trams are kept", "pl": "zajezdnia" },
-    "tram": { "type": "noun", "def": "a train that runs on rails in a street", "pl": "tramwaj" },
+    "depot": { "type": "noun", "def": "The building where trams or buses are kept.", "pl": "zajezdnia" },
+    "tram": { "type": "noun", "def": "A small train that runs on tracks in a city street.", "pl": "tramwaj" },
     "engineer": { "type": "noun", "def": "a person who designs, builds or repairs machines", "pl": "inżynier" },
     "minibus": { "type": "noun", "def": "a small bus for a few people", "pl": "minibus, mikrobus" },
-    "trolley": { "type": "noun", "def": "a small cart on wheels, for carrying things", "pl": "wózek" },
     "uniform": { "type": "noun", "def": "special clothes that people in a group all wear", "pl": "mundur, uniform" },
-    "porter": { "type": "noun", "def": "a person who works at the front desk of a hotel", "pl": "portier, recepcjonista" },
-    "brass": { "type": "noun", "def": "a yellow metal made from copper and zinc", "pl": "mosiądz" }
+    "brass": { "type": "noun", "def": "a yellow metal made from copper and zinc", "pl": "mosiądz" },
+    "trams": { "type": "noun", "def": "Small trains that run on tracks in city streets.", "pl": "tramwaje" },
+    "insurance": { "type": "noun", "def": "You pay a company every month, and it pays you if something bad happens.", "pl": "ubezpieczenie" },
+    "nun": { "type": "noun", "def": "A religious woman who lives with other nuns.", "pl": "zakonnica" },
+    "wig": { "type": "noun", "def": "False hair that you wear on your head.", "pl": "peruka" },
+    "cane": { "type": "noun", "def": "A stick that helps you walk.", "pl": "laska" },
+    "pregnant": { "type": "adjective", "def": "Going to have a baby.", "pl": "w ciąży" },
+    "rehearsal": { "type": "noun", "def": "A practice before a show.", "pl": "próba" },
+    "goose": { "type": "noun", "def": "A large white or gray bird, bigger than a duck.", "pl": "gęś" },
+    "lawyer": { "type": "noun", "def": "A person whose job is the law.", "pl": "prawnik" }
   }
 }

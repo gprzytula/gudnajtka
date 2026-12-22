@@ -1,1698 +1,501 @@
 {
   "id": "cricketpavilion",
-  "title": "The Copper Urn of Quenby Green",
+  "title": "The Copper Urn",
   "suspects": [
-    {
-      "id": "rowena",
-      "name": "Rowena Fairlie",
-      "line": "The tea lady, who has run the tea hut for forty summers."
-    },
-    {
-      "id": "jakub",
-      "name": "Jakub Szymanski",
-      "line": "A new young player from Poland, who lives at the hostel."
-    },
-    {
-      "id": "prudence",
-      "name": "Prudence Oake",
-      "line": "The busy leader of the village fair committee."
-    },
-    {
-      "id": "lionel",
-      "name": "Lionel Gantry",
-      "line": "The groundsman, who keeps the grass and the sheds."
-    }
+    { "id": "rowena", "name": "Rowena Fairlie", "line": "She has made the tea for forty years, and nobody is allowed to touch her urn." },
+    { "id": "jakub", "name": "Jakub Szymanski", "line": "The new player from Poland, who prefers coffee and has said so out loud." },
+    { "id": "prudence", "name": "Prudence Oake", "line": "The president of the committee, who wanted a modern machine with buttons." },
+    { "id": "lionel", "name": "Lionel Gantry", "line": "The groundskeeper, who talks to the grass and has been very pale this week." }
   ],
   "solution": {
     "suspect": "lionel",
-    "text": "Lionel Gantry took the copper urn, and he did it to help. The old tap had dripped since June, and Rowena had refused his offer to mend it. He did not want her to worry before the final, so he fixed it in secret. He took the spare key from the nail in his shed, and he carried the urn home on his barrow after the rain stopped. His big boot prints and the barrow track led to his shed, and the milk lady saw his lamp at three in the morning. Rowena was at choir practice and then at home with her sister. Jakub never left the hostel, because the key book showed it. Prudence had already hired her own urn, and her small shoes did not match the prints."
+    "text": "Lionel took the urn, because the founder of the club was in it.\n\nSir Archibald Quenby died in 1926. He had a last wish. After a hundred years, his ashes should be thrown on the grass at the big final. So for a hundred years he stood in the shed, in a copper urn.\n\nThere is a second copper urn, for tea.\n\nIn June the old tea urn broke. Lionel went to the shed and found another one, just like it. He's a practical man. He put a tap on it and carried it over to the tea hut. “It's a bit dusty inside,” he told Rowena. She said the hot water would take care of that.\n\nIt was a wonderful summer. Nobody had ever tasted tea like that. It was strong and a little smoky. It won a prize. People asked for a second cup, and a third.\n\nOn Tuesday Lionel took the founder's urn off its shelf, to clean it for the big day. In it he found eleven teaspoons.\n\nHe sat down for a long time. Then he took a brush and went to the tea hut in the dark.\n\nJakub was at the hostel. Prudence had her own urn. Rowena knew nothing, and we decided to keep it that way.\n\n“I only wanted to fix the tap,” said Lionel.\n\nOn Saturday 300 people took off their hats, and we threw two pounds of Earl Gray on the grass. It was very moving. The founder is still with us. He's with some of us more than others."
   },
   "nights": [
     {
-      "intro": "You take the morning train to Quenby Green, and the carriage sways gently over the tracks. Outside, the fields are green and wet, and a soft mist hangs low over them. At the station gate, Mr Dobbs is waiting for you. He is the chairman of the cricket club, and he wears his best club tie, though his face looks tired and worried. You follow him along a gravel path towards the white wooden pavilion. Birds sing in the hedges, and the air smells of cut grass and rain. You take a slow breath and listen to the far-off hum of a roller on the field. The mystery can wait until you have had a cup of tea.",
-      "cliffhanger": "On the tea hut floor, a small wet mark shows that the old tap had been dripping.",
-      "plate": {"title":"The green at dawn","text":"A calm green field lies under a pale sky. The grass is wet, and the ground stretches out in front of you. Behind it, a white wooden pavilion stands with a sharp roof. Everything looks quiet and still. The morning is cool, and the club is only just waking up."},
+      "intro": "You are a baseball umpire from New Jersey. On Monday a lady called you and asked if you could be the umpire at a final. You said yes. Now it is Wednesday, and you are standing on a field in Connecticut, and everybody is wearing white pants. It's cricket. You don't know the rules. When you told them, they said that it was fine, because neither do they. An English lord started this club, and they are only doing what he told them. But there is a bigger problem. The copper urn has been stolen from the tea hut. “Without tea there is no cricket,” said the president. That was the first rule that you understood.",
+      "cliffhanger": "“It isn't only the tea,” an old player told me. “It's THAT tea. Since June it's been different. I dream about it.”",
+      "plate": {"title":"Quenby Green","text":"A wide green field lies under a pale sky, and the grass is wet. There is a white wooden house behind it with a sharp roof. That's the clubhouse, but you have to say “pavilion,” or they correct you. It's so quiet that you can hear the paint. You have been here for one hour. The last game took three days."},
       "pages": [
         {
           "wheel": "WLRESO",
-          "text": "Mr Dobbs walked {SLOWER} than usual, and the morning mist lay {LOWER}, close to the ground, over the field. The big copper urn was gone, and the hut had been locked since Tuesday evening. Last year the club was the {LOSER} of the final, so everyone was nervous. He {SWORE} that he had locked the hut himself.",
+          "text": "Cricket is like baseball, but much {SLOWER}. When a player is tired, he sits down, and the {LOSER} gets a sandwich. I bent {LOWER} to look at the floor of the tea hut, and there I found small wet drops, a whole line of them, from the shelf to the door. Rowena {SWORE} that she had locked up at eight on Tuesday. She has the arms of a boxer and the eyes of a hurt cat. “It's my best one,” she said. “It's the best one there has ever been.”",
           "words": {
-            "SLOWER": {
-              "type": "adverb",
-              "def": "at a lower speed; not as fast",
-              "ex": "The bus moved slower in the heavy rain.",
-              "pl": "wolniej"
-            },
-            "LOWER": {
-              "type": "adverb",
-              "def": "closer to the ground; less high",
-              "ex": "The clouds hung lower over the hills this morning.",
-              "pl": "niżej"
-            },
-            "LOSER": {
-              "type": "noun",
-              "def": "a person or team that does not win a game",
-              "ex": "Nobody likes to be the loser of a game.",
-              "pl": "przegrany, przegrana"
-            },
-            "SWORE": {
-              "type": "verb",
-              "def": "said very firmly that something is true",
-              "ex": "She swore she had seen the fox in the garden.",
-              "pl": "przysiągł, przysięgał"
-            }
+            "SLOWER": { "type": "adverb", "def": "at a lower speed; not as fast", "ex": "The bus moved slower in the heavy rain.", "pl": "wolniej" },
+            "LOWER": { "type": "adverb", "def": "closer to the ground; less high", "ex": "The clouds hung lower over the hills this morning.", "pl": "niżej" },
+            "LOSER": { "type": "noun", "def": "a person or team that does not win a game", "ex": "Nobody likes to be the loser of a game.", "pl": "przegrany, przegrana" },
+            "SWORE": { "type": "verb", "def": "said very firmly that something is true", "ex": "She swore she had seen the fox in the garden.", "pl": "przysiągł, przysięgał" }
           },
-          "bonus": {
-            "word": "WORE",
-            "line": "That morning he wore his best club tie, so the final clearly mattered to him.",
-            "type": "verb",
-            "def": "had clothes or a thing on your body",
-            "ex": "He wore a red scarf to the match.",
-            "pl": "miał na sobie, nosił"
-          },
+          "bonus": { "word": "WORE", "line": "I wore my baseball cap, and three people asked me politely to take it off.", "type": "verb", "def": "had clothes or a thing on your body", "ex": "He wore a red scarf to the match.", "pl": "miał na sobie, nosił" },
           "extras": {
-            "OWE": {
-              "def": "To have to pay someone money.",
-              "pl": "być winnym, być dłużnym"
-            },
-            "OWL": {
-              "def": "a night bird with large eyes that hoots",
-              "pl": "sowa"
-            },
-            "ROW": {
-              "def": "A line of people or things; to move a boat with oars.",
-              "pl": "rząd; wiosłować"
-            },
-            "SEW": {
-              "def": "to join cloth with a needle and thread",
-              "pl": "szyć"
-            },
-            "ROLE": {
-              "def": "the job or part that a person has",
-              "pl": "rola, funkcja"
-            },
-            "ROSE": {
-              "def": "A flower with a sweet smell; or past tense of rise.",
-              "pl": "róża; wzeszedł"
-            },
-            "SOLE": {
-              "def": "The bottom of a shoe; only.",
-              "pl": "podeszwa; jedyny"
-            },
-            "SORE": {
-              "def": "Painful.",
-              "pl": "obolały, bolesny"
-            },
-            "WORSE": {
-              "def": "More bad than before.",
-              "pl": "gorszy, gorzej"
-            },
-            "ORE": {
-              "def": "Rock that contains metal.",
-              "pl": "ruda"
-            }
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "OWL": { "def": "a night bird with large eyes that hoots", "pl": "sowa" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "ROLE": { "def": "the job or part that a person has", "pl": "rola, funkcja" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "WORSE": { "def": "More bad than before.", "pl": "gorszy, gorzej" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
           }
         },
         {
           "wheel": "STHLEO",
-          "text": "The hut door was locked, and nothing was broken. Four round marks stood on the empty shelf, and the toy {SLOTH}, a slow animal that hangs in trees, had been moved gently aside. Rowena had mended the {HOLES} in her tea towels with great care. Jakub had been staying at the {HOSTEL} by the station, and the visiting team had booked the {HOTEL} in town.",
+          "text": "I'm not staying at the {HOTEL}, because it's full of cricket fans, both of them. They put me in the {HOSTEL}, in a room with six beds and five Australians. There are {HOLES} in my blanket, but the breakfast is good. The new player lives there, too. Jakub is from Poland, he's 24, and he moves around in the morning like a {SLOTH}. “No coffee in this whole town,” he said. “Only that tea. I tried it once. I'm sorry, but it tasted like an old man.”",
           "words": {
-            "SLOTH": {
-              "type": "noun",
-              "def": "a slow animal that hangs in trees",
-              "ex": "The stuffed sloth sat on the bed with a happy face.",
-              "pl": "leniwiec"
-            },
-            "HOLES": {
-              "type": "noun",
-              "def": "empty spaces, openings through something",
-              "ex": "The old net had holes in it.",
-              "pl": "dziury"
-            },
-            "HOSTEL": {
-              "type": "noun",
-              "def": "a cheap place to sleep, with shared rooms",
-              "ex": "The students stayed in a youth hostel near the beach.",
-              "pl": "schronisko młodzieżowe, hostel"
-            },
-            "HOTEL": {
-              "type": "noun",
-              "def": "a building where you pay to sleep for the night",
-              "ex": "We booked a small hotel by the sea.",
-              "pl": "hotel"
-            }
+            "SLOTH": { "type": "noun", "def": "a slow animal that hangs in trees", "ex": "The stuffed sloth sat on the bed with a happy face.", "pl": "leniwiec" },
+            "HOLES": { "type": "noun", "def": "empty spaces, openings through something", "ex": "The old net had holes in it.", "pl": "dziury" },
+            "HOSTEL": { "type": "noun", "def": "a cheap place to sleep, with shared rooms", "ex": "The students stayed in a youth hostel near the beach.", "pl": "schronisko młodzieżowe, hostel" },
+            "HOTEL": { "type": "noun", "def": "a building where you pay to sleep for the night", "ex": "We booked a small hotel by the sea.", "pl": "hotel" }
           },
-          "bonus": {
-            "word": "TOES",
-            "line": "Rowena had to stand on her toes to reach the high shelf.",
-            "type": "noun",
-            "def": "the small parts at the end of your feet",
-            "ex": "She painted her toes bright red.",
-            "pl": "palce u stóp"
-          },
+          "bonus": { "word": "TOES", "line": "I still have some grass between my toes, and I'm told that this is normal.", "type": "noun", "def": "the small parts at the end of your feet", "ex": "She painted her toes bright red.", "pl": "palce u stóp" },
           "extras": {
-            "HOT": {
-              "def": "Having a high temperature.",
-              "pl": "gorący"
-            },
-            "LET": {
-              "def": "To allow someone to do something.",
-              "pl": "pozwalać, pozwolić"
-            },
-            "LOT": {
-              "def": "A large number or amount.",
-              "pl": "dużo"
-            },
-            "SET": {
-              "def": "To put something in a place.",
-              "pl": "położyć, ustawić"
-            },
-            "SHE": {
-              "def": "The woman or girl we talked about.",
-              "pl": "ona"
-            },
-            "THE": {
-              "def": "A word used before a noun that is known.",
-              "pl": "rodzajnik określony (w polskim brak odpowiednika)"
-            },
-            "HOSE": {
-              "def": "A long soft pipe that carries water.",
-              "pl": "wąż ogrodowy, szlauch"
-            },
-            "HOST": {
-              "def": "A person who has guests at their home.",
-              "pl": "gospodarz"
-            },
-            "LEST": {
-              "def": "so that something does not happen; in case",
-              "pl": "żeby nie, aby nie"
-            },
-            "LOSE": {
-              "def": "To not be able to find something; or to not win.",
-              "pl": "zgubić; przegrać"
-            },
-            "LOST": {
-              "def": "Not knowing where you are or what to do.",
-              "pl": "zagubiony"
-            },
-            "SHOE": {
-              "def": "A covering you wear on your foot, usually with a hard sole.",
-              "pl": "but, pantofel"
-            },
-            "SHOT": {
-              "def": "A try at something, or one photograph.",
-              "pl": "próba; ujęcie"
-            },
-            "SLOT": {
-              "def": "a narrow opening for putting something in",
-              "pl": "szczelina, otwór"
-            },
-            "SOLE": {
-              "def": "The bottom of a shoe; only.",
-              "pl": "podeszwa; jedyny"
-            },
-            "STOLE": {
-              "def": "Past tense of steal: took something that is not yours.",
-              "pl": "ukradł"
-            },
-            "THOSE": {
-              "def": "Plural of that: the people or things over there.",
-              "pl": "tamte, ci"
-            }
+            "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "HOSE": { "def": "A long soft pipe that carries water.", "pl": "wąż ogrodowy, szlauch" },
+            "HOST": { "def": "A person who has guests at their home.", "pl": "gospodarz" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "LOSE": { "def": "To not be able to find something; or to not win.", "pl": "zgubić; przegrać" },
+            "LOST": { "def": "Not knowing where you are or what to do.", "pl": "zagubiony" },
+            "SHOE": { "def": "A covering you wear on your foot, usually with a hard sole.", "pl": "but, pantofel" },
+            "SHOT": { "def": "A try at something, or one photograph.", "pl": "próba; ujęcie" },
+            "SLOT": { "def": "a narrow opening for putting something in", "pl": "szczelina, otwór" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "STOLE": { "def": "Past tense of steal: took something that is not yours.", "pl": "ukradł" },
+            "THOSE": { "def": "Plural of that: the people or things over there.", "pl": "tamte, ci" }
           }
         },
         {
           "wheel": "LSEEPA",
-          "text": "By ten o'clock the whole village was {ASLEEP}, so nobody had seen anything. Mr Dobbs had lost a lot of {SLEEP} this week. His {PLEAS} for help were pinned to the notice board. The club's {LEASE} on the field ends next year, and that worried everyone.",
+          "text": "The {LEASE} for this field costs one dollar a year, and it says that the club must serve tea “until the end of time.” The town was still {ASLEEP}, and I walked around the wet grass. I hadn't had much {SLEEP}, either. There were {PLEAS} on every tree, written by hand: “PLEASE BRING HER BACK.” “WE MISS YOU.” “ANY INFORMATION, ANY TIME.” There was a drawing of the urn with a little heart. I've seen towns do less for a child.",
           "words": {
-            "ASLEEP": {
-              "type": "adjective",
-              "def": "not awake; sleeping",
-              "ex": "The baby was asleep in her cot.",
-              "pl": "śpiący, pogrążony we śnie"
-            },
-            "SLEEP": {
-              "type": "noun",
-              "def": "the rest you get at night when you are asleep",
-              "ex": "I need a good sleep after a long day.",
-              "pl": "sen"
-            },
-            "PLEAS": {
-              "type": "noun",
-              "def": "urgent requests for help",
-              "ex": "She made a plea for more volunteers.",
-              "pl": "prośby, apele"
-            },
-            "LEASE": {
-              "type": "noun",
-              "def": "a written agreement to use land or a building for a time, for money",
-              "ex": "They signed a lease for the little shop.",
-              "pl": "dzierżawa, umowa najmu"
-            }
+            "ASLEEP": { "type": "adjective", "def": "not awake; sleeping", "ex": "The baby was asleep in her cot.", "pl": "śpiący, pogrążony we śnie" },
+            "SLEEP": { "type": "noun", "def": "the rest you get at night when you are asleep", "ex": "I need a good sleep after a long day.", "pl": "sen" },
+            "PLEAS": { "type": "noun", "def": "urgent requests for help", "ex": "She made a plea for more volunteers.", "pl": "prośby, apele" },
+            "LEASE": { "type": "noun", "def": "a written agreement to use land or a building for a time, for money", "ex": "They signed a lease for the little shop.", "pl": "dzierżawa, umowa najmu" }
           },
-          "bonus": {
-            "word": "SEAL",
-            "line": "The council letter had a red wax seal on it.",
-            "type": "noun",
-            "def": "a piece of wax or metal pressed on paper to close or sign it",
-            "ex": "The envelope was closed with a blue seal.",
-            "pl": "pieczęć"
-          },
+          "bonus": { "word": "SEAL", "line": "There's a lead seal on the club's rule book, and nobody has opened it since the founder died.", "type": "noun", "def": "a piece of wax or metal pressed on paper to close or sign it", "ex": "The envelope was closed with a blue seal.", "pl": "pieczęć" },
           "extras": {
-            "APE": {
-              "def": "A large animal like a monkey, without a tail.",
-              "pl": "małpa człekokształtna"
-            },
-            "PEA": {
-              "def": "A small round green vegetable.",
-              "pl": "groch, groszek"
-            },
-            "SEA": {
-              "def": "The large area of salt water.",
-              "pl": "morze"
-            },
-            "SEE": {
-              "def": "To notice with your eyes.",
-              "pl": "widzieć"
-            },
-            "EASE": {
-              "def": "A feeling of comfort, without difficulty.",
-              "pl": "łatwość; ulga"
-            },
-            "ELSE": {
-              "def": "Other than the person or thing already mentioned.",
-              "pl": "inny, jeszcze (np. nikt inny)"
-            },
-            "LEAP": {
-              "def": "a big jump from one place to another",
-              "pl": "skok"
-            },
-            "PALE": {
-              "def": "Light in colour; without much colour.",
-              "pl": "blady, jasny"
-            },
-            "PEEL": {
-              "def": "to take the skin off fruit",
-              "pl": "obierać"
-            },
-            "SALE": {
-              "def": "The act of selling something.",
-              "pl": "sprzedaż, wyprzedaż"
-            },
-            "SLAP": {
-              "def": "to hit with an open hand",
-              "pl": "uderzyć otwartą dłonią; klaps"
-            },
-            "EASEL": {
-              "def": "A wooden stand that holds a board or painting while an artist works.",
-              "pl": "sztaluga, statyw malarski"
-            },
-            "LAPSE": {
-              "def": "A short moment when you forget something or make a small mistake.",
-              "pl": "chwilowe zapomnienie, luka w pamięci"
-            },
-            "PLEASE": {
-              "def": "a polite word you say when you ask for something or tell someone to do something",
-              "pl": "proszę"
-            },
-            "EEL": {
-              "def": "A long thin fish like a snake.",
-              "pl": "węgorz"
-            }
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
+            "PEEL": { "def": "to take the skin off fruit", "pl": "obierać" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SLAP": { "def": "to hit with an open hand", "pl": "uderzyć otwartą dłonią; klaps" },
+            "EASEL": { "def": "A wooden stand that holds a board or painting while an artist works.", "pl": "sztaluga, statyw malarski" },
+            "LAPSE": { "def": "A short moment when you forget something or make a small mistake.", "pl": "chwilowe zapomnienie, luka w pamięci" },
+            "PLEASE": { "def": "a polite word you say when you ask for something or tell someone to do something", "pl": "proszę" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" }
           }
         }
       ]
     },
     {
-      "intro": "It is Thursday morning, and the soft rain has stopped over Quenby Green. You walk across the wet grass to the tea hut, where Rowena Fairlie has run the tea stall for forty summers. The hut smells of warm tea and blue tea towels. Mr Dobbs is still worried about the copper urn, and he has asked you to help him. You meet the club people: Prudence Oake, who is busy with the village fair, Jakub Szymanski, a shy young player from Poland, and Lionel Gantry, the groundsman. You take a deep breath and listen carefully. The day feels calmer, and you are ready to begin.",
-      "cliffhanger": "In the roller shed, a ring of keys swings gently on its nail.",
-      "plate": {"title":"The flag and the door","text":"A small flag now flies on top of the pavilion. Its front has three dark windows and a plain wooden door. To the left, the tea hut stands with a sloping roof. The hut is small and simple. Nobody is inside yet, and the day is still young."},
+      "intro": "It is the second evening, and you are still an umpire without a game. They made you a detective, because you own a whistle. You have looked at the tea hut. The lock wasn't broken, and the milk money was still in its cup. Only the urn was gone, as big as a small child and quite heavy. On Saturday there is the final, and there's also a ceremony. The founder died exactly a hundred years ago, and they will throw his ashes on the field. It was his last wish. There will be a band. It's a big day, and people are nervous. They need their tea, and there isn't any. One man was licking an old cup.",
+      "cliffhanger": "“It started to drip in the summer,” said Rowena. “I told Lionel that nobody touches my urn. He looked at me so strangely. He asked me how many cups I'd had.”",
+      "plate": {"title":"The tea hut","text":"A small flag is flying on the roof of the pavilion. To the left is the tea hut, small and simple, with its door shut. On normal days there's a line in front of it. Today people walk up to it, stop, and then remember. One of them put a flower on the step. You have been to sadder places, but not many."},
       "pages": [
         {
           "wheel": "IRGNDAT",
-          "text": "Prudence made a {DARING} plan to hold the village fair in the pavilion. She wanted to borrow the urn for the day. Rowena's tea had the best {RATING} on the notice board. Lionel's machine began to {GRIND} loudly in the shed, and water ran into the {DRAIN}.",
+          "text": "Tea has a {RATING} here, like hotels. Until May it had two stars, and since June it has had nine. “We used to pour it down the {DRAIN},” said the captain, “when she wasn't looking.” It would be {DARING} to say that to Rowena. She likes to {GRIND} her own spices, and her sister says that she was home on Tuesday, all evening, after choir. “Did you put something new in it?” I asked. “Only love,” she said. That's what they always say, and usually it's sugar.",
           "words": {
-            "DARING": {
-              "type": "adjective",
-              "def": "brave and bold, ready to take a risk",
-              "ex": "She made a daring climb up the steep cliff.",
-              "pl": "odważny, śmiały"
-            },
-            "RATING": {
-              "type": "noun",
-              "def": "a score or mark that shows how good something is",
-              "ex": "The hotel has a high rating for its breakfast.",
-              "pl": "ocena, notowanie"
-            },
-            "GRIND": {
-              "type": "verb",
-              "def": "to crush or rub something hard until it makes a rough sound",
-              "ex": "The old mill began to grind the wheat.",
-              "pl": "mleć, zgrzytać"
-            },
-            "DRAIN": {
-              "type": "noun",
-              "def": "a pipe or hole that takes away water",
-              "ex": "Leaves had blocked the drain in the street.",
-              "pl": "odpływ, kanalizacja"
-            }
+            "DARING": { "type": "adjective", "def": "brave and bold, ready to take a risk", "ex": "She made a daring climb up the steep cliff.", "pl": "odważny, śmiały" },
+            "RATING": { "type": "noun", "def": "a score or mark that shows how good something is", "ex": "The hotel has a high rating for its breakfast.", "pl": "ocena, notowanie" },
+            "GRIND": { "type": "verb", "def": "to crush or rub something hard until it makes a rough sound", "ex": "The old mill began to grind the wheat.", "pl": "mleć, zgrzytać" },
+            "DRAIN": { "type": "noun", "def": "a pipe or hole that takes away water", "ex": "Leaves had blocked the drain in the street.", "pl": "odpływ, kanalizacja" }
           },
-          "bonus": {
-            "word": "RING",
-            "line": "I saw that the spare key hung on a ring on a nail in the roller shed, and any club member could use it.",
-            "type": "noun",
-            "def": "a small round band of metal that holds things together, such as keys",
-            "ex": "She put all her keys on one metal ring.",
-            "pl": "kółko, obręcz; pierścień"
-          },
+          "bonus": { "word": "RING", "line": "There was a black ring on the table under the urn, and when I touched it, it was fine and soft like powder.", "type": "noun", "def": "a small round band of metal that holds things together, such as keys", "ex": "She put all her keys on one metal ring.", "pl": "kółko, obręcz; pierścień" },
           "extras": {
-            "AID": {
-              "def": "Help.",
-              "pl": "pomoc"
-            },
-            "AIR": {
-              "def": "What we breathe.",
-              "pl": "powietrze"
-            },
-            "ANT": {
-              "def": "A very small insect that lives in groups.",
-              "pl": "mrówka"
-            },
-            "ART": {
-              "def": "Painting, drawing and other creative work.",
-              "pl": "sztuka"
-            },
-            "DIG": {
-              "def": "to make a hole in the ground",
-              "pl": "kopać"
-            },
-            "GIN": {
-              "def": "a strong clear alcoholic drink",
-              "pl": "dżin"
-            },
-            "RAG": {
-              "def": "A piece of old, torn cloth.",
-              "pl": "szmata, łachman"
-            },
-            "RAN": {
-              "def": "Past tense of run.",
-              "pl": "biegł, pobiegł"
-            },
-            "RAT": {
-              "def": "A small animal like a large mouse.",
-              "pl": "szczur"
-            },
-            "TIN": {
-              "def": "A metal box for food; a soft grey metal.",
-              "pl": "puszka; cyna"
-            },
-            "DART": {
-              "def": "to move quickly and suddenly",
-              "pl": "przemknąć, śmignąć"
-            },
-            "DIRT": {
-              "def": "loose earth or soil on the ground",
-              "pl": "ziemia, brud"
-            },
-            "DRAG": {
-              "def": "To pull something heavy along the ground.",
-              "pl": "ciągnąć, wlec"
-            },
-            "GAIN": {
-              "def": "To get more of something.",
-              "pl": "zyskać"
-            },
-            "GRID": {
-              "def": "A pattern of straight lines that cross each other, like squares.",
-              "pl": "siatka, kratka"
-            },
-            "GRIN": {
-              "def": "a wide smile",
-              "pl": "szeroki uśmiech"
-            },
-            "RAID": {
-              "def": "a quick, sudden visit to take something",
-              "pl": "nalot, najazd"
-            },
-            "RAIN": {
-              "def": "Water that falls from clouds.",
-              "pl": "deszcz"
-            },
-            "RANG": {
-              "def": "made the sound of a bell (past tense of ring)",
-              "pl": "zadzwonił, rozbrzmiał"
-            },
-            "GIANT": {
-              "def": "Very big.",
-              "pl": "ogromny, gigantyczny"
-            }
+            "AID": { "def": "Help.", "pl": "pomoc" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "DIG": { "def": "to make a hole in the ground", "pl": "kopać" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
+            "DART": { "def": "to move quickly and suddenly", "pl": "przemknąć, śmignąć" },
+            "DIRT": { "def": "loose earth or soil on the ground", "pl": "ziemia, brud" },
+            "DRAG": { "def": "To pull something heavy along the ground.", "pl": "ciągnąć, wlec" },
+            "GAIN": { "def": "To get more of something.", "pl": "zyskać" },
+            "GRID": { "def": "A pattern of straight lines that cross each other, like squares.", "pl": "siatka, kratka" },
+            "GRIN": { "def": "a wide smile", "pl": "szeroki uśmiech" },
+            "RAID": { "def": "a quick, sudden visit to take something", "pl": "nalot, najazd" },
+            "RAIN": { "def": "Water that falls from clouds.", "pl": "deszcz" },
+            "RANG": { "def": "made the sound of a bell (past tense of ring)", "pl": "zadzwonił, rozbrzmiał" },
+            "GIANT": { "def": "Very big.", "pl": "ogromny, gigantyczny" }
           }
         },
         {
           "wheel": "DCSELTO",
-          "text": "The copper urn was the {OLDEST} thing in the club. Its tap had dripped since June, and Lionel, the groundsman, offered to mend it. Rowena said, \"I do not like to trouble anyone.\" She never liked to {SCOLD}, speak angrily to, anyone, even when the cloth {CLOSET}, a small cupboard, door was {CLOSED}.",
+          "text": "The key for the hut hangs on a nail in the shed, next to the {CLOSET} with the old balls. The door was {CLOSED}, but not locked, and I went in. Prudence came in right after me to {SCOLD} me. She scolds everybody. She's the president, and she has a list. “I already ordered a modern machine,” she said. “It has eleven buttons. It makes soup, too.” Her shoes are tiny, and the prints by the hut were enormous. The {OLDEST} member of the club is 97. He was crying into his hat.",
           "words": {
-            "OLDEST": {
-              "type": "adjective",
-              "def": "having lived or existed for the longest time",
-              "ex": "She is the oldest person in the village.",
-              "pl": "najstarszy"
-            },
-            "SCOLD": {
-              "type": "verb",
-              "def": "to tell someone angrily that they have done something wrong",
-              "ex": "The teacher did not scold the children for being late.",
-              "pl": "besztać, łajać, karcić"
-            },
-            "CLOSET": {
-              "type": "noun",
-              "def": "a small cupboard or room for storing things",
-              "ex": "Put the spare towels in the closet.",
-              "pl": "schowek, szafa"
-            },
-            "CLOSED": {
-              "type": "adjective",
-              "def": "shut, not open",
-              "ex": "The shop was closed on Sunday.",
-              "pl": "zamknięty"
-            }
+            "OLDEST": { "type": "adjective", "def": "having lived or existed for the longest time", "ex": "She is the oldest person in the village.", "pl": "najstarszy" },
+            "SCOLD": { "type": "verb", "def": "to tell someone angrily that they have done something wrong", "ex": "The teacher did not scold the children for being late.", "pl": "besztać, łajać, karcić" },
+            "CLOSET": { "type": "noun", "def": "a small cupboard or room for storing things", "ex": "Put the spare towels in the closet.", "pl": "schowek, szafa" },
+            "CLOSED": { "type": "adjective", "def": "shut, not open", "ex": "The shop was closed on Sunday.", "pl": "zamknięty" }
           },
-          "bonus": {
-            "word": "COLD",
-            "line": "I noticed the tap dripped most when the urn was cold.",
-            "type": "adjective",
-            "def": "having a low temperature, not warm",
-            "ex": "The soup is cold now, so eat it slowly.",
-            "pl": "zimny"
-          },
+          "bonus": { "word": "COLD", "line": "He never catches a cold, he told me, and since June he hasn't needed his stick.", "type": "adjective", "def": "having a low temperature, not warm", "ex": "The soup is cold now, so eat it slowly.", "pl": "zimny" },
           "extras": {
-            "COT": {
-              "def": "A small bed for a baby.",
-              "pl": "łóżeczko"
-            },
-            "DOT": {
-              "def": "A very small round mark.",
-              "pl": "kropka"
-            },
-            "LED": {
-              "def": "Past tense of lead.",
-              "pl": "prowadził"
-            },
-            "LET": {
-              "def": "To allow someone to do something.",
-              "pl": "pozwalać, pozwolić"
-            },
-            "LOT": {
-              "def": "A large number or amount.",
-              "pl": "dużo"
-            },
-            "SET": {
-              "def": "To put something in a place.",
-              "pl": "położyć, ustawić"
-            },
-            "TOE": {
-              "def": "One of the five parts at the end of your foot.",
-              "pl": "palec u nogi"
-            },
-            "CODE": {
-              "def": "A secret way of writing.",
-              "pl": "szyfr, kod"
-            },
-            "COST": {
-              "def": "The money you pay for something.",
-              "pl": "koszt; kosztować"
-            },
-            "DOSE": {
-              "def": "A measured amount of medicine.",
-              "pl": "dawka"
-            },
-            "LEST": {
-              "def": "so that something does not happen; in case",
-              "pl": "żeby nie, aby nie"
-            },
-            "LOSE": {
-              "def": "To not be able to find something; or to not win.",
-              "pl": "zgubić; przegrać"
-            },
-            "LOST": {
-              "def": "Not knowing where you are or what to do.",
-              "pl": "zagubiony"
-            },
-            "SLED": {
-              "def": "A small vehicle for sliding on snow.",
-              "pl": "sanki"
-            },
-            "SLOT": {
-              "def": "a narrow opening for putting something in",
-              "pl": "szczelina, otwór"
-            },
-            "SOLD": {
-              "def": "Past tense of sell.",
-              "pl": "sprzedał"
-            },
-            "SOLE": {
-              "def": "The bottom of a shoe; only.",
-              "pl": "podeszwa; jedyny"
-            },
-            "TOLD": {
-              "def": "Past tense of tell: gave someone information in words.",
-              "pl": "powiedział, powiedziała"
-            }
+            "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "CODE": { "def": "A secret way of writing.", "pl": "szyfr, kod" },
+            "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "LOSE": { "def": "To not be able to find something; or to not win.", "pl": "zgubić; przegrać" },
+            "LOST": { "def": "Not knowing where you are or what to do.", "pl": "zagubiony" },
+            "SLED": { "def": "A small vehicle for sliding on snow.", "pl": "sanki" },
+            "SLOT": { "def": "a narrow opening for putting something in", "pl": "szczelina, otwór" },
+            "SOLD": { "def": "Past tense of sell.", "pl": "sprzedał" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "TOLD": { "def": "Past tense of tell: gave someone information in words.", "pl": "powiedział, powiedziała" }
           }
         },
         {
           "wheel": "NEGARDO",
-          "text": "On Tuesday evening, Rowena left the tea hut at half past five, and the little brass {DRAGON} on the urn lid was still there. She played the church {ORGAN} at choir practice until ten. The choir leader walked her home. At home, a jug of {ORANGE} juice stood on the table in the cottage {GARDEN}, and her sister Maisie, who sleeps lightly, heard no door all night.",
+          "text": "In the founder's {GARDEN} there's a statue of him with a bat, and he's fighting a {DRAGON}. It's not clear why. On Saturday the church {ORGAN} will play, outdoors, on a truck. “He'll finally be free,” said Prudence. “He has waited in that shed for a hundred years.” She gave me an {ORANGE} cookie from her handbag. I asked where exactly he was. “On his shelf, of course,” she said. “Lionel dusts him every June.” I had just met Lionel. He was behind the door, and he had heard us, and he walked into a wall.",
           "words": {
-            "DRAGON": {
-              "type": "noun",
-              "def": "a large imaginary animal with wings that can breathe fire",
-              "ex": "The children drew a green dragon in the sky.",
-              "pl": "smok"
-            },
-            "ORGAN": {
-              "type": "noun",
-              "def": "a large musical instrument with keys and pipes, often found in a church",
-              "ex": "The church organ played a slow hymn.",
-              "pl": "organy"
-            },
-            "ORANGE": {
-              "type": "adjective",
-              "def": "tasting of oranges",
-              "ex": "She drank a glass of cold orange juice.",
-              "pl": "pomarańczowy"
-            },
-            "GARDEN": {
-              "type": "noun",
-              "def": "a piece of land next to a house where people grow plants",
-              "ex": "We had lunch in the garden on Sunday.",
-              "pl": "ogród"
-            }
+            "DRAGON": { "type": "noun", "def": "a large imaginary animal with wings that can breathe fire", "ex": "The children drew a green dragon in the sky.", "pl": "smok" },
+            "ORGAN": { "type": "noun", "def": "a large musical instrument with keys and pipes, often found in a church", "ex": "The church organ played a slow hymn.", "pl": "organy" },
+            "ORANGE": { "type": "adjective", "def": "tasting of oranges", "ex": "She drank a glass of cold orange juice.", "pl": "pomarańczowy" },
+            "GARDEN": { "type": "noun", "def": "a piece of land next to a house where people grow plants", "ex": "We had lunch in the garden on Sunday.", "pl": "ogród" }
           },
-          "bonus": {
-            "word": "DONE",
-            "line": "The choir was done at ten o'clock.",
-            "type": "adjective",
-            "def": "finished",
-            "ex": "The work is done, so we can go home.",
-            "pl": "skończony, gotowy"
-          },
+          "bonus": { "word": "DONE", "line": "“What have I done?” I heard him say, but he was speaking to the grass.", "type": "adjective", "def": "finished", "ex": "The work is done, so we can go home.", "pl": "skończony, gotowy" },
           "extras": {
-            "AGE": {
-              "def": "How old someone or something is.",
-              "pl": "wiek"
-            },
-            "AGO": {
-              "def": "in the past, a certain time before now",
-              "pl": "temu"
-            },
-            "ARE": {
-              "def": "The form of 'be' used with you, we and they.",
-              "pl": "jesteś, jesteśmy, są"
-            },
-            "DEN": {
-              "def": "The home of a wild animal.",
-              "pl": "legowisko, nora"
-            },
-            "DOG": {
-              "def": "a common pet animal that barks",
-              "pl": "pies"
-            },
-            "EAR": {
-              "def": "The part of the body you hear with.",
-              "pl": "ucho"
-            },
-            "END": {
-              "def": "The last part of something.",
-              "pl": "koniec"
-            },
-            "ERA": {
-              "def": "A long period of time in history.",
-              "pl": "epoka, era"
-            },
-            "GOD": {
-              "def": "the being many people worship as creator",
-              "pl": "bóg, Bóg"
-            },
-            "NOD": {
-              "def": "To move your head up and down.",
-              "pl": "kiwnąć głową"
-            },
-            "NOR": {
-              "def": "And not (used after 'neither').",
-              "pl": "ani"
-            },
-            "OAR": {
-              "def": "A long pole used to row a boat.",
-              "pl": "wiosło"
-            },
-            "ONE": {
-              "def": "The number 1.",
-              "pl": "jeden"
-            },
-            "RAG": {
-              "def": "A piece of old, torn cloth.",
-              "pl": "szmata, łachman"
-            },
-            "RAN": {
-              "def": "Past tense of run.",
-              "pl": "biegł, pobiegł"
-            },
-            "RED": {
-              "def": "The colour of blood.",
-              "pl": "czerwony"
-            },
-            "ROD": {
-              "def": "A long thin stick or bar.",
-              "pl": "pręt, kij"
-            },
-            "DARE": {
-              "def": "To be brave enough to do something.",
-              "pl": "odważyć się"
-            },
-            "DEAR": {
-              "def": "Loved by someone; also used at the start of a letter.",
-              "pl": "drogi, kochany"
-            },
-            "DRAG": {
-              "def": "To pull something heavy along the ground.",
-              "pl": "ciągnąć, wlec"
-            }
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DOG": { "def": "a common pet animal that barks", "pl": "pies" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "GOD": { "def": "the being many people worship as creator", "pl": "bóg, Bóg" },
+            "NOD": { "def": "To move your head up and down.", "pl": "kiwnąć głową" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "DRAG": { "def": "To pull something heavy along the ground.", "pl": "ciągnąć, wlec" }
           }
         }
       ]
     },
     {
-      "intro": "It is Friday, and the morning is bright and calm. You walk across Quenby Green with a warm cup of tea in your hands. The field is still damp from the night, and the grass shines in the sun. Mr Dobbs has asked you to help him with the club notes, so you carry the logbook to the wooden pavilion. You sit on the step for a while and listen to the birds. The copper urn is still missing, but today there is no need to hurry. The day feels gentle and slow. You open the book at a clean page and wait, feeling settled and easy.",
-      "cliffhanger": "Half hidden in the long grass of the shed lane, something small and brass catches the light.",
-      "plate": {"title":"The hut and the pitch","text":"The tea hut has a small window, a low counter and a shelf high on the wall. In the middle of the green lies the pitch, a flat strip of short grass with a wicket at each end. Tall trees stand at the far left and right. The field is clear, and the day is calm."},
+      "intro": "It is the third evening. You have asked everybody about the tea, and they all get the same soft look in their eyes. In May it was just tea, they say. Then came June. It was suddenly deep, dark and a bit smoky. “It had body,” said the captain. A lady from a newspaper came and gave it a prize. The team won six games. Rowena says that she didn't change anything, it's the same leaves and the same water. It was only a different pot. You wrote that down. Then you tried to learn the rules of cricket again. You got to page four. There was a drawing of a man called “silly point.”",
+      "cliffhanger": "“The old urn broke in June,” Rowena told me, “and dear Lionel found me another one in the shed. It looked just the same. It was only a bit dusty.”",
+      "plate": {"title":"The shelf","text":"In the tea hut there's a small window, a low table and a shelf high on the wall. There's a round mark where the urn used to stand. Outside, in the middle of the grass, are two sets of wooden sticks. Tall trees stand on both sides. You're beginning to like it here. Nobody is ever in a hurry, and nobody ever wins."},
       "pages": [
         {
           "wheel": "SARHMSE",
-          "text": "I walked the shed lane early, before the sun dried the grass. The wet ground near the {MARSHES} showed a thin barrow track and big boot prints from the tea hut. The lane {SHARES}, uses together, its soft path with the shed. The old stove in the shed still had warm {ASHES} in it. No window was broken, so nobody needed to {SMASH} the glass.",
+          "text": "Behind the field are the {MARSHES}, flat and brown, and there was a track in the mud from a cart with one wheel. After a fire you find {ASHES} like that, I thought, when I looked at the black powder on my finger. Jakub {SHARES} his room with me, and he was there all Tuesday night. The hostel has a book for the keys. He can {SMASH} a ball over the trees, but he can't lie. “I didn't take it,” he said. “I only prayed that somebody would.”",
           "words": {
-            "MARSHES": {
-              "type": "noun",
-              "def": "a wet area of low, soft land",
-              "ex": "Many birds rest on the marshes in spring.",
-              "pl": "bagna, moczary"
-            },
-            "SHARES": {
-              "type": "verb",
-              "def": "uses or has something together with another person or thing",
-              "ex": "We share the big jug of water at lunch.",
-              "pl": "dzielić się"
-            },
-            "ASHES": {
-              "type": "noun",
-              "def": "the grey powder that is left after something has burned",
-              "ex": "The fire left grey ashes in the grate.",
-              "pl": "popiół"
-            },
-            "SMASH": {
-              "type": "verb",
-              "def": "to break something hard into many pieces",
-              "ex": "Be careful not to smash the cup.",
-              "pl": "rozbić, stłuc"
-            }
+            "MARSHES": { "type": "noun", "def": "a wet area of low, soft land", "ex": "Many birds rest on the marshes in spring.", "pl": "bagna, moczary" },
+            "SHARES": { "type": "verb", "def": "uses or has something together with another person or thing", "ex": "We share the big jug of water at lunch.", "pl": "dzielić się" },
+            "ASHES": { "type": "noun", "def": "the gray powder that is left after something has burned", "ex": "The fire left gray ashes in the grate.", "pl": "popiół" },
+            "SMASH": { "type": "verb", "def": "to break something hard into many pieces", "ex": "Be careful not to smash the cup.", "pl": "rozbić, stłuc" }
           },
-          "bonus": {
-            "word": "HARM",
-            "line": "The thief did no harm to the pavilion itself.",
-            "type": "noun",
-            "def": "damage, or something that hurts a person or thing",
-            "ex": "The rain did no harm to the flowers.",
-            "pl": "krzywda, szkoda"
-          },
+          "bonus": { "word": "HARM", "line": "“A cup of it can't do you any harm,” Rowena told me in the first week, and I had said no, because I drink cola.", "type": "noun", "def": "damage, or something that hurts a person or thing", "ex": "The rain did no harm to the flowers.", "pl": "krzywda, szkoda" },
           "extras": {
-            "ARE": {
-              "def": "The form of 'be' used with you, we and they.",
-              "pl": "jesteś, jesteśmy, są"
-            },
-            "ARM": {
-              "def": "The part of the body between your shoulder and your hand.",
-              "pl": "ręka (ramię)"
-            },
-            "EAR": {
-              "def": "The part of the body you hear with.",
-              "pl": "ucho"
-            },
-            "ERA": {
-              "def": "A long period of time in history.",
-              "pl": "epoka, era"
-            },
-            "HAM": {
-              "def": "meat from the back leg of a pig, often smoked",
-              "pl": "szynka"
-            },
-            "HER": {
-              "def": "Belonging to a woman or girl; the woman we talked about.",
-              "pl": "jej; ją, jej"
-            },
-            "SEA": {
-              "def": "The large area of salt water.",
-              "pl": "morze"
-            },
-            "SHE": {
-              "def": "The woman or girl we talked about.",
-              "pl": "ona"
-            },
-            "HARE": {
-              "def": "An animal like a large rabbit, with long ears and long back legs.",
-              "pl": "zając"
-            },
-            "HEAR": {
-              "def": "To notice sounds with your ears.",
-              "pl": "słyszeć"
-            },
-            "MARE": {
-              "def": "A female horse.",
-              "pl": "klacz"
-            },
-            "MASS": {
-              "def": "a large amount of something",
-              "pl": "masa"
-            },
-            "MESS": {
-              "def": "a dirty or untidy state",
-              "pl": "bałagan"
-            },
-            "RASH": {
-              "def": "red spots or patches on the skin, often itchy",
-              "pl": "wysypka"
-            },
-            "SAME": {
-              "def": "Not different.",
-              "pl": "ten sam, taki sam"
-            },
-            "SEAM": {
-              "def": "the line where two pieces of cloth or paper are joined",
-              "pl": "szew"
-            },
-            "SHAME": {
-              "def": "a bad feeling you have when you are embarrassed or think you did something wrong",
-              "pl": "wstyd"
-            }
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAM": { "def": "meat from the back leg of a pig, often smoked", "pl": "szynka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "HARE": { "def": "An animal like a large rabbit, with long ears and long back legs.", "pl": "zając" },
+            "HEAR": { "def": "To notice sounds with your ears.", "pl": "słyszeć" },
+            "MARE": { "def": "A female horse.", "pl": "klacz" },
+            "MASS": { "def": "a large amount of something", "pl": "masa" },
+            "MESS": { "def": "a dirty or untidy state", "pl": "bałagan" },
+            "RASH": { "def": "red spots or patches on the skin, often itchy", "pl": "wysypka" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" },
+            "SEAM": { "def": "the line where two pieces of cloth or paper are joined", "pl": "szew" },
+            "SHAME": { "def": "a bad feeling you have when you are embarrassed or think you did something wrong", "pl": "wstyd" }
           }
         },
         {
           "wheel": "TERDSAT",
-          "text": "I spoke to Jakub Szymanski at the hostel by the station. He {STARTED} work at Marsh Farm in the spring, and he often works in his friend's {STEAD}, a farm home with its barns. He had {TASTED} Rowena's lemon cake, and she gave him a sweet {TREAT} to take home. The key book shows he signed in at six o'clock on Tuesday evening. The front bell rings loudly if the door opens, so he never left.",
+          "text": "The game {STARTED} to make sense to me at about four, and then it stopped again. The captain told me about the day in June when he first {TASTED} it. “It was a hot day,” he said. “I took one sip, and I thought of my grandfather. I don't know why.” As a {TREAT} I got the last of it, half a cup, a week old, from a bottle that he keeps next to his bed. I didn't want to hurt him. I gave it to a plant, in my {STEAD}. The plant has grown an inch.",
           "words": {
-            "STARTED": {
-              "type": "verb",
-              "def": "began to do something",
-              "ex": "The film started at eight o'clock.",
-              "pl": "zaczął, zaczęła"
-            },
-            "TASTED": {
-              "type": "verb",
-              "def": "put a small amount of food in your mouth to find out its flavour",
-              "ex": "I tasted the soup and then added some salt.",
-              "pl": "spróbował, spróbowała"
-            },
-            "STEAD": {
-              "type": "noun",
-              "def": "the place of someone else, used in the phrase in someone's stead",
-              "ex": "She went to the meeting in her boss's stead.",
-              "pl": "w czyimś zastępstwie, zamiast kogoś"
-            },
-            "TREAT": {
-              "type": "noun",
-              "def": "something nice that you give or get as a gift",
-              "ex": "After school we had a treat of ice cream.",
-              "pl": "przysmak, przyjemność"
-            }
+            "STARTED": { "type": "verb", "def": "began to do something", "ex": "The film started at eight o'clock.", "pl": "zaczął, zaczęła" },
+            "TASTED": { "type": "verb", "def": "put a small amount of food in your mouth to find out its flavor", "ex": "I tasted the soup and then added some salt.", "pl": "spróbował, spróbowała" },
+            "STEAD": { "type": "noun", "def": "the place of someone else, used in the phrase in someone's stead", "ex": "She went to the meeting in her boss's stead.", "pl": "w czyimś zastępstwie, zamiast kogoś" },
+            "TREAT": { "type": "noun", "def": "something nice that you give or get as a gift", "ex": "After school we had a treat of ice cream.", "pl": "przysmak, przyjemność" }
           },
-          "bonus": {
-            "word": "DARE",
-            "line": "The hostel manager said Jakub did not dare to go out after dark.",
-            "type": "verb",
-            "def": "be brave enough to do something",
-            "ex": "I did not dare to ask him for the money.",
-            "pl": "odważyć się, ośmielić się"
-          },
+          "bonus": { "word": "DARE", "line": "I wouldn't dare to tell him that there was something at the bottom of the bottle, gray and fine.", "type": "verb", "def": "be brave enough to do something", "ex": "I did not dare to ask him for the money.", "pl": "odważyć się, ośmielić się" },
           "extras": {
-            "ARE": {
-              "def": "The form of 'be' used with you, we and they.",
-              "pl": "jesteś, jesteśmy, są"
-            },
-            "ART": {
-              "def": "Painting, drawing and other creative work.",
-              "pl": "sztuka"
-            },
-            "EAR": {
-              "def": "The part of the body you hear with.",
-              "pl": "ucho"
-            },
-            "EAT": {
-              "def": "To take food into your mouth.",
-              "pl": "jeść"
-            },
-            "ERA": {
-              "def": "A long period of time in history.",
-              "pl": "epoka, era"
-            },
-            "RAT": {
-              "def": "A small animal like a large mouse.",
-              "pl": "szczur"
-            },
-            "RED": {
-              "def": "The colour of blood.",
-              "pl": "czerwony"
-            },
-            "SAD": {
-              "def": "Unhappy.",
-              "pl": "smutny"
-            },
-            "SAT": {
-              "def": "Past tense of sit.",
-              "pl": "siedział, usiadł"
-            },
-            "SEA": {
-              "def": "The large area of salt water.",
-              "pl": "morze"
-            },
-            "SET": {
-              "def": "To put something in a place.",
-              "pl": "położyć, ustawić"
-            },
-            "TEA": {
-              "def": "A hot drink made from leaves.",
-              "pl": "herbata"
-            },
-            "DART": {
-              "def": "to move quickly and suddenly",
-              "pl": "przemknąć, śmignąć"
-            },
-            "DATE": {
-              "def": "The day, month and year of something.",
-              "pl": "data"
-            },
-            "DEAR": {
-              "def": "Loved by someone; also used at the start of a letter.",
-              "pl": "drogi, kochany"
-            },
-            "EAST": {
-              "def": "The direction where the sun comes up.",
-              "pl": "wschód"
-            },
-            "RATE": {
-              "def": "How fast or how often something happens; a price.",
-              "pl": "tempo; stawka"
-            },
-            "READ": {
-              "def": "To look at words and understand them.",
-              "pl": "czytać"
-            },
-            "REST": {
-              "def": "To relax; the time you relax.",
-              "pl": "odpoczywać; odpoczynek"
-            },
-            "SEAT": {
-              "def": "Something you sit on.",
-              "pl": "siedzenie, miejsce"
-            }
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "DART": { "def": "to move quickly and suddenly", "pl": "przemknąć, śmignąć" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "RATE": { "def": "How fast or how often something happens; a price.", "pl": "tempo; stawka" },
+            "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" }
           }
         },
         {
           "wheel": "DPCETIR",
-          "text": "I found Lionel Gantry rolling the pitch, the flat strip of grass in the middle of the field, until dusk, and he spoke with great {PRIDE} about the grass. He told me he went home and slept early, and I had no reason to doubt him. Prudence was busy as ever, trying to {DIRECT}, show the way to and give orders about, the fair stalls from the pavilion steps. Mr Dobbs {TRIED} the pavilion door again, but I could not {PREDICT} who had taken the urn.",
+          "text": "Nobody can {PREDICT} the weather here, or the end of a game. My job is to {DIRECT} the players with my arms, and I use the signs from baseball. They think it's a new school. I {TRIED} to talk to Lionel again. He was on his knees with a pair of scissors, and he was cutting the grass by hand. It's his {PRIDE}. “The founder loved this grass,” he said. Then his lip began to shake. “He was going to lie on it,” he said, “for all time.” “He still will,” I told him. He made a sound like a small dog.",
           "words": {
-            "PREDICT": {
-              "type": "verb",
-              "def": "say what will happen before it happens",
-              "ex": "No one can predict the weather perfectly.",
-              "pl": "przewidzieć"
-            },
-            "DIRECT": {
-              "type": "verb",
-              "def": "tell people where to go or what to do",
-              "ex": "The teacher will direct us to the hall.",
-              "pl": "kierować, pokierować"
-            },
-            "TRIED": {
-              "type": "verb",
-              "def": "made an effort to do something, or tested whether something works",
-              "ex": "She tried the handle, but the door was locked.",
-              "pl": "próbował, próbowała"
-            },
-            "PRIDE": {
-              "type": "noun",
-              "def": "a good feeling about something you have done or own",
-              "ex": "He takes great pride in his garden.",
-              "pl": "duma"
-            }
+            "PREDICT": { "type": "verb", "def": "say what will happen before it happens", "ex": "No one can predict the weather perfectly.", "pl": "przewidzieć" },
+            "DIRECT": { "type": "verb", "def": "tell people where to go or what to do", "ex": "The teacher will direct us to the hall.", "pl": "kierować, pokierować" },
+            "TRIED": { "type": "verb", "def": "made an effort to do something, or tested whether something works", "ex": "She tried the handle, but the door was locked.", "pl": "próbował, próbowała" },
+            "PRIDE": { "type": "noun", "def": "a good feeling about something you have done or own", "ex": "He takes great pride in his garden.", "pl": "duma" }
           },
-          "bonus": {
-            "word": "CIDER",
-            "line": "The Swan Hotel sold cider to the visiting team that week.",
-            "type": "noun",
-            "def": "a drink made from apples",
-            "ex": "We drank cold cider in the garden.",
-            "pl": "cydr"
-          },
+          "bonus": { "word": "CIDER", "line": "In the evening he drank three glasses of cider, but when somebody offered him a tea, he ran.", "type": "noun", "def": "a drink made from apples", "ex": "We drank cold cider in the garden.", "pl": "cydr" },
           "extras": {
-            "DIE": {
-              "def": "To stop living.",
-              "pl": "umrzeć"
-            },
-            "DIP": {
-              "def": "to put something briefly into a liquid",
-              "pl": "zanurzać, maczać"
-            },
-            "ICE": {
-              "def": "frozen water, cold and hard",
-              "pl": "lód"
-            },
-            "PET": {
-              "def": "an animal kept at home for company",
-              "pl": "zwierzątko domowe"
-            },
-            "PIE": {
-              "def": "Baked food with a pastry crust.",
-              "pl": "placek, tarta"
-            },
-            "PIT": {
-              "def": "a deep hole in the ground",
-              "pl": "dół, jama"
-            },
-            "RED": {
-              "def": "The colour of blood.",
-              "pl": "czerwony"
-            },
-            "RIP": {
-              "def": "To tear something quickly.",
-              "pl": "rozerwać, rozedrzeć"
-            },
-            "TIE": {
-              "def": "A strip of cloth worn round the neck; to fasten with a knot.",
-              "pl": "krawat; wiązać"
-            },
-            "TIP": {
-              "def": "a helpful hint, or the pointed end of something",
-              "pl": "wskazówka, koniuszek"
-            },
-            "DICE": {
-              "def": "small cubes with numbers, used in games",
-              "pl": "kostki do gry"
-            },
-            "DIET": {
-              "def": "the food a person usually eats",
-              "pl": "dieta, sposób odżywiania"
-            },
-            "DIRT": {
-              "def": "loose earth or soil on the ground",
-              "pl": "ziemia, brud"
-            },
-            "DRIP": {
-              "def": "A small drop of liquid that falls slowly.",
-              "pl": "kropla, kapka"
-            },
-            "PIER": {
-              "def": "A wooden platform that reaches out over water.",
-              "pl": "pomost, molo"
-            },
-            "RICE": {
-              "def": "small white grains that people eat",
-              "pl": "ryż"
-            },
-            "RIDE": {
-              "def": "To sit on a horse or bike and travel.",
-              "pl": "jechać (konno, rowerem)"
-            },
-            "RIPE": {
-              "def": "Ready to be picked and eaten.",
-              "pl": "dojrzały"
-            },
-            "TIDE": {
-              "def": "the rise and fall of the sea",
-              "pl": "przypływ, odpływ"
-            }
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "DIP": { "def": "to put something briefly into a liquid", "pl": "zanurzać, maczać" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIT": { "def": "a deep hole in the ground", "pl": "dół, jama" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TIP": { "def": "a helpful hint, or the pointed end of something", "pl": "wskazówka, koniuszek" },
+            "DICE": { "def": "small cubes with numbers, used in games", "pl": "kostki do gry" },
+            "DIET": { "def": "the food a person usually eats", "pl": "dieta, sposób odżywiania" },
+            "DIRT": { "def": "loose earth or soil on the ground", "pl": "ziemia, brud" },
+            "DRIP": { "def": "A small drop of liquid that falls slowly.", "pl": "kropla, kapka" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "RICE": { "def": "small white grains that people eat", "pl": "ryż" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "TIDE": { "def": "the rise and fall of the sea", "pl": "przypływ, odpływ" }
           }
         }
       ]
     },
     {
-      "intro": "It is Saturday, and the whole village seems to breathe more slowly today. You sit at the score table with the logbook open on your knees, and you listen to the birds in the hedge. Across town, the visiting team from Barrowfield is settling in at the Swan Hotel, and the final is only one day away. Mr Dobbs has asked you to look at the notes once more, slowly and without fuss. Nothing needs to be rushed. The tea hut smells faintly of cloth and warm milk, and the little sloth on its shelf is still. You take a sip of cool water and let your shoulders drop. The notes will keep until morning, and so will you.",
-      "cliffhanger": "A soft clink of metal comes from the roller shed, and its door is not quite shut.",
-      "plate": {"title":"The shed and the lane","text":"A dirt lane runs from the tea hut to a wooden shed on the right. The shed has a steep roof and a closed door. A heavy garden roller rests on the grass beside the lane. Two benches wait near the pavilion, and small birds fly above the trees. Everything is still and peaceful."},
+      "intro": "It is the fourth evening. Tonight you had a beer with Lionel, who takes care of the grass. He is a big, shy man of seventy, and he hasn't eaten for two days. You asked if he was sick. “Have you ever made a mistake?” he said. “A big one? One that you can't put back?” You told him about the World Series of 1998, when you were looking at a bird. He nodded for a long time. “Did anybody drink it?” he asked. You said that you didn't understand the question. He paid for your beer and went home, slowly, over the wet field. He was carrying his hat in his hands.",
+      "cliffhanger": "In the shed there's a high shelf with a brass sign: “SIR ARCHIBALD QUENBY, 1851-1926. REST IN PEACE.” The urn on it is copper, too. When I touched it, it made a sound like spoons.",
+      "plate": {"title":"The shed","text":"A small dirt road goes from the tea hut to a wooden shed on the right. Its door is closed. A heavy roller for the grass is lying next to it, and birds are flying over the trees. There's a lamp in there at night, somebody told you, and the sound of a brush. Scrub, scrub, scrub. And sometimes a man's voice says sorry."},
       "pages": [
         {
           "wheel": "LBAESID",
-          "text": "The little brass dragon had come off the urn lid, and I found it lying in the shed lane. Nobody had to {DISABLE}, break so it does not work, the lock, because the shed door was already open. The {LADIES}, the women, who run the fair stalls knew nothing about this. A {BLADE} of grass was stuck to a wheel track, where something heavy had begun to {SLIDE} in the wet mud.",
+          "text": "The {LADIES} of the committee were cutting sandwiches into very small triangles. Prudence wanted to {DISABLE} the old water pipe, so that they'd have to use her machine. I saw an old man {SLIDE} down the hill on a tray, 97 years old and laughing. A {BLADE} of grass was stuck to his nose. “I feel like I'm fifty!” he shouted. “I feel like I'm the founder!” Lionel was standing next to me. He had been white all week, and now he was a bit green.",
           "words": {
-            "DISABLE": {
-              "type": "verb",
-              "def": "to make something stop working",
-              "ex": "You can disable the alarm by pressing this switch.",
-              "pl": "wyłączyć, unieruchomić"
-            },
-            "LADIES": {
-              "type": "noun",
-              "def": "a polite word for women",
-              "ex": "The ladies at the church made cakes for the sale.",
-              "pl": "panie, damy"
-            },
-            "BLADE": {
-              "type": "noun",
-              "def": "a thin, flat leaf of grass",
-              "ex": "A blade of grass caught in the gate.",
-              "pl": "źdźbło (trawy), ostrze"
-            },
-            "SLIDE": {
-              "type": "verb",
-              "def": "to move smoothly over a surface",
-              "ex": "The children like to slide down the wet hill.",
-              "pl": "ślizgać się, zsuwać się"
-            }
+            "DISABLE": { "type": "verb", "def": "to make something stop working", "ex": "You can disable the alarm by pressing this switch.", "pl": "wyłączyć, unieruchomić" },
+            "LADIES": { "type": "noun", "def": "a polite word for women", "ex": "The ladies at the church made cakes for the sale.", "pl": "panie, damy" },
+            "BLADE": { "type": "noun", "def": "a thin, flat leaf of grass", "ex": "A blade of grass caught in the gate.", "pl": "źdźbło (trawy), ostrze" },
+            "SLIDE": { "type": "verb", "def": "to move smoothly over a surface", "ex": "The children like to slide down the wet hill.", "pl": "ślizgać się, zsuwać się" }
           },
-          "bonus": {
-            "word": "SAID",
-            "line": "Mr Dobbs said the dragon always sat on the lid.",
-            "type": "verb",
-            "def": "past tense of say",
-            "ex": "She said that the tea was ready.",
-            "pl": "powiedział, powiedziała"
-          },
+          "bonus": { "word": "SAID", "line": "“He was a strong man with a lot of taste,” said the speech for Saturday, and Lionel had to go outside.", "type": "verb", "def": "past tense of say", "ex": "She said that the tea was ready.", "pl": "powiedział, powiedziała" },
           "extras": {
-            "AID": {
-              "def": "Help.",
-              "pl": "pomoc"
-            },
-            "BAD": {
-              "def": "not good; of low quality",
-              "pl": "zły, niedobry"
-            },
-            "BED": {
-              "def": "A piece of furniture you sleep on.",
-              "pl": "łóżko"
-            },
-            "BID": {
-              "def": "To offer money for something.",
-              "pl": "licytować, oferować"
-            },
-            "DIE": {
-              "def": "To stop living.",
-              "pl": "umrzeć"
-            },
-            "LAB": {
-              "def": "a room for scientific work or tests",
-              "pl": "laboratorium"
-            },
-            "LAD": {
-              "def": "a boy or young man",
-              "pl": "chłopak"
-            },
-            "LED": {
-              "def": "Past tense of lead.",
-              "pl": "prowadził"
-            },
-            "LID": {
-              "def": "The cover on a pot or box.",
-              "pl": "wieko, pokrywka"
-            },
-            "LIE": {
-              "def": "To say something that is not true.",
-              "pl": "kłamać; kłamstwo"
-            },
-            "SAD": {
-              "def": "Unhappy.",
-              "pl": "smutny"
-            },
-            "SEA": {
-              "def": "The large area of salt water.",
-              "pl": "morze"
-            },
-            "ABLE": {
-              "def": "Having the power or the chance to do something.",
-              "pl": "zdolny, w stanie"
-            },
-            "BALD": {
-              "def": "worn smooth, with no pattern left on the surface",
-              "pl": "łysy (o oponie), gładki"
-            },
-            "BASE": {
-              "def": "the bottom or main part of something",
-              "pl": "podstawa, baza"
-            },
-            "BEAD": {
-              "def": "a small round piece of glass, wood or plastic with a hole in it",
-              "pl": "koralik"
-            },
-            "DEAL": {
-              "def": "an agreement between people; to handle something",
-              "pl": "umowa; załatwiać"
-            },
-            "DIAL": {
-              "def": "the round part of a clock or phone that you turn or press",
-              "pl": "tarcza, pokrętło"
-            },
-            "IDEA": {
-              "def": "a thought or plan in your mind",
-              "pl": "pomysł, idea"
-            },
-            "IDLE": {
-              "def": "Not being used or not doing anything.",
-              "pl": "bezczynny, nieużywany"
-            }
+            "AID": { "def": "Help.", "pl": "pomoc" },
+            "BAD": { "def": "not good; of low quality", "pl": "zły, niedobry" },
+            "BED": { "def": "A piece of furniture you sleep on.", "pl": "łóżko" },
+            "BID": { "def": "To offer money for something.", "pl": "licytować, oferować" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "LAB": { "def": "a room for scientific work or tests", "pl": "laboratorium" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "ABLE": { "def": "Having the power or the chance to do something.", "pl": "zdolny, w stanie" },
+            "BALD": { "def": "worn smooth, with no pattern left on the surface", "pl": "łysy (o oponie), gładki" },
+            "BASE": { "def": "the bottom or main part of something", "pl": "podstawa, baza" },
+            "BEAD": { "def": "a small round piece of glass, wood or plastic with a hole in it", "pl": "koralik" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "DIAL": { "def": "the round part of a clock or phone that you turn or press", "pl": "tarcza, pokrętło" },
+            "IDEA": { "def": "a thought or plan in your mind", "pl": "pomysł, idea" },
+            "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" }
           }
         },
         {
           "wheel": "TIEANDR",
-          "text": "Prudence's own hired urn had arrived on Tuesday afternoon, and it stood in her garage. Her helpers had been {TRAINED} to pour tea from it. Big urns were the {TREND} at fairs that year, she told me. It {RAINED} until about midnight on Tuesday night, so the prints in the lane were made later, after the rain. Her small, neat shoes did not match the heavy {TREAD} in the mud.",
+          "text": "It {RAINED} on Tuesday until ten, so the thief came later. The {TREAD} of his boots was as clear as a stamp: size thirteen, and there was grass in it. I've {TRAINED} my eyes for thirty years to see where a ball lands. These went from the hut to the shed and never came out again. The milk lady drives by at three in the morning. “There was a lamp on,” she said. “He was washing something in the big sink. He was singing a church song.” It's a new {TREND} with older men, she thinks.",
           "words": {
-            "TRAINED": {
-              "type": "verb",
-              "def": "taught a skill so you can do a job well",
-              "ex": "The dog was trained to sit and wait.",
-              "pl": "wyszkolony, przeszkolony"
-            },
-            "RAINED": {
-              "type": "verb",
-              "def": "when water falls from the sky as rain",
-              "ex": "It rained all afternoon, so we stayed inside.",
-              "pl": "padało"
-            },
-            "TREND": {
-              "type": "noun",
-              "def": "something that many people do or like now",
-              "ex": "Short hair is the trend this summer.",
-              "pl": "moda, trend"
-            },
-            "TREAD": {
-              "type": "noun",
-              "def": "the pattern on the bottom of a shoe or tyre",
-              "ex": "The tread on my boots stopped me slipping on the ice.",
-              "pl": "bieżnik, odcisk podeszwy"
-            }
+            "TRAINED": { "type": "verb", "def": "taught a skill so you can do a job well", "ex": "The dog was trained to sit and wait.", "pl": "wyszkolony, przeszkolony" },
+            "RAINED": { "type": "verb", "def": "when water falls from the sky as rain", "ex": "It rained all afternoon, so we stayed inside.", "pl": "padało" },
+            "TREND": { "type": "noun", "def": "something that many people do or like now", "ex": "Short hair is the trend this summer.", "pl": "moda, trend" },
+            "TREAD": { "type": "noun", "def": "the pattern on the bottom of a shoe or tire", "ex": "The tread on my boots stopped me slipping on the ice.", "pl": "bieżnik, odcisk podeszwy" }
           },
-          "bonus": {
-            "word": "IDEA",
-            "line": "Borrowing our urn was only an idea, she admitted.",
-            "type": "noun",
-            "def": "a thought or plan you make in your mind",
-            "ex": "That is a good idea for the party.",
-            "pl": "pomysł, myśl"
-          },
+          "bonus": { "word": "IDEA", "line": "I had an idea then, but it was so terrible that I ate a sandwich and tried to think of something else.", "type": "noun", "def": "a thought or plan you make in your mind", "ex": "That is a good idea for the party.", "pl": "pomysł, myśl" },
           "extras": {
-            "AID": {
-              "def": "Help.",
-              "pl": "pomoc"
-            },
-            "AIR": {
-              "def": "What we breathe.",
-              "pl": "powietrze"
-            },
-            "ANT": {
-              "def": "A very small insect that lives in groups.",
-              "pl": "mrówka"
-            },
-            "ARE": {
-              "def": "The form of 'be' used with you, we and they.",
-              "pl": "jesteś, jesteśmy, są"
-            },
-            "ART": {
-              "def": "Painting, drawing and other creative work.",
-              "pl": "sztuka"
-            },
-            "DEN": {
-              "def": "The home of a wild animal.",
-              "pl": "legowisko, nora"
-            },
-            "DIE": {
-              "def": "To stop living.",
-              "pl": "umrzeć"
-            },
-            "EAR": {
-              "def": "The part of the body you hear with.",
-              "pl": "ucho"
-            },
-            "EAT": {
-              "def": "To take food into your mouth.",
-              "pl": "jeść"
-            },
-            "END": {
-              "def": "The last part of something.",
-              "pl": "koniec"
-            },
-            "ERA": {
-              "def": "A long period of time in history.",
-              "pl": "epoka, era"
-            },
-            "NET": {
-              "def": "A cloth of crossed strings with holes, for catching fish.",
-              "pl": "sieć"
-            },
-            "RAN": {
-              "def": "Past tense of run.",
-              "pl": "biegł, pobiegł"
-            },
-            "RAT": {
-              "def": "A small animal like a large mouse.",
-              "pl": "szczur"
-            },
-            "RED": {
-              "def": "The colour of blood.",
-              "pl": "czerwony"
-            },
-            "TEA": {
-              "def": "A hot drink made from leaves.",
-              "pl": "herbata"
-            },
-            "TEN": {
-              "def": "The number 10.",
-              "pl": "dziesięć"
-            },
-            "DARE": {
-              "def": "To be brave enough to do something.",
-              "pl": "odważyć się"
-            },
-            "DART": {
-              "def": "to move quickly and suddenly",
-              "pl": "przemknąć, śmignąć"
-            },
-            "DATE": {
-              "def": "The day, month and year of something.",
-              "pl": "data"
-            }
+            "AID": { "def": "Help.", "pl": "pomoc" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DART": { "def": "to move quickly and suddenly", "pl": "przemknąć, śmignąć" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" }
           }
         },
         {
           "wheel": "ECHTATR",
-          "text": "The milk lady stopped for a long {CHATTER} with me at the gate. She had seen a lamp in the window of the groundsman's shed at three in the morning, when she was walking her dog. There was no {THREAT}, no danger, of rain for the final, she said. A wide {TRACT} of grass lay behind the shed, near the marsh. When I asked Lionel Gantry about the lamp, he did not {REACT} at all.",
+          "text": "The {CHATTER} in the pavilion stopped when I came in. The other team is from Boston, and they are a real {THREAT}, because they have read the rules. The founder once owned the whole {TRACT} of land, from here to the sea, and he had three wives and a very big mustache. There's a painting of him. He looks as if he wants to say something. “How would you {REACT},” Lionel asked me quietly, “if you ate somebody by accident?” I laughed. He didn't.",
           "words": {
-            "CHATTER": {
-              "type": "noun",
-              "def": "friendly talk about small things",
-              "ex": "The chatter in the café was pleasant.",
-              "pl": "gadanina, pogaduszki"
-            },
-            "THREAT": {
-              "type": "noun",
-              "def": "a sign that something bad may happen",
-              "ex": "The dark clouds were a threat of rain.",
-              "pl": "zagrożenie, groźba"
-            },
-            "TRACT": {
-              "type": "noun",
-              "def": "a large area of land",
-              "ex": "A tract of forest covers the side of the hill.",
-              "pl": "obszar, rozległy teren"
-            },
-            "REACT": {
-              "type": "verb",
-              "def": "to do or say something as an answer to what happened",
-              "ex": "How did she react to the bad news?",
-              "pl": "zareagować, reagować"
-            }
+            "CHATTER": { "type": "noun", "def": "friendly talk about small things", "ex": "The chatter in the café was pleasant.", "pl": "gadanina, pogaduszki" },
+            "THREAT": { "type": "noun", "def": "a sign that something bad may happen", "ex": "The dark clouds were a threat of rain.", "pl": "zagrożenie, groźba" },
+            "TRACT": { "type": "noun", "def": "a large area of land", "ex": "A tract of forest covers the side of the hill.", "pl": "obszar, rozległy teren" },
+            "REACT": { "type": "verb", "def": "to do or say something as an answer to what happened", "ex": "How did she react to the bad news?", "pl": "zareagować, reagować" }
           },
-          "bonus": {
-            "word": "HEART",
-            "line": "The milk lady had a kind heart, and she told me her news before anyone else.",
-            "type": "noun",
-            "def": "The part of your body in your chest that sends blood round; also the place of feelings.",
-            "ex": "She has a kind heart.",
-            "pl": "serce"
-          },
+          "bonus": { "word": "HEART", "line": "“He had a good heart,” people say about the founder, and I hope that's true, because everybody here should know.", "type": "noun", "def": "The part of your body in your chest that sends blood round; also the place of feelings.", "ex": "She has a kind heart.", "pl": "serce" },
           "extras": {
-            "ACE": {
-              "def": "a playing card with one spot; a very good player",
-              "pl": "as"
-            },
-            "ACT": {
-              "def": "To do something; a thing that someone does.",
-              "pl": "działać; czyn"
-            },
-            "ARE": {
-              "def": "The form of 'be' used with you, we and they.",
-              "pl": "jesteś, jesteśmy, są"
-            },
-            "ART": {
-              "def": "Painting, drawing and other creative work.",
-              "pl": "sztuka"
-            },
-            "CAR": {
-              "def": "A road vehicle with four wheels.",
-              "pl": "samochód"
-            },
-            "CAT": {
-              "def": "A small furry pet animal.",
-              "pl": "kot"
-            },
-            "EAR": {
-              "def": "The part of the body you hear with.",
-              "pl": "ucho"
-            },
-            "EAT": {
-              "def": "To take food into your mouth.",
-              "pl": "jeść"
-            },
-            "ERA": {
-              "def": "A long period of time in history.",
-              "pl": "epoka, era"
-            },
-            "HAT": {
-              "def": "Something you wear on your head.",
-              "pl": "kapelusz, czapka"
-            },
-            "HER": {
-              "def": "Belonging to a woman or girl; the woman we talked about.",
-              "pl": "jej; ją, jej"
-            },
-            "RAT": {
-              "def": "A small animal like a large mouse.",
-              "pl": "szczur"
-            },
-            "TEA": {
-              "def": "A hot drink made from leaves.",
-              "pl": "herbata"
-            },
-            "THE": {
-              "def": "A word used before a noun that is known.",
-              "pl": "rodzajnik określony (w polskim brak odpowiednika)"
-            },
-            "ACHE": {
-              "def": "a continuous pain in part of the body",
-              "pl": "ból"
-            },
-            "ACRE": {
-              "def": "a unit of land area, about 0.4 hectares",
-              "pl": "akr"
-            },
-            "ARCH": {
-              "def": "A curved shape over a door or a gate.",
-              "pl": "łuk, sklepienie"
-            },
-            "CARE": {
-              "def": "to feel concern about someone; looking after someone",
-              "pl": "troska, troszczyć się"
-            },
-            "CART": {
-              "def": "a simple open vehicle with two wheels, pulled or pushed by hand",
-              "pl": "wózek, taczka, fura"
-            },
-            "EACH": {
-              "def": "every one of a group, taken one by one",
-              "pl": "każdy"
-            }
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "ACHE": { "def": "a continuous pain in part of the body", "pl": "ból" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
+            "CART": { "def": "a simple open vehicle with two wheels, pulled or pushed by hand", "pl": "wózek, taczka, fura" },
+            "EACH": { "def": "every one of a group, taken one by one", "pl": "każdy" }
           }
         }
       ]
     },
     {
-      "intro": "It is Sunday morning, and Quenby Green is still in its early quiet. The sky is pale grey, and the grass is wet with dew. You pull on your coat and walk down the shed lane, where the damp smell of the marshes drifts over the path. Today is the day of the final, and the copper urn must be back on its shelf before the first ball. You feel calm, but a little tired after the long week. The answer is close now. You can feel it under your feet, like the soft turf. Take a deep breath, and walk slowly. The shed is just ahead, and its window glows softly.",
-      "cliffhanger": "The urn stands on the high shelf again, and it shines like a new coin.",
-      "plate": {"title":"The marsh and the lamp","text":"A pale marsh spreads on the left, wet and soft. A thin barrow track leads from it towards the shed, with small marks pressed into the mud. A warm lamp now glows in the shed window. In the tea hut, a copper urn stands on the counter again, shining like a new coin."},
+      "intro": "It is Friday night, and tomorrow is the final. The urn is back! It was standing in the tea hut this morning, and it shines like a new coin. The tap doesn't drip anymore. Rowena kissed it. At noon there was tea again, and 40 people ran across the field. Then it became very quiet. They looked into their cups. “It's fine,” said the captain. “It's just... tea.” “Something's missing,” said an old lady, and she had tears in her eyes. You looked around for Lionel. He was standing behind a tree with his hands together. You're only a baseball umpire. But you know the face of a man who has just seen a ball fly through a church window.",
+      "cliffhanger": "I climbed up to the high shelf in the shed and lifted the lid. The founder of the club was eleven teaspoons and a bill from 1974.",
+      "plate": {"title":"A new shine","text":"A narrow track from a wheelbarrow goes through the mud to the shed, where a warm lamp is on. In the tea hut the copper urn is standing on its table again. It has never been so clean. Somebody has washed it many times, inside and out, with soap, with tears and with a toothbrush. Tomorrow there will be a band."},
       "pages": [
         {
           "wheel": "UEMBRLS",
-          "text": "I walked down the shed lane at dawn, while the village was still in {SLUMBER}. The low {RUMBLE} of the roller was the only sound on the green. The smell of tea from the hut {LURES}, draws, me on towards the shed. Lionel's old {MULES}, soft slippers with no backs at the heel, stood by the door, and the lamp in the window was still warm.",
+          "text": "In the night the town lay in deep {SLUMBER}, and I walked over the field in my socks. A light always {LURES} me, like a moth. From the shed came the {RUMBLE} of an old washing machine, and I waited behind the roller. Then the door opened. Somebody very large came out in a pair of pink {MULES}, the kind that ladies wear in the bathroom. He had left his boots inside, so that he'd be quiet. He was carrying a toothbrush and a flower. He put the flower on the grass and stood there.",
           "words": {
-            "SLUMBER": {
-              "type": "noun",
-              "def": "a deep sleep, a very quiet time when people are asleep",
-              "ex": "The old dog lay in a deep slumber by the fire.",
-              "pl": "głęboki sen, drzemka"
-            },
-            "RUMBLE": {
-              "type": "noun",
-              "def": "a deep, low sound that goes on for a time",
-              "ex": "We heard the rumble of thunder far away.",
-              "pl": "dudnienie, grzmot"
-            },
-            "LURES": {
-              "type": "verb",
-              "def": "to make someone want to come closer or go somewhere",
-              "ex": "The smell of bread lured the children into the kitchen.",
-              "pl": "wabić, zwabiać"
-            },
-            "MULES": {
-              "type": "noun",
-              "def": "soft slippers with no back, worn indoors",
-              "ex": "She put on her warm mules before breakfast.",
-              "pl": "pantofle bez pięty, kapcie"
-            }
+            "SLUMBER": { "type": "noun", "def": "a deep sleep, a very quiet time when people are asleep", "ex": "The old dog lay in a deep slumber by the fire.", "pl": "głęboki sen, drzemka" },
+            "RUMBLE": { "type": "noun", "def": "a deep, low sound that goes on for a time", "ex": "We heard the rumble of thunder far away.", "pl": "dudnienie, grzmot" },
+            "LURES": { "type": "verb", "def": "to make someone want to come closer or go somewhere", "ex": "The smell of bread lured the children into the kitchen.", "pl": "wabić, zwabiać" },
+            "MULES": { "type": "noun", "def": "soft slippers with no back, worn indoors", "ex": "She put on her warm mules before breakfast.", "pl": "pantofle bez pięty, kapcie" }
           },
-          "bonus": {
-            "word": "SURE",
-            "line": "I was sure now.",
-            "type": "adjective",
-            "def": "certain, not doubting",
-            "ex": "I am sure the bus will come soon.",
-            "pl": "pewny, pewien"
-          },
+          "bonus": { "word": "SURE", "line": "I wasn't sure what I had seen, but I took off my cap.", "type": "adjective", "def": "certain, not doubting", "ex": "I am sure the bus will come soon.", "pl": "pewny, pewien" },
           "extras": {
-            "BUS": {
-              "def": "a large vehicle that carries many passengers on roads",
-              "pl": "autobus"
-            },
-            "RUB": {
-              "def": "to move your hand over something with pressure",
-              "pl": "trzeć, pocierać"
-            },
-            "SUM": {
-              "def": "the total you get when numbers are added together",
-              "pl": "suma"
-            },
-            "USE": {
-              "def": "to employ something for a purpose; the way something is used",
-              "pl": "używać; użycie"
-            },
-            "BLUE": {
-              "def": "the colour of the sky or the sea",
-              "pl": "niebieski"
-            },
-            "RULE": {
-              "def": "Something that says what you must or must not do.",
-              "pl": "zasada, reguła"
-            },
-            "USER": {
-              "def": "a person who uses something",
-              "pl": "użytkownik"
-            },
-            "LUMBER": {
-              "def": "to walk slowly and heavily; or old wood",
-              "pl": "ciężko iść; drewno"
-            }
+            "BUS": { "def": "a large vehicle that carries many passengers on roads", "pl": "autobus" },
+            "RUB": { "def": "to move your hand over something with pressure", "pl": "trzeć, pocierać" },
+            "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "BLUE": { "def": "the color of the sky or the sea", "pl": "niebieski" },
+            "RULE": { "def": "Something that says what you must or must not do.", "pl": "zasada, reguła" },
+            "USER": { "def": "a person who uses something", "pl": "użytkownik" },
+            "LUMBER": { "def": "to walk slowly and heavily; or old wood", "pl": "ciężko iść; drewno" }
           }
         },
         {
           "wheel": "GEIENSN",
-          "text": "Inside the shed, the urn stood polished on the bench, with a new tap washer fitted. Lionel was always good with {ENGINES}, and mending things ran in his {GENES}. The wasps had made a {SIEGE}, a long attack by a crowd all around the tea hut, last summer. Standing there, I understood everything, {SEEING} the urn shine on the bench.",
+          "text": "The {ENGINES} of the buses woke me at seven, and the whole team from Boston climbed out. The hut was under {SIEGE} by people with empty cups. They must have it in their {GENES}, this love of tea, I thought. Or it's the other way around now. I kept {SEEING} the powder, the spoons and the tap. In June somebody drilled a hole in a very old urn, to put a tap on it. The hole in the wall of the shed was drilled on the same day. The same man, the same tool, and a very good heart.",
           "words": {
-            "ENGINES": {
-              "type": "noun",
-              "def": "machines that make things move, like the motor in a car",
-              "ex": "The old tractor has a strong engine.",
-              "pl": "silnik"
-            },
-            "GENES": {
-              "type": "noun",
-              "def": "the parts inside you that you get from your parents",
-              "ex": "She has her grandfather's kind face, which runs in her genes.",
-              "pl": "geny"
-            },
-            "SIEGE": {
-              "type": "noun",
-              "def": "when many creatures or soldiers surround a place and stop anyone getting in or out",
-              "ex": "A siege of ants covered the jam jar on the table.",
-              "pl": "oblężenie"
-            },
-            "SEEING": {
-              "type": "verb",
-              "def": "looking at something with your eyes, noticing it",
-              "ex": "Seeing the sea for the first time made her smile.",
-              "pl": "widząc, patrząc na"
-            }
+            "ENGINES": { "type": "noun", "def": "machines that make things move, like the motor in a car", "ex": "The old tractor has a strong engine.", "pl": "silnik" },
+            "GENES": { "type": "noun", "def": "the parts inside you that you get from your parents", "ex": "She has her grandfather's kind face, which runs in her genes.", "pl": "geny" },
+            "SIEGE": { "type": "noun", "def": "when many creatures or soldiers surround a place and stop anyone getting in or out", "ex": "A siege of ants covered the jam jar on the table.", "pl": "oblężenie" },
+            "SEEING": { "type": "verb", "def": "looking at something with your eyes, noticing it", "ex": "Seeing the sea for the first time made her smile.", "pl": "widząc, patrząc na" }
           },
-          "bonus": {
-            "word": "SING",
-            "line": "Rowena used to sing when she poured the tea.",
-            "type": "verb",
-            "def": "to make music with your voice",
-            "ex": "The children sing a song at school every morning.",
-            "pl": "śpiewać"
-          },
+          "bonus": { "word": "SING", "line": "The choir will sing “He Is in All of Us” tomorrow, and I'm going to have to look at my shoes.", "type": "verb", "def": "to make music with your voice", "ex": "The children sing a song at school every morning.", "pl": "śpiewać" },
           "extras": {
-            "GIN": {
-              "def": "a strong clear alcoholic drink",
-              "pl": "dżin"
-            },
-            "INN": {
-              "def": "a small old hotel with a pub",
-              "pl": "gospoda, zajazd"
-            },
-            "NINE": {
-              "def": "the number 9",
-              "pl": "dziewięć"
-            },
-            "SIGN": {
-              "def": "A mark or signal that shows that something is there.",
-              "pl": "ślad, oznaka"
-            },
-            "GENIE": {
-              "def": "a magic spirit that gives wishes",
-              "pl": "dżin"
-            }
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "INN": { "def": "a small old hotel with a pub", "pl": "gospoda, zajazd" },
+            "NINE": { "def": "the number 9", "pl": "dziewięć" },
+            "SIGN": { "def": "A mark or signal that shows that something is there.", "pl": "ślad, oznaka" },
+            "GENIE": { "def": "a magic spirit that gives wishes", "pl": "dżin" }
           }
         },
         {
           "wheel": "RECOVNU",
-          "text": "Lionel carried the urn back to the hut, hidden under a thick grey {COVER}, a big cloth that hides things. Rowena stood still for a moment, then slowly began to {UNCOVER} it. There was not an {OUNCE} of anger in her face. She ran her fingers along the {CURVE} of the new tap, and she smiled. Lionel said quietly that he had fixed the tap to help her before the final, and that he had wanted to surprise her. Everyone laughed, and Mr Dobbs said the final would go ahead at three.",
+          "text": "Tomorrow at noon they will {UNCOVER} the founder in front of 300 people and a band. Lionel gave me the shed key without a word. There wasn't an {OUNCE} of anger in his face, only a request. I took the {COVER} off the urn on the high shelf, and I looked in, and then I put it back. I followed the {CURVE} of the road to the only store in town, and it was still open. “Do you have any loose tea?” I asked. “Something dark. I need about two pounds.”",
           "words": {
-            "UNCOVER": {
-              "type": "verb",
-              "def": "to take the cover off something so you can see it",
-              "ex": "Uncover the dish and let the steam out.",
-              "pl": "odkryć, odsłonić"
-            },
-            "OUNCE": {
-              "type": "noun",
-              "def": "a very small amount of something",
-              "ex": "He did not have an ounce of energy left after the walk.",
-              "pl": "uncja, ani krzty"
-            },
-            "COVER": {
-              "type": "noun",
-              "def": "something you put over a thing to protect it or hide it",
-              "ex": "The bed had a blue cover on it.",
-              "pl": "pokrowiec, przykrycie"
-            },
-            "CURVE": {
-              "type": "noun",
-              "def": "a line that bends smoothly, not straight",
-              "ex": "The road makes a gentle curve by the lake.",
-              "pl": "krzywizna, łuk"
-            }
+            "UNCOVER": { "type": "verb", "def": "to take the cover off something so you can see it", "ex": "Uncover the dish and let the steam out.", "pl": "odkryć, odsłonić" },
+            "OUNCE": { "type": "noun", "def": "a very small amount of something", "ex": "He did not have an ounce of energy left after the walk.", "pl": "uncja, ani krzty" },
+            "COVER": { "type": "noun", "def": "something you put over a thing to protect it or hide it", "ex": "The bed had a blue cover on it.", "pl": "pokrowiec, przykrycie" },
+            "CURVE": { "type": "noun", "def": "a line that bends smoothly, not straight", "ex": "The road makes a gentle curve by the lake.", "pl": "krzywizna, łuk" }
           },
-          "bonus": {
-            "word": "CONE",
-            "line": "Mr Dobbs bought a paper cone of sweets for the players.",
-            "type": "noun",
-            "def": "a shape that is round at the bottom and comes to a point at the top",
-            "ex": "She ate her ice cream from a cone.",
-            "pl": "stożek, rożek"
-          },
+          "bonus": { "word": "CONE", "line": "I also bought myself an ice cream cone, and I sat down on the grass, and I laughed until a policeman came.", "type": "noun", "def": "a shape that is round at the bottom and comes to a point at the top", "ex": "She ate her ice cream from a cone.", "pl": "stożek, rożek" },
           "extras": {
-            "NOR": {
-              "def": "And not (used after 'neither').",
-              "pl": "ani"
-            },
-            "ONE": {
-              "def": "The number 1.",
-              "pl": "jeden"
-            },
-            "OUR": {
-              "def": "belonging to us",
-              "pl": "nasz"
-            },
-            "RUN": {
-              "def": "to move quickly on your feet",
-              "pl": "biegać"
-            },
-            "CORE": {
-              "def": "the centre part of something, such as an apple",
-              "pl": "rdzeń, sedno"
-            },
-            "CORN": {
-              "def": "a tall plant with yellow seeds that grow on a cob",
-              "pl": "kukurydza"
-            },
-            "CURE": {
-              "def": "a medicine or treatment that makes an illness go away",
-              "pl": "lekarstwo; wyleczyć"
-            },
-            "ONCE": {
-              "def": "one time; at some time in the past",
-              "pl": "kiedyś, niegdyś, raz"
-            },
-            "OVER": {
-              "def": "above something, or across from one side to the other",
-              "pl": "nad, ponad"
-            },
-            "ORE": {
-              "def": "Rock that contains metal.",
-              "pl": "ruda"
-            },
-            "COVE": {
-              "def": "a small, sheltered bay on the coast",
-              "pl": "mała zatoczka"
-            },
-            "OVEN": {
-              "def": "a box in a kitchen where you bake food",
-              "pl": "piekarnik, piec"
-            }
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OUR": { "def": "belonging to us", "pl": "nasz" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "CORN": { "def": "a tall plant with yellow seeds that grow on a cob", "pl": "kukurydza" },
+            "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
+            "ONCE": { "def": "one time; at some time in the past", "pl": "kiedyś, niegdyś, raz" },
+            "OVER": { "def": "above something, or across from one side to the other", "pl": "nad, ponad" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
+            "COVE": { "def": "a small, sheltered bay on the coast", "pl": "mała zatoczka" },
+            "OVEN": { "def": "a box in a kitchen where you bake food", "pl": "piekarnik, piec" }
           }
         }
       ]
     }
   ],
   "glossary": {
-    "urn": {
-      "type": "noun",
-      "def": "a large metal pot with a tap, for hot water",
-      "pl": "duży metalowy pojemnik z kranikiem, bojler"
-    },
-    "barrow": {
-      "type": "noun",
-      "def": "a small cart with one wheel that you push by hand",
-      "pl": "taczka"
-    },
-    "pavilion": {
-      "type": "noun",
-      "def": "a wooden building at a sports ground, used by the club",
-      "pl": "pawilon klubowy"
-    },
-    "groundsman": {
-      "type": "noun",
-      "def": "a person who looks after a sports field",
-      "pl": "konserwator boiska"
-    },
-    "carriage": {
-      "type": "noun",
-      "def": "a cart pulled by a horse, for people",
-      "pl": "powóz"
-    },
-    "chairman": {
-      "type": "noun",
-      "def": "the person who leads a meeting or a club",
-      "pl": "przewodniczący"
-    },
-    "clink": {
-      "type": "noun",
-      "def": "a short, light ringing sound of metal or glass",
-      "pl": "brzęk, dzwonienie"
-    },
-    "copper": {
-      "type": "noun",
-      "def": "a soft red-brown metal",
-      "pl": "miedź"
-    },
-    "committee": {
-      "type": "noun",
-      "def": "a small group chosen to make decisions for a club",
-      "pl": "komitet"
-    },
-    "fuss": {
-      "type": "noun",
-      "def": "too much worry or noise about something small",
-      "pl": "zamieszanie, szum"
-    },
-    "gravel": {
-      "type": "noun",
-      "def": "small stones used for paths",
-      "pl": "żwir"
-    },
-    "turf": {
-      "type": "noun",
-      "def": "short grass with its roots",
-      "pl": "murawa, darń"
-    },
-    "wasps": {
-      "type": "noun",
-      "def": "yellow and black insects that can sting",
-      "pl": "osy"
-    }
+    "urn": { "type": "noun", "def": "A big metal pot for tea, or a pot for the ashes of a dead person.", "pl": "urna; też: duży dzbanek na herbatę (samowar)" },
+    "pavilion": { "type": "noun", "def": "The house next to a cricket field.", "pl": "pawilon" },
+    "copper": { "type": "noun", "def": "A red-brown metal.", "pl": "miedź" },
+    "committee": { "type": "noun", "def": "a small group chosen to make decisions for a club", "pl": "komitet" },
+    "umpire": { "type": "noun", "def": "The person who makes the decisions in a baseball or cricket game.", "pl": "sędzia (sportowy)" },
+    "cricket": { "type": "noun", "def": "A slow English game with a bat and a ball.", "pl": "krykiet" },
+    "founder": { "type": "noun", "def": "The person who started a club or company.", "pl": "założyciel" },
+    "ceremony": { "type": "noun", "def": "A formal event with speeches or music.", "pl": "uroczystość" },
+    "tap": { "type": "noun", "def": "The thing you turn to let water out.", "pl": "kranik" },
+    "groundskeeper": { "type": "noun", "def": "A person who takes care of a sports field.", "pl": "opiekun boiska" },
+    "teaspoons": { "type": "noun", "def": "Small spoons for tea.", "pl": "łyżeczki do herbaty" },
+    "moth": { "type": "noun", "def": "An insect like a brown butterfly that flies to lamps at night.", "pl": "ćma" }
   }
 }

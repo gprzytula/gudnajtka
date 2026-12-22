@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.31.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.32.0**, thirty-five cases live (including three winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -22,16 +22,16 @@ Status as of 2026-12-22: **v1.31.0**, thirty-five cases live (including three wi
 17. The Last Bell of Larkwell (village bell tower)
 18. The Badger of Thistleby School (village school)
 19. The Silver Mouthpiece (village brass band)
-20. The Bell of Tram Nine at Pennerby Depot (heritage tram depot)
-21. The Missing Sack of Heron Mill (windmill)
-22. The Missing Wheel of Hollin Farm (farm dairy)
-23. The Brass Barometer of Saltmere Station (harbour lifeboat station)
-24. The Brass Bell of Prosser's Ironmongers (hardware shop)
-25. The Marrow Cup of Wickerby Allotments (allotment show)
-26. The Recipe Tin of Saltcombe Quay (seaside smokehouse)
-27. The Silent Chime of Tillingdown (village clock shop)
-28. The Card Box of the Oddlesham Library Van (mobile library)
-29. The Copper Urn of Quenby Green (cricket pavilion)
+20. The Bell of Tram Nine (heritage tram depot)
+21. The Miracle of Heron Mill (windmill)
+22. The Big Wheel of Hollin Farm (farm dairy)
+23. The Barometer of Saltmere (harbour lifeboat station)
+24. The Bell of Prosser's Hardware (hardware shop)
+25. The Giant Zucchini Cup (allotment show)
+26. The Smokehouse Papers (seaside smokehouse)
+27. The Clock That Lost Its Song (village clock shop)
+28. The Library Van (mobile library)
+29. The Copper Urn (cricket pavilion)
 30. The Honey Jar of Bellingford (village beekeepers' honey show; `apiary`, 1.25.0)
 31. The Compass of Wexcombe Boatyard (boatyard, regatta; `boatyard`, 1.25.0)
 
@@ -43,6 +43,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
 
 ## Next up
 
+0. [x] **1.32.0**: ten more cases retold (tram depot to cricket pavilion). Five are left: the three winter cases, apiary and boatyard.
 0. [x] **1.31.0**: ten more cases retold (bakery to brass band). Fifteen are left.
 0. [x] **1.30.0**: the first ten cases retold in modern American English, with real crimes and twists (`fix-case` skill, "Retell a case"). The rest follow in releases of ten. Polish of the new glossary words is still to check by a native speaker.
 0. [x] **1.29.0**: word meanings are always shown (no "Show the meaning" button, no Meaning option in Help), and a typed variation of a listed word counts as that word (`js/family.js`).
@@ -56,7 +57,7 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - lighthouse (first letter 85% → 85%, page 5.1 repaired; already good, 3 sentences edited); **retold**, Dec 2026 (85%)
    - bookshop (first letter 82% → 88%); **retold**, Dec 2026 (not blind-tested)
    - canalboat (first letter 83% → 83%; pages 2.2 and 4.1 edited after, not retested); **retold**, Dec 2026
-   - nighttrain (first letter 67% → 82%, weak pages edited after); **retold** in the new American voice with a new twist, Dec 2026 (85%; 3.1 edited after). The other 15 cases are still to retell (`fix-case` skill, "Retell a case")
+   - nighttrain (first letter 67% → 82%, weak pages edited after); **retold** in the new American voice with a new twist, Dec 2026 (85%; 3.1 edited after). The other 5 cases are still to retell (`fix-case` skill, "Retell a case")
    - greenhouse (first letter 73% → 90%); **retold**, Dec 2026
    - museum (first letter 62% → 83%); **retold**, Dec 2026
    - ferry (first letter 75% → 90%); **retold**, Dec 2026
@@ -71,16 +72,16 @@ The app itself is feature-complete for now: wheel, ink economy, word hunt mode (
    - chimes (first letter 73% → 87%); **retold**, Dec 2026
    - badger (first letter 73% → 92%); **retold**, Dec 2026
    - brassband (first letter 77% → 87%); **retold**, Dec 2026
-   - tramdepot (first letter 70% → 90%)
-   - windmill (first letter 75% → 87%)
-   - dairy (first letter 68% → 87%)
-   - lifeboat (first letter 63% → 88%)
-   - ironmonger (first letter 58% → 85%)
-   - allotment (first letter 65% → 90%)
-   - smokehouse (first letter 68% → 87%)
-   - clockshop (first letter 67% → 83%)
-   - mobilelibrary (first letter 70% → 83%)
-   - cricketpavilion (first letter 73% → 93%)
+   - tramdepot (first letter 70% → 90%); **retold**, Dec 2026
+   - windmill (first letter 75% → 87%); **retold**, Dec 2026
+   - dairy (first letter 68% → 87%); **retold**, Dec 2026
+   - lifeboat (first letter 63% → 88%); **retold**, Dec 2026
+   - ironmonger (first letter 58% → 85%); **retold**, Dec 2026
+   - allotment (first letter 65% → 90%); **retold**, Dec 2026
+   - smokehouse (first letter 68% → 87%); **retold**, Dec 2026
+   - clockshop (first letter 67% → 83%); **retold**, Dec 2026
+   - mobilelibrary (first letter 70% → 83%); **retold**, Dec 2026
+   - cricketpavilion (first letter 73% → 93%); **retold**, Dec 2026
    - xmasmarket (first letter 65% → 83%)
    - icepond (first letter 68% → 88%)
    - carolchoir (first letter 58% → 83%)
