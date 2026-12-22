@@ -63,7 +63,7 @@ Each case has a picture that grows by one layer per page (DESIGN.md section 9); 
 
 ## Step 4: release
 
-1. Add `{ "id", "file", "title" }` to `cases/index.json` (order = play order).
+1. Add `{ "id", "file", "title", "teaser" }` to `cases/index.json` (order = play order). `teaser`: one or two short plain sentences, at most 25 words, only what the first night's intro says.
 2. Quick browser check: `node tools/serve.mjs`, set the previous case as done in localStorage, open Cases, "Open this case", enter one blank and one 3-letter extra.
 3. Bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit. Push to `main`.
 

@@ -161,7 +161,10 @@ A screen reached from the title screen, listing every word you have found:
 | Screen | Contents |
 |---|---|
 | Title | Owl, current case and night, "Begin" / "Continue", Lexicon, Review words (when due), Word hunt (section 11), Cases, Settings, ◆ balance. |
-| Case shelf | All cases with their state. A new case can be opened only after the current one is finished (one saved position). The case that can be opened is the first unfinished one **after the current case** in play order, then any earlier one (`nextCase()` in `js/app.js`), so a short demo placed first never blocks a player who is already further on; it stays on the shelf for later. An index entry with `"season": "winter"` is a seasonal case: it shows a "Winter case" label and can be opened from the shelf at any time, out of order (if another case is under way, a warning says its place restarts at night 1; words, ink and pictures stay), and it never becomes the automatic next case. A new player starts with `cases[0]`, the one-night demo. |
+| Case shelf | All cases with their state. A new regular case opens only after the current one is closed: the three choices of the "next case" screen, and any case skipped earlier (`canOpen()` in `js/progress.js`). An index entry with `"season": "winter"` is a seasonal case: it shows a "Winter case" label, can be opened at any time, and does not move the play order. A case that was begun and left shows "Go on with this case" and continues at the same place, with its own 5:00 lock. Closed cases have "Reread the logbook". A new player starts with `cases[0]`, the one-night demo. |
+| Next case | "Choose the next case" on the title screen, once a case is closed: first the cases already begun, then up to 3 new ones, each with a one-line teaser. The new ones are the next regular cases after the furthest one begun, then skipped earlier ones, then winter cases (`choices()` in `js/progress.js`). |
+| Reread | A closed case, read-only, from the shelf or the case-closed page: one part per night (intro, the pages with their words filled in, the clue of each page, the cliffhanger) and "The answer". Clues the player did not find are marked "A clue you missed". Story words can be tapped. Nothing is earned, and the place is not saved. |
+| Notes | The case notebook, a sheet like Help, opened from the page and the theory screen: clues found so far (bonus lines, with night and page), whom the player suspected on earlier nights, and the suspects (`js/notebook.js`). It never says which clues are missing. |
 | Intro | Scene text, "Open the logbook". |
 | Page | Page number, page text with blanks, bonus line, ◆ counter (top right), current word, wheel, buttons: Clear · Shuffle · Enter · Help. From page 2 on, a "Previous page" link lets the player reread earlier pages (read-only: finished pages show their words filled in, rewards are keyed per page so nothing is granted twice). |
 | Help sheet | The 4 options from section 4, with costs and the balance. |
@@ -178,7 +181,7 @@ A screen reached from the title screen, listing every word you have found:
 
 ### Back button
 
-Android's Back closes the Help sheet or word card first, then goes to the menu (a haiku slip goes to its shelf first), and leaves the app only from the title screen. `js/back.js` keeps one browser history entry per open level (title 0, a screen 1, a slip 2, plus 1 for a card or sheet); the app's own buttons take those entries away again. Progress is saved after every word, so Back never loses anything.
+Android's Back closes the Help sheet or word card first, then goes to the menu (a haiku slip or a reread case goes back to the screen it came from first), and leaves the app only from the title screen. `js/back.js` keeps one browser history entry per open level (title 0, a screen 1, a slip or a reread case 2, plus 1 for a card or sheet); the app's own buttons take those entries away again. Progress is saved after every word, so Back never loses anything.
 
 ### Next night
 
@@ -218,6 +221,8 @@ js/family.js          sameFamily(a, b): word variations (HELP/HELPS/HELPER) (pur
 js/night.js           when the next night opens (pure)
 js/wheelhint.js       hint for a new player who is stuck with the wheel (pure)
 js/back.js            Android Back button: history in step with the open screen, card or sheet
+js/progress.js        the place in each case, switching cases, choices for the next case (pure)
+js/notebook.js        what the Notes sheet shows (pure)
 js/haiku.js           haiku shelf: table, buy, good-night pick (pure)
 js/store.js           localStorage save/load, migrations, backup parsing
 js/lexicon.js         Lexicon list and spaced-repetition review
@@ -225,7 +230,7 @@ js/gloss.js           story glossary matching
 sw.js                 service worker: precache, cache-first, APP_VERSION
 manifest.webmanifest
 icons/                icon.svg (source), 192, 512 and maskable PNGs
-cases/index.json      list of cases, in play order
+cases/index.json      list of cases, in play order (id, file, title, teaser, optional plate and season)
 cases/<id>.json       one file per case (5 nights; the demo case has 1)
 cases/<id>.plate.json optional picture for a case (section 9)
 data/haiku.json       the haiku book (section 10)
@@ -273,6 +278,8 @@ tests/                node:test unit tests, dev-case.json (small test case, not 
 
 A case has 4 suspects and 5 nights of 3 pages (the first case, `demo` "The Pumpkin Cup", is a short one-night case of 3 pages so a new player can reach the end in one sitting; the checker accepts 1 to 5 nights, the Plate has 3 layers, and it is exempt from the rising-difficulty warning), each page with 4 blanks, 1 bonus word and 3 to 20 extras. Extras may also carry optional `type` and `ex`; the Lexicon shows them when present.
 
+`teaser` in `cases/index.json` is required: one or two short sentences (at most 25 words, plain B1), taken from the first night only, shown when the player chooses a case.
+
 `glossary` is optional. Keys are lowercase letters with single spaces or hyphens (multi-word allowed); `def` and `pl` are required, `type` and `ex` optional. A key must occur in the story text and must not be a core or bonus word.
 
 ### Saved data (localStorage key `nightlog.v1`)
@@ -280,16 +287,17 @@ A case has 4 suspects and 5 nights of 3 pages (the first case, `demo` "The Pumpk
 Abridged example; the full shape and defaults are in `defaults()` in `js/store.js`.
 
 ```json
-{ "v": 5, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
+{ "v": 6, "ink": 15, "case": "lighthouse", "night": 0, "page": 0,
   "found": { "lighthouse/0/0": ["ALERT"] }, "bought": { "lighthouse/0/0": { "TALE": [0, 2] } },
   "extras": ["RATE"], "lexicon": { "ALERT": { "case": "lighthouse", "night": 0, "self": true } },
   "suspects": {}, "unlockAt": null, "settings": { "pl": false, "dim": 1 },
   "closed": { "lighthouse": { "nights": 5, "words": 38, "ink": 240, "right": true, "named": "Mara", "at": 1797596205506 } },
   "cosmetics": { "owned": ["stamp:round"], "ink": "sepia", "stamp": "round" },
-  "plates": { "lighthouse": 6 }, "haiku": { "owned": ["h01"], "lastShown": [] } }
+  "plates": { "lighthouse": 6 }, "haiku": { "owned": ["h01"], "lastShown": [] },
+  "parked": { "office": { "night": 1, "page": 2, "screen": "page", "unlockAt": null } } }
 ```
 
-The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. **v3** (1.12.0) added `plates` and `haiku` (and `settings.haiku`); v1 and v2 saves and backups upgrade the same way. **v4** (1.28.0) added `hunt` (section 11). **v5** (1.37.0) added `extra` (an extra word, left out of review) and `practise` (the player added it) to Lexicon entries; for older saves, entries with no example sentence that are not story words are marked `extra`, because only extras have none. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
+The `v` field allows migrations. **v2** (1.11.0) added `closed` and `cosmetics`; `sanitise()` upgrades a v1 save or backup by filling those with defaults, and v1 backups are still accepted. **v3** (1.12.0) added `plates` and `haiku` (and `settings.haiku`); v1 and v2 saves and backups upgrade the same way. **v4** (1.28.0) added `hunt` (section 11). **v5** (1.37.0) added `extra` (an extra word, left out of review) and `practise` (the player added it) to Lexicon entries; for older saves, entries with no example sentence that are not story words are marked `extra`, because only extras have none. **v6** (1.38.0) added `parked`: the place of every case that was begun and left (`case`, `night`, `page`, `screen` and `unlockAt` always describe the current case). A case left before v6 has no entry; `placeOf()` in `js/progress.js` works out its place from the finished pages. On Android, an installed PWA's storage is not cleared automatically. **Backup / restore** (Settings → Your progress): "Save a backup file" downloads `gudnajtka-backup-YYYY-MM-DD.json` (`{app, kind:"backup", v, savedAt, state}`); "Copy backup code" copies the same JSON as base64 (UTF-8), or shows it in a read-only box if the clipboard is unavailable. Restore takes a file or pasted code (JSON also accepted), validated by `parseBackup()` in `js/store.js` (app/kind/version, 2 MB limit, same `sanitise()` as `load()`), shows a summary, and replaces progress only after confirmation. Uses the current storage key, so dev mode works.
 
 ### Offline and updates
 

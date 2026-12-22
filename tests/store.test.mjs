@@ -59,7 +59,7 @@ test('sanitise keeps the story flag on Lexicon entries', () => {
 test('a v1 save migrates to v2 and keeps its progress', () => {
   const old = { v: 1, ink: 33, case: 'a', night: 2, done: ['a'], settings: { pl: true } };
   const s = store.sanitise(old);
-  assert.equal(s.v, 5);
+  assert.equal(s.v, 6);
   assert.deepEqual(s.plates, {});
   assert.deepEqual(s.haiku, { owned: [], lastShown: [] });
   assert.equal(s.ink, 33);
@@ -73,7 +73,7 @@ test('a v1 backup is accepted', () => {
   const b = JSON.stringify({ app: 'gudnajtka', kind: 'backup', v: 1, savedAt: new Date().toISOString(), state: { v: 1, ink: 7 } });
   const r = store.parseBackup(b);
   assert.equal(r.ok, true);
-  assert.equal(r.state.v, 5);
+  assert.equal(r.state.v, 6);
   assert.equal(r.state.ink, 7);
 });
 
@@ -85,7 +85,7 @@ test('damaged cosmetics fall back to safe values', () => {
 
 test('a v2 save migrates to v3 and keeps cosmetics', () => {
   const s = store.sanitise({ v: 2, ink: 50, cosmetics: { owned: ['ink:moon'], ink: 'moon', stamp: 'plain' } });
-  assert.equal(s.v, 5);
+  assert.equal(s.v, 6);
   assert.equal(s.ink, 50);
   assert.equal(s.cosmetics.ink, 'moon');
   assert.deepEqual(s.plates, {});
@@ -117,12 +117,12 @@ test('a v4 save marks its extras, so they leave the review; everything else is k
   };
   const before = JSON.parse(JSON.stringify(old));
   const S = store.sanitise(old);
-  assert.equal(S.v, 5);
+  assert.equal(S.v, 6);
   assert.deepEqual(S.lexicon.LAMP, before.lexicon.LAMP);
   assert.deepEqual(S.lexicon.VICAR, before.lexicon.VICAR);
   assert.deepEqual(S.lexicon.TEA, { ...before.lexicon.TEA, extra: true });
   assert.equal(store.parseBackup(store.makeBackup(before)).state.lexicon.TEA.extra, true);
-  // a v5 save is not touched again
+  // a newer save is not touched again
   delete S.lexicon.TEA.extra;
   assert.equal(store.sanitise(S).lexicon.TEA.extra, undefined);
 });

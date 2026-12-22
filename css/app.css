@@ -34,7 +34,7 @@ p { margin: 0; }
 .screen { flex: 1; display: flex; flex-direction: column; min-height: 0; animation: settle 800ms cubic-bezier(.22, .61, .36, 1) both; position: relative; }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes settle { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-.center { align-items: center; justify-content: center; text-align: center; padding: 28px 26px; overflow-y: auto; position: relative; }
+.center { align-items: center; justify-content: safe center; text-align: center; padding: 28px 26px; overflow-y: auto; position: relative; }
 
 h1, h2, h3 { font-weight: normal; margin: 0; color: var(--ink); }
 h1 { font-size: 2.1rem; letter-spacing: .06em; margin-top: .3em; }
@@ -301,12 +301,31 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .bkmsg:empty { display: none; }
 
 /* case shelf */
-.shelf { width: 100%; max-width: 24em; margin: 0 auto; padding: 8px 0 24px; overflow-y: auto; }
+.shelf { width: 100%; max-width: 26em; margin: 0 auto; padding: 8px 14px 24px; overflow-y: auto; }
 .shelfcase { padding: 16px 18px; margin: 0 0 14px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(var(--paper), var(--paper2)); }
 .shelfcase.closed { opacity: .65; }
 .shelfcase.current { border-color: var(--hi); }
 .shelfcase h3 { font-size: 1.1rem; margin-bottom: .2em; }
 .shelfcase .sub { margin: .6em 0 0; }
+
+.teaser { margin: .7em 0 .9em; line-height: 1.55; color: var(--ink); }
+.shelf .lexgroup { margin: 8px 4px 10px; }
+.choosebtn { margin-bottom: 18px; }
+
+/* rereading a closed case */
+.reader { flex: 1; overflow-y: auto; width: 100%; max-width: 34em; margin: 0 auto; padding: 10px 20px 28px; }
+.reader > button { display: block; margin: 0 auto; }
+.readpage { margin: 0 0 16px; padding: 10px 18px 16px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(var(--paper), var(--paper2)); }
+.readpage .pageno { padding-right: 0; }
+.filled { color: var(--write, var(--hi)); }
+.missed { font-style: normal; color: var(--dim); }
+
+/* case notebook (a sheet like Help) */
+.notes { overflow-y: auto; min-height: 0; padding-right: 8px; }
+.notes .lexgroup { margin: 10px 0 4px; }
+.note { padding: 6px 0 8px; line-height: 1.5; color: var(--amber); }
+.notehead { color: var(--ink); font-size: .92rem; }
+.pagescreen > .bar .link { padding-left: 8px; padding-right: 8px; }
 
 /* lexicon extras + review */
 .lexgroup { margin: 18px 0 6px; font-size: 1rem; font-weight: normal; font-style: italic; letter-spacing: .08em; color: var(--dim); }

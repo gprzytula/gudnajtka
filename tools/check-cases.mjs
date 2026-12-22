@@ -256,6 +256,14 @@ if (index) {
     if (!existsSync(path)) { fail("index.json", `case file ${entry.file} does not exist`); continue; }
     const c = readJson(path);
     if (c) results.push(checkCase(c, entry));
+    // the one-line teaser shown when the player chooses a case
+    if (!nonEmpty(entry.teaser)) fail(entry.id, "index entry needs a teaser (one or two short sentences)");
+    else {
+      if (wordCount(entry.teaser) > 25) fail(entry.id, `teaser has ${wordCount(entry.teaser)} words (max 25)`);
+      const loc = `night ${(c?.nights || []).length + 1} cliffhanger`;   // read the teaser as one more story line of the case
+      const rare = c ? rareWords({ ...c, nights: [...(c.nights || []), { cliffhanger: entry.teaser }] }).filter((r) => r.loc === loc) : [];
+      if (rare.length) fail(entry.id, `rare words in the teaser: ${rare.map((r) => r.word).join(", ")}`);
+    }
     if (c && entry.plate) checkPlateFile(c, entry);
   }
 }

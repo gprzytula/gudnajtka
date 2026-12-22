@@ -31,7 +31,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
    ```
 7. Word list tooling lives in `tools/wordkit.mjs` (plan, spell, extras, assemble, story, clash, names, rare, split, brief, lint, blind, score, retext). After adding words to `tools/words.txt` or `tools/known-words.txt`, run `node tools/also.mjs` (it updates `data/also-words.txt`; the checker fails if you forget). Shared data: `tools/words.txt` (word list), `tools/dict.json` (shared extras definitions), `tools/known-words.txt` (plain B1 words allowed in story text).
 8. **Delegation:** the main agent plans and reviews; Sonnet agents plan; Haiku agents write nights, review them and fill the dictionary (briefs in `.claude/skills/write-case/_brief-*.md`). Keep batches small (a few agents at a time) and verify results before committing.
-9. **Release** (content changes are cache-first, so a version bump is required): add the case to `cases/index.json` (order = play order), bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit, push to `main`.
+9. **Release** (content changes are cache-first, so a version bump is required): add the case, with a one-line `teaser`, to `cases/index.json` (order = play order), bump `APP_VERSION` in `sw.js`, update `docs/ROADMAP.md`, commit, push to `main`.
 
 ### B. App work (UI, buttons, animations, economy, storage, offline)
 
@@ -54,6 +54,8 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything bel
 | `js/family.js` | Word families: a typed variation (HELPS) counts as the listed word (HELP) (pure). |
 | `js/night.js` | When the next night opens: 5:00 local time (pure). |
 | `js/wheelhint.js` | When a new player who is stuck with the wheel gets a hint (pure). |
+| `js/progress.js` | The place in each case, switching cases, choices for the next case (pure). |
+| `js/notebook.js` | What the Notes sheet shows: clues found, earlier suspicions, suspects (pure). |
 | `js/back.js` | Android Back button: keeps browser history in step with the open screen, card or sheet (no DOM). |
    | `js/gloss.js` | Story glossary matching (tap-to-define words). |
    | `sw.js` | Precache + cache-first service worker, `APP_VERSION`. |

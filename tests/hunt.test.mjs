@@ -86,7 +86,7 @@ test('lexicon marks hunt words and never changes an existing word', () => {
 
 test('a v3 save migrates to v4 with an empty hunt, and keeps its progress', () => {
   const s = store.sanitise({ v: 3, ink: 40, done: ['a'], haiku: { owned: ['h1'], lastShown: [] } });
-  assert.equal(s.v, 5);
+  assert.equal(s.v, 6);
   assert.deepEqual(s.hunt, { cur: null, done: [] });
   assert.equal(s.ink, 40);
   assert.deepEqual(s.haiku.owned, ['h1']);
@@ -96,7 +96,7 @@ test('a v3 backup is accepted and gets a hunt', () => {
   const b = JSON.stringify({ app: 'gudnajtka', kind: 'backup', v: 3, savedAt: new Date().toISOString(), state: { v: 3, ink: 9 } });
   const r = store.parseBackup(b);
   assert.equal(r.ok, true);
-  assert.equal(r.state.v, 5);
+  assert.equal(r.state.v, 6);
   assert.deepEqual(r.state.hunt, { cur: null, done: [] });
 });
 

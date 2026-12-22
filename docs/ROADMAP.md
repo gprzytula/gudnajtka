@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.37.1**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.38.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -39,11 +39,11 @@ Dev tools for pictures: `tools/plate-sheet.html` (contact sheet) and `tools/add-
 
 The app itself is feature-complete for now: wheel, ink economy, word hunt mode (1.28.0, DESIGN.md section 11; not yet checked on a device), Help sheet, word cards, story glossary, Lexicon with spaced-repetition review, case shelf, backup/restore, offline install, unit tests and CI checks. Tick items off here when done, and add new findings.
 
-**Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, in the list after case 29 (cases 30 and 31 come after them in the file, so the 10-case word gap in the checker counts the winter cases as positions): The Star of Pennyfold Market (`xmasmarket`), The Bell of Frostmere Pond (`icepond`), The Carol Book (`carolchoir`), and since 1.34.0 Per My Last Email (`office`, the last entry in the list). A winter case shows a "Winter case" label and can be opened from the Cases shelf at any time, whatever the play order (1.24.1; a warning shows if another case is under way, since only one position is saved. Park-and-resume would need a state migration). To verify on a device.
+**Winter cases (1.24.0)**, flagged `"season": "winter"` in `cases/index.json`, in the list after case 29 (cases 30 and 31 come after them in the file, so the 10-case word gap in the checker counts the winter cases as positions): The Star of Pennyfold Market (`xmasmarket`), The Bell of Frostmere Pond (`icepond`), The Carol Book (`carolchoir`), and since 1.34.0 Per My Last Email (`office`, the last entry in the list). A winter case shows a "Winter case" label and can be opened from the Cases shelf at any time, whatever the play order (1.24.1; since 1.38.0 the other case keeps its place). To verify on a device.
 
 ## Player experience plan (review of 1.34.0, Dec 2026)
 
-From reading the code and playing the demo as a new player in a phone-size browser (not on a real phone). The aim is less friction, not more content. Releases in order; Releases 1 to 3 are built.
+From reading the code and playing the demo as a new player in a phone-size browser (not on a real phone). The aim is less friction, not more content. Releases in order; All four releases are built.
 
 **Release 1: fix what hurts now (1.35.0)**
 - [x] **Night unlock:** a night finished at 00:20 locked the whole next evening (it opened at the following midnight). The next night now opens at 5:00 (`js/night.js`).
@@ -62,11 +62,12 @@ From reading the code and playing the demo as a new player in a phone-size brows
 - [x] **Practise recall:** the first review asks for the meaning; after that the Polish and a sentence with a gap take turns, with the first letter given (DESIGN.md section 5). About 5% of example sentences use another form of the word (SEALS: "a red wax seal"), so those words are asked from the Polish.
 - [ ] Still to do, planned for before this release: watch one or two new players do the demo night without help.
 
-**Release 4: a better detective story**
-- [ ] **Reread closed cases:** the case-closed page says "the whole truth is in the logbook", but a closed case cannot be opened.
-- [ ] **Case notebook:** suspects, bonus clues found and earlier suspicions, available while solving.
-- [ ] **Keep your place when switching cases:** opening a winter case restarts the other one from night 1. Needs a state migration.
-- [ ] **Choice of next case:** pick from two or three, each with a one-line teaser.
+**Release 4: a better detective story (1.38.0)**
+- [x] **Reread closed cases:** "Reread the logbook" on the shelf and on the case-closed page. Clues the player missed are shown too.
+- [x] **Case notebook:** "Notes" on the page and the theory screen: clues found, earlier suspicions, suspects (`js/notebook.js`).
+- [x] **Keep your place when switching cases:** each case keeps its night, page and 5:00 lock (state v6, `js/progress.js`). Cases left before this version find their place from their finished pages.
+- [x] **Choice of next case:** up to three new cases, each with a one-line teaser (`teaser` in `cases/index.json`, checked by the checker).
+- [x] Found on the way: on small screens with Large text, tall centred screens cut off their top (part of the last clue before the accusation could not be reached). Fixed.
 
 **Held back:** more regular cases, more Ink shop looks (until ink is seen to pile up), more languages, and streaks, reminders or scores.
 
@@ -144,6 +145,7 @@ Releases A and B shipped together as 1.12.0.
 
 ## To verify on a real Android device
 
+- [ ] 1.38.0: the update keeps the current case and page; opening a winter case and coming back continues at the same place; "Notes" fits the top bar and is easy to read at bedtime; Back closes Notes, and leads from a reread case to the shelf.
 - [ ] 1.37.1, new icon (G moon with a flame): the round crop looks right on the home screen. An already installed app may keep the old icon for a while, until Chrome updates it.
 - [ ] 1.37.0, review: the questions from Polish and from a sentence feel calm and not too hard, the first letter is enough help, and "Add to review" on the word card is easy to understand. After the update, an existing save keeps its words and its extras are no longer in the review.
 - [ ] 1.36.0, pinch zoom: works on the intro, solution and Lexicon, is off on the page screen, and a zoomed-in screen goes back to normal size on the next screen.

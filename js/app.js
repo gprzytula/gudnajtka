@@ -8,6 +8,8 @@ import * as cos from './cosmetics.js';
 import * as plate from './plate.js';
 import * as hk from './haiku.js';
 import * as hunt from './hunt.js';
+import * as prog from './progress.js';
+import { notes } from './notebook.js';
 import { nextOpening } from './night.js';
 import { createBack } from './back.js';
 import { createWheelHint, IDLE_MS } from './wheelhint.js';
@@ -42,6 +44,7 @@ let haikuData = [];          // data/haiku.json (empty if it failed to load)
 let alsoWords = new Set();   // data/also-words.txt: ordinary words answered softly (empty if it failed to load)
 let slipId = null, glossOverride = null, tonight = null;
 let H = null;                // word hunt in view: { cur, page, c, night, targets, pool } (see huntScreen)
+let R = null;                // closed case being reread: { c, part, from }; part is a night, or nights.length for the answer
 let lastAlso = '';           // the last accepted non-target word, shown softly under the hunt slots
 
 // ---------------------------------------------------------------- helpers
@@ -68,7 +71,8 @@ function paras(text, cls, seen) {
 }
 
 // ---- story glossary: hard words in story text open a small definition card when tapped.
-const glossary = () => glossOverride || (curCase() && curCase().glossary) || {};
+const inRead = () => view === 'read' && !!R;
+const glossary = () => glossOverride || (inRead() ? R.c.glossary : curCase() && curCase().glossary) || {};
 
 /** Appends text to parent; the first occurrence of each glossary word (per `seen`) becomes tappable.
  *  inButton: the text sits inside a <button>, so the word is a plain span (no nested button role). */
@@ -133,7 +137,7 @@ const openBlanks = () => {
   if (inHunt()) return H.cur.gaveUp ? [] : H.targets.filter(w => !H.cur.found.includes(w));
   const f = foundSet(); return blanksOf(curPage()).filter(w => !f.has(w));
 };
-const meta = () => ({ case: S.case, night: S.night });
+const meta = () => (inRead() ? { case: R.c.id, night: Math.min(R.part, R.c.nights.length - 1) } : { case: S.case, night: S.night });
 
 function unlocked() { return S.settings.override || !S.unlockAt || Date.now() >= S.unlockAt; }
 function nightInk() {
@@ -166,6 +170,7 @@ async function loadCases() {
       } catch (err) { /* no picture: the case plays without the Plate page */ }
     }
     if (e.season === 'winter') c.season = 'winter';   // a seasonal case may be opened out of order
+    c.teaser = e.teaser || '';
     out.push(c);
   }
   return out;
@@ -174,7 +179,8 @@ async function loadCases() {
 // ---------------------------------------------------------------- rendering core
 const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, plate: plateScreen, theory: theoryScreen,
   solution: solutionScreen, closed: closedScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen,
-  shelf: shelfScreen, review: reviewScreen, haiku: haikuScreen, slip: slipScreen, hunt: huntScreen };
+  shelf: shelfScreen, review: reviewScreen, haiku: haikuScreen, slip: slipScreen, hunt: huntScreen,
+  choose: chooseScreen, read: readScreen };
 
 function go(v) { view = v; render(); if (v === 'title') applyUpdate(); }
 
@@ -187,7 +193,7 @@ function applySettings() {
 }
 function dimLevel() {
   if (view === 'page') return S.page + 1;
-  if (view === 'hunt') return 2;
+  if (view === 'hunt' || view === 'read') return 2;
   if (view === 'plate') return 3;
   if (view === 'theory' || view === 'solution' || view === 'closed') return 4;
   if (view === 'goodnight') return 5;
@@ -214,14 +220,14 @@ function render() {
 }
 
 // ---- Android Back: closes the Help sheet or card first, then leads to the menu (js/back.js)
-const SCREEN_DEPTH = { title: 0, slip: 2 };   // a haiku slip sits above its shelf; every other screen sits above the title
+const SCREEN_DEPTH = { title: 0, slip: 2, read: 2 };   // a haiku slip and a reread case sit above the screen they came from; every other screen sits above the title
 const back = createBack(window, {
   depth: () => (SCREEN_DEPTH[view] ?? 1) + (cardEl ? 1 : 0) + (sheetEl ? 1 : 0),
   closeTop() {
     if (sheetEl) return closeSheet();
     if (cardEl) return dismissCard();
     if (view === 'hunt') sel = null;
-    go(view === 'slip' ? 'haiku' : 'title');
+    go(view === 'slip' ? 'haiku' : view === 'read' ? R.from : 'title');
   }
 });
 // Waits until the current handler is done, so closing one card to open the next is not seen as a change.
@@ -296,7 +302,7 @@ function caseStatus() {
   const c = curCase();
   const total = c.nights.length;
   if (S.done.includes(c.id)) {
-    if (!nextCase()) return { note: 'Every case is closed', sub: 'More cases are being written. Until then, the Lexicon keeps your words.' };
+    if (!anyCaseLeft()) return { note: 'Every case is closed', sub: 'More cases are being written. Until then, the Lexicon keeps your words.' };
     return { note: 'Case closed', sub: 'Every page is read. The Lexicon keeps its words.' };
   }
   if (S.screen === 'new') return { note: `Night 1 of ${total}`, btn: 'Begin', act: () => { S.screen = 'intro'; save(); go('intro'); } };
@@ -308,15 +314,12 @@ function caseStatus() {
   }
   return { note: `Night ${S.night + 1} of ${total}`, btn: 'Continue', act: () => go(S.screen) };
 }
-// The next case to open: the first unfinished one after the current case, then any earlier one
-// (so a short demo placed first does not block a player who is already further on).
-function nextCase() {
-  const at = Math.max(0, cases.findIndex(x => x.id === S.case));
-  const order = cases.slice(at + 1).concat(cases.slice(0, at + 1));
-  return order.find(x => !S.done.includes(x.id));
-}
+const anyCaseLeft = () => cases.some(c => !S.done.includes(c.id));
+/** Opens a new case, or goes on with one already begun. The case left behind keeps its place (js/progress.js). */
 function openCase(c) {
-  S.case = c.id; S.night = 0; S.page = 0; S.screen = 'intro'; S.unlockAt = null; sel = null; save(); go('intro');
+  prog.switchTo(S, c);
+  sel = null; save();
+  go(S.screen === 'goodnight' ? 'title' : S.screen);   // a night already closed: the title says when the next one opens
 }
 function advanceNight() {
   S.night += 1; S.page = 0; S.screen = 'intro'; S.unlockAt = null; sel = null;
@@ -338,8 +341,7 @@ function titleScreen() {
 
   // next case, once this one is closed
   if (S.done.includes(c.id)) {
-    const nxt = nextCase();
-    if (nxt) s.append(btn(`Open a new case: ${nxt.title}`, () => openCase(nxt), 'primary'));
+    if (anyCaseLeft()) s.append(btn('Choose the next case', () => go('choose'), 'primary choosebtn'));
   }
 
   const row = h('div', 'rowlinks',
@@ -381,6 +383,7 @@ function pageScreen() {
   s.append(h('div', 'candle', h('i', '')));
   const head = h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'));
   if (S.page > 0) head.append(btn('Previous page', prevPage, 'link'));
+  head.append(btn('Notes', openNotes, 'link'));
   head.append(inkEl());
   s.append(head);
 
@@ -783,24 +786,43 @@ function helpTarget() {
 
 function openHelp() {
   if (!openBlanks().length || (inHunt() && huntFinished())) return;
+  openSheet('Help', fillHelp);
+}
+function openSheet(label, fill) {
   closeSheet(true);
   scrimEl = h('div', 'scrim');
   scrimEl.onclick = () => closeSheet();
   sheetEl = h('div', 'sheet');
   sheetEl.setAttribute('role', 'dialog');
   sheetEl.setAttribute('aria-modal', 'true');
-  sheetEl.setAttribute('aria-label', 'Help');
+  sheetEl.setAttribute('aria-label', label);
   sheetEl.addEventListener('keydown', trapTab);
   $layer.append(scrimEl, sheetEl);
   syncBack();
-  fillHelp();
+  fill();
   void sheetEl.offsetWidth;
   scrimEl.classList.add('in');
   sheetEl.classList.add('in');
   const first = sheetEl.querySelector('button');
   if (first) first.focus({ preventScroll: true });
 }
-// keep keyboard focus inside the open Help sheet
+// ---- the case notebook: clues found, earlier suspicions, suspects (plain text, nothing to solve)
+function openNotes() {
+  dismissCard(true);
+  openSheet('Notes', () => {
+    const n = notes(S, curCase(), S.night);
+    const item = (head, text) => h('div', 'note', h('p', 'notehead', head), h('p', '', text));
+    const part = (title, rows) => h('section', '', h('h4', 'lexgroup', title), ...rows);
+    const list = h('div', 'notes',
+      part('Clues you found', n.clues.length ? n.clues.map(x => item(`Night ${x.night + 1}, page ${x.page + 1}`, x.line))
+        : [h('p', 'snote', 'None yet. The hidden word of each page brings one.')]),
+      n.suspicions.length > 0 && part('Who you suspected', n.suspicions.map(x => item(`Night ${x.night + 1}`, x.name))),
+      part('The suspects', n.suspects.map(x => item(x.name, x.line))));
+    list.tabIndex = 0;
+    sheetEl.append(h('div', 'shead', h('h3', '', 'Notes')), list, btn('Close', () => closeSheet(), 'link'));
+  });
+}
+// keep keyboard focus inside the open sheet
 function trapTab(e) {
   if (e.key !== 'Tab' || !sheetEl) return;
   const f = [...sheetEl.querySelectorAll('button:not([aria-disabled])')];
@@ -1201,7 +1223,7 @@ function theoryScreen() {
   s.append(h('p', 'story small', last
     ? 'Name the person you believe is responsible. You cannot change it afterwards.'
     : 'Trust your instinct. There is no wrong answer yet.'));
-  s.append(btn('Reread the pages', () => { sel = null; S.page = 0; S.screen = 'page'; save(); go('page'); }, 'link'));
+  s.append(h('div', 'rowlinks', btn('Reread the pages', () => { sel = null; S.page = 0; S.screen = 'page'; save(); go('page'); }, 'link'), btn('Notes', openNotes, 'link')));
   const list = h('div', 'suspects');
   const seen = new Set();
   const opts = c.suspects.map(x => ({ id: x.id, name: x.name, line: x.line }));
@@ -1280,7 +1302,8 @@ function closedScreen() {
     h('p', 'kicker', 'Case file'), h('h2', '', c.title),
     c.plateData && h('div', 'platebox small', plateSvg(c.plateData, plate.piecesEarned(S, c.id, c), 99).svg), ledger, stampEl('', 'Case closed', date),
     h('p', 'sub closedline', info.right ? 'Well read, detective.' : 'The clues pointed the other way this time. The whole truth is in the logbook.'));
-  s.append(page, btn('Put it on the shelf', () => { S.screen = 'goodnight'; save(); go('goodnight'); }, 'primary'));
+  s.append(page, btn('Put it on the shelf', () => { S.screen = 'goodnight'; save(); go('goodnight'); }, 'primary'),
+    btn('Reread the logbook', () => openRead(c, 'closed'), 'link'));
   return s;
 }
 
@@ -1296,7 +1319,7 @@ function goodnightScreen() {
   s.append(h('p', 'ink-tonight', `Ink earned tonight: +${nightInk()} ◆`));
   s.append(h('p', 'kicker', closed ? 'The case is closed.' : 'Next chapter tomorrow.'));
   if (closed) {
-    s.append(h('p', 'sub', nextCase() ? 'Another case is waiting on the shelf, whenever you are ready.' : 'That was the last case for now. More are being written.'));
+    s.append(h('p', 'sub', anyCaseLeft() ? 'Another case is waiting on the shelf, whenever you are ready.' : 'That was the last case for now. More are being written.'));
   }
   if (S.settings.haiku) {
     if (!tonight || tonight.key !== nk()) {
@@ -1319,36 +1342,93 @@ function startVeil(restart) {
   $veil.classList.add('go');
 }
 
+// ---------------------------------------------------------------- choosing a case
+const placeNote = (c, p) => (p.screen === 'goodnight' ? `Night ${p.night + 1} of ${c.nights.length} is closed` : `Night ${p.night + 1} of ${c.nights.length}`);
+/** The teaser and the button of a case that can be opened; `place` is set if it was begun before. */
+function openParts(c, place) {
+  return [c.teaser && h('p', 'teaser', c.teaser),
+    btn(place ? 'Go on with this case' : 'Open this case', () => openCase(c), 'primary')].filter(Boolean);
+}
+function chooseScreen() {
+  const s = screen('listscreen');
+  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'The next case')));
+  const list = h('div', 'shelf');
+  const card = (c, place) => h('section', 'shelfcase', h('h3', '', c.title),
+    h('p', 'kicker', place ? placeNote(c, place) : `${c.season ? 'Winter case · ' : ''}${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'}`), ...openParts(c, place));
+  const begun = cases.filter(c => prog.isWaiting(S, c));
+  const fresh = prog.choices(S, cases);
+  if (begun.length) list.append(h('h3', 'lexgroup', 'Already begun'), ...begun.map(c => card(c, prog.placeOf(S, c))));
+  if (fresh.length) list.append(h('h3', 'lexgroup', fresh.length > 1 ? 'Choose the one you like' : 'A new case'), ...fresh.map(c => card(c, null)));
+  if (fresh.length > 1) list.append(h('p', 'sub', 'The others stay on the shelf for later.'));
+  s.append(list);
+  return s;
+}
+
+// ---------------------------------------------------------------- rereading a closed case
+// Read-only: no ink, no puzzle, and the place is not saved. Only the player's closed cases open.
+function openRead(c, from) { R = { c, part: 0, from }; go('read'); }
+function readScreen() {
+  const { c, part } = R;
+  const end = c.nights.length;
+  const s = screen('listscreen');
+  s.append(h('header', 'bar', btn('‹ Back', () => go(R.from), 'link menu'), h('h2', 'ltitle', 'The logbook')));
+  const label = (i) => (i === end ? 'The answer' : `Night ${i + 1}`);
+  const open = (i) => { R.part = i; render(); };
+  const chips = h('div', 'sorts');
+  for (let i = 0; i <= end; i++) {
+    const b = btn(label(i), () => open(i), 'chip' + (i === part ? ' on' : ''));
+    b.setAttribute('aria-pressed', String(i === part));
+    chips.append(b);
+  }
+  const box = h('div', 'reader');
+  box.append(h('h2', '', c.title));
+  const seen = new Set();
+  if (part === end) {
+    const who = c.suspects.find(x => x.id === c.solution.suspect);
+    box.append(h('p', 'kicker', who ? `It was ${who.name}` : 'The truth'), paras(c.solution.text, 'story', seen));
+  } else {
+    const n = c.nights[part];
+    box.append(h('p', 'kicker', label(part)), paras(n.intro, 'story', seen));
+    n.pages.forEach((p, pi) => {
+      const txt = h('p', 'pagetext');
+      p.text.split(/(\{\w+\})/).forEach(t => {
+        const m = /^\{(\w+)\}$/.exec(t);
+        if (m) txt.append(h('b', 'filled', m[1].toLowerCase()));
+        else if (t) glossText(txt, t, seen);
+      });
+      const found = (S.found[`${c.id}/${part}/${pi}`] || []).includes(p.bonus.word.toUpperCase());
+      const clue = h('p', 'bonusline', found ? null : h('span', 'missed', 'A clue you missed: '));
+      glossText(clue, p.bonus.line, seen);
+      box.append(h('section', 'readpage', h('p', 'pageno', `Logbook page ${pi + 1}`), txt, clue));
+    });
+    box.append(paras(n.cliffhanger, 'story cliff', seen));
+  }
+  box.append(part < end ? btn(label(part + 1), () => open(part + 1), 'primary') : btn('Close the logbook', () => go(R.from), 'primary'));
+  s.append(chips, box);
+  return s;
+}
+
 // ---------------------------------------------------------------- case shelf
 function shelfScreen() {
   const s = screen('listscreen');
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Cases')));
   const list = h('div', 'shelf');
-  const nxt = nextCase();
   const closedNow = S.done.includes(S.case);
-  const canOpen = (c) => c.season || (c === nxt && closedNow);
   for (const c of cases) {
     const done = S.done.includes(c.id);
     const cur = c.id === S.case && !done;
-    const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : 'Waiting';
+    const place = !done && !cur && prog.placeOf(S, c);
+    const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : place ? placeNote(c, place) : 'Waiting';
     const row = h('section', 'shelfcase' + (done ? ' closed' : '') + (cur ? ' current' : ''),
       h('h3', '', c.title), h('p', 'kicker', `${c.season ? 'Winter case · ' : ''}${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'} · ${note}`));
-    if (c.plateData && (done || cur)) {
+    if (c.plateData && (done || cur || place)) {
       const n = plate.piecesEarned(S, c.id, c);
       if (n > 0) row.append(h('div', 'platebox thumb', plateSvg(c.plateData, n, 99).svg));
     }
-    if (done) row.append(stampEl('mini shelfstamp', 'Case closed'));
+    if (done) row.append(stampEl('mini shelfstamp', 'Case closed'), btn('Reread the logbook', () => openRead(c, 'shelf'), 'link'));
     if (!done && !cur) {
-      if (!canOpen(c)) row.append(h('p', 'sub', 'Opens once the current case is closed.'));
-      else if (c.season && !closedNow) {
-        // only one position is saved: warn before leaving a case that is under way
-        const box = h('div', 'openbox');
-        const ask = btn('Open this case', () => {
-          box.replaceChildren(h('p', 'sub', 'Your place in the current case will start again from night 1. Your words, ink and pictures stay.'),
-            h('div', 'bkbtns', btn('Open anyway', () => openCase(c), 'primary'), btn('Cancel', () => box.replaceChildren(ask))));
-        }, 'primary');
-        box.append(ask); row.append(box);
-      } else row.append(btn('Open this case', () => openCase(c), 'primary'));
+      if (!prog.canOpen(S, cases, c)) row.append(h('p', 'sub', closedNow ? 'Opens a little later.' : 'Opens once the current case is closed.'));
+      else row.append(...openParts(c, place));
     }
     list.append(row);
   }

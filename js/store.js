@@ -1,11 +1,12 @@
 import { ECONOMY } from './economy.js';
+import { PLACES } from './progress.js';
 
 let KEY = 'nightlog.v1';
 export function setKey(k) { KEY = k; }
 
 export function defaults() {
   return {
-    v: 5,
+    v: 6,
     ink: ECONOMY.start,
     case: null, night: 0, page: 0,
     screen: 'new',            // new | intro | page | theory | solution | goodnight
@@ -26,7 +27,8 @@ export function defaults() {
     cosmetics: { owned: [], ink: 'sepia', stamp: 'plain' },   // bought looks (added in v2)
     plates: {},               // caseId: how many picture pieces have already been shown (added in v3)
     haiku: { owned: [], lastShown: [] },   // unsealed haiku ids, and recent good-night haiku (added in v3)
-    hunt: { cur: null, done: [] }   // word hunt: the hunt under way, and page keys already hunted (added in v4)
+    hunt: { cur: null, done: [] },  // word hunt: the hunt under way, and page keys already hunted (added in v4)
+    parked: {}                // caseId: { night, page, screen, unlockAt } of begun cases that are not the current one (added in v6)
   };
 }
 
@@ -55,9 +57,20 @@ function cleanHunt(h) {
   return { cur: cleanCur(o.cur), done: [...new Set(strs(o.done, 100000))].filter(k => k.length < 120).slice(-600) };
 }
 
+// A place with a wrong field is dropped; the case then finds its place from its finished pages (js/progress.js).
+function cleanParked(p) {
+  const out = {};
+  const small = (n) => Number.isInteger(n) && n >= 0 && n < 100;
+  for (const [id, x] of Object.entries(isObj(p) ? p : {}).slice(0, 500)) {
+    if (!isObj(x) || !small(x.night) || !small(x.page) || !PLACES.includes(x.screen)) continue;
+    out[id] = { night: x.night, page: x.page, screen: x.screen, unlockAt: Number.isFinite(x.unlockAt) ? x.unlockAt : null };
+  }
+  return out;
+}
+
 // Shape normalisation shared by load() and parseBackup(). Returns a clean state or null.
-export const VERSION = 5;
-const VERSIONS = [1, 2, 3, 4, 5];
+export const VERSION = 6;
+const VERSIONS = [1, 2, 3, 4, 5, 6];
 
 // v4 -> v5: extra words stay out of review unless the player adds them. Older entries do not say
 // what they were, but only extras (and some story words, which are flagged) have no example sentence.
@@ -89,6 +102,7 @@ export function sanitise(d) {
   const ids = (a) => Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && x.length < 40))].slice(0, 500) : [];
   s.haiku = { owned: ids(hk.owned), lastShown: ids(hk.lastShown).slice(-7) };
   s.hunt = cleanHunt(d.hunt);
+  s.parked = cleanParked(d.parked);
   if (d.v < 5) s.lexicon = markExtras(s.lexicon);
   return s;
 }
