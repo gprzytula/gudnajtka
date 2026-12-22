@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of 2026-12-22: **v1.37.0**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
+Status as of 2026-12-22: **v1.37.1**, thirty-six cases live (including four winter cases that can be opened out of order, see below): a one-night demo, then thirty-one cases of 5 nights each (plain B1 English, 3-letter extras). In play order:
 
 0. The Pumpkin Cup (demo, 1 night: finish a whole case in one sitting)
 1. The Lighthouse Keeper
@@ -144,6 +144,7 @@ Releases A and B shipped together as 1.12.0.
 
 ## To verify on a real Android device
 
+- [ ] 1.37.1, new icon (G moon with a flame): the round crop looks right on the home screen. An already installed app may keep the old icon for a while, until Chrome updates it.
 - [ ] 1.37.0, review: the questions from Polish and from a sentence feel calm and not too hard, the first letter is enough help, and "Add to review" on the word card is easy to understand. After the update, an existing save keeps its words and its extras are no longer in the review.
 - [ ] 1.36.0, pinch zoom: works on the intro, solution and Lexicon, is off on the page screen, and a zoomed-in screen goes back to normal size on the next screen.
 - [ ] 1.36.0: tapping outside the word card closes it without surprises, the line for extras is easy to tap, and on a small phone the buttons beside the wheel are not hit while dragging.

@@ -195,7 +195,7 @@ A new night unlocks at the first **5:00 in the morning, local time**, after the 
 - **Short screens** (up to 700 px high): Clear and Shuffle sit left of the wheel, Enter and Help right of it, the clue strip is smaller, and its "Tap a blank" note goes after the first finished page. At 360x640 with Large text the story area is about 305 px high (203 px before). Screens narrower than 340 px keep the buttons in one row.
 - **Pinch zoom** works on every screen except the page and the word hunt, where it is locked so that a drag on the wheel never moves the page. Each new screen starts at normal size (`setZoom()` in `js/app.js` changes the viewport tag).
 - Full screen when installed (`display: standalone`, dark `theme_color`), and the status bar matches the background.
-- App icon: a simple lighthouse beam / open book in amber on black.
+- App icon: a G that is also a crescent moon, with its crossbar as a candle holder and a lit flame above it, amber on near-black. Source: `icons/icon.svg`. The maskable PNG uses a smaller scale (see the comment in the SVG) so a round crop never cuts it. The sleepy owl stays as the mascot on the title screen.
 
 ---
 
