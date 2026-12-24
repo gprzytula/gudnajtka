@@ -4,11 +4,11 @@ The JSON formats and limits. `node tools/check-cases.mjs` enforces them (CI runs
 
 ## Index: `cases/index.json`
 
-`{ "cases": [ { "id", "file", "title", "teaser", "plate", "season" } ] }`, in play order. The first entry is what a new player starts with (`demo`).
+`{ "groups": [ { "id", "title" } ], "cases": [ { "id", "file", "title", "teaser", "plate", "group" } ] }`, cases in play order. The first entry is what a new player starts with (`demo`).
 
 - `teaser` (required): one or two short sentences, at most 25 words, plain B1, only what the first night tells. Shown when the player chooses a case.
 - `plate`: the picture file, `<id>.plate.json`.
-- `season`: only `"winter"` is supported. Such a case shows "Winter case", can be opened at any time and stands outside the play order. Another season needs an app change (`js/app.js` `loadCases` and the label).
+- `group` (optional): the `id` of an entry in `groups` (Christmas, Office, Party, Countryside, Road trip). Such a case shows under its group on the Cases page, can be opened at any time and stands outside the play order. A case without a group is a main case. A new group only needs a new entry in `groups`; the page shows them in that order.
 
 ## Case: `cases/<id>.json`
 
@@ -53,7 +53,7 @@ The JSON formats and limits. `node tools/check-cases.mjs` enforces them (CI runs
 
 At least one blank uses every wheel letter (night 2: the longest blank has 6 letters). The wheel is never a blank spelled in order.
 
-Across cases: a core or bonus word may come back only 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`; winter cases count as positions). The checker warns when the average core word length is more than 0.15 below the case before it.
+Across cases: a core or bonus word may come back only 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`; cases in groups count as positions). The checker warns when the average core word length is more than 0.15 below the case before it.
 
 ## Picture: `cases/<id>.plate.json`
 

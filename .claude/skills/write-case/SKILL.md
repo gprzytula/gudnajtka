@@ -5,11 +5,15 @@ description: Write one or more new Gudnajtka mystery cases (cases/<id>.json) qui
 
 # Writing a Gudnajtka case
 
-Read `docs/WRITING-CASES.md` first (story and language rules). JSON formats are in `docs/CASE-FORMAT.md`. New cases are **seasonal** for now (`docs/ROADMAP.md`, Direction).
+Read `docs/WRITING-CASES.md` first (story and language rules). JSON formats are in `docs/CASE-FORMAT.md`. New cases go into a **group** for now (`docs/ROADMAP.md`, Direction).
 
 **Who does what:** the main agent coordinates and applies fixes, a Sonnet agent plans, Haiku agents write the nights, review, draw and fill the dictionary. The agent briefs are the `_brief-*.md` files in this folder: point each agent at one with the id (and night), and do not restate the rules in the prompt.
 
 **Cost:** never read full case files or word lists; use the `wordkit` output. Drafts live in `drafts/<id>/` (git-ignored). About 8 to 10 Haiku agents at once is fine; do not run many Sonnet agents at once. One or two cases per session. All `wordkit` commands are described at the top of `tools/wordkit.mjs`.
+
+## Fast way: one agent per case
+
+Best for a batch. The main agent writes `drafts/<id>/idea.md` (setting, crime, 4 suspects with alibis, the twist, the fair clues per night, motive) and makes the wheels (step 1.2). One Sonnet agent per case, about 4 at a time, follows `_brief-whole.md` and writes and assembles the whole case. The main agent then reads the story, and goes on from step 3.3. The steps below are the split version with cheap agents.
 
 ## Step 1: plan
 
@@ -39,7 +43,7 @@ One general-purpose agent per night, `model: "haiku"`: "Follow .claude/skills/wr
 ## Step 4: the picture
 
 1. One Haiku agent per case: "Follow .claude/skills/write-case/_brief-plate.md exactly. Case id: X." It writes `cases/<id>.plate.json` and `drafts/<id>/captions.json`.
-2. Add the case to `cases/index.json`: `id`, `file`, `title`, `teaser`, and `"season": "winter"` for a winter case (order = play order).
+2. Add the case to `cases/index.json`: `id`, `file`, `title`, `teaser`, and `"group"` (an id from `groups` in the same file; order = play order).
 3. `node tools/add-plate.mjs <id>` joins the captions and the index entry. Run the checker and `rare` again.
 4. Look at it: `node tools/serve.mjs`, then http://127.0.0.1:8765/tools/plate-sheet.html?ids=<id>. Buildings have bodies under their roofs, nothing floats, the culprit's secret is not shown too early.
 

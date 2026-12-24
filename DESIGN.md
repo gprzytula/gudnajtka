@@ -59,8 +59,8 @@ Only `app.js` and `wheel.js` build page elements. The rest is plain logic, with 
 | `view` | Function | Contents |
 |---|---|---|
 | `title` | `titleScreen` | Owl, current case and night, Begin / Continue, "Choose the next case" (after a closed case), Lexicon, Review words (when due), Word hunt, Cases, Haiku, Settings, Install app, ◆ balance |
-| `choose` | `chooseScreen` | Begun cases, then up to 3 new ones with a teaser |
-| `shelf` | `shelfScreen` | All cases with state, picture so far, stamp, "Reread the logbook" on closed ones |
+| `choose` | `chooseScreen` | Begun cases, then up to 3 new ones with a teaser, "See all cases" |
+| `shelf` | `shelfScreen` | One chip per group (Main cases, Christmas, Office, ...), opening on the group of the current case. Under it that group's cases with state, picture so far, stamp, "Reread the logbook" on closed ones |
 | `intro` | `introScreen` | Scene text, "Open the logbook" |
 | `page` | `pageScreen` | Top bar: Menu, Previous page (from page 2), Notes, ◆. Then page text, clue strip, current word, wheel, Clear · Shuffle · Enter · Help |
 | `plate` | `plateScreen` | The picture with 3 new pieces fading in, caption, "Turn the page" |
@@ -194,8 +194,8 @@ Ink drops (◆) are the only currency. All numbers live in `ECONOMY` in `js/econ
 
 - The next night opens at the first **5:00 local time** after the finished one (`nextOpening()`). "I am not sleeping, play next" in Settings turns the lock off.
 - A new player starts with the first case in the index (`demo`, one night).
-- After closing a case the player chooses from up to 3 new ones: the next regular cases, then skipped ones, then winter cases (`choices()`). A new regular case opens only when the current one is closed (`canOpen()`).
-- A **winter case** can be opened at any time and does not move the play order.
+- After closing a case the player chooses from up to 3 new ones: the next regular cases, then skipped ones, then cases from the groups (`choices()`). A new regular case opens only when the current one is closed (`canOpen()`).
+- A case in a **group** (Christmas, Office, Party, ...; `groups` in `cases/index.json`) can be opened at any time and does not move the play order.
 - Every begun case keeps its night, page, screen and own lock while another is played (`S.parked`).
 
 ## 10. Side features

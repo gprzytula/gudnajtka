@@ -19,7 +19,7 @@ Decide where each clue goes and which planned word carries which sentence. A wor
 - Intro 80-120 words, "you", present tense. Page text 60-100 words, "I", past tense. Bonus line one sentence, past tense. Cliffhanger one or two short sentences.
 - `plate`: caption under the case picture, title 2-5 words, text 40-70 words, present tense, calm. Night 1 shows the place, later nights add things the player already knows. Another agent draws the picture from these five captions, so name simple big objects that can be drawn.
 - `drafts/<id>/teaser.txt`: one or two short sentences, at most 25 words, only what night 1 tells.
-- **Every blank must be guessable from its own sentence** (the reader sees only its length, first letter and meaning): cause and effect, a strong fixed pair, a contrast. No sentence that exists only to hold a word.
+- **Every blank must be guessable from its own sentence** (the reader sees only its length, first letter and meaning): cause and effect, a strong fixed pair, a contrast. No sentence that exists only to hold a word. **At most one "the WORD, its meaning" explanation in two pages**: it reads like a dictionary ("a {SUNDIAL}, a clock that needs the sun"). Swap a word that needs one.
 - The clue that carries the twist is told lightly, as a joke or a complaint, and never explained before the solution. All facts of the solution stand somewhere on nights 1-5. Night 5 page 3 gives enough to accuse; the last cliffhanger does not name the culprit.
 - American English, spellings and things. Nothing British.
 - Polish: accurate, natural, with diacritics, the sense used in the sentence.

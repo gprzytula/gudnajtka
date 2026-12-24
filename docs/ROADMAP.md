@@ -5,7 +5,7 @@ Open items only. Delete an item when it is done. Checks done by a person (phone,
 ## Direction
 
 - The app is feature-complete for now. The aim is less friction, not more features.
-- New cases are **seasonal** ones (`"season": "winter"` in the index). No more regular cases for now.
+- New cases go into a **group** (`"group"` in the index: Christmas, Office, Party, Countryside, Road trip, or a new one). No more regular cases for now.
 - Held back: more Ink shop looks (until ink is seen to pile up), more languages.
 - Never: streaks, reminders, scores.
 
