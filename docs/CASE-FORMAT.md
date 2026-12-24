@@ -8,7 +8,7 @@ The JSON formats and limits. `node tools/check-cases.mjs` enforces them (CI runs
 
 - `teaser` (required): one or two short sentences, at most 25 words, plain B1, only what the first night tells. Shown when the player chooses a case.
 - `plate`: the picture file, `<id>.plate.json`.
-- `group` (optional): the `id` of an entry in `groups` (Christmas, Office, Party, Countryside, Road trip). Such a case shows under its group on the Cases page, can be opened at any time and stands outside the play order. A case without a group is a main case. A new group only needs a new entry in `groups`; the page shows them in that order.
+- `group` (optional): the `id` of an entry in `groups`. Such a case shows under its group on the Cases page, can be opened at any time and stands outside the play order. A case without a group is a main case. A new group only needs a new entry in `groups`; the page shows them in that order.
 
 ## Case: `cases/<id>.json`
 

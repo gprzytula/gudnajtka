@@ -15,6 +15,8 @@
 //        within the night's length range, unused in existing cases, no anagram pairs on a page. New --seed = new set.
 //        --json prints it as JSON: save it as drafts/<id>/wheels.json. Words in other drafts/*/ are excluded
 //        too (pass --id <id> so a case's own draft is not excluded), so batch plans don't clash.
+//        --only a,b,c avoids only the words of these cases and drafts: for a case in a group, name the other cases of
+//        that group (the reuse rule does not compare different groups). Without it a big batch runs out of words.
 //   node tools/wordkit.mjs names [--id <id>] [<draftDir>]
 //        lists the suspect names already used by cases/*.json and drafts/*/case.json (other than --id). With a draftDir,
 //        checks that draft's case.json suspects against them and reports repeated first names or surnames. `plan` prints
@@ -267,11 +269,13 @@ function planOnce(rng, used, anchorSubs, target) {
   return pages;
 }
 
-function makePlan(seed, minAvg, selfId) {
+function makePlan(seed, minAvg, selfId, only) {
   const { used } = loadCases();
+  if (only) for (const [w, at] of used) if (!only.has(at.split(" ")[0])) used.delete(w);
   // words already planned in other drafts of this batch are taken too
   const dd = join(root, "drafts");
   if (existsSync(dd)) for (const d of readdirSync(dd)) {
+    if (only && !only.has(d)) continue;
     if (d === selfId || !existsSync(join(dd, d, "wheels.json")) && !existsSync(join(dd, d, "night-1.json"))) continue;
     for (const w of wordsOfDir(join(dd, d))) if (!used.has(w)) used.set(w, "drafts/" + d);
   }
@@ -476,7 +480,7 @@ if (cmd === "anchors") {
   const seed = +(opt("--seed") ?? 1);
   const avgs = caseAvgs();
   const minAvg = opt("--avg") !== undefined ? +opt("--avg") : (avgs.length ? Math.max(...avgs) : 0);
-  const best = makePlan(seed, minAvg, opt("--id"));
+  const best = makePlan(seed, minAvg, opt("--id"), opt("--only") !== undefined ? new Set(opt("--only").split(",")) : null);
   if (!best) { console.log("No plan found; try another --seed."); process.exit(1); }
   const avg = +best.avg.toFixed(2);
   if (args.includes("--json")) {

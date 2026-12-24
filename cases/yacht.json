@@ -1,0 +1,495 @@
+{
+  "id": "yacht",
+  "title": "The Yacht Is Too Small",
+  "suspects": [
+    { "id": "elliott", "name": "Elliott Sharp", "line": "Conrad's money adviser. He knows where every dollar is, or he says that he does." },
+    { "id": "sloane", "name": "Sloane Whitlow", "line": "Wife number four. In the will, she gets everything." },
+    { "id": "jody", "name": "Jody Lane", "line": "The captain. Conrad has not paid her for three months." },
+    { "id": "marisol", "name": "Marisol Gomez", "line": "The chef. Conrad fired her last week and then asked for a cake." }
+  ],
+  "solution": {
+    "suspect": "elliott",
+    "text": "Elliott did it, mostly by doing nothing.\n\nConrad was broke, so he planned to be dead on paper and alive with $4 million in cash. Elliott was his secret partner. At noon Elliott called everybody to the left side to see a dolphin that did not exist, and Conrad jumped from the right side.\n\nElliott had to pick him up at the red buoy at one o'clock. He asked about the tides to get the place right. Then he did not go. The tank of the small boat was still full, and the cash stayed in his fishing bag. A dead man does not ask for his share.\n\nJody turned the ship at once, and a partner would have waited. Sloane was on the massage table and still believed in the money. Marisol was in the kitchen with a burning cake and two helpers.\n\nAt eight o'clock a shrimp boat brought Conrad back, red as a lobster. He did not ask for a doctor. He asked for Elliott."
+  },
+  "nights": [
+    {
+      "intro": "It is three o'clock in the afternoon, near the Florida Keys. You are a Coast Guard investigator, and you are seasick. A small boat has just brought you to the biggest yacht that you have ever seen. It is white, it has a pool, and somebody is playing soft music. At noon the man who rented it fell into the sea. His name is Conrad Whitlow, and he is a billionaire. Or he was. His hat came back. He did not. A man in a white jacket gives you a wet towel and asks if you will stay for dinner. You sit down, very carefully, and open your notebook.",
+      "cliffhanger": "“This yacht is too small,” says Sloane Whitlow. “And somebody has taken my husband's sunscreen.”",
+      "plate": { "title": "A very big boat", "text": "A long white yacht lies on a calm blue sea, and you see it from the side. One small cloud hangs above it. In the water a straw hat is floating, all alone. It turns a little, this way and that way. Nobody has asked you to get it, and you are glad." },
+      "pages": [
+        {
+          "wheel": "SORATS",
+          "text": "I was sick over the side twice before I met anybody. The guests were all {SORTS} of rich people, and their main question was lunch. The chef had cooked two big {ROASTS} of beef, and they were getting cold. High above us a bird flew in wide circles and never moved its wings. “Look how it {SOARS},” said a man who sells socks. The yacht was nicer than any hotel with five {STARS}, but it would not stop moving. I held the rail with both hands.",
+          "words": {
+            "SORTS": { "type": "noun", "def": "different kinds of people or things", "ex": "There are all sorts of shoes in this store.", "pl": "rodzaje" },
+            "ROASTS": { "type": "noun", "def": "large pieces of meat cooked in the oven", "ex": "She made two roasts for the holiday.", "pl": "pieczenie" },
+            "SOARS": { "type": "verb", "def": "flies very high without much effort", "ex": "The eagle soars over the valley.", "pl": "szybuje, wzbija się" },
+            "STARS": { "type": "noun", "def": "marks that show how good a hotel is", "ex": "This hotel has four stars.", "pl": "gwiazdki" }
+          },
+          "bonus": { "word": "TOSS", "line": "The waves did not toss the hat far, so it stayed beside the ship like a lost pancake.", "type": "verb", "def": "to throw something lightly", "ex": "Toss me the keys, please.", "pl": "rzucać, podrzucać" },
+          "extras": {
+            "OARS": { "type": "noun", "def": "long poles for moving a boat", "pl": "wiosła" },
+            "ARTS": { "type": "noun", "def": "painting, music and other such work", "pl": "sztuki" },
+            "RATS": { "type": "noun", "def": "animals like big mice", "pl": "szczury" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" }
+          }
+        },
+        {
+          "wheel": "UCRSAE",
+          "text": "Sloane Whitlow, wife number four, sat on the deck with a cup and {SAUCER}. At noon she had been on a massage table, face down, while a woman named Kim worked on her back. “It's the family {CURSE},” she told me. “Every Whitlow man has terrible luck.” I asked what had been the {CAUSE} of the last bad luck. “A golf cart,” she said. She did not cry. She did not want to {SCARE} the guests, she explained, and then she asked if Kim could stay for dinner.",
+          "words": {
+            "SAUCER": { "type": "noun", "def": "a small plate that goes under a cup", "ex": "The cup sat on a blue saucer.", "pl": "spodek" },
+            "CURSE": { "type": "noun", "def": "magic words or bad luck that hurts someone", "ex": "People say the house has a curse.", "pl": "klątwa" },
+            "CAUSE": { "type": "noun", "def": "the thing that makes something happen", "ex": "The police found the cause of the fire.", "pl": "przyczyna" },
+            "SCARE": { "type": "verb", "def": "to make someone feel afraid", "ex": "Loud noises scare my dog.", "pl": "wystraszyć" }
+          },
+          "bonus": { "word": "CARE", "line": "She did not care much about the hat, but she asked about the will twice.", "type": "verb", "def": "to think that something is important", "ex": "I care about my friends.", "pl": "przejmować się, dbać" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
+            "RACE": { "def": "To run or move fast to see who is first.", "pl": "ścigać się" },
+            "SCAR": { "def": "a mark left on the skin after a cut has healed", "pl": "blizna" },
+            "SURE": { "def": "certain; confident", "pl": "pewny" },
+            "USER": { "def": "a person who uses something", "pl": "użytkownik" },
+            "SAUCE": { "def": "A thick liquid put on food.", "pl": "sos" }
+          }
+        },
+        {
+          "wheel": "NSAILD",
+          "text": "Captain Jody Lane stood among her screens and round {DIALS}. Conrad had not paid her for three months. “At 12:01 I saw his hat in the water,” she said. “I hit the alarm and turned the ship right away.” A ship that big turns as slowly as a {SNAIL}, and they found nobody. The closest {ISLAND}, two miles out, was too far for most people to swim. I asked about a helicopter. “Nobody {LANDS} on my deck,” said Jody. “It is full of Mrs. Whitlow's chairs.”",
+          "words": {
+            "DIALS": { "type": "noun", "def": "round parts with numbers that show a measure", "ex": "The pilot checked all the dials.", "pl": "tarcze, wskaźniki" },
+            "SNAIL": { "type": "noun", "def": "a small slow animal with a shell on its back", "ex": "A snail crossed the path.", "pl": "ślimak" },
+            "ISLAND": { "type": "noun", "def": "land with water all around it", "ex": "We took a boat to the island.", "pl": "wyspa" },
+            "LANDS": { "type": "verb", "def": "comes down to the ground from the air", "ex": "The plane lands at noon.", "pl": "ląduje" }
+          },
+          "bonus": { "word": "SAND", "line": "According to Jody, the island had nothing but sand, three birds and one angry crab.", "type": "noun", "def": "the tiny grains that cover a beach", "ex": "The kids played in the sand.", "pl": "piasek" },
+          "extras": {
+            "AID": { "def": "Help.", "pl": "pomoc" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "LAID": { "def": "Put something down carefully on a surface. It is the past of lay.", "pl": "położyć, położony" },
+            "NAIL": { "def": "a small pointed piece of metal; the hard part at the end of a finger", "pl": "gwóźdź, paznokieć" },
+            "SAID": { "def": "past tense of say", "pl": "powiedział, powiedziała" },
+            "SAIL": { "def": "To travel on water in a boat; or the cloth that catches the wind.", "pl": "żeglować; żagiel" },
+            "SLID": { "def": "past of slide: moved smoothly over a surface", "pl": "wysunął się, ześlizgnął się" },
+            "AND": { "def": "A word that joins two things.", "pl": "i, oraz" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is four o'clock. The yacht is going slowly in big circles, and the Coast Guard is looking at every piece of floating wood. You are looking at people. Everybody on this ship says that it was an accident, except the people who say that it was murder, and one man who thinks that Conrad jumped for fun. You need to know where everyone was at noon. It is a simple question. Rich people do not answer simple questions. They tell you about their boats, their knees and their last trip to Italy. You ask for a chair that does not move. There is no such chair.",
+      "cliffhanger": "A ten-year-old guest pulls your sleeve. “I watched the whole time,” she says. “There was no dolphin.”",
+      "plate": { "title": "Still looking", "text": "The white yacht is turning slowly, and you see its side. A flag at the back moves in the warm wind. A red and white life ring hangs on the rail, where it has hung all day. A seagull sits on the roof and looks at the kitchen door. It can smell lunch." },
+      "pages": [
+        {
+          "wheel": "ACSEHEP",
+          "text": "Elliott Sharp, who took care of Conrad's money, was writing a {SPEECH} for the funeral. It was already three pages long. “At noon I saw a dolphin on the left side,” he said. He had called everybody, and they all ran after him like {SHEEP}. The hat had fallen on the right side. “I called Conrad too,” said Elliott, “but he had no time to {CHASE} after dolphins.” Then Elliott asked how soon he could go home. I told him that nobody could {ESCAPE} from a ship at sea.",
+          "words": {
+            "SPEECH": { "type": "noun", "def": "a talk that you give to many people", "ex": "The mayor gave a short speech.", "pl": "przemówienie" },
+            "SHEEP": { "type": "noun", "def": "farm animals that give us wool", "ex": "The sheep followed each other.", "pl": "owce" },
+            "CHASE": { "type": "verb", "def": "to run after someone or something", "ex": "Dogs love to chase balls.", "pl": "gonić, ścigać" },
+            "ESCAPE": { "type": "verb", "def": "to get away from a place", "ex": "The bird tried to escape from the cage.", "pl": "uciec" }
+          },
+          "bonus": { "word": "PEACH", "line": "While he talked, he ate a peach and did not get any juice on his white pants.", "type": "noun", "def": "a soft round fruit with fuzzy skin", "ex": "This peach is very sweet.", "pl": "brzoskwinia" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
+            "CAPE": { "def": "A loose coat with no sleeves, worn over the shoulders.", "pl": "peleryna" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "CASH": { "def": "Money in notes and coins.", "pl": "gotówka" },
+            "EACH": { "def": "every one of a group, taken one by one", "pl": "każdy" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "HEAP": { "def": "A messy pile of things.", "pl": "sterta" },
+            "PACE": { "def": "the speed at which someone walks or moves", "pl": "tempo, krok" },
+            "CEASE": { "def": "to stop", "pl": "ustać, przestać" },
+            "CHEAP": { "def": "not costing much money", "pl": "tani" },
+            "PEACE": { "def": "A calm time without worry or noise.", "pl": "spokój" },
+            "PHASE": { "def": "one stage or part of a longer process", "pl": "faza, etap" }
+          }
+        },
+        {
+          "wheel": "EILREVD",
+          "text": "Sloane came down the stairs in a black hat with a thin net that {VEILED} her face. She looked very sad and very expensive. “Conrad and I had {LIVED} in separate cabins since June,” she told me. “Wife number three was my {ELDER} sister. She still doesn't speak to me.” Then she drank something thick and green. “It's good for my {LIVER},” she said. I asked about the will. Under the net, she smiled. “He left me everything,” she said, “so I will be fine.”",
+          "words": {
+            "VEILED": { "type": "verb", "def": "covered or hid something with thin cloth", "ex": "A thin scarf veiled her face.", "pl": "zasłaniał, okrywał woalką" },
+            "LIVED": { "type": "verb", "def": "had your home in a place", "ex": "We lived in Boston for a year.", "pl": "mieszkali" },
+            "ELDER": { "type": "adjective", "def": "older, used about people in a family", "ex": "My elder brother is a nurse.", "pl": "starsza" },
+            "LIVER": { "type": "noun", "def": "a body part that cleans your blood", "ex": "Too much wine is bad for the liver.", "pl": "wątroba" }
+          },
+          "bonus": { "word": "DRIVE", "line": "She told me that she could not drive, swim or boil an egg.", "type": "verb", "def": "to control a car and make it go", "ex": "I drive to work every day.", "pl": "prowadzić samochód" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "DEER": { "def": "A wild animal with long legs, often with antlers.", "pl": "jeleń, sarna" },
+            "DIVE": { "def": "To jump into water head first.", "pl": "nurkować, skakać do wody" },
+            "EVER": { "def": "At any time.", "pl": "kiedykolwiek" },
+            "EVIL": { "def": "very bad or wicked", "pl": "zły, zło" },
+            "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
+            "REED": { "def": "a tall grass that grows in water", "pl": "trzcina" },
+            "REEL": { "def": "a round holder for thread or film; to stagger", "pl": "szpula; zataczać się" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "LEVER": { "def": "A bar that you push or pull to move or open something.", "pl": "dźwignia" },
+            "DELIVER": { "def": "To take goods or letters to a place or person.", "pl": "dostarczyć" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
+            "RID": { "def": "to make a place free of something you do not want", "pl": "pozbyć się, uwolnić od" },
+            "DIRE": { "def": "very bad or serious", "pl": "tragiczny, fatalny" }
+          }
+        },
+        {
+          "wheel": "CPLHSEA",
+          "text": "Marisol Gomez, the chef, had been in the kitchen at noon with two young helpers. The kitchen had no {SPACE} for three, so they stood very close. Her cake was on fire. “I prayed over it, like in a {CHAPEL},” she said. Both helpers told me that she never left. Conrad had fired her last week, but he let her finish the trip. “I have worked in better {PLACES},” she said. Then she put the black cake on the kitchen {SCALE}. “Two pounds,” she said.",
+          "words": {
+            "SPACE": { "type": "noun", "def": "empty room that you can use", "ex": "There is no space for a sofa.", "pl": "miejsce, przestrzeń" },
+            "CHAPEL": { "type": "noun", "def": "a small church or room for praying", "ex": "They got married in a little chapel.", "pl": "kaplica" },
+            "PLACES": { "type": "noun", "def": "areas, towns or buildings", "ex": "We visited many nice places.", "pl": "miejsca" },
+            "SCALE": { "type": "noun", "def": "a machine that shows how heavy something is", "ex": "Put the apples on the scale.", "pl": "waga" }
+          },
+          "bonus": { "word": "SLAP", "line": "She gave one helper a soft slap on the hand when he tried to taste it.", "type": "noun", "def": "a quick hit with an open hand", "ex": "He felt a friendly slap on his back.", "pl": "klaps, uderzenie dłonią" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
+            "CAPE": { "def": "A loose coat with no sleeves, worn over the shoulders.", "pl": "peleryna" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "CASH": { "def": "Money in notes and coins.", "pl": "gotówka" },
+            "CLAP": { "def": "to hit your hands together to make a sound", "pl": "klaskać" },
+            "EACH": { "def": "every one of a group, taken one by one", "pl": "każdy" },
+            "HEAL": { "def": "To make a person or a wound well again.", "pl": "leczyć, goić" },
+            "HEAP": { "def": "A messy pile of things.", "pl": "sterta" },
+            "HELP": { "def": "to make things easier for someone", "pl": "pomagać" },
+            "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "PACE": { "def": "the speed at which someone walks or moves", "pl": "tempo, krok" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is eight o'clock in the evening, and the sun has gone down. The guests have finished both roasts, and now they are asking about dessert. You go downstairs alone. Conrad's cabin is bigger than your apartment, and it has a better bathtub. You are still a little sick, so you move slowly and touch things. A man's room can tell you how he lived. Yours would say that you eat cereal for dinner. This one smells of new leather and old coffee. There is a desk, a huge bed and a closet full of white pants. You close the door and turn on the light.",
+      "cliffhanger": "On the back of the map, in Conrad's own handwriting, there are four words: “Please don't be late.”",
+      "plate": { "title": "Lights on board", "text": "It is evening, and the yacht is dark against the sky. A thin moon has come up. Three round windows glow with yellow light, side by side. At the front a heavy anchor hangs on its chain. The sea is quiet and black, and it keeps everything to itself." },
+      "pages": [
+        {
+          "wheel": "NGIUSAM",
+          "text": "On the desk lay a report from his bank. Elliott had always told Conrad about his big {GAINS}, but every number on the page had a {MINUS} sign in front of it. The billionaire was broke. He had been {USING} a pizza coupon to mark the page. This was the man who had rented a yacht with a pool. My taxes were paying for the search, so I did not find it very {AMUSING}. I sat on his bed for a while and thought about my own bank.",
+          "words": {
+            "GAINS": { "type": "noun", "def": "money that you win or earn from investing", "ex": "He sold the shares and took his gains.", "pl": "zyski" },
+            "MINUS": { "type": "noun", "def": "the sign that shows a number below zero", "ex": "The bill had a minus in front of it.", "pl": "minus" },
+            "USING": { "type": "verb", "def": "doing something with a thing", "ex": "She is using my pen.", "pl": "używając" },
+            "AMUSING": { "type": "adjective", "def": "funny in a light way", "ex": "He told an amusing story.", "pl": "zabawny" }
+          },
+          "bonus": { "word": "MUGS", "line": "He owned six coffee mugs with his own face on them, and five were still in the box.", "type": "noun", "def": "large cups with a handle", "ex": "We drank cocoa from big mugs.", "pl": "kubki" },
+          "extras": {
+            "GUM": { "type": "noun", "def": "a sweet that you chew but do not eat", "pl": "guma do żucia" },
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "GUN": { "def": "a weapon that shoots bullets", "pl": "pistolet, broń palna" },
+            "MAN": { "def": "An adult male person.", "pl": "mężczyzna" },
+            "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
+            "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
+            "SUN": { "def": "the bright star that gives us light and heat", "pl": "słońce" },
+            "MAIN": { "def": "Most important.", "pl": "główny" },
+            "SANG": { "def": "Past tense of sing.", "pl": "śpiewał" },
+            "SIGN": { "def": "A mark or signal that shows that something is there.", "pl": "ślad, oznaka" },
+            "SING": { "def": "To make music with your voice.", "pl": "śpiewać" },
+            "SUNG": { "def": "made music with the voice; past tense", "pl": "śpiewał" }
+          }
+        },
+        {
+          "wheel": "OUNDETM",
+          "text": "Over the bed a huge plastic fish was {MOUNTED} on the wall. Beside the bed was a {MOUND} of bills, all of them unpaid. The radio was still {TUNED} to the weather and tide station. For a man who had an accident, Conrad was very well prepared. His sunscreen, his water bottle and his swimming shoes were all gone. I {NOTED} all three in my notebook. Then I found a sea map. A red buoy, a mile south of us, had a circle around it, and beside the circle: 1 PM.",
+          "words": {
+            "MOUNTED": { "type": "verb", "def": "fixed on a wall or a stand", "ex": "The TV is mounted on the wall.", "pl": "zawieszony, zamontowany" },
+            "MOUND": { "type": "noun", "def": "a small hill or a big pile", "ex": "There was a mound of dirty clothes.", "pl": "sterta, kopiec" },
+            "TUNED": { "type": "verb", "def": "set to a radio station", "ex": "The radio is tuned to the news.", "pl": "nastawiony" },
+            "NOTED": { "type": "verb", "def": "wrote something down to remember it", "ex": "The nurse noted the time.", "pl": "zanotowałem, zapisałem" }
+          },
+          "bonus": { "word": "MENU", "line": "On a lunch menu Conrad had written to himself: “Practice floating, ten minutes a day.”", "type": "noun", "def": "a list of food you can order", "ex": "Can I see the menu?", "pl": "menu, jadłospis" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "MEN": { "def": "More than one man.", "pl": "mężczyźni" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "MUD": { "def": "wet, soft earth", "pl": "błoto" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NOD": { "def": "To move your head up and down.", "pl": "kiwnąć głową" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "DENT": { "def": "a small hollow made by a blow", "pl": "wgniecenie" },
+            "DOME": { "def": "A round roof shaped like half a ball.", "pl": "kopuła" },
+            "DONE": { "def": "Finished.", "pl": "skończony, zrobiony" },
+            "DUNE": { "def": "a hill of sand in a desert or by the sea", "pl": "wydma" },
+            "MEND": { "def": "to repair something that is broken or damaged", "pl": "naprawić, załatać" },
+            "MODE": { "def": "A way of doing something.", "pl": "tryb, sposób" }
+          }
+        },
+        {
+          "wheel": "YALSHEE",
+          "text": "In the hall I met Sloane, walking on high {HEELS}, with her tiny dog on a {LEASH}. She had lost a false {EYELASH} and wanted the Coast Guard to find it. Farther on, a painting of Conrad stood on a wooden {EASEL}. Elliott was looking at it, with a fishing bag on his shoulder. The bag seemed very heavy, but he never put it down and never opened it. “Poor Conrad,” he said. “He is gone forever.” There was no body yet, but he sounded very sure.",
+          "words": {
+            "HEELS": { "type": "noun", "def": "shoes that lift the back of your foot high", "ex": "She can run in heels.", "pl": "obcasy" },
+            "LEASH": { "type": "noun", "def": "a long strap that you hold to walk a dog", "ex": "Keep your dog on a leash.", "pl": "smycz" },
+            "EYELASH": { "type": "noun", "def": "one of the short hairs on the edge of your eye", "ex": "There is an eyelash on your cheek.", "pl": "rzęsa" },
+            "EASEL": { "type": "noun", "def": "a stand that holds a painting", "ex": "The artist set up her easel.", "pl": "sztaluga" }
+          },
+          "bonus": { "word": "ELSE", "line": "Nobody else on the ship said “forever,” not even his wife.", "type": "adverb", "def": "other than the one just named", "ex": "Who else is coming?", "pl": "jeszcze, inny" },
+          "extras": {
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "EYE": { "def": "the part of your face that you see with", "pl": "oko" },
+            "HAY": { "def": "dried grass used to feed animals", "pl": "siano" },
+            "LAY": { "def": "To put something down gently.", "pl": "położyć" },
+            "SAY": { "def": "To speak words.", "pl": "mówić, powiedzieć" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "SHY": { "def": "nervous about talking to new people", "pl": "nieśmiały" },
+            "YES": { "def": "A word you use to agree.", "pl": "tak" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "HEAL": { "def": "To make a person or a wound well again.", "pl": "leczyć, goić" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "LEASE": { "def": "A written agreement to rent a building or land for a set time.", "pl": "umowa najmu, dzierżawa" },
+            "SHALE": { "def": "A soft gray rock that breaks into thin flat layers.", "pl": "łupek" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
+            "LASH": { "def": "an eyelash; also a hit with a whip", "pl": "rzęsa; uderzenie biczem" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is midnight. The guests have gone to bed, and the music has finally stopped. The yacht moves up and down, up and down, and so does your dinner. You now know that Conrad had no money and that he took his swimming shoes with him. That is an odd thing to take to an accident. You also know that he wrote a time on a map. People do not usually make plans for after they are dead. You climb the stairs to the top of the ship, where the air is cool. The captain is there with a big pot of coffee. You take the biggest cup.",
+      "cliffhanger": "You check the fuel in the small boat. The tank is full to the very top.",
+      "plate": { "title": "Night on the water", "text": "Now the sky is full of stars, and the yacht rests below them. At the back a small boat hangs from two ropes. It looks dry and new. Far off to one side a red buoy moves up and down in the water. It has a little light, and it blinks all night." },
+      "pages": [
+        {
+          "wheel": "ELTEEPS",
+          "text": "Nobody on the bridge could {SLEEP}, so Jody and I looked at the shore. I could see one light, on top of a church {STEEPLE}. “I'm from Minnesota,” said Jody. “I miss the snow and the {SLEET}.” I had not {SLEPT} enough to be polite, so I asked her for something useful. “Elliott asked me about the tides,” she said. “Twice. He wanted to know where a floating thing goes after noon.” Had anybody else asked? “No,” she said. “Rich people think the sea goes where they tell it.”",
+          "words": {
+            "SLEEP": { "type": "verb", "def": "to rest with your eyes closed", "ex": "I cannot sleep on planes.", "pl": "spać" },
+            "STEEPLE": { "type": "noun", "def": "the tall pointed tower of a church", "ex": "A bird sat on the steeple.", "pl": "wieża kościelna" },
+            "SLEET": { "type": "noun", "def": "a mix of rain and ice that falls from the sky", "ex": "The sleet made the roads wet.", "pl": "deszcz ze śniegiem" },
+            "SLEPT": { "type": "verb", "def": "rested with your eyes closed", "ex": "He slept for ten hours.", "pl": "spałem" }
+          },
+          "bonus": { "word": "STEP", "line": "Jody said the tide ran south past the red buoy, and she showed me every step on her map.", "type": "noun", "def": "one part of a way or a process", "ex": "She explained each step.", "pl": "krok, etap" },
+          "extras": {
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "PEEL": { "def": "to take the skin off fruit", "pl": "obierać" },
+            "PEST": { "def": "An animal or person that bothers you.", "pl": "szkodnik, natręt" },
+            "STEEL": { "def": "a hard, strong metal, often used for tools and bowls", "pl": "stal" },
+            "STEEP": { "def": "Going up or down at a very big angle.", "pl": "stromy" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" }
+          }
+        },
+        {
+          "wheel": "ATSOFRM",
+          "text": "At two in the morning the bank answered. They sent the report in two {FORMATS}, on paper and as a phone file, and both said zero. But last month Conrad had taken out $4 million in cash, and his safe was empty. Elliott came up in his robe. “Conrad is free now,” he said. “His spirit {ROAMS} the seas.” I said that a {STORM} was coming, so his spirit should take a coat. Elliott took a soda from the freezer and wiped the white {FROST} off the can.",
+          "words": {
+            "FORMATS": { "type": "noun", "def": "ways in which information is saved or shown", "ex": "The book comes in two formats.", "pl": "formaty" },
+            "ROAMS": { "type": "verb", "def": "goes around with no fixed direction", "ex": "The cat roams the garden at night.", "pl": "wędruje, błąka się" },
+            "STORM": { "type": "noun", "def": "bad weather with strong wind and rain", "ex": "The storm broke two windows.", "pl": "burza, sztorm" },
+            "FROST": { "type": "noun", "def": "thin white ice on a cold surface", "ex": "There was frost on the window.", "pl": "szron" }
+          },
+          "bonus": { "word": "FARMS", "line": "Conrad had lost a lot of money on two shrimp farms where all the shrimp had left.", "type": "noun", "def": "places where animals or plants are raised", "ex": "There are many farms in Iowa.", "pl": "farmy, hodowle" },
+          "extras": {
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FAT": { "def": "oily substance in food; not thin", "pl": "tłuszcz, gruby" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "MAT": { "def": "A small piece of material on the floor.", "pl": "mata, wycieraczka" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "ATOM": { "def": "a very tiny part of something, too small to see", "pl": "atom" },
+            "FAST": { "def": "At a high speed; quickly.", "pl": "szybko" },
+            "FOAM": { "def": "a mass of small soft bubbles", "pl": "piana" },
+            "FORM": { "def": "the shape of something; a paper to fill in with information", "pl": "kształt, formularz" },
+            "FORT": { "def": "a small building or structure made to defend, or to play in", "pl": "fort, twierdza, kryjówka" },
+            "FROM": { "def": "showing where something starts or comes from", "pl": "z, od" },
+            "MAST": { "def": "A tall pole that holds the sails on a boat.", "pl": "maszt" },
+            "MOAT": { "def": "A deep ditch of water around a castle.", "pl": "fosa" },
+            "MOST": { "def": "the largest part of a group; more than half", "pl": "większość, najwięcej" }
+          }
+        },
+        {
+          "wheel": "GSDISNE",
+          "text": "The small boat was for trips to the shore, and Elliott had its only key. “To go fishing,” he had told everybody. But Marisol said, “He hates fish. He {SENDS} it back to my kitchen at every dinner.” I walked around the boat and looked at it from all {SIDES}. It had no {SIGNS} of use, and the seats still had plastic on them. In Elliott's cabin I found drawings, {DESIGNS} for a very large new house. It had a very large garage.",
+          "words": {
+            "SENDS": { "type": "verb", "def": "makes something go to another place", "ex": "He sends flowers every May.", "pl": "odsyła, wysyła" },
+            "SIDES": { "type": "noun", "def": "the parts to the left, right, front or back", "ex": "Trees grew on both sides of the road.", "pl": "strony, boki" },
+            "SIGNS": { "type": "noun", "def": "things that show that something happened", "ex": "There were no signs of a break-in.", "pl": "ślady, oznaki" },
+            "DESIGNS": { "type": "noun", "def": "drawings that show how to make something", "ex": "She showed us designs for a dress.", "pl": "projekty" }
+          },
+          "bonus": { "word": "SING", "line": "Later I heard him sing in the shower, which is not common on a day of loss.", "type": "verb", "def": "to make music with your voice", "ex": "They sing in a choir.", "pl": "śpiewać" },
+          "extras": {
+            "DINE": { "type": "verb", "def": "to eat dinner", "pl": "jeść obiad, ucztować" },
+            "DENS": { "type": "noun", "def": "homes of wild animals", "pl": "nory" },
+            "DIGS": { "type": "verb", "def": "makes a hole in the ground", "pl": "kopie" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is seven o'clock in the morning. The sea is flat and pink, and for the first time since you came here you do not feel sick. You eat a dry piece of toast as a test. It stays down. Marisol is making eggs, the captain is asleep in a chair, and the guests are asking when the pool will open. You have one dead man who took his swimming shoes, one map with a time on it and one boat that never moved. It is enough, if you put it in the right order. You pour more coffee and ask everybody to come to the big table.",
+      "cliffhanger": "“Coast Guard?” says the radio. “This is a shrimp boat. We pulled something big and red out of the sea, and it won't stop shouting.”",
+      "plate": { "title": "Morning on the sea", "text": "The sky is light again, and the yacht lies still. A blue towel hangs over the rail to dry. A pelican stands on the front of the ship and does nothing at all. Far away a shrimp boat with tall poles is coming this way. It is in no hurry." },
+      "pages": [
+        {
+          "wheel": "EASWREH",
+          "text": "I put it in order for them. Conrad had planned to disappear. Jody turned back for him at once, {WHEREAS} a partner of his would have waited. A partner had to take the small boat to the buoy at one, and never did. Was that {SHEER} bad luck? I did not think so. A dead man cannot ask for his {SHARE}. I had only started on the boat when Elliott jumped up. “I {SWEAR} I never touched it!” he said. Nobody had said that he did.",
+          "words": {
+            "WHEREAS": { "type": "conjunction", "def": "but on the other hand", "ex": "I like tea, whereas my wife likes coffee.", "pl": "podczas gdy, natomiast" },
+            "SHEER": { "type": "adjective", "def": "complete and pure, nothing else", "ex": "I won by sheer luck.", "pl": "czysty, zwykły" },
+            "SHARE": { "type": "noun", "def": "the part of something that belongs to one person", "ex": "Everyone got a share of the prize.", "pl": "udział, część" },
+            "SWEAR": { "type": "verb", "def": "to promise that what you say is true", "ex": "I swear I did not take it.", "pl": "przysięgać" }
+          },
+          "bonus": { "word": "WARS", "line": "Sloane said that she had been through two divorce wars, and a boat could not scare her.", "type": "noun", "def": "long, serious fights", "ex": "History books are full of wars.", "pl": "wojny" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RAW": { "def": "Not cooked.", "pl": "surowy" },
+            "SAW": { "def": "Past tense of see; or a tool for cutting wood.", "pl": "zobaczył; piła" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "WAS": { "def": "The past form of 'be' used with I, he, she and it.", "pl": "był, była" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "HARE": { "def": "an animal like a large rabbit with long ears and long legs", "pl": "zając" },
+            "HEAR": { "def": "To notice sounds with your ears.", "pl": "słyszeć" },
+            "HERE": { "def": "In or to this place.", "pl": "tutaj" },
+            "RASH": { "def": "red spots or patches on the skin, often itchy", "pl": "wysypka" },
+            "WASH": { "def": "to clean something with water and soap", "pl": "myć, umyć" },
+            "WEAR": { "def": "To have clothes or shoes on your body.", "pl": "nosić, mieć na sobie" },
+            "WERE": { "def": "the past of are", "pl": "byli, były" }
+          }
+        },
+        {
+          "wheel": "DWOEFRN",
+          "text": "Then I told Sloane that the money was gone. She {FROWNED} for the first time in years, and it looked painful. “Gone? Then why am I wearing black?” She wanted to call the real {OWNER} of the yacht, who had not been paid either. Jody woke up and said that Conrad could be alive. “With shoes like that, a man does not {DROWN} fast,” she said. “I {ROWED} on my college team. With oars or without them, this tide takes you south.”",
+          "words": {
+            "FROWNED": { "type": "verb", "def": "made a face that shows you are not happy", "ex": "Dad frowned at the bill.", "pl": "zmarszczyła brwi" },
+            "OWNER": { "type": "noun", "def": "the person that something belongs to", "ex": "Who is the owner of this dog?", "pl": "właściciel" },
+            "DROWN": { "type": "verb", "def": "to die under water because you cannot breathe", "ex": "Without a vest you can drown.", "pl": "utonąć" },
+            "ROWED": { "type": "verb", "def": "moved a boat with oars", "ex": "We rowed across the lake.", "pl": "wiosłowałam" }
+          },
+          "bonus": { "word": "DREW", "line": "I drew the ship, the buoy and the small boat on a napkin, and then she understood.", "type": "verb", "def": "made a picture with a pen or pencil", "ex": "She drew a cat.", "pl": "narysowałem" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
+            "FEW": { "def": "not many", "pl": "niewiele, kilka" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "NEW": { "def": "Not old.", "pl": "nowy" },
+            "NOD": { "def": "To move your head up and down.", "pl": "kiwnąć głową" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOW": { "def": "At this time.", "pl": "teraz" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
+            "DONE": { "def": "Finished.", "pl": "skończony, zrobiony" },
+            "DOWN": { "def": "From a higher place to a lower place, or along.", "pl": "w dół, wzdłuż" },
+            "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
+            "FOND": { "def": "liking someone or something a lot", "pl": "przywiązany, lubiący" },
+            "NODE": { "def": "a point where lines of a network meet", "pl": "węzeł (sieci)" },
+            "RODE": { "def": "went somewhere on a bicycle or horse by sitting on it", "pl": "jechała (rowerem lub konno)" }
+          }
+        },
+        {
+          "wheel": "VEAERAG",
+          "text": "Conrad was only an {AVERAGE} swimmer, so he could not plan to swim home. He needed a friend with a boat, and a friend who would keep every eye on the wrong side at noon. That friend was now very {EAGER} to get off the ship. “Without a body there is no {GRAVE},” said a voice, “so we should all go home.” Sloane was on the {VERGE} of tears, but not for Conrad. I looked around the table and picked up my pen.",
+          "words": {
+            "AVERAGE": { "type": "adjective", "def": "not very good and not very bad", "ex": "He is an average cook.", "pl": "przeciętny" },
+            "EAGER": { "type": "adjective", "def": "wanting very much to do something", "ex": "The kids were eager to start.", "pl": "chętny, niecierpliwy" },
+            "GRAVE": { "type": "noun", "def": "the place where a dead person is buried", "ex": "She put flowers on the grave.", "pl": "grób" },
+            "VERGE": { "type": "noun", "def": "the point just before something happens", "ex": "He was on the verge of sleep.", "pl": "skraj, granica" }
+          },
+          "bonus": { "word": "GAVE", "line": "Jody gave me the radio and said that somebody was calling us.", "type": "verb", "def": "put something in another person's hand", "ex": "He gave me a key.", "pl": "dała, podała" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "AREA": { "def": "A piece of land, or a part of a place.", "pl": "obszar, okolica" },
+            "EVER": { "def": "At any time.", "pl": "kiedykolwiek" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "RAGE": { "def": "a sudden, very strong anger", "pl": "wściekłość, furia" },
+            "RAVE": { "def": "to talk about something with great praise and enthusiasm", "pl": "zachwycać się, wychwalać" },
+            "AGREE": { "def": "To say yes to the same plan or idea.", "pl": "zgodzić się" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "yacht": { "type": "noun", "def": "a large, expensive boat for pleasure", "pl": "jacht" },
+    "billionaire": { "type": "noun", "def": "a person who has a billion dollars or more", "pl": "miliarder" },
+    "buoy": { "type": "noun", "def": "a floating object in the sea that marks a place", "pl": "boja" },
+    "dolphin": { "type": "noun", "def": "a smart sea animal that jumps out of the water", "pl": "delfin" },
+    "tide": { "type": "noun", "def": "the regular rise and fall of the sea", "pl": "pływ, przypływ i odpływ" },
+    "deck": { "type": "noun", "def": "the open floor of a ship", "pl": "pokład" },
+    "shrimp": { "type": "noun", "def": "a small sea animal that people eat", "pl": "krewetka" },
+    "adviser": { "type": "noun", "def": "a person whose job is to tell you what to do", "pl": "doradca" },
+    "chef": { "type": "noun", "def": "the main cook", "pl": "szef kuchni, kucharka" },
+    "coupon": { "type": "noun", "def": "a small paper that gives you a lower price", "pl": "kupon" },
+    "dessert": { "type": "noun", "def": "sweet food that you eat after a meal", "pl": "deser" },
+    "helicopter": { "type": "noun", "def": "an aircraft with big turning blades on top", "pl": "helikopter" },
+    "investigator": { "type": "noun", "def": "a person who finds out what happened", "pl": "śledczy" },
+    "lobster": { "type": "noun", "def": "a sea animal with big claws that turns red when cooked", "pl": "homar" },
+    "massage": { "type": "noun", "def": "pressing and rubbing the body to relax it", "pl": "masaż" },
+    "seasick": { "type": "adjective", "def": "feeling ill because a boat moves", "pl": "cierpiący na chorobę morską" },
+    "sunscreen": { "type": "noun", "def": "a cream that protects your skin from the sun", "pl": "krem z filtrem" },
+    "zero": { "type": "noun", "def": "the number 0, nothing", "pl": "zero" }
+  }
+}

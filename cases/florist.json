@@ -1,0 +1,496 @@
+{
+  "id": "florist",
+  "title": "Sixty Wrong Bouquets",
+  "suspects": [
+    { "id": "darlene", "name": "Darlene Cooper", "line": "The shop assistant. She is very kind, and today she is giving everybody their money back." },
+    { "id": "gordon", "name": "Gordon Haas", "line": "The owner of Rosie's Flowers. He owes money to almost everybody." },
+    { "id": "marcus", "name": "Marcus Vance", "line": "The delivery driver. He writes poems, and he reads them to people who cannot leave." },
+    { "id": "heidi", "name": "Heidi Schultz", "line": "She owns the flower shop across the street and would love to see Rosie's close." }
+  ],
+  "solution": {
+    "suspect": "darlene",
+    "text": "Darlene did it. When Ben called at 7:40, she was alone, and she learned that a ring was in one of sixty taped boxes.\n\nShe could not open them all before Marcus came at 8:30, so she mixed up the cards. At 7:58, before anything had gone wrong, she printed sixty refund slips. Then the flowers came back to her, and she felt every stem with bare hands, because you cannot feel a ring through gloves. That is why her hands were scratched. She did not look at the last box, because she already had the ring, in her apron.\n\nGordon never heard about it, Marcus was on the road all day, and Heidi was on camera behind her own counter. Darlene only wanted to get to Alaska, far from all these happy people. “No problem at all, sweetie,” she told the police."
+  },
+  "nights": [
+    {
+      "intro": "It is February 14 in Austin, Texas, and you are a private detective. Yesterday you ordered roses for your mother at Rosie's Flowers. This morning your dentist called to say thank you. He sounded very happy, and a little confused. Your mother got a card from someone named Steve. It says, “Last night was magic.” She says she does not know any Steve. So you put on your shoes and drive to the shop. You are not the only one with this idea. You find your place at the end of the line, and you wait calmly.",
+      "cliffhanger": "Then a young man ran in, holding his head. “Please,” he said, “tell me that nobody threw anything away.”",
+      "plate": {"title":"Rosie's Flowers","text":"You see the flower shop from across the street. It has a wide window full of red roses, and a door with a little bell. A striped awning hangs over both and gives a bit of shade. The sun is warm, even in February. From here, everything looks sweet and quiet. You know better."},
+      "pages": [
+        {
+          "wheel": "SLEIDA",
+          "text": "A long line of men and {LADIES} stood on the sidewalk, each with the wrong bouquet. Sixty boxes had left the shop that morning, and every card was on the wrong box. Inside, I walked down the narrow {AISLE} between two rows of buckets. Gordon, the owner, was turning the {DIALS} on his old radio, looking for a station with no love songs. He is deep in debt and full of bad {IDEAS}, like renting out roses by the hour. “I was at the flower market from seven until eleven,” he said. “I have photos of every tulip.”",
+          "words": {
+            "LADIES": { "type": "noun", "def": "women, said politely", "ex": "Two ladies were waiting for the bus.", "pl": "panie" },
+            "AISLE": { "type": "noun", "def": "a narrow way between rows of things", "ex": "The bread is in the next aisle.", "pl": "przejście, alejka" },
+            "DIALS": { "type": "noun", "def": "round knobs or faces with numbers on a machine", "ex": "He turned the dials on the radio.", "pl": "pokrętła, tarcze" },
+            "IDEAS": { "type": "noun", "def": "thoughts or plans in your head", "ex": "She has many good ideas.", "pl": "pomysły" }
+          },
+          "bonus": { "word": "SEAL", "line": "Every box had left the shop with tape over the lid, like a seal that only the customer could break.", "type": "noun", "def": "something that keeps a thing closed until you break it", "ex": "The seal on the jar was broken.", "pl": "plomba, pieczęć" },
+          "extras": {
+            "AID": { "def": "Help.", "pl": "pomoc" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LID": { "def": "The cover on a pot or box.", "pl": "wieko, pokrywka" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "IDLE": { "def": "Not being used or not doing anything.", "pl": "bezczynny, nieużywany" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "LAID": { "def": "Put something down carefully on a surface. It is the past of lay.", "pl": "położyć, położony" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
+            "SAID": { "def": "past tense of say", "pl": "powiedział, powiedziała" },
+            "SAIL": { "def": "To travel on water in a boat; or the cloth that catches the wind.", "pl": "żeglować; żagiel" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SIDE": { "def": "one of the two parts on the left or right of something", "pl": "strona, bok" },
+            "SLED": { "def": "A small vehicle for sliding on snow.", "pl": "sanki" },
+            "SLID": { "def": "past of slide: moved smoothly over a surface", "pl": "wysunął się, ześlizgnął się" },
+            "ASIDE": { "def": "to one side, to keep for later", "pl": "na bok, na stronę" }
+          }
+        },
+        {
+          "wheel": "PAESTL",
+          "text": "Darlene, the shop assistant, stood at a folding table under a big sign that said RETURNS. She was giving everybody their money back, and the floor around her was red with rose {PETALS}. A husband begged his wife to believe him, but she would not listen to his {PLEAS}. She threw her roses at the window, where they hit with a wet {SPLAT}. Darlene calmly wrote my name with chalk on a small black {SLATE}. Then she showed me her pink garden gloves. “I never touch a rose without them, sweetie,” she said.",
+          "words": {
+            "PETALS": { "type": "noun", "def": "the soft colored parts of a flower", "ex": "Rose petals lay on the table.", "pl": "płatki (kwiatów)" },
+            "PLEAS": { "type": "noun", "def": "words that ask for something very strongly", "ex": "Nobody listened to his pleas.", "pl": "błagania, prośby" },
+            "SPLAT": { "type": "noun", "def": "the sound of something wet hitting a surface", "ex": "The egg hit the floor with a splat.", "pl": "plask, chlupnięcie" },
+            "SLATE": { "type": "noun", "def": "a thin dark board that you write on with chalk", "ex": "The price was written on a slate.", "pl": "tabliczka łupkowa" }
+          },
+          "bonus": { "word": "PALE", "line": "Gordon watched the money leave the cash box, and he turned very pale.", "type": "adjective", "def": "with less color in the face than usual", "ex": "You look pale today.", "pl": "blady" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "LAST": { "def": "The one just before this one in time.", "pl": "ostatni, zeszły" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "PAST": { "def": "the time before now", "pl": "przeszłość, przeszły" },
+            "PEST": { "def": "An animal or person that bothers you.", "pl": "szkodnik, natręt" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SALT": { "def": "A white powder that you put on food to give it taste.", "pl": "sól" }
+          }
+        },
+        {
+          "wheel": "TIASTR",
+          "text": "Marcus, the delivery driver, sat on a bucket with a pencil. “I drive a van, but I am really an {ARTIST}, and I write poems,” he said. “One day I'll be as famous as a movie {STAR}.” “I taped all the boxes last night at nine. Each one was still shut at its door.” Heidi, who owns the flower shop across the street, came over with a tray of little lemon {TARTS} to enjoy the view. She looked at Darlene, who was hugging a stranger. “Kindness is a nice character {TRAIT},” she said, “but that girl has too much of it.”",
+          "words": {
+            "STAR": { "type": "noun", "def": "a very famous person", "ex": "Everybody wanted a photo with the movie star.", "pl": "gwiazda (sławna osoba)" },
+            "ARTIST": { "type": "noun", "def": "a person who makes art", "ex": "My aunt is an artist.", "pl": "artysta, artystka" },
+            "TARTS": { "type": "noun", "def": "small open pies with a sweet filling", "ex": "We ate two lemon tarts.", "pl": "tartaletki, ciastka z nadzieniem" },
+            "TRAIT": { "type": "noun", "def": "a part of who a person is", "ex": "Honesty is her best trait.", "pl": "cecha" }
+          },
+          "bonus": { "word": "STIR", "line": "The wrong cards caused such a stir that two news vans arrived before noon.", "type": "noun", "def": "excitement among many people", "ex": "The news caused a stir.", "pl": "poruszenie, zamieszanie" },
+          "extras": {
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "STAIR": { "def": "One step in a set of stairs.", "pl": "stopień schodów" },
+            "START": { "def": "To begin something.", "pl": "zacząć, rozpocząć" },
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
+            "AIRS": { "def": "A proud way of behaving, to seem more important than you are.", "pl": "wyniosłe maniery, zadzieranie nosa" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is one o'clock, and five couples have already broken up. The young man is sitting on a bucket, upside down. The bucket, not the man. His name is Ben, and he is so shy that he talks to your shoes. He had a ring, he says, and it cost forty-five thousand dollars. You make him repeat the number. Last night at eight, before the boxes were taped, he hid it inside one of the bouquets. It was going to be a surprise. It still is. He asks if you can help. You think of your mother and Steve, and you say yes.",
+      "cliffhanger": "Ben remembered one more thing. “The light in the back room was off,” he said. “I'm not even sure that I chose Amy's flowers.”",
+      "plate": {"title":"The returns table","text":"Now a long table stands in front of the window. Above it hangs a big sign with the word RETURNS. Next to the table there is a tall pile of bouquets that nobody wants. They are still pretty. The people have gone to lunch, or to their lawyers, and the sidewalk is calm for a little while."},
+      "pages": [
+        {
+          "wheel": "MSREAHP",
+          "text": "I started with the evidence. Gordon keeps his unpaid bills in a laundry {HAMPER}, and it was full to the top. Marcus showed me a new poem about frogs and tall grass in a wet {MARSH}. Then I checked the wrong cards. One had a red lipstick {SMEAR} on it, and it had gone to a priest. Darlene took it back with a smile. She said the same {PHRASE} all day, to every crying person: “No problem at all, sweetie.” I have never had a day with no problem at all.",
+          "words": {
+            "HAMPER": { "type": "noun", "def": "a big basket for dirty clothes", "ex": "Put your socks in the hamper.", "pl": "kosz na pranie" },
+            "MARSH": { "type": "noun", "def": "soft wet land with tall grass", "ex": "Frogs live in the marsh.", "pl": "bagno, mokradło" },
+            "SMEAR": { "type": "noun", "def": "a dirty or greasy mark", "ex": "There is a smear on the glass.", "pl": "smuga, rozmazana plama" },
+            "PHRASE": { "type": "noun", "def": "a few words that are said together", "ex": "He repeats the same phrase.", "pl": "zwrot, powiedzonko" }
+          },
+          "bonus": { "word": "SEAM", "line": "Gordon's old coat had an open seam, because new coats are for people without bills.", "type": "noun", "def": "the line where two pieces of cloth are sewn", "ex": "The seam of my shirt is open.", "pl": "szew" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAM": { "def": "meat from the back leg of a pig, often smoked", "pl": "szynka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "MAP": { "def": "A drawing that shows where places are.", "pl": "mapa" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "HARE": { "def": "an animal like a large rabbit with long ears and long legs", "pl": "zając" },
+            "HARM": { "def": "Damage or pain to a person or thing.", "pl": "szkoda, krzywda" },
+            "HARP": { "def": "a large musical instrument with strings that you pluck", "pl": "harfa" },
+            "HEAP": { "def": "A messy pile of things.", "pl": "sterta" },
+            "HEAR": { "def": "To notice sounds with your ears.", "pl": "słyszeć" },
+            "MARE": { "def": "A female horse.", "pl": "klacz" },
+            "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
+            "RAMP": { "def": "A slope that joins a low place and a higher one.", "pl": "rampa, pochylnia" }
+          }
+        },
+        {
+          "wheel": "EAFHERT",
+          "text": "“I ate noodles for {THREE} years to pay for that ring,” said Ben. “I even asked her mother and {FATHER} first.” His girlfriend Amy still knows nothing. On her card, he had drawn the two of them under an apple {TREE}. At one o'clock she brought back her bouquet, because the card on her box said “Happy Retirement, Frank.” Darlene took the flowers apart for the compost, with her bare hands. “No ring here, sweetie,” she said. The shop was cold, because Gordon would not turn on the {HEATER}, and Ben was shaking.",
+          "words": {
+            "THREE": { "type": "number", "def": "the number 3", "ex": "I have three brothers.", "pl": "trzy" },
+            "FATHER": { "type": "noun", "def": "a male parent", "ex": "Her father is a cook.", "pl": "ojciec" },
+            "TREE": { "type": "noun", "def": "a tall plant with branches and leaves", "ex": "We sat under a tree in the park.", "pl": "drzewo" },
+            "HEATER": { "type": "noun", "def": "a machine that makes a room warm", "ex": "Turn on the heater, please.", "pl": "grzejnik" }
+          },
+          "bonus": { "word": "FATE", "line": "Ben said it was fate that he met Amy at a bus stop, so fate would bring back the ring.", "type": "noun", "def": "a power that people think decides what happens", "ex": "Was it luck or fate?", "pl": "los, przeznaczenie" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FAT": { "def": "oily substance in food; not thin", "pl": "tłuszcz, gruby" },
+            "FEE": { "def": "Money you pay for a service.", "pl": "opłata" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "FARE": { "def": "The money you pay for a bus or train trip.", "pl": "opłata za przejazd" },
+            "FEAR": { "def": "The feeling you have when you think something bad may happen.", "pl": "strach, obawa" },
+            "FREE": { "def": "Not costing money; not shut in.", "pl": "darmowy; wolny" },
+            "HARE": { "def": "an animal like a large rabbit with long ears and long legs", "pl": "zając" },
+            "HATE": { "def": "To dislike something very much.", "pl": "nienawidzić" },
+            "HEAR": { "def": "To notice sounds with your ears.", "pl": "słyszeć" },
+            "HERE": { "def": "In or to this place.", "pl": "tutaj" }
+          }
+        },
+        {
+          "wheel": "ETRSIOS",
+          "text": "Darlene never {RESTS}, not even for lunch. She takes every bouquet that comes back and {SORTS} it: stems in one bag, paper in another. Heidi watched from the door. “I had a line all day,” she said. “Even my own twin {SISTER} had to wait in it. My camera can show you.” Then Marcus told me that no book {STORES} will sell his poems yet. He read me one, to prove that they are wrong. I listened to the end, and I understood the book people.",
+          "words": {
+            "RESTS": { "type": "verb", "def": "stops working for a while", "ex": "He rests after lunch.", "pl": "odpoczywa" },
+            "SORTS": { "type": "verb", "def": "puts things into groups", "ex": "She sorts the mail every morning.", "pl": "sortuje, segreguje" },
+            "SISTER": { "type": "noun", "def": "a girl or woman with the same parents as you", "ex": "My sister lives in Boston.", "pl": "siostra" },
+            "STORES": { "type": "noun", "def": "places where you buy things", "ex": "The stores close at nine.", "pl": "sklepy" }
+          },
+          "bonus": { "word": "TIRE", "line": "Marcus drove from nine until six, and he stopped only once, to change a flat tire.", "type": "noun", "def": "the rubber ring around a wheel", "ex": "My car has a flat tire.", "pl": "opona" },
+          "extras": {
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "RIOT": { "def": "A lot of different bright things, all mixed together.", "pl": "feeria, mieszanina" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
+            "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "TOSS": { "def": "To throw something lightly.", "pl": "rzucić" },
+            "TRIO": { "def": "A group of three.", "pl": "trójka, trio" },
+            "RITES": { "def": "Special actions that people do at a certain time, often for old customs.", "pl": "obrzędy, rytuały" },
+            "TRIES": { "def": "Makes an effort to do something.", "pl": "próbuje, stara się" },
+            "RESIST": { "def": "To stop yourself from taking or doing something.", "pl": "oprzeć się (pokusie)" },
+            "STORIES": { "def": "Tales that tell about people and events.", "pl": "opowieści, historie" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is three o'clock. You buy a coffee and sit on the bench near the shop. There is a ring in one of sixty bouquets, and most of them have already come back. You have a shy man, a sad owner, a poet with a van and a woman who sells flowers across the street. You also have the most helpful shop assistant in Texas. Everybody in the line loves her. One man has asked for her phone number, right after he lost his wife to a card. You open your notebook and begin again.",
+      "cliffhanger": "At five o'clock only a few bouquets were still missing, and Ben stopped breathing every time the bell on the door rang.",
+      "plate": {"title":"The van and the bench","text":"A little van is parked by the curb, and its back doors are open. It is empty now. A wooden bench stands near the shop, where you can rest your feet. A tall street lamp stands beside it, not lit yet. The afternoon is slow and golden, and somewhere a bell rings on a door."},
+      "pages": [
+        {
+          "wheel": "RTCNYUE",
+          "text": "Rosie's has sold flowers on this street for half a {CENTURY}, and nothing like this has ever happened. A man shouted that his wife got love words from her piano {TUNER}, and they don't even own a piano. Gordon hung a sign on the back room: NO {ENTRY}. Then he crossed the street, shook hands with Heidi and asked for a {TRUCE} until midnight. She said yes and sent him a bill for the tarts. I asked him about the ring. “What ring?” said Gordon. “Nobody tells me anything.”",
+          "words": {
+            "CENTURY": { "type": "noun", "def": "one hundred years", "ex": "The house is a century old.", "pl": "wiek, stulecie" },
+            "TUNER": { "type": "noun", "def": "a person who makes an instrument sound right", "ex": "The tuner came to fix the piano.", "pl": "stroiciel" },
+            "ENTRY": { "type": "noun", "def": "the act of going in", "ex": "Entry is free on Sundays.", "pl": "wstęp, wejście" },
+            "TRUCE": { "type": "noun", "def": "a short stop in a fight, agreed by both sides", "ex": "The two neighbors called a truce.", "pl": "rozejm" }
+          },
+          "bonus": { "word": "CUTE", "line": "Steve's card to my mother had a cute little bear on it, which somehow made it worse.", "type": "adjective", "def": "pretty in a sweet way", "ex": "What a cute puppy!", "pl": "uroczy, słodki" },
+          "extras": {
+            "CRY": { "def": "to shed tears from sadness", "pl": "płakać, krzyczeć" },
+            "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TRY": { "def": "To make an effort to do something.", "pl": "próbować" },
+            "YET": { "def": "until now", "pl": "jeszcze" },
+            "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
+            "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
+            "TRUE": { "def": "correct, and not false", "pl": "prawdziwe, prawda" },
+            "TURN": { "def": "to move in a circle or change direction", "pl": "skręcać, obracać" },
+            "CURT": { "def": "short and not friendly when you speak", "pl": "szorstki, oschły" },
+            "TERN": { "def": "A white sea bird with a forked tail.", "pl": "rybitwa" }
+          }
+        },
+        {
+          "wheel": "OTODCSR",
+          "text": "Marcus showed me his list of sixty front {DOORS}, with a check mark next to every one. Boxes had gone to a school, a bank and a hospital, where two {DOCTORS} were fighting over one card. “I never open a box,” he said. “I don't even like cut flowers. I just {STOOD} at each door on my tired feet and read a poem.” Behind the returns table, I almost fell over the black electric {CORDS} of a small printer. Beside it lay a neat stack of refund slips. All day people praised Darlene for being so well prepared.",
+          "words": {
+            "DOORS": { "type": "noun", "def": "the things you open to go into a building", "ex": "Please close the doors.", "pl": "drzwi" },
+            "DOCTORS": { "type": "noun", "def": "people who treat sick people", "ex": "The doctors work at night.", "pl": "lekarze" },
+            "STOOD": { "type": "verb", "def": "was on their feet (past of stand)", "ex": "We stood in line for an hour.", "pl": "stał, stali" },
+            "CORDS": { "type": "noun", "def": "wires that bring power to a machine", "ex": "Do not trip over the cords.", "pl": "kable, przewody" }
+          },
+          "bonus": { "word": "SORT", "line": "“I'm just the sort of person who likes to be ready,” said Darlene, and three people clapped.", "type": "noun", "def": "a kind or type", "ex": "What sort of music do you like?", "pl": "rodzaj, typ" },
+          "extras": {
+            "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "TOO": { "def": "also; more than needed", "pl": "też; zbyt" },
+            "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
+            "ROOT": { "def": "the part of a plant under the ground", "pl": "korzeń" },
+            "ROOST": { "def": "to sit or sleep on a high perch, as birds do", "pl": "siadać na grzędzie, spać na grzędzie" },
+            "ODOR": { "def": "a smell, often a bad one", "pl": "zapach, woń" }
+          }
+        },
+        {
+          "wheel": "FWOLSRE",
+          "text": "Ben {SWORE} that he had told only the shop about the ring. “I called at 7:40 and said it was in one of the boxes,” he said. “I got such a kind answer.” Darlene nodded. “I took his order last week, too,” she said. “Such a nice boy.” Then things got {WORSE}, because Amy sent him a message asking who Frank was. Ben said that he was a {LOSER} and did not deserve her. I gave him half of my sandwich. Behind us, the returned {FLOWERS} were going into big compost bags, one stem at a time.",
+          "words": {
+            "SWORE": { "type": "verb", "def": "said very seriously that something was true", "ex": "He swore that he was at home.", "pl": "przysięgał" },
+            "WORSE": { "type": "adjective", "def": "more bad than before", "ex": "The weather got worse.", "pl": "gorzej, gorszy" },
+            "LOSER": { "type": "noun", "def": "a person who fails or does not win", "ex": "He felt like a loser.", "pl": "nieudacznik, przegrany" },
+            "FLOWERS": { "type": "noun", "def": "the pretty colored parts of plants, often given as a gift", "ex": "He brought her flowers.", "pl": "kwiaty" }
+          },
+          "bonus": { "word": "FLEW", "line": "The news flew down the street, and soon Heidi's customers were talking about nothing else.", "type": "verb", "def": "moved very fast, as if through the air", "ex": "The news flew around town.", "pl": "poleciał, rozniósł się" },
+          "extras": {
+            "FLOWS": { "type": "verb", "def": "moves like water", "pl": "płynie" },
+            "FEW": { "def": "not many", "pl": "niewiele, kilka" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "LOW": { "def": "not high; near the ground", "pl": "niski" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "OWL": { "def": "a night bird with large eyes that hoots", "pl": "sowa" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "ROLE": { "def": "the job or part that a person has", "pl": "rola, funkcja" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SELF": { "def": "Who you are as a person.", "pl": "jaźń, (samego) siebie" },
+            "SLOW": { "def": "not fast", "pl": "wolny, powolny" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "WOLF": { "def": "A wild animal like a large dog, which lives in forests.", "pl": "wilk" },
+            "WORE": { "def": "Past tense of wear.", "pl": "nosił, miał na sobie" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is six o'clock, and the shop should be closed. It is not, because people are still coming back with roses. You have asked for your own refund, because you are a detective and not a fool. Darlene gave it to you with a smile and a little candy heart that says TRUE LOVE. You eat it while you think. Somebody in this story is not as sweet as they look. It might be the candy. You walk slowly back to your bench, sit down and take out your notebook.",
+      "cliffhanger": "The bell on the door rang, and a woman walked in with the very last box, still taped shut.",
+      "plate": {"title":"Evening at Rosie's","text":"The sun is going down, and the sky over the roof is pink. A big red balloon, shaped like a heart, is tied to the door. A green compost bin stands at the corner, full of stems. A bicycle leans on the wall, because somebody did not want to look for a parking spot."},
+      "pages": [
+        {
+          "wheel": "PMSEISR",
+          "text": "My refund slip was very nice. At the bottom it said “Printed 7:58 AM,” which is early to be sorry, because the first box left at nine. All sixty slips were the same. It is easy to make more: you just {PRESS} one button. A glass {PRISM} in the window threw little rainbows on the table. Marcus walked over with a new poem to {IMPRESS} Darlene, but she did not look up. “Am I your {PRIME} suspect?” he asked me, and he seemed almost happy.",
+          "words": {
+            "PRESS": { "type": "verb", "def": "to push something with your finger", "ex": "Press the green button.", "pl": "nacisnąć" },
+            "PRISM": { "type": "noun", "def": "a piece of glass that breaks light into colors", "ex": "The prism made a rainbow.", "pl": "pryzmat" },
+            "IMPRESS": { "type": "verb", "def": "to make someone admire you", "ex": "He wants to impress his boss.", "pl": "zaimponować" },
+            "PRIME": { "type": "adjective", "def": "most important, first", "ex": "He is the prime suspect.", "pl": "główny" }
+          },
+          "bonus": { "word": "PIER", "line": "His poem was about a lonely old pier in the rain, and it went on for a long time.", "type": "noun", "def": "a long platform that goes out over water", "ex": "We walked to the end of the pier.", "pl": "molo, pomost" },
+          "extras": {
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "MESS": { "def": "a dirty or untidy state", "pl": "bałagan" },
+            "MISS": { "def": "to fail to hit or catch; to feel sad without someone", "pl": "chybić; tęsknić" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "SPIES": { "def": "people who secretly find out information", "pl": "szpiedzy" },
+            "SPIRE": { "def": "The tall pointed top of a church tower.", "pl": "iglica, strzelista wieża" }
+          }
+        },
+        {
+          "wheel": "NRSUETR",
+          "text": "Gordon added up all the money from the {RETURNS} and then lay down on the floor. “The {RENTS} on this street go up every year,” he told the ceiling, “and now this.” A school {NURSE} brought back her roses and saw Darlene's hands. “You need cream on those,” she said. Both hands were covered in thorn scratches. “Oh, it's nothing,” said Darlene. Her pink gloves lay on the shelf, clean and dry. Heidi gave her a {STERN} look, like a teacher who sees you eating in class.",
+          "words": {
+            "RETURNS": { "type": "noun", "def": "things that customers bring back to a store", "ex": "The store has many returns after the holidays.", "pl": "zwroty" },
+            "RENTS": { "type": "noun", "def": "the money people pay every month to use a place", "ex": "Rents are high in this city.", "pl": "czynsze" },
+            "NURSE": { "type": "noun", "def": "a person who takes care of sick people", "ex": "The nurse gave me a bandage.", "pl": "pielęgniarka" },
+            "STERN": { "type": "adjective", "def": "serious and not pleased", "ex": "He gave me a stern look.", "pl": "surowy, srogi" }
+          },
+          "bonus": { "word": "SURE", "line": "Darlene said she wanted to be sure that she had checked every last stem.", "type": "adjective", "def": "certain, without any doubt", "ex": "Are you sure that you locked the door?", "pl": "pewny" },
+          "extras": {
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SUN": { "def": "the bright star that gives us light and heat", "pl": "słońce" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RUST": { "def": "A reddish-brown coating that forms on old iron when it gets wet.", "pl": "rdza" },
+            "SENT": { "def": "past of send: made something go to a person", "pl": "wysłał, wysłała" },
+            "TRUE": { "def": "correct, and not false", "pl": "prawdziwe, prawda" },
+            "TUNE": { "def": "a short piece of music", "pl": "melodia, nastroić" },
+            "TURN": { "def": "to move in a circle or change direction", "pl": "skręcać, obracać" },
+            "USER": { "def": "a person who uses something", "pl": "użytkownik" },
+            "UNREST": { "def": "trouble or worry; a feeling that something is wrong", "pl": "niepokój, zamieszanie" },
+            "ERR": { "def": "to make a mistake", "pl": "mylić się, popełniać błąd" },
+            "TERN": { "def": "A white sea bird with a forked tail.", "pl": "rybitwa" }
+          }
+        },
+        {
+          "wheel": "MLEGEIA",
+          "text": "Darlene watched the door with the eyes of an {EAGLE}. Each time a bouquet came in, I saw a hungry {GLEAM} in her eyes, and it was gone when she said “sweetie.” Heidi showed me her camera. The {IMAGE} was sharp: Heidi behind her own counter all day, with a line out to the street. Marcus complained about the gas {MILEAGE} of his old van. Then he said that he got to work at 8:30, and that Darlene had been there alone since 7:30.",
+          "words": {
+            "EAGLE": { "type": "noun", "def": "a large bird with very good eyes", "ex": "An eagle flew over the hill.", "pl": "orzeł" },
+            "GLEAM": { "type": "noun", "def": "a small bright light, also in the eyes", "ex": "There was a gleam in his eyes.", "pl": "błysk" },
+            "IMAGE": { "type": "noun", "def": "a picture, for example on a screen", "ex": "The image on the screen is clear.", "pl": "obraz" },
+            "MILEAGE": { "type": "noun", "def": "how far a car goes on its gas", "ex": "This car gets good mileage.", "pl": "spalanie, przebieg na galonie" }
+          },
+          "bonus": { "word": "MEAL", "line": "Gordon said that his only meal since the market was two candy hearts and a lot of worry.", "type": "noun", "def": "the food you eat at one time", "ex": "Breakfast is my favorite meal.", "pl": "posiłek" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "GEM": { "def": "a beautiful stone, used in rings", "pl": "klejnot, kamień szlachetny" },
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "GALE": { "def": "a very strong wind", "pl": "wichura, silny wiatr" },
+            "GAME": { "def": "an activity played for fun, with rules", "pl": "gra" },
+            "LAME": { "def": "unable to walk well; weak or poor", "pl": "kulawy, słaby" },
+            "LIME": { "def": "A small green fruit like a lemon.", "pl": "limonka" },
+            "MAIL": { "def": "letters and parcels sent by post; to send by post", "pl": "poczta; wysłać pocztą" },
+            "MALE": { "def": "of the sex that does not have babies", "pl": "męski, samiec" },
+            "MILE": { "def": "A distance of about 1.6 kilometers.", "pl": "mila" },
+            "EMAIL": { "def": "a message sent from one computer to another", "pl": "wiadomość e-mail" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
+            "GLEE": { "def": "A feeling of happy excitement.", "pl": "radość, uciecha" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is nine o'clock at night. The last box is lying on the returns table, and nobody has opened it yet. You have asked everybody to stay. Gordon is here because it is his shop. Heidi has brought more tarts, because she would not miss this. Marcus has a poem ready, and you have asked him to keep it that way. Ben is holding his phone, and Amy is not answering. Darlene is humming and making coffee for all of you. It is good coffee. You drink it slowly and look around.",
+      "cliffhanger": "Behind me, the little printer on the table woke up and printed one more slip.",
+      "plate": {"title":"Closing time","text":"It is night, and the shop is still lit inside, warm and yellow. A thin moon hangs over the roof. A gray cat sits under the window, washing one paw. Beside the door stands a small chalk board with a crooked heart on it. The street is quiet now, and all the angry people have gone home."},
+      "pages": [
+        {
+          "wheel": "NOUCVER",
+          "text": "I told them that I was going to {UNCOVER} the truth, and Heidi sat down to enjoy it. Marcus said that he saw nothing strange all day, except a wild turkey at a sharp {CURVE} in the road. Gordon put a {COVER} on the empty cash box, as if it could catch a cold. “Could a ring get lost in compost?” Ben asked. “It weighs less than an {OUNCE}.” Darlene patted his hand. “Don't think about it, sweetie,” she said. “Just let it go.”",
+          "words": {
+            "UNCOVER": { "type": "verb", "def": "to find out something hidden", "ex": "The police want to uncover the truth.", "pl": "odkryć, ujawnić" },
+            "CURVE": { "type": "noun", "def": "a bend in a road or line", "ex": "Slow down before the curve.", "pl": "zakręt, łuk" },
+            "COVER": { "type": "noun", "def": "something that you put over a thing", "ex": "Put a cover on the pot.", "pl": "pokrywa, pokrowiec" },
+            "OUNCE": { "type": "noun", "def": "a small measure of weight, about 28 grams", "ex": "Add one ounce of butter.", "pl": "uncja" }
+          },
+          "bonus": { "word": "CORN", "line": "Gordon ate candy corn from last Halloween, because it was already paid for.", "type": "noun", "def": "a tall plant with yellow seeds that you can eat", "ex": "We grow corn on our farm.", "pl": "kukurydza" },
+          "extras": {
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OUR": { "def": "belonging to us", "pl": "nasz" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "CONE": { "def": "a shape that is round at the bottom and pointed at the top", "pl": "stożek, rożek" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "COVE": { "def": "a small, sheltered bay on the coast", "pl": "mała zatoczka" },
+            "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
+            "ONCE": { "def": "one time; at some time in the past", "pl": "kiedyś, niegdyś, raz" },
+            "OVEN": { "def": "a box in a kitchen where you bake food", "pl": "piekarnik, piec" },
+            "OVER": { "def": "above something, or across from one side to the other", "pl": "nad, ponad" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        },
+        {
+          "wheel": "LAHYEES",
+          "text": "Heidi took off her shoes, because nobody can stand all day in high {HEELS}. Darlene looked at her hands. “A little scratch {HEALS} in a week,” she said. Over the coffee machine hangs her photo of a cabin in Alaska, with no other house for forty miles. “I just love people,” she said, and she could not stop looking at it. Gordon told me that the {LEASE} on her apartment ends on Friday, and she did not sign a new one. Then Ben cried until an {EYELASH} stuck to his nose.",
+          "words": {
+            "HEELS": { "type": "noun", "def": "women's shoes that are high at the back", "ex": "She cannot run in heels.", "pl": "szpilki, buty na obcasie" },
+            "HEALS": { "type": "verb", "def": "becomes healthy again", "ex": "A small cut heals fast.", "pl": "goi się" },
+            "LEASE": { "type": "noun", "def": "a paper that lets you rent a home for some time", "ex": "We signed a lease for one year.", "pl": "umowa najmu" },
+            "EYELASH": { "type": "noun", "def": "one of the short hairs on the edge of your eye", "ex": "An eyelash fell on her cheek.", "pl": "rzęsa" }
+          },
+          "bonus": { "word": "EASY", "line": "“It was such an easy day,” said Darlene, and Gordon almost fainted.", "type": "adjective", "def": "not hard", "ex": "The test was easy.", "pl": "łatwy" },
+          "extras": {
+            "EYE": { "type": "noun", "def": "the part of your face that you see with", "pl": "oko" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "HAY": { "def": "dried grass used to feed animals", "pl": "siano" },
+            "LAY": { "def": "To put something down gently.", "pl": "położyć" },
+            "SAY": { "def": "To speak words.", "pl": "mówić, powiedzieć" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "SHY": { "def": "nervous about talking to new people", "pl": "nieśmiały" },
+            "YES": { "def": "A word you use to agree.", "pl": "tak" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "EASEL": { "def": "A wooden stand that holds a board or painting while an artist works.", "pl": "sztaluga, statyw malarski" },
+            "LEASH": { "def": "A strap or chain used to lead a dog.", "pl": "smycz" },
+            "SHALE": { "def": "A soft gray rock that breaks into thin flat layers.", "pl": "łupek" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
+            "LASH": { "def": "an eyelash; also a hit with a whip", "pl": "rzęsa; uderzenie biczem" }
+          }
+        },
+        {
+          "wheel": "OURTEFN",
+          "text": "I stood in {FRONT} of the returns table. “Somebody here is rich tonight,” I said. “A ring like that is worth a small {FORTUNE}.” Nobody moved. “How {OFTEN} do you take roses apart with your bare hands?” I asked. “Never,” said Heidi, and Gordon and Marcus shook their heads. Then I opened the last box and took off the {OUTER} paper. There was no ring inside, only twelve tired roses. Darlene did not even look. She was washing the cups.",
+          "words": {
+            "FRONT": { "type": "noun", "def": "the place before something", "ex": "He stood in front of me.", "pl": "przód" },
+            "FORTUNE": { "type": "noun", "def": "a very large amount of money", "ex": "That watch costs a fortune.", "pl": "fortuna, majątek" },
+            "OFTEN": { "type": "adverb", "def": "many times", "ex": "How often do you cook?", "pl": "często" },
+            "OUTER": { "type": "adjective", "def": "on the outside", "ex": "Take off the outer paper.", "pl": "zewnętrzny" }
+          },
+          "bonus": { "word": "TURN", "line": "Everybody had waited for a turn at her table, and she had thanked every one of them.", "type": "noun", "def": "the time when it is your chance to do something", "ex": "Please wait for your turn.", "pl": "kolej" },
+          "extras": {
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "FUN": { "def": "enjoyable activity or enjoyment", "pl": "zabawa" },
+            "FUR": { "def": "The soft hair of an animal.", "pl": "futro, sierść" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OUR": { "def": "belonging to us", "pl": "nasz" },
+            "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
+            "FORT": { "def": "a small building or structure made to defend, or to play in", "pl": "fort, twierdza, kryjówka" },
+            "FOUR": { "def": "the number 4", "pl": "cztery" },
+            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
+            "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
+            "TONE": { "def": "The quality of a sound, for example warm or sharp.", "pl": "barwa, ton" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "bouquet": { "type": "noun", "def": "a bunch of cut flowers", "pl": "bukiet" },
+    "compost": { "type": "noun", "def": "old plants that slowly turn into soil", "pl": "kompost" },
+    "sweetie": { "type": "noun", "def": "a friendly name for someone, like \"dear\"", "pl": "kochanie, skarbie" },
+    "thorn": { "type": "noun", "def": "a sharp point on the stem of a rose", "pl": "kolec" },
+    "tulip": { "type": "noun", "def": "a spring flower shaped like a cup", "pl": "tulipan" },
+    "lipstick": { "type": "noun", "def": "color that people put on their lips", "pl": "szminka, pomadka" }
+  }
+}

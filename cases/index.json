@@ -19,6 +19,22 @@
     {
       "id": "road",
       "title": "Road trip"
+    },
+    {
+      "id": "halloween",
+      "title": "Halloween"
+    },
+    {
+      "id": "camp",
+      "title": "Summer Camp"
+    },
+    {
+      "id": "valentine",
+      "title": "Valentine's Day"
+    },
+    {
+      "id": "rich",
+      "title": "Rich People Problems"
     }
   ],
   "cases": [
@@ -298,7 +314,7 @@
       "id": "halloween",
       "file": "halloween.json",
       "title": "The Best Decoration",
-      "group": "party",
+      "group": "halloween",
       "plate": "halloween.plate.json",
       "teaser": "At a big Halloween party in Salem, the host is found dead on the porch at midnight."
     },
@@ -381,6 +397,158 @@
       "group": "country",
       "plate": "rooster.plate.json",
       "teaser": "A loud rooster vanishes from a Kentucky farm. For two months he crowed at three, and the whole road wanted some sleep."
+    },
+    {
+      "id": "lakemonster",
+      "file": "lakemonster.json",
+      "title": "The Lake Monster of Camp Wapiti",
+      "teaser": "A camp director is dead in a lake, and his rowboat has a huge bite in it. The camp monster was made up. Probably.",
+      "plate": "lakemonster.plate.json",
+      "group": "camp"
+    },
+    {
+      "id": "colorwar",
+      "file": "colorwar.json",
+      "title": "Color War",
+      "teaser": "Color War is over, both teams got a letter saying that they won, and the camp director is nowhere to be found.",
+      "plate": "colorwar.plate.json",
+      "group": "camp"
+    },
+    {
+      "id": "grownups",
+      "file": "grownups.json",
+      "title": "Camp for Grown-Ups",
+      "teaser": "A rich guest lies dead in the lake at a camp with no phones, no watches and no coffee. Only a bell tells the time.",
+      "plate": "grownups.plate.json",
+      "group": "camp"
+    },
+    {
+      "id": "lettershome",
+      "file": "lettershome.json",
+      "title": "Dear Mom, Send a Detective",
+      "teaser": "Seven campers’ homes have been robbed. Your son is at that camp, and his letters are perfectly spelled.",
+      "plate": "lettershome.plate.json",
+      "group": "camp"
+    },
+    {
+      "id": "campfire",
+      "file": "campfire.json",
+      "title": "The Story at the Campfire",
+      "teaser": "Workers digging a pool at a Vermont summer camp find old bones. Are they the first owner, who ran off in 1998?",
+      "plate": "campfire.plate.json",
+      "group": "camp"
+    },
+    {
+      "id": "poodle",
+      "file": "poodle.json",
+      "title": "The Dog Who Got Everything",
+      "teaser": "A rich old lady left thirty million dollars to her poodle. Now the poodle is gone, and the vet comes tomorrow.",
+      "plate": "poodle.plate.json",
+      "group": "rich"
+    },
+    {
+      "id": "yacht",
+      "file": "yacht.json",
+      "title": "The Yacht Is Too Small",
+      "teaser": "A billionaire falls off his rented yacht at noon. His hat floats, and his guests ask if lunch will be late.",
+      "plate": "yacht.plate.json",
+      "group": "rich"
+    },
+    {
+      "id": "invisibleart",
+      "file": "invisibleart.json",
+      "title": "Somebody Stole Nothing",
+      "teaser": "A millionaire paid three million dollars for an invisible sculpture. Now someone has stolen it, and you have to find Nothing.",
+      "plate": "invisibleart.plate.json",
+      "group": "rich"
+    },
+    {
+      "id": "golfclub",
+      "file": "golfclub.json",
+      "title": "Members Only",
+      "teaser": "The president of a very rich golf club is found in the sand. Breakfast is still planned for eight.",
+      "plate": "golfclub.plate.json",
+      "group": "rich"
+    },
+    {
+      "id": "bunker",
+      "file": "bunker.json",
+      "title": "The End of the World Club",
+      "teaser": "A luxury bunker in Kansas, a practice weekend for the end of the world, and a door locked for forty-eight hours.",
+      "plate": "bunker.plate.json",
+      "group": "rich"
+    },
+    {
+      "id": "tablefortwo",
+      "file": "tablefortwo.json",
+      "title": "Table for Two",
+      "teaser": "Valentine's Day, a free soup, and a man who runs from room to room. By dessert, he is dead in the coat room.",
+      "plate": "tablefortwo.plate.json",
+      "group": "valentine"
+    },
+    {
+      "id": "loveletter",
+      "file": "loveletter.json",
+      "title": "Return to Sender",
+      "teaser": "A love letter from 1986 arrives forty years late, and the town cries. That evening, a thief steals only the envelope.",
+      "plate": "loveletter.plate.json",
+      "group": "valentine"
+    },
+    {
+      "id": "speeddating",
+      "file": "speeddating.json",
+      "title": "Seven Minutes",
+      "teaser": "Speed dating in Seattle, on February 14. When the lights come on, one man at table seven does not stand up.",
+      "plate": "speeddating.plate.json",
+      "group": "valentine"
+    },
+    {
+      "id": "florist",
+      "file": "florist.json",
+      "title": "Sixty Wrong Bouquets",
+      "teaser": "It is Valentine's Day, and sixty bouquets went out with the wrong cards. Your mother got a love note from Steve.",
+      "plate": "florist.plate.json",
+      "group": "valentine"
+    },
+    {
+      "id": "honeymoon",
+      "file": "honeymoon.json",
+      "title": "The Heart-Shaped Tub",
+      "teaser": "A marriage doctor is dead at a honeymoon hotel on Save Your Marriage Weekend. Four guests had a reason to be angry.",
+      "plate": "honeymoon.plate.json",
+      "group": "valentine"
+    },
+    {
+      "id": "hauntedhouse",
+      "file": "hauntedhouse.json",
+      "title": "Room for One More",
+      "teaser": "Six ghosts work in an old barn. The night before Halloween, its owner is found dead, and nine visitors counted seven ghosts.",
+      "plate": "hauntedhouse.plate.json",
+      "group": "halloween"
+    },
+    {
+      "id": "fortuneteller",
+      "file": "fortuneteller.json",
+      "title": "The Fortune Teller's Bad Week",
+      "teaser": "A radio fortune teller says somebody will be finished on Friday. On Friday, she is found dead in her shop.",
+      "plate": "fortuneteller.plate.json",
+      "group": "halloween"
+    },
+    {
+      "id": "candybars",
+      "file": "candybars.json",
+      "title": "Full-Size Candy Bars",
+      "teaser": "On Halloween the richest man on the street disappears. A note on his door asks for $200,000.",
+      "plate": "candybars.plate.json",
+      "group": "halloween"
+    },
+    {
+      "id": "draculas",
+      "file": "draculas.json",
+      "title": "Forty Draculas",
+      "teaser": "Dracula robbed the bank at 4:30. Across the street, forty Draculas are having a contest. You have to talk to all of them.",
+      "plate": "draculas.plate.json",
+      "group": "halloween"
     }
   ]
 }

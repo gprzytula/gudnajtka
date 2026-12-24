@@ -18,7 +18,7 @@ Best for a batch. The main agent writes `drafts/<id>/idea.md` (setting, crime, 4
 ## Step 1: plan
 
 1. Pick a setting not used yet (titles and teasers in `cases/index.json`), a real crime, a selfish motive and one fair twist.
-2. Make the wheels: `node tools/wordkit.mjs plan --json --id <id> > drafts/<id>/wheels.json`. Without `--json` it prints a readable plan and the suspect names already taken. Try another `--seed N` for a different set; if the target length cannot be met, lower `--avg` (5.3 works) or add common words to `tools/words.txt`. For a batch, make the wheel plans one after another: `plan` skips words in other drafts.
+2. Make the wheels: `node tools/wordkit.mjs plan --json --id <id> > drafts/<id>/wheels.json`. Without `--json` it prints a readable plan and the suspect names already taken. Try another `--seed N` for a different set; if the target length cannot be met, lower `--avg` (5.3 works) or add common words to `tools/words.txt`. For a batch, make the wheel plans one after another: `plan` skips words in other drafts. When it runs out of words, `--only a,b,c` skips only the words of those cases (the ones in the same group).
 3. One Sonnet agent per case follows `_brief-plan.md` (give it the setting idea and the taken names). It writes `case.json` and `plan.md`: the story bible, then the plan for each night.
 4. Check the plan yourself: every fact in `solution.text` has a place before night 5; each other suspect is cleared by a fact; each alibi covers the whole time window. Then:
    ```

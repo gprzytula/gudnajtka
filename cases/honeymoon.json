@@ -1,0 +1,508 @@
+{
+  "id": "honeymoon",
+  "title": "The Heart-Shaped Tub",
+  "suspects": [
+    { "id": "brittany", "name": "Brittany Munoz", "line": "A new bride in pink. She has not let go of her husband's hand since Friday." },
+    { "id": "kyle", "name": "Kyle Munoz", "line": "Her husband. Dr. Moody told him that his wife was hiding something, and he got very angry." },
+    { "id": "gail", "name": "Gail Meyer", "line": "Married for 41 years and angry since year two. The doctor said that the problem was Gail." },
+    { "id": "herb", "name": "Herb Meyer", "line": "Gail's husband. He hears badly when he wants to. The doctor gave him forty pages of homework." }
+  ],
+  "solution": {
+    "suspect": "brittany",
+    "text": "Brittany did it, and the bath was only a show.\n\nShe did not put in the plug, so the water ran for an hour. The tub needs twelve minutes, so nobody was in it, and the hotel had no hot water. Her phone played her own singing, with the same cough four times. She left through the towel door and came back with dry hair.\n\nDr. Moody knew Doug. She found out that Brittany was the bride from 2019, still married to him, to Rick and now to Kyle. Brittany wanted Kyle's money, so she hit the doctor with the swan. Later she took the photo.\n\nGail and Herb shouted for the whole hour, and Kyle was talking to his mother.\n\nBrittany held a police officer's hand all the way to the car. He is not married yet."
+  },
+  "nights": [
+    {
+      "intro": "It is Saturday night in the Pocono Mountains, in Pennsylvania. You are a detective, and you came to the Sweetheart Lodge for a quiet weekend. Nobody told you that it was Save Your Marriage Weekend. You are here with nobody. Your room has red carpet on the floor, red carpet on the walls and a bathtub in the shape of a heart. Just after eleven, the night clerk knocks on your door. Dr. Moody, the marriage doctor, is dead in her office. Somebody hit her with a glass swan between ten and eleven. You put your shoes back on and sigh.",
+      "cliffhanger": "Brittany stopped for a long moment in front of the old photos. Then she asked what time the lobby lights go off.",
+      "plate": {"title":"The big heart","text":"You look at the hotel from the parking lot. A huge pink heart sign stands high on a pole and glows in the dark. Behind it is a long, low building with one red door. A single window is still yellow. Everything is very quiet, as quiet as a couple after a fight."},
+      "pages": [
+        {
+          "wheel": "REHOTN",
+          "text": "Dr. Moody sat behind her desk in a tall gold chair, like a queen on a {THRONE}. A red rose lay in front of her, and I cut my thumb on a sharp {THORN}. The glass swan was on the floor in three pieces. On the wall, a tall gray {HERON} stood on one long leg in a painted river. Her last note said, “Couples should sit close and look at each {OTHER}.” Herb Meyer looked at the ceiling. His wife Gail looked at Herb and made a face.",
+          "words": {
+            "THRONE": { "type": "noun", "def": "a special chair for a king or queen", "ex": "The king sat on his throne.", "pl": "tron" },
+            "THORN": { "type": "noun", "def": "a sharp point on the stem of a plant", "ex": "A thorn cut my finger.", "pl": "cierń, kolec" },
+            "HERON": { "type": "noun", "def": "a tall bird with long legs that eats fish", "ex": "A heron stood in the lake.", "pl": "czapla" },
+            "OTHER": { "type": "pronoun", "def": "the second one of two, or a different one", "ex": "They smiled at each other.", "pl": "inny, drugi" }
+          },
+          "bonus": { "word": "TONE", "line": "Gail said that the doctor always talked in a sweet tone, as if we were five.", "type": "noun", "def": "the way a voice sounds", "ex": "He spoke in a kind tone.", "pl": "ton" },
+          "extras": {
+            "HEN": { "def": "A female chicken.", "pl": "kura" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "HERO": { "def": "a person who is admired for great courage or great skill", "pl": "bohater" },
+            "HORN": { "def": "A loud sound made by a ship or a car to warn people.", "pl": "klakson, syrena" },
+            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
+            "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
+            "THEN": { "def": "at that time, or after something else has happened", "pl": "wtedy, potem" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "TORN": { "def": "pulled or ripped apart so that it has a split or hole", "pl": "podarty, rozdarty" },
+            "NORTH": { "def": "on the side of a place that faces the north", "pl": "północny" },
+            "TENOR": { "def": "A man's singing voice that is fairly high.", "pl": "tenor" }
+          }
+        },
+        {
+          "wheel": "ARLEYP",
+          "text": "Pam, the night clerk, showed me a video of the last class. Dr. Moody told Gail, “The problem in your marriage is you.” It was so good that I asked Pam to {REPLAY} it. Gail paid $900 for the weekend. She was the only {PAYER}, because Herb forgot his wallet. All {YEAR} long, summer and winter, the doctor went to bed at nine, but tonight she had a late meeting. I asked Herb about the class and waited for his {REPLY}. “What?” he said.",
+          "words": {
+            "REPLAY": { "type": "verb", "def": "to play a video or a song again", "ex": "Can you replay the last part?", "pl": "odtworzyć ponownie" },
+            "PAYER": { "type": "noun", "def": "a person who pays for something", "ex": "My dad is always the payer at dinner.", "pl": "płacący, płatnik" },
+            "REPLY": { "type": "noun", "def": "an answer", "ex": "I sent a text and got no reply.", "pl": "odpowiedź" },
+            "YEAR": { "type": "noun", "def": "twelve months", "ex": "We go to the sea every year.", "pl": "rok" }
+          },
+          "bonus": { "word": "PRAY", "line": "Gail looked up at the ceiling and began to pray for a quieter husband.", "type": "verb", "def": "to talk to God and ask for help", "ex": "They pray before dinner.", "pl": "modlić się" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "LAY": { "def": "To put something down gently.", "pl": "położyć" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
+            "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
+            "PLAY": { "def": "To do something for fun, like a game.", "pl": "bawić się, grać" },
+            "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
+            "PREY": { "def": "an animal that another animal hunts", "pl": "ofiara, zdobycz" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "REAP": { "def": "To cut and gather a crop.", "pl": "żąć, zbierać plony" },
+            "RELY": { "def": "to depend on someone or something", "pl": "polegać" },
+            "EARLY": { "def": "before the usual or expected time", "pl": "wcześnie, wcześniej" },
+            "LAYER": { "def": "A flat covering or thickness of something.", "pl": "warstwa" },
+            "PEARL": { "def": "a hard white or pink shiny ball made by some shellfish", "pl": "perła" },
+            "RELAY": { "def": "To pass news or a message from one person to another.", "pl": "przekazać, przekazywać" }
+          }
+        },
+        {
+          "wheel": "ENSTHO",
+          "text": "In the lobby was a wall of couples who got married here. Pam showed me the new pictures next to us and {THOSE} old ones far away by the stairs. A small lamp {SHONE} on one from 2019. The bride wore a ring with a big pink {STONE}. She looked a lot like Brittany, but the man beside her was not Kyle. Then Kyle came down in his robe, holding Brittany's hand. “We never lie to each other,” he said. “We're totally {HONEST}.”",
+          "words": {
+            "THOSE": { "type": "determiner", "def": "the ones over there", "ex": "Look at those birds over there.", "pl": "tamte" },
+            "SHONE": { "type": "verb", "def": "gave light (past of shine)", "ex": "The sun shone all day.", "pl": "świecił" },
+            "STONE": { "type": "noun", "def": "a small jewel, or a piece of rock", "ex": "The ring has a red stone.", "pl": "kamień, kamyk" },
+            "HONEST": { "type": "adjective", "def": "always telling the truth", "ex": "An honest man does not lie.", "pl": "uczciwy, szczery" }
+          },
+          "bonus": { "word": "SENT", "line": "Pam sent the two lovebirds back to room 207, and they went up still holding hands.", "type": "verb", "def": "made someone go somewhere (past of send)", "ex": "The teacher sent him home.", "pl": "wysłał, odesłał" },
+          "extras": {
+            "HEN": { "def": "A female chicken.", "pl": "kura" },
+            "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "HOSE": { "def": "A long soft pipe that carries water.", "pl": "wąż ogrodowy, szlauch" },
+            "HOST": { "def": "A person who has guests at their home.", "pl": "gospodarz" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
+            "NOSE": { "def": "The part of your face that you use to smell and breathe.", "pl": "nos" },
+            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
+            "SHOE": { "def": "A covering you wear on your foot, usually with a hard sole.", "pl": "but, pantofel" },
+            "SHOT": { "def": "A try at something, or one photograph.", "pl": "próba; ujęcie" },
+            "THEN": { "def": "at that time, or after something else has happened", "pl": "wtedy, potem" },
+            "TONE": { "def": "The quality of a sound, for example warm or sharp.", "pl": "barwa, ton" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Sunday, a little after midnight. The police are coming, but there is a lot of snow on the road, and they will not arrive before noon. The guests are still awake in their red robes. The hotel has a free midnight buffet with chocolate in the shape of hearts. You fill a plate, because you are single and nobody can stop you. You know that the doctor died between ten and eleven. So you ask every couple where they were during that hour. Most of them say “together.” They do not sound happy about it.",
+      "cliffhanger": "On my way back to my room, I saw that one picture on the wall of couples was not straight.",
+      "plate": {"title":"A cold night","text":"The sky is clear now, and a round moon hangs over the roof. Two tall pine trees stand beside the hotel, heavy with snow. Near them is an empty wooden bench, just big enough for two. Nobody sits there. It is far too cold for love tonight."},
+      "pages": [
+        {
+          "wheel": "RFAIENM",
+          "text": "Pam asked all the guests to {REMAIN} in the hotel until the police came. Herb didn't hear her. He put so much food on his plate that you might think a {FAMINE} was coming. He worked for thirty years as a coal {MINER}, deep under the ground, and he says that it ruined his ears. Gail says his ears are fine. She has their wedding picture in a small silver {FRAME}, and she keeps it face down. “Since when?” I asked. “Since year two,” she said.",
+          "words": {
+            "REMAIN": { "type": "verb", "def": "to stay in the same place", "ex": "Please remain in your seats.", "pl": "pozostać" },
+            "FAMINE": { "type": "noun", "def": "a time when there is no food for many people", "ex": "The famine lasted two years.", "pl": "głód, klęska głodu" },
+            "MINER": { "type": "noun", "def": "a person who digs coal or metal under the ground", "ex": "His father was a miner.", "pl": "górnik" },
+            "FRAME": { "type": "noun", "def": "the border around a picture", "ex": "I put the photo in a frame.", "pl": "ramka" }
+          },
+          "bonus": { "word": "EARN", "line": "Herb said that a man who stays married for 41 years should earn a medal.", "type": "verb", "def": "to get something for your work", "ex": "You earn money at your job.", "pl": "zarobić, zasłużyć" },
+          "extras": {
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "FAN": { "def": "A person who likes a singer, team or star very much.", "pl": "fan, wentylator" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "MAN": { "def": "An adult male person.", "pl": "mężczyzna" },
+            "MEN": { "def": "More than one man.", "pl": "mężczyźni" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "FAIR": { "def": "A big event where people sell things, show their work and have fun.", "pl": "targi, kiermasz" },
+            "FAME": { "def": "Being known by many people.", "pl": "sława" },
+            "FARE": { "def": "The money you pay for a bus or train trip.", "pl": "opłata za przejazd" },
+            "FARM": { "def": "land with buildings where animals and crops are kept", "pl": "gospodarstwo rolne, farma" },
+            "FEAR": { "def": "The feeling you have when you think something bad may happen.", "pl": "strach, obawa" },
+            "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
+            "FINE": { "def": "Very good; or thin; or well.", "pl": "dobry, świetny; cienki" },
+            "FIRE": { "def": "The heat and light made when something burns.", "pl": "ogień, pożar" },
+            "FIRM": { "def": "strong and steady", "pl": "mocny, pewny" }
+          }
+        },
+        {
+          "wheel": "STEHENV",
+          "text": "Pam gave me the weekend plan, a list of {EVENTS} from breakfast to the last dance. Kyle and Brittany did all of {THESE} things holding hands, like two {TEENS} in love at the movies. I asked where they were from ten to eleven. “I was on the phone with my mom,” said Kyle, “and Britt was in the tub.” She came out at eleven in pink pajamas. Her hair was completely dry, with a soft, perfect {SHEEN}, like hair in a shampoo ad.",
+          "words": {
+            "EVENTS": { "type": "noun", "def": "things that are planned to happen", "ex": "The hotel has many events on Saturday.", "pl": "wydarzenia" },
+            "THESE": { "type": "determiner", "def": "the ones here", "ex": "These shoes are mine.", "pl": "te" },
+            "TEENS": { "type": "noun", "def": "people from 13 to 19 years old", "ex": "The teens went to the mall.", "pl": "nastolatki" },
+            "SHEEN": { "type": "noun", "def": "a soft shine", "ex": "Her hair had a healthy sheen.", "pl": "połysk" }
+          },
+          "bonus": { "word": "THEN", "line": "Kyle talked to his mother until eleven, and then he knocked on the bathroom door.", "type": "adverb", "def": "after that", "ex": "We ate, and then we left.", "pl": "potem, wtedy" },
+          "extras": {
+            "HEN": { "def": "A female chicken.", "pl": "kura" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "EVEN": { "def": "Used to show something is surprising.", "pl": "nawet" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
+            "SENT": { "def": "past of send: made something go to a person", "pl": "wysłał, wysłała" },
+            "THEE": { "def": "An old word for 'you'.", "pl": "ciebie, ci (archaiczne)" },
+            "VENT": { "def": "A small opening that lets air in or out.", "pl": "otwór wentylacyjny" },
+            "VEST": { "def": "a short top with no sleeves", "pl": "kamizelka" },
+            "SEVEN": { "def": "The number 7.", "pl": "siedem" },
+            "SHEET": { "def": "a flat piece of paper", "pl": "arkusz, kartka" },
+            "TENSE": { "def": "nervous and not able to relax", "pl": "spięty" }
+          }
+        },
+        {
+          "wheel": "YLRGALE",
+          "text": "From ten to eleven there was no hot water anywhere, so the guests held a small {RALLY} in the lobby. Gail led it with a long, cold {GLARE}. Later I wanted to know how fast a heart tub {REALLY} fills. Mine was full in twelve minutes. Then I closed my eyes. The water ran out under the second bathroom door, which opens to the hall so the maid can bring towels. It went all the way down to the bowling {ALLEY}.",
+          "words": {
+            "RALLY": { "type": "noun", "def": "a meeting of people who want to protest", "ex": "Workers held a rally outside the office.", "pl": "wiec, protest" },
+            "GLARE": { "type": "noun", "def": "a long, angry look", "ex": "She gave him a glare.", "pl": "gniewne spojrzenie" },
+            "REALLY": { "type": "adverb", "def": "in fact, truly", "ex": "What really happened?", "pl": "naprawdę" },
+            "ALLEY": { "type": "noun", "def": "a long narrow place, for example for bowling", "ex": "We met at the bowling alley.", "pl": "alejka, tor (w kręgielni)" }
+          },
+          "bonus": { "word": "RAGE", "line": "The manager turned red with rage and asked who was going to pay for the carpet.", "type": "noun", "def": "very strong anger", "ex": "He shouted in a rage.", "pl": "wściekłość" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "LAY": { "def": "To put something down gently.", "pl": "położyć" },
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "GALE": { "def": "a very strong wind", "pl": "wichura, silny wiatr" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "GRAY": { "def": "the color between black and white", "pl": "szary" },
+            "RELY": { "def": "to depend on someone or something", "pl": "polegać" },
+            "YEAR": { "def": "Twelve months.", "pl": "rok" },
+            "YELL": { "def": "to shout very loudly", "pl": "krzyczeć, wrzeszczeć" },
+            "EARLY": { "def": "before the usual or expected time", "pl": "wcześnie, wcześniej" },
+            "LARGE": { "def": "Big in size or amount.", "pl": "duży, wielki" },
+            "LAYER": { "def": "A flat covering or thickness of something.", "pl": "warstwa" },
+            "LEGAL": { "def": "allowed by the law", "pl": "legalny, zgodny z prawem" },
+            "REGAL": { "def": "grand, like a king or queen", "pl": "królewski, dostojny" },
+            "RELAY": { "def": "To pass news or a message from one person to another.", "pl": "przekazać, przekazywać" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is two o'clock in the morning. It has stopped snowing, and the guests have gone to bed, or at least to their rooms. You are in the lobby with cold coffee and a headache. Now you have to check some alibis. An alibi is easy when people are in love. It is even easier when they hate each other, because then they make a lot of noise. You open the night clerk's book. Then you look at the wall of happy couples, and you count the pictures. You count them again.",
+      "cliffhanger": "At the bottom of Dr. Moody's trash can lay a page torn out of her calendar.",
+      "plate": {"title":"Under the lamp","text":"Now you notice the things in front of the hotel. A street lamp makes a soft circle of light on the snow. Under it waits a small old car with a thick white hat of snow. Somebody has left a little scooter by the red door. It looks tired."},
+      "pages": [
+        {
+          "wheel": "OCTSOER",
+          "text": "Pam's book had nine complaints about the Meyers, all between ten and eleven. Herb drove up and down the hall on his electric {SCOOTER}. Gail shouted at him, and he shouted that her gray hair showed at the {ROOTS}. Pam tried to {ESCORT} her to another room, but Gail would not go. She was winning. She keeps {SCORE}, she told me: Gail 9,000, Herb 2. Forty guests opened their doors and listened.",
+          "words": {
+            "SCOOTER": { "type": "noun", "def": "a small vehicle with two or more wheels and a motor", "ex": "He rides a scooter to the store.", "pl": "skuter, hulajnoga" },
+            "ROOTS": { "type": "noun", "def": "the parts of hair or plants at the bottom", "ex": "Her roots were gray.", "pl": "korzenie, odrosty" },
+            "ESCORT": { "type": "verb", "def": "to walk with someone to take them somewhere", "ex": "The guard will escort you out.", "pl": "odprowadzić, eskortować" },
+            "SCORE": { "type": "noun", "def": "the number of points in a game", "ex": "What's the score now?", "pl": "wynik, punktacja" }
+          },
+          "bonus": { "word": "ROSE", "line": "Later Herb bought her a rose from a machine, and she asked how much it cost.", "type": "noun", "def": "a flower with a sweet smell", "ex": "He gave her a red rose.", "pl": "róża" },
+          "extras": {
+            "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "TOO": { "def": "also; more than needed", "pl": "też; zbyt" },
+            "CORE": { "def": "the center part of something, such as an apple", "pl": "rdzeń, sedno" },
+            "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "CREST": { "def": "a special sign of a school, family or company", "pl": "herb, godło" },
+            "ROOST": { "def": "to sit or sleep on a high perch, as birds do", "pl": "siadać na grzędzie, spać na grzędzie" },
+            "STORE": { "def": "A room or place where things are kept.", "pl": "magazyn, schowek" },
+            "SECTOR": { "def": "One part of an area, a business or a country.", "pl": "sektor, odcinek" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        },
+        {
+          "wheel": "RDEPSSI",
+          "text": "The 2019 photo was gone. All that was left on the wall was a dusty square and a web with two small {SPIDERS}. I remembered the bride: a long white wedding {DRESS}, a pink ring and a smile full of {PRIDE}. A guest from room 104 said that she had {SPIED} through her keyhole and seen someone by the stairs in a red robe. Every guest here has a red robe. I thanked her anyway.",
+          "words": {
+            "SPIDERS": { "type": "noun", "def": "small animals with eight legs that make webs", "ex": "There are spiders in the garage.", "pl": "pająki" },
+            "DRESS": { "type": "noun", "def": "a piece of clothing that women wear", "ex": "She wore a blue dress.", "pl": "sukienka, suknia" },
+            "PRIDE": { "type": "noun", "def": "the good feeling about something you have or did", "ex": "He showed his car with pride.", "pl": "duma" },
+            "SPIED": { "type": "verb", "def": "watched in secret (past of spy)", "ex": "The boy spied on his sister.", "pl": "podglądał, szpiegował" }
+          },
+          "bonus": { "word": "SPIRE", "line": "From the window I saw the spire of the wedding chapel, thin and sharp against the sky.", "type": "noun", "def": "a tall pointed top of a church", "ex": "The spire is very high.", "pl": "iglica, wieżyczka" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "DIP": { "def": "to put something briefly into a liquid", "pl": "zanurzać, maczać" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "DRIP": { "def": "A small drop of liquid that falls slowly.", "pl": "kropla, kapka" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "SIDE": { "def": "one of the two parts on the left or right of something", "pl": "strona, bok" },
+            "PRESS": { "def": "to push something hard", "pl": "ściskać, naciskać" },
+            "RID": { "def": "to make a place free of something you do not want", "pl": "pozbyć się, uwolnić od" },
+            "DIRE": { "def": "very bad or serious", "pl": "tragiczny, fatalny" },
+            "DRIES": { "def": "Takes the water off something.", "pl": "suszy, wyciera" }
+          }
+        },
+        {
+          "wheel": "EEGSAMS",
+          "text": "I called Kyle's mother. He had talked to her from ten to eleven, she said, and then she said it again. Later she also sent me a text {MESSAGE} about it. Kyle still wore his T-shirt from the couples' {GAMES}, so tight that it was splitting at the {SEAMS}. “What did you hear?” I asked. “Water, the whole hour,” he said, “and Britt singing our song, four times. She coughed in the middle, the same cute cough every time. It {SEEMS} like magic.”",
+          "words": {
+            "MESSAGE": { "type": "noun", "def": "words that you send to someone", "ex": "I got your message.", "pl": "wiadomość" },
+            "GAMES": { "type": "noun", "def": "things you play for fun, with rules", "ex": "We played board games.", "pl": "gry, zabawy" },
+            "SEAMS": { "type": "noun", "def": "lines where pieces of cloth are sewn together", "ex": "The bag broke at the seams.", "pl": "szwy" },
+            "SEEMS": { "type": "verb", "def": "looks or feels like it is", "ex": "It seems too good to be true.", "pl": "wydaje się" }
+          },
+          "bonus": { "word": "SAGE", "line": "The hotel burns sage in the halls to calm people down, and it has never worked.", "type": "noun", "def": "a dry plant with a strong smell", "ex": "Add some sage to the soup.", "pl": "szałwia" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
+            "GEM": { "def": "a beautiful stone, used in rings", "pl": "klejnot, kamień szlachetny" },
+            "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "MASS": { "def": "a large amount of something", "pl": "masa" },
+            "MESS": { "def": "a dirty or untidy state", "pl": "bałagan" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is four o'clock in the morning. You tried to sleep, but your room smells like wet carpet, and the heart tub seems to be looking at you. So you are back in Dr. Moody's office. The doctor wrote everything down. She wrote about crying couples, about loud snoring and about one man who brought his lawyer to a hugging class. Somewhere in these papers is the reason for her late meeting. You do not know yet what she knew. You sit down in her gold chair and start to read.",
+      "cliffhanger": "The phone number in the doctor's file was still good. I sat down on the bed and pressed the green button.",
+      "plate": {"title":"The front yard","text":"There is more to see in the front yard. A fat snowman stands near the door, with a carrot for a nose. By the road is a red mailbox on a wooden post. In the middle sits a round stone fountain, full of snow. Nobody has thrown a coin in it for weeks."},
+      "pages": [
+        {
+          "wheel": "DEDSPNE",
+          "text": "The torn page said, “10:15 tonight. Meet the bride from 2019. Ask about Doug.” Under it: “Everything {DEPENDS} on what she says.” Kyle did not know any Doug. “Britt keeps all our money,” he said. “I let her {SPEND} it, because she's so good at that.” Then he told me that at eleven the steam in their bathroom was so {DENSE} that he couldn't see the mirror. “We got married in June,” he added, “and the honeymoon hasn't {ENDED} yet.”",
+          "words": {
+            "DEPENDS": { "type": "verb", "def": "changes because of something else", "ex": "It depends on the weather.", "pl": "zależy" },
+            "SPEND": { "type": "verb", "def": "to use money to buy things", "ex": "Don't spend it all today.", "pl": "wydawać" },
+            "DENSE": { "type": "adjective", "def": "thick and hard to see through", "ex": "The fog was very dense.", "pl": "gęsty" },
+            "ENDED": { "type": "verb", "def": "finished (past of end)", "ex": "The movie ended at ten.", "pl": "skończył się" }
+          },
+          "bonus": { "word": "DEED", "line": "Kyle said that his last good deed was to give Britt the password to his bank.", "type": "noun", "def": "something that you do", "ex": "Helping her was a good deed.", "pl": "uczynek" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "PEN": { "def": "a tool for writing with ink; a small fenced area for animals", "pl": "długopis; zagroda" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "DEEP": { "def": "going far down or far in", "pl": "głęboki" },
+            "NEED": { "def": "to have to have something in order to do a task", "pl": "potrzeba; potrzebować" },
+            "SEED": { "def": "A small hard part of a plant from which a new plant grows.", "pl": "nasiono" },
+            "SEND": { "def": "To make something go to someone.", "pl": "wysłać" },
+            "SPEED": { "def": "how fast something moves", "pl": "szybkość" }
+          }
+        },
+        {
+          "wheel": "RSIEFDN",
+          "text": "Dr. Moody had a file about a man named Doug. He came back to this hotel alone last fall, and they became good {FRIENDS}. His wife had left with all his money. Then his boss {FIRED} him for crying at work, and the city {FINED} him $50 for sleeping in his car. “Doug never got a divorce,” the doctor wrote. “Neither did Rick in Ohio. If one of them ever {FINDS} her, her new husband is in for a surprise.”",
+          "words": {
+            "FRIENDS": { "type": "noun", "def": "people you like and trust", "ex": "We are old friends.", "pl": "przyjaciele" },
+            "FIRED": { "type": "verb", "def": "told someone to leave their job", "ex": "The boss fired him on Monday.", "pl": "zwolnił z pracy" },
+            "FINED": { "type": "verb", "def": "made someone pay money for breaking a rule", "ex": "The police fined me for parking there.", "pl": "ukarał grzywną" },
+            "FINDS": { "type": "verb", "def": "sees or gets something after looking", "ex": "She always finds her keys.", "pl": "znajduje" }
+          },
+          "bonus": { "word": "RISEN", "line": "The sun had not risen yet, but Herb was already looking for breakfast.", "type": "verb", "def": "come up (form of rise)", "ex": "The moon has risen.", "pl": "wzeszło" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
+            "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "SEND": { "def": "To make something go to someone.", "pl": "wysłać" },
+            "SIDE": { "def": "one of the two parts on the left or right of something", "pl": "strona, bok" },
+            "FRIED": { "def": "cooked in hot oil or fat in a pan", "pl": "smażony" },
+            "REINS": { "def": "Long straps held in the hands to guide a horse.", "pl": "lejce" },
+            "RESIN": { "def": "A sticky liquid from some trees, like pine. It goes hard when it dries.", "pl": "żywica" },
+            "RINSE": { "def": "To wash something quickly with clean water.", "pl": "opłukać, przepłukać" },
+            "SIREN": { "def": "A machine that makes a loud warning sound.", "pl": "syrena" },
+            "RID": { "def": "to make a place free of something you do not want", "pl": "pozbyć się, uwolnić od" },
+            "DIRE": { "def": "very bad or serious", "pl": "tragiczny, fatalny" },
+            "DRIES": { "def": "Takes the water off something.", "pl": "suszy, wyciera" }
+          }
+        },
+        {
+          "wheel": "SCNISET",
+          "text": "At five, Kyle showed me their bathroom. Candles stood around the tub, with sweet lemon and vanilla {SCENTS}. The window was shut, because Brittany is afraid of bees, flies and all other {INSECTS}. Her phone lay on a towel by the door to the hall. “We haven't been apart {SINCE} our wedding,” she said, and took Kyle's hand. Outside the window, in the bare tree, were two empty birds' {NESTS}. Even the birds had left.",
+          "words": {
+            "SCENTS": { "type": "noun", "def": "pleasant smells", "ex": "The shop is full of sweet scents.", "pl": "zapachy" },
+            "INSECTS": { "type": "noun", "def": "very small animals with six legs", "ex": "Ants and bees are insects.", "pl": "owady" },
+            "SINCE": { "type": "preposition", "def": "from a time in the past until now", "ex": "I have lived here since May.", "pl": "od (czasu)" },
+            "NESTS": { "type": "noun", "def": "homes that birds make", "ex": "The birds built nests in the tree.", "pl": "gniazda" }
+          },
+          "bonus": { "word": "SETS", "line": "She told me that she collects sets of His and Hers towels, and so far she has three.", "type": "noun", "def": "groups of things that belong together", "ex": "I bought two sets of sheets.", "pl": "komplety, zestawy" },
+          "extras": {
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
+            "NICE": { "def": "Pleasant, kind, or good to be with.", "pl": "miły, przyjemny" },
+            "SENT": { "def": "past of send: made something go to a person", "pl": "wysłał, wysłała" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is seven o'clock on Sunday morning. The police say that they will be here at noon, behind a snow truck. Breakfast is pancakes in the shape of hearts, and the couples are eating them without looking at each other. You have not slept. You have a torn page, a missing photo, nine complaints, one very patient mother and a wet bowling alley. You also have Doug. He answers on the first ring, because he is lonely. You pour more coffee, move away from the other guests and take out your notebook.",
+      "cliffhanger": "Upstairs, somebody started to run a bath. This time, I did not trust the sound of it.",
+      "plate": {"title":"Sunday morning","text":"Morning comes at last. A pale sun rises behind the hotel. A little bird sits on top of the heart sign and shakes its feathers. On the road, a yellow snow truck moves slowly toward the parking lot. The sign is still lit, because nobody remembered to turn it off."},
+      "pages": [
+        {
+          "wheel": "SORDANG",
+          "text": "Doug drives a truck. The {ROADS} were icy, so he stopped to talk. His wife called him her knight and asked him to kill her {DRAGONS}. They were mostly bills. He bought her a {GRAND} piano, and she sold it in a week. “She recorded herself singing,” he said, “and listened to it all day.” Then he gave a long, sad {GROAN}. “She held my hand all the time, until my bank account was empty. Is she all right?”",
+          "words": {
+            "ROADS": { "type": "noun", "def": "hard ways for cars to drive on", "ex": "The roads are full of snow.", "pl": "drogi" },
+            "DRAGONS": { "type": "noun", "def": "big animals in stories that breathe fire", "ex": "The knight fought two dragons.", "pl": "smoki" },
+            "GRAND": { "type": "adjective", "def": "big, as in a large piano", "ex": "There is a grand piano in the hall.", "pl": "wielki; grand piano: fortepian" },
+            "GROAN": { "type": "noun", "def": "a deep sound of pain or sadness", "ex": "He sat down with a groan.", "pl": "jęk" }
+          },
+          "bonus": { "word": "SONG", "line": "I asked which song she liked best, and he named the same song that Kyle had heard.", "type": "noun", "def": "words that you sing to music", "ex": "This is my favorite song.", "pl": "piosenka" },
+          "extras": {
+            "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
+            "DOG": { "def": "a common pet animal that barks", "pl": "pies" },
+            "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
+            "GOD": { "def": "the being many people worship as creator", "pl": "bóg, Bóg" },
+            "NOD": { "def": "To move your head up and down.", "pl": "kiwnąć głową" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "DRAG": { "def": "To pull something heavy along the ground.", "pl": "ciągnąć, wlec" },
+            "RANG": { "def": "made the sound of a bell (past tense of ring)", "pl": "zadzwonił, rozbrzmiał" },
+            "SAND": { "def": "the tiny grains on a beach", "pl": "piasek" },
+            "SANG": { "def": "Past tense of sing.", "pl": "śpiewał" },
+            "SOAR": { "def": "to rise high into the air", "pl": "szybować, wznosić się" },
+            "SODA": { "def": "a kind of bread made with baking soda, not yeast", "pl": "chleb sodowy" },
+            "ORGAN": { "def": "a large musical instrument with keys and pipes, often found in a church", "pl": "organy" }
+          }
+        },
+        {
+          "wheel": "DDEBERA",
+          "text": "Doug sent me his wedding photo. He was a big {BEARDED} man in a black suit, the man from the missing picture. “My wife is a rare {BREED},” he said. “She loves weddings. Without her, my life is like dry {BREAD}, with no butter and nothing on top.” He was so nice that I began to {DREAD} telling him the truth. Across the room, Kyle was cutting his wife's pancakes for her.",
+          "words": {
+            "BEARDED": { "type": "adjective", "def": "having hair on the chin and cheeks", "ex": "A bearded man opened the door.", "pl": "brodaty" },
+            "BREED": { "type": "noun", "def": "a special kind of animal or person", "ex": "What breed is your dog?", "pl": "rasa, gatunek" },
+            "BREAD": { "type": "noun", "def": "food made from flour and water, baked in an oven", "ex": "I bought fresh bread.", "pl": "chleb" },
+            "DREAD": { "type": "verb", "def": "to be very afraid of something that will happen", "ex": "I dread Monday mornings.", "pl": "bać się, lękać się" }
+          },
+          "bonus": { "word": "BEAR", "line": "Doug said that he could not bear to hear her name, and then he said it six times.", "type": "verb", "def": "to accept something painful", "ex": "I can't bear the noise.", "pl": "znieść, wytrzymać" },
+          "extras": {
+            "ADD": { "def": "to put one thing with another", "pl": "dodać, dodawać" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "BAD": { "def": "not good; of low quality", "pl": "zły, niedobry" },
+            "BAR": { "def": "a long piece of wood or metal; a place to buy drinks", "pl": "drąg, bar" },
+            "BED": { "def": "A piece of furniture you sleep on.", "pl": "łóżko" },
+            "BEE": { "def": "A small flying insect that makes honey.", "pl": "pszczoła" },
+            "DAD": { "def": "father (informal)", "pl": "tata" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "BARE": { "def": "Empty, with nothing covering it.", "pl": "goły, nagi" },
+            "BEAD": { "def": "a small round piece of glass, wood or plastic with a hole in it", "pl": "koralik" },
+            "BEER": { "def": "a drink made from grain, often fizzy", "pl": "piwo" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DEAD": { "def": "no longer alive", "pl": "martwy" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "DEED": { "def": "Something that a person does.", "pl": "czyn" },
+            "DEER": { "def": "A wild animal with long legs, often with antlers.", "pl": "jeleń, sarna" },
+            "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
+            "REED": { "def": "a tall grass that grows in water", "pl": "trzcina" }
+          }
+        },
+        {
+          "wheel": "EOTDTSP",
+          "text": "At eight the maid found me. She had cleaned room 207, and she had {SPOTTED} something odd. The plug for the tub was still wrapped in paper, and it was completely dry. {POETS} write whole books about love, but never about plugs. Pam told me that the police truck was stuck near the bus {DEPOT} in town. In the lobby, the couples {POSED} for a last group photo. Everybody smiled for the camera, even Gail.",
+          "words": {
+            "SPOTTED": { "type": "verb", "def": "saw or noticed", "ex": "I spotted a fox in the yard.", "pl": "zauważył, dostrzegł" },
+            "POETS": { "type": "noun", "def": "people who write poems", "ex": "Many poets write about the sea.", "pl": "poeci" },
+            "DEPOT": { "type": "noun", "def": "a station or a place where buses wait", "ex": "Meet me at the bus depot.", "pl": "dworzec, zajezdnia" },
+            "POSED": { "type": "verb", "def": "stood still for a photo", "ex": "We posed by the fountain.", "pl": "pozowali" }
+          },
+          "bonus": { "word": "TEST", "line": "As a last test I filled my own tub again, and it took twelve minutes again.", "type": "noun", "def": "something you do to check if it is true", "ex": "We did a test of the new phone.", "pl": "próba, test" },
+          "extras": {
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "TOP": { "def": "the highest part of something", "pl": "szczyt, wierzch" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "PEST": { "def": "An animal or person that bothers you.", "pl": "szkodnik, natręt" },
+            "POST": { "def": "A strong piece of wood or metal set upright in the ground.", "pl": "słup, słupek" },
+            "STEP": { "def": "one flat part of stairs or a path that you put your foot on", "pl": "stopień" },
+            "STOP": { "def": "to not continue", "pl": "przestać" },
+            "DOES": { "def": "The form of 'do' used with he, she and it.", "pl": "robi" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "tub": { "type": "noun", "def": "a large container that you fill with water to wash in", "pl": "wanna" },
+    "lobby": { "type": "noun", "def": "the big room by the front door of a hotel", "pl": "hol, lobby" },
+    "buffet": { "type": "noun", "def": "a table with food where you take what you want", "pl": "bufet" },
+    "shampoo": { "type": "noun", "def": "a liquid for washing your hair", "pl": "szampon" },
+    "keyhole": { "type": "noun", "def": "the small hole in a door where the key goes", "pl": "dziurka od klucza" },
+    "chapel": { "type": "noun", "def": "a small church", "pl": "kaplica" },
+    "cute": { "type": "adjective", "def": "sweet and nice to look at", "pl": "słodki, uroczy" },
+    "honeymoon": { "type": "noun", "def": "a trip that two people take after their wedding", "pl": "miesiąc miodowy, podróż poślubna" },
+    "icy": { "type": "adjective", "def": "covered with ice", "pl": "oblodzony" },
+    "knight": { "type": "noun", "def": "a soldier of long ago who rode a horse", "pl": "rycerz" },
+    "account": { "type": "noun", "def": "a place in a bank for your money", "pl": "konto" },
+    "lovebirds": { "type": "noun", "def": "two people who are very much in love", "pl": "zakochana para, gołąbki" }
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "id": "loveletter",
+  "title": "Return to Sender",
+  "suspects": [
+    { "id": "theo", "name": "Theo Adler", "line": "The mayor. His furniture factory burned down in 1986, and the insurance made him rich." },
+    { "id": "hector", "name": "Hector Flores", "line": "A stamp collector. The whole town thinks it is him, because of the stamps." },
+    { "id": "irene", "name": "Irene Wagner", "line": "Gloria's sister. She also loved Frank, and she never forgot it." },
+    { "id": "carl", "name": "Carl Simmons", "line": "Gloria's husband. He is jealous of a man who is dead." }
+  ],
+  "solution": {
+    "suspect": "theo",
+    "text": "Mayor Theo Adler broke the window. The words of the letter did not matter, but the envelope did. It was stamped in Albany at 10 PM on February 14, 1986, so Frank was three hours away that night. Theo always said that they played cards in Frank's kitchen until midnight, but Theo was burning his own factory for two million dollars. Frank agreed with the story because he was too shy to say that he had driven to Albany to buy a ring for Gloria. Her answer never came, so he never told anybody. Theo saw the postmark when he held the envelope up to the light, and he broke in while she was at the supper. Hector was on the Boston news, Irene was in the emergency room, and Carl was asleep in front of the police chief. Theo asked if he could still be mayor from jail, and the town is thinking about it."
+  },
+  "nights": [
+    {
+      "intro": "It is almost midnight in Birch Hollow, Vermont, and it is February. You are a postal inspector. This is a real job, and nobody believes in it. Today the post office found a love letter that Frank Murray mailed in 1986. Frank died last year. This afternoon Gloria Simmons got his letter, forty years late, and the whole town cried, even the man at the gas station. Then, this evening, somebody broke into Gloria's house. Now your phone is ringing. You were in bed with soup. You put on your boots and your official hat, which is too big.",
+      "cliffhanger": "Gloria stops you at the door. \"Why would anyone take an envelope,\" she asks, \"and leave the love?\"",
+      "plate": { "title": "The square at night", "text": "This is the town square, seen from the front. The small post office stands in the middle, under deep snow. A round clock hangs over its door. On the left a street lamp makes a yellow circle. A blue mailbox waits beside the steps. Everything is quiet, and the snow keeps falling." },
+      "pages": [
+        {
+          "wheel": "PCEERI",
+          "text": "The workers found the letter behind the old sorting machine, next to a {PIECE} of gray pizza. The stamp said 22 cents, and today the {PRICE} of a stamp is more than three times that. Gloria opened it in front of the whole town with a butter knife, slowly, so it would not {PIERCE} the page inside. Everyone had to {CREEP} closer to hear. Then Mayor Theo Adler held the empty envelope up to the light for a long time.",
+          "words": {
+            "PIECE": { "type": "noun", "def": "one part of something", "ex": "She ate a piece of cake.", "pl": "kawałek" },
+            "PRICE": { "type": "noun", "def": "the money you pay for something", "ex": "The price of bread went up.", "pl": "cena" },
+            "CREEP": { "type": "verb", "def": "to move slowly and quietly", "ex": "I watched the cat creep closer.", "pl": "skradać się, pełznąć" },
+            "PIERCE": { "type": "verb", "def": "to make a hole with something sharp", "ex": "The nail can pierce the tire.", "pl": "przebić" }
+          },
+          "bonus": { "word": "RICE", "line": "Somebody threw rice at Gloria, as if she had just gotten married.", "type": "noun", "def": "small white grains that people cook and eat", "ex": "We had rice with chicken.", "pl": "ryż" },
+          "extras": {
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "PEER": { "def": "to look closely, often with difficulty; a person of the same age", "pl": "wpatrywać się; rówieśnik" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RECIPE": { "def": "a list that tells you how to cook something", "pl": "przepis" },
+            "EPIC": { "def": "very big and exciting, like in a movie", "pl": "epicki, wielki" }
+          }
+        },
+        {
+          "wheel": "SRONTH",
+          "text": "Somebody broke Gloria's back window between eight and ten, while she was at the church supper. The letter was still on the table. Only the envelope was gone. Her husband Carl showed me around. \"It was a {SHORT} letter, just ten lines,\" he said, \"and she read it six times.\" He gave an angry {SNORT} through his nose. Outside, the rose bushes had {THORNS} as sharp as needles. Over the door hung a pair of bull {HORNS}, which had not stopped anyone.",
+          "words": {
+            "SHORT": { "type": "adjective", "def": "not long", "ex": "He wrote a short note.", "pl": "krótki" },
+            "SNORT": { "type": "noun", "def": "a loud noise made by blowing air through the nose", "ex": "She gave a snort of laughter.", "pl": "prychnięcie, parsknięcie" },
+            "THORNS": { "type": "noun", "def": "sharp points on the stem of a plant", "ex": "Roses have thorns.", "pl": "kolce, ciernie" },
+            "HORNS": { "type": "noun", "def": "hard pointed things on the head of a bull or goat", "ex": "The goat has two small horns.", "pl": "rogi" }
+          },
+          "bonus": { "word": "SHOT", "line": "Carl offered me a shot of whiskey, and I did not say no.", "type": "noun", "def": "a small glass of strong drink", "ex": "He had a shot of whiskey.", "pl": "kieliszek, szot" },
+          "extras": {
+            "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "HOST": { "def": "A person who has guests at their home.", "pl": "gospodarz" },
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
+            "TORN": { "def": "pulled or ripped apart so that it has a split or hole", "pl": "podarty, rozdarty" },
+            "NORTH": { "def": "on the side of a place that faces the north", "pl": "północny" }
+          }
+        },
+        {
+          "wheel": "REDPAS",
+          "text": "Mayor Adler dug my car out of the snow with a {SPADE}, because two voters were watching. We passed a statue of a hunter who was aiming his {SPEAR} at the post office. \"Poor Frank,\" said the mayor. \"The night my factory burned, he and I played cards in his kitchen until midnight. He cheated, and I loved him for it.\" Nobody died in that fire, and even the night guard was {SPARED}. \"Now Gloria {READS} his letter every hour,\" he said, and wiped his eye.",
+          "words": {
+            "SPADE": { "type": "noun", "def": "a tool with a flat blade for digging", "ex": "He dug the hole with a spade.", "pl": "łopata, szpadel" },
+            "SPEAR": { "type": "noun", "def": "a long stick with a sharp point", "ex": "The hunter held a spear.", "pl": "włócznia, dzida" },
+            "SPARED": { "type": "verb", "def": "kept safe from harm or death", "ex": "The house was spared by the fire.", "pl": "oszczędzony, ocalony" },
+            "READS": { "type": "verb", "def": "looks at words and understands them", "ex": "She reads the news every day.", "pl": "czyta" }
+          },
+          "bonus": { "word": "REAP", "line": "The mayor said that we reap what we sow, and he gave me a button with his own face on it.", "type": "verb", "def": "to get the result of what you did", "ex": "You reap what you sow.", "pl": "zbierać (plony)" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
+            "SPAR": { "def": "to practise fighting or argue playfully", "pl": "sparować, kłócić się" },
+            "DRAPE": { "def": "a long, heavy curtain", "pl": "zasłona, kotara" },
+            "SPREAD": { "def": "to move out and reach more people or places", "pl": "rozprzestrzeniać się, rozejść się" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is the next morning, and the snow has stopped for a moment. You slept four hours in your car, under the official hat. The town has already decided who did it, because a town is faster than a detective. You have a list of four names, a cold coffee and a stamp that costs less than a candy bar. You walk to the post office. Somebody there has worked with these letters for forty years, and she does not like questions before ten. It is nine. You buy two donuts to be safe.",
+      "cliffhanger": "Carl says, without opening his eyes, that he knows about Frank. \"My wife still says his name in her sleep,\" he says.",
+      "plate": { "title": "The statue and the car", "text": "Morning light falls on the same square. On the right stands a statue of a hunter with a long spear. In front of the post office there is a wooden bench. Your small car sits near it, under a thick white hat of snow. The clock over the door still ticks slowly." },
+      "pages": [
+        {
+          "wheel": "DFERSTO",
+          "text": "The post office windows were white with {FROST}. Joan, the postmaster, has {SORTED} mail here since 1984, and she is still angry about it. She took a photo of the letter for the newspaper, but not of the envelope. \"I remember it, though,\" she said. \"Stamped by hand in Albany, New York, February 14, ten at night. Albany is three hours from here! Who stamps a love letter at ten? Go to bed!\" Then her voice got {SOFTER}, almost a whisper. \"Poor Frank walked here every morning through the pine {FOREST},\" she said.",
+          "words": {
+            "FROST": { "type": "noun", "def": "a thin white layer of ice", "ex": "There was frost on the glass.", "pl": "szron, mróz" },
+            "SORTED": { "type": "verb", "def": "put things into groups or in order", "ex": "He sorted the letters by street.", "pl": "posortował" },
+            "SOFTER": { "type": "adjective", "def": "more quiet or gentle", "ex": "Please speak in a softer voice.", "pl": "łagodniejszy, cichszy" },
+            "FOREST": { "type": "noun", "def": "a large area with many trees", "ex": "We walked through the forest.", "pl": "las" }
+          },
+          "bonus": { "word": "TORE", "line": "Joan tore a page off her calendar and wrote down the time for me.", "type": "verb", "def": "pulled something apart, past of tear", "ex": "He tore the letter in two.", "pl": "oderwał, podarł" },
+          "extras": {
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "FORT": { "def": "a small building or structure made to defend, or to play in", "pl": "fort, twierdza, kryjówka" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RODE": { "def": "went somewhere on a bicycle or horse by sitting on it", "pl": "jechała (rowerem lub konno)" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "STORE": { "def": "A room or place where things are kept.", "pl": "magazyn, schowek" },
+            "FOSTER": { "def": "to look after an animal or child for a time in your own home", "pl": "przyjąć pod opiekę tymczasową, opiekować się tymczasowo" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
+            "DOES": { "def": "The form of 'do' used with he, she and it.", "pl": "robi" }
+          }
+        },
+        {
+          "wheel": "CRADETE",
+          "text": "By lunch the whole town knew who did it: Hector Flores, because he collects stamps. \"People want a bad man, so they {CREATE} one,\" said Hector. \"I was at a stamp show in Boston last night. That stamp is only worth 22 cents!\" He {TRACED} its shape in the air with his finger. He offered to {TRADE} me a rare stamp for my badge. Then his phone rang, and he {RACED} to get it, because a man in Ohio had a blue airplane stamp.",
+          "words": {
+            "CREATE": { "type": "verb", "def": "to make something new", "ex": "Artists create new things.", "pl": "tworzyć" },
+            "TRACED": { "type": "verb", "def": "drew the shape of something with a finger or pen", "ex": "She traced a heart on the window.", "pl": "nakreślił, obrysował" },
+            "TRADE": { "type": "verb", "def": "to give one thing and get another", "ex": "I will trade my apple for your orange.", "pl": "wymienić się" },
+            "RACED": { "type": "verb", "def": "went very fast", "ex": "He raced to the phone.", "pl": "popędził" }
+          },
+          "bonus": { "word": "DARE", "line": "Hector did not dare to lick a stamp from 1931, and neither did I.", "type": "verb", "def": "to be brave enough to do something", "ex": "I did not dare to look.", "pl": "odważyć się" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "CARD": { "def": "A flat piece of plastic or paper that opens a door or gate.", "pl": "karta, przepustka" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
+            "CART": { "def": "a simple open vehicle with two wheels, pulled or pushed by hand", "pl": "wózek, taczka, fura" },
+            "DART": { "def": "to move quickly and suddenly", "pl": "przemknąć, śmignąć" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "DEER": { "def": "A wild animal with long legs, often with antlers.", "pl": "jeleń, sarna" }
+          }
+        },
+        {
+          "wheel": "ESCPSEA",
+          "text": "Irene Wagner is Gloria's sister, and her thumb was wrapped as big as a potato. \"I was cutting bread,\" she said. \"The blood would not {CEASE}, so I sat in the emergency room from seven to eleven.\" The nurses remember her, because she took two parking {SPACES} with one small car. \"I loved Frank first,\" she said. \"He chose my sister. All these years I just wanted some {PEACE}, and now the town sings about it.\" Then she opened the door, and her cat made an {ESCAPE} into the snow.",
+          "words": {
+            "CEASE": { "type": "verb", "def": "to stop", "ex": "The rain did not cease all day.", "pl": "ustawać, przestać" },
+            "SPACES": { "type": "noun", "def": "places for cars or things", "ex": "There are no free spaces in the lot.", "pl": "miejsca, przestrzenie" },
+            "PEACE": { "type": "noun", "def": "a calm time without trouble", "ex": "I want some peace and quiet.", "pl": "spokój" },
+            "ESCAPE": { "type": "noun", "def": "the act of getting away", "ex": "The dog made an escape from the yard.", "pl": "ucieczka" }
+          },
+          "bonus": { "word": "PASS", "line": "Irene asked me to pass her the pills, and then she told me everything about 1986.", "type": "verb", "def": "to hand something to someone", "ex": "Can you pass me the salt?", "pl": "podać" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "CAPE": { "def": "A loose coat with no sleeves, worn over the shoulders.", "pl": "peleryna" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "PACE": { "def": "the speed at which someone walks or moves", "pl": "tempo, krok" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is afternoon, and your socks are wet. A postal inspector has no desk in Birch Hollow, so you work on the steps of the post office. You have a mayor who cries in public, a sister with a giant thumb, a sleepy husband and a stamp man who was in Boston, or says so. Nobody has asked you to look at the town's past, but the past is in one room above the library, and it has a heater. You go there mostly for the heater. You stay for the signs.",
+      "cliffhanger": "Gloria calls. There was one more line on the back of the letter: \"If it's yes, wear your red hat on Sunday.\"",
+      "plate": { "title": "Behind the roofs", "text": "From the same place you can now see farther. A tall water tower stands behind the post office. A full bag of mail waits by the door. A child's red sled leans against the wall. The square is white and calm, and the sky is turning a soft gray." },
+      "pages": [
+        {
+          "wheel": "DNUSIRE",
+          "text": "The museum sign says: \"ADLER FURNITURE, LOST BY FIRE ON THE NIGHT OF FEBRUARY 14, 1986.\" In the photo the {RUINED} factory is still smoking, and young Theo is crying. He had {INSURED} it for two million dollars, three times what it was worth. Next to him a fire truck is still screaming with its {SIREN}, and he is covering one ear. The museum lady keeps his first expensive suit {UNDER} glass, next to a stuffed owl.",
+          "words": {
+            "RUINED": { "type": "adjective", "def": "badly damaged or destroyed", "ex": "The ruined house had no roof.", "pl": "zrujnowany" },
+            "INSURED": { "type": "verb", "def": "paid a company that gives you money if something is lost", "ex": "He insured his car.", "pl": "ubezpieczył" },
+            "SIREN": { "type": "noun", "def": "a thing that makes a loud warning noise", "ex": "We heard a fire siren.", "pl": "syrena" },
+            "UNDER": { "type": "preposition", "def": "below something", "ex": "The cat sat under the table.", "pl": "pod" }
+          },
+          "bonus": { "word": "RIDE", "line": "A police officer offered Theo a ride home, although his own car was right there.", "type": "noun", "def": "a trip in a car or on a bike", "ex": "He gave me a ride home.", "pl": "podwózka" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SUN": { "def": "the bright star that gives us light and heat", "pl": "słońce" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
+            "DUNE": { "def": "a hill of sand in a desert or by the sea", "pl": "wydma" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "RUDE": { "def": "not polite; impolite", "pl": "niegrzeczny" },
+            "SEND": { "def": "To make something go to someone.", "pl": "wysłać" },
+            "SIDE": { "def": "one of the two parts on the left or right of something", "pl": "strona, bok" },
+            "SURE": { "def": "certain; confident", "pl": "pewny" },
+            "USER": { "def": "a person who uses something", "pl": "użytkownik" },
+            "NURSE": { "def": "a person who takes care of sick people", "pl": "pielęgniarka" },
+            "REINS": { "def": "Long straps held in the hands to guide a horse.", "pl": "lejce" },
+            "RESIN": { "def": "A sticky liquid from some trees, like pine. It goes hard when it dries.", "pl": "żywica" },
+            "RINSE": { "def": "To wash something quickly with clean water.", "pl": "opłukać, przepłukać" }
+          }
+        },
+        {
+          "wheel": "NOETKWR",
+          "text": "Chief Ortega runs a poker night, and Carl was at it. \"He was asleep on my sofa from eight to midnight,\" she said. \"He snores very high, like a {TENOR} in a church choir. He held one blue chip like a lucky {TOKEN}, so I didn't wake him.\" Then she showed me the live news from a Boston TV {NETWORK}. There was Hector at nine o'clock, fighting with the {OWNER} of a stamp table over one cent.",
+          "words": {
+            "TENOR": { "type": "noun", "def": "a man who sings with a high voice", "ex": "The tenor sang a love song.", "pl": "tenor" },
+            "TOKEN": { "type": "noun", "def": "a small object you keep or use instead of money", "ex": "He kept a token for good luck.", "pl": "żeton" },
+            "NETWORK": { "type": "noun", "def": "a company that sends TV programs", "ex": "The network shows the news at nine.", "pl": "sieć (telewizyjna)" },
+            "OWNER": { "type": "noun", "def": "the person who has something", "ex": "The owner of the shop was angry.", "pl": "właściciel" }
+          },
+          "bonus": { "word": "TOWER", "line": "The chief's phone only worked near the water tower, so she stood there.", "type": "noun", "def": "a tall narrow building", "ex": "The tower was the tallest thing in town.", "pl": "wieża" },
+          "extras": {
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NEW": { "def": "Not old.", "pl": "nowy" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "NOW": { "def": "At this time.", "pl": "teraz" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "TWO": { "def": "the number 2", "pl": "dwa, dwie" },
+            "WET": { "def": "Covered with water.", "pl": "mokry" },
+            "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
+            "KNOW": { "def": "To have something in your mind as a fact.", "pl": "wiedzieć, znać" },
+            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
+            "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
+            "TONE": { "def": "The quality of a sound, for example warm or sharp.", "pl": "barwa, ton" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "TORN": { "def": "pulled or ripped apart so that it has a split or hole", "pl": "podarty, rozdarty" }
+          }
+        },
+        {
+          "wheel": "EEGRDES",
+          "text": "It was ten {DEGREES} when I walked to Frank's old house, past dry {REEDS} that stuck up out of the frozen pond. Irene let me in. On the table was a ring box with worn {EDGES}, from Feld's Jewelers on State Street. \"He made one trip for it and never talked about it,\" she said. \"In spring he sold the ring.\" Then the mayor called. He was giving a speech against {GREED}, because some people never have enough money, and could I come.",
+          "words": {
+            "DEGREES": { "type": "noun", "def": "units for measuring how hot or cold it is", "ex": "It was ten degrees outside.", "pl": "stopnie" },
+            "REEDS": { "type": "noun", "def": "tall grass plants that grow near water", "ex": "Ducks hid in the reeds.", "pl": "trzciny" },
+            "EDGES": { "type": "noun", "def": "the outer lines or sides of something", "ex": "The edges of the photo were brown.", "pl": "brzegi, krawędzie" },
+            "GREED": { "type": "noun", "def": "a strong wish to have too much money or things", "ex": "His greed got him into trouble.", "pl": "chciwość" }
+          },
+          "bonus": { "word": "DEER", "line": "A deer stood in Frank's yard and looked at me as if I had come too late.", "type": "noun", "def": "a wild animal with long legs; males have antlers", "ex": "A deer crossed the road.", "pl": "jeleń, sarna" },
+          "extras": {
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SEED": { "def": "A small hard part of a plant from which a new plant grows.", "pl": "nasiono" },
+            "GEESE": { "def": "large birds like ducks, with long necks; the plural of goose", "pl": "gęsi" },
+            "DREGS": { "def": "The last bits left at the bottom of a cup or bottle.", "pl": "fusy, resztki na dnie" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is evening again, and the whole town smells of wood smoke. You have eaten soup at three houses. Everybody wants to feed the inspector, and nobody wants to answer. Chief Ortega lends you a box of old papers from 1986. It was stored with the Christmas lights, so you get both. You sit at her desk under a lamp with no bulb. Somewhere in this box is what people said forty years ago, before they had time to practice. You open it and a silver ball rolls out.",
+      "cliffhanger": "At midnight Joan's phone rings. A man asks how long a postmark stays easy to read, and he hangs up.",
+      "plate": { "title": "Evening in the square", "text": "It is evening in the square. A big yellow snowplow is parked on the left. A black raven sits on the roof of the post office. One window upstairs is lit, warm and orange. Snow is piled high along the walls, and nobody is outside." },
+      "pages": [
+        {
+          "wheel": "QUERARL",
+          "text": "The old police file had lines drawn with a {RULER}. Theo told the police that he was in Frank's kitchen from eight until midnight on the night of the fire. Under it: \"Frank Murray: Yes, we played cards. He looked at his shoes the whole time.\" In a {RURAL} town with more cows than people, that was enough. The two men had never had a {QUARREL}, not even one loud word. They cut everything into two {EQUAL} halves, the report said, even donuts.",
+          "words": {
+            "RULER": { "type": "noun", "def": "a flat stick for measuring and drawing straight lines", "ex": "I drew the line with a ruler.", "pl": "linijka" },
+            "RURAL": { "type": "adjective", "def": "in the country, not in a city", "ex": "They live in a rural area.", "pl": "wiejski" },
+            "QUARREL": { "type": "noun", "def": "an angry argument", "ex": "They had a quarrel about money.", "pl": "kłótnia" },
+            "EQUAL": { "type": "adjective", "def": "the same size or amount", "ex": "Cut it into two equal parts.", "pl": "równy" }
+          },
+          "bonus": { "word": "REAR", "line": "The last page was stuck in the rear of the box with old gum.", "type": "noun", "def": "the back part of something", "ex": "The keys were in the rear of the drawer.", "pl": "tył" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "LURE": { "def": "To make someone come by offering something nice.", "pl": "zwabić" },
+            "RARE": { "def": "Not often seen or found.", "pl": "rzadki" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "ERR": { "def": "to make a mistake", "pl": "mylić się, popełniać błąd" }
+          }
+        },
+        {
+          "wheel": "ONASRYC",
+          "text": "The mayor's walls were full of pictures that children made with {CRAYONS}. In one, he has so many teeth that it is really {SCARY}. He keeps a lucky {ACORN} from the old oak by his factory. \"Last night? I was home alone, writing a speech about love,\" he said. When I spoke about Hector, his face filled with {SCORN}. \"A grown man with stamps!\" Then he asked, just for fun, if anybody had a photo of that envelope.",
+          "words": {
+            "CRAYONS": { "type": "noun", "def": "colored sticks of wax for drawing", "ex": "The child drew with crayons.", "pl": "kredki świecowe" },
+            "SCARY": { "type": "adjective", "def": "making you feel afraid", "ex": "That movie was scary.", "pl": "straszny" },
+            "ACORN": { "type": "noun", "def": "the nut of an oak tree", "ex": "The squirrel found an acorn.", "pl": "żołądź" },
+            "SCORN": { "type": "noun", "def": "the feeling that something is stupid and not worth respect", "ex": "She looked at him with scorn.", "pl": "pogarda" }
+          },
+          "bonus": { "word": "YARN", "line": "His secretary was knitting with red yarn, and she never looked up.", "type": "noun", "def": "thick thread used for knitting", "ex": "She bought red yarn for a scarf.", "pl": "włóczka" },
+          "extras": {
+            "CAN": { "def": "to be able to do something; a metal container for food", "pl": "móc; puszka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CRY": { "def": "to shed tears from sadness", "pl": "płakać, krzyczeć" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "SAY": { "def": "To speak words.", "pl": "mówić, powiedzieć" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "CORN": { "def": "a tall plant with yellow seeds that grow on a cob", "pl": "kukurydza" },
+            "ROSY": { "def": "pink, like healthy cheeks", "pl": "różowy, rumiany" },
+            "SCAN": { "def": "looking carefully at every part of something", "pl": "przeglądać, badać wzrokiem" },
+            "SCAR": { "def": "a mark left on the skin after a cut has healed", "pl": "blizna" },
+            "SOAR": { "def": "to rise high into the air", "pl": "szybować, wznosić się" }
+          }
+        },
+        {
+          "wheel": "SHLNDAE",
+          "text": "Gloria made me soup in a big pot with two {HANDLES}. The letter lay by her lamp, under its yellow {SHADE}. \"Everybody knew I'd be at the church supper,\" she said. \"The mayor even sold me the ticket. But why the envelope? It's just paper and ink.\" I told her that a good inspector follows all {LEADS}, even the dull ones. Outside, the plow had cleared both {LANES} of Main Street, and the thief's footprints went with the snow.",
+          "words": {
+            "HANDLES": { "type": "noun", "def": "the parts of a thing that you hold", "ex": "The bag has two handles.", "pl": "uchwyty, rączki" },
+            "SHADE": { "type": "noun", "def": "the cover around a lamp", "ex": "The lamp has a green shade.", "pl": "abażur, klosz" },
+            "LEADS": { "type": "noun", "def": "pieces of information that help solve a case", "ex": "The police followed new leads.", "pl": "tropy, poszlaki" },
+            "LANES": { "type": "noun", "def": "the parts of a road for one line of cars", "ex": "The road has two lanes.", "pl": "pasy (ruchu)" }
+          },
+          "bonus": { "word": "HEAL", "line": "Gloria said that old hearts did not heal, they only learned to be quiet.", "type": "verb", "def": "to become healthy again", "ex": "The cut will heal soon.", "pl": "zagoić się" },
+          "extras": {
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "HEN": { "def": "A female chicken.", "pl": "kura" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "DASH": { "def": "a sudden, fast run", "pl": "szybki bieg, zryw" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "HEAD": { "def": "The part of the body above the neck.", "pl": "głowa" },
+            "HELD": { "def": "kept in your hand; past of hold", "pl": "trzymał" },
+            "LAND": { "def": "the ground; an area of earth", "pl": "ląd, ziemia" },
+            "LEAN": { "def": "to bend or tilt the body to one side", "pl": "pochylać się, chudy" },
+            "LEND": { "def": "to give something to someone for a short time", "pl": "pożyczać" },
+            "LENS": { "def": "A curved piece of clear glass in glasses or a camera.", "pl": "soczewka" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SAND": { "def": "the tiny grains on a beach", "pl": "piasek" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is six in the morning, and you have not really slept. You know what was on the envelope, and you know where it is not. You have walked around the square nine times, and the hunter with the spear is tired of you. In your notebook there are four names. Each one has a reason to want something from Gloria's house, or to keep something out of it. You buy a donut and a very big coffee. Then you ask them all to come and sit down with you, before the town wakes up.",
+      "cliffhanger": "\"Well, inspector?\" says Gloria, and she puts on her red hat. \"Who wanted my envelope?\"",
+      "plate": { "title": "The sun comes up", "text": "The sun is coming up over the mountain behind the square. A line of footprints goes across the snow to the post office door. On the bench stands a paper cup of hot coffee. It is very early, and the whole town is just beginning to wake." },
+      "pages": [
+        {
+          "wheel": "CDHEARG",
+          "text": "I asked all four to meet me for breakfast. I had {CHARGED} my phone all night, for once. Hector walked up and down like a {CAGED} tiger. Irene could not {REACH} the sugar with her big thumb, so I pushed it over. Carl fell asleep on the menu before anybody could say {GRACE}. The mayor came last and shook every hand, even the cook's. \"I hear you solved it!\" he said. \"Was it the stamp man?\"",
+          "words": {
+            "CHARGED": { "type": "verb", "def": "put electricity into a battery", "ex": "I charged my phone.", "pl": "naładował" },
+            "CAGED": { "type": "adjective", "def": "kept in a cage", "ex": "He walked like a caged animal.", "pl": "w klatce, uwięziony" },
+            "REACH": { "type": "verb", "def": "to stretch your arm to get something", "ex": "I cannot reach the top shelf.", "pl": "dosięgnąć" },
+            "GRACE": { "type": "noun", "def": "a short prayer before a meal", "ex": "We say grace before dinner.", "pl": "modlitwa przed posiłkiem" }
+          },
+          "bonus": { "word": "RACE", "line": "Hector said collectors would race to buy that envelope, if anyone still had it.", "type": "verb", "def": "to go very fast to get something first", "ex": "People will race to buy it.", "pl": "ścigać się, pędzić" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" },
+            "CARD": { "def": "A flat piece of plastic or paper that opens a door or gate.", "pl": "karta, przepustka" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "DRAG": { "def": "To pull something heavy along the ground.", "pl": "ciągnąć, wlec" },
+            "EACH": { "def": "every one of a group, taken one by one", "pl": "każdy" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "HARD": { "def": "Not soft; or difficult.", "pl": "twardy; trudny" }
+          }
+        },
+        {
+          "wheel": "RTNSEAV",
+          "text": "\"I am only a humble {SERVANT} of this town,\" said the mayor, and he wiped two {TEARS} from his cheek. Chief Ortega passed him a napkin and did not look sorry. A big black {RAVEN} watched us through the window. I had set a little {SNARE} to catch a liar. I put a fat brown envelope on the table and said nothing. Hector grabbed for it. Irene looked away. Carl slept. The mayor asked for more cream.",
+          "words": {
+            "SERVANT": { "type": "noun", "def": "a person who works for others", "ex": "He called himself a servant of the people.", "pl": "sługa" },
+            "TEARS": { "type": "noun", "def": "drops of water that come from your eyes when you cry", "ex": "She had tears in her eyes.", "pl": "łzy" },
+            "RAVEN": { "type": "noun", "def": "a large black bird", "ex": "A raven sat on the roof.", "pl": "kruk" },
+            "SNARE": { "type": "noun", "def": "a trap", "ex": "The hunter set a snare.", "pl": "sidła, pułapka" }
+          },
+          "bonus": { "word": "RATES", "line": "The mayor said postal rates were a scandal and talked about them for ten minutes.", "type": "noun", "def": "prices for a service", "ex": "Postal rates went up.", "pl": "stawki, opłaty" },
+          "extras": {
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "VAN": { "def": "a small vehicle for carrying goods", "pl": "furgonetka" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "NEAR": { "def": "Close to.", "pl": "blisko" },
+            "NEAT": { "def": "tidy and carefully done", "pl": "schludny, staranny" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" }
+          }
+        },
+        {
+          "wheel": "NGERIDR",
+          "text": "The coffee {GRINDER} made such a noise that we all had to wait. The mayor used the time to talk about his long {REIGN}, as if he wore a crown. \"I played cards with poor Frank,\" he told the cook, for the third time, \"and look at me now.\" The sun came up over the mountain {RIDGE}. Everybody in the {DINER} was looking at me. I had a postmark, a date on a sign, and a story that I had heard far too often.",
+          "words": {
+            "GRINDER": { "type": "noun", "def": "a machine that breaks something into small bits", "ex": "The coffee grinder is loud.", "pl": "młynek" },
+            "REIGN": { "type": "noun", "def": "the time when a king or leader has power", "ex": "His reign lasted twenty years.", "pl": "panowanie, rządy" },
+            "RIDGE": { "type": "noun", "def": "a long narrow top of a hill or mountain", "ex": "The sun rose over the ridge.", "pl": "grzbiet (górski)" },
+            "DINER": { "type": "noun", "def": "a small, cheap restaurant", "ex": "We ate eggs at the diner.", "pl": "bar, jadłodajnia" }
+          },
+          "bonus": { "word": "GRID", "line": "The cook drew a grid on a napkin and took bets on who did it.", "type": "noun", "def": "a pattern of lines that make squares", "ex": "He drew a grid on the paper.", "pl": "kratka, siatka" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "DIG": { "def": "to make a hole in the ground", "pl": "kopać" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "GRIN": { "def": "a wide smile", "pl": "szeroki uśmiech" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "RING": { "def": "A circle of metal worn on a finger; to make a bell sound.", "pl": "pierścionek; dzwonić" },
+            "DRIER": { "def": "More dry; with less water on it.", "pl": "suchszy" },
+            "ERR": { "def": "to make a mistake", "pl": "mylić się, popełniać błąd" },
+            "RID": { "def": "to make a place free of something you do not want", "pl": "pozbyć się, uwolnić od" },
+            "DIRE": { "def": "very bad or serious", "pl": "tragiczny, fatalny" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "inspector": { "type": "noun", "def": "a person whose job is to check things and find out what happened", "pl": "inspektor" },
+    "postmaster": { "type": "noun", "def": "the person who runs a post office", "pl": "naczelnik poczty" },
+    "postmark": { "type": "noun", "def": "the mark on an envelope that shows where and when it was sent", "pl": "stempel pocztowy" },
+    "jealous": { "type": "adjective", "def": "angry or sad because you fear that someone loves another person more", "pl": "zazdrosny" },
+    "bull": { "type": "noun", "def": "a male cow", "pl": "byk" },
+    "sow": { "type": "verb", "def": "to put seeds in the ground", "pl": "siać" },
+    "airplane": { "type": "noun", "def": "a machine with wings that flies", "pl": "samolot" },
+    "poker": { "type": "noun", "def": "a card game that people often play for money or chips", "pl": "poker" },
+    "plow": { "type": "noun", "def": "a big truck that pushes snow off the road", "pl": "pług śnieżny" },
+    "humble": { "type": "adjective", "def": "not proud; thinking you are not very important", "pl": "skromny, pokorny" }
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "id": "poodle",
+  "title": "The Dog Who Got Everything",
+  "suspects": [
+    { "id": "whitney", "name": "Whitney Blake", "line": "Duchess’s personal assistant. She gets $20,000 a month and the house while the dog lives." },
+    { "id": "spencer", "name": "Spencer Hood", "line": "Bunny’s son. His mother left the dog a fortune and left him a lamp." },
+    { "id": "elena", "name": "Elena Ortega", "line": "The lawyer. She holds the money until the dog is found, and she is paid by the hour." },
+    { "id": "rocco", "name": "Rocco Conti", "line": "The dog hairdresser. Duchess is his only client." }
+  ],
+  "solution": {
+    "suspect": "whitney",
+    "text": "Whitney did it, and the missing dog was never Duchess. The real one died of old age three years ago, and Whitney paid for her little stone. She quietly got a new white poodle, to keep $20,000 a month and the house. That is why the spot and the bad tooth were gone, and why the “old” dog ate a sofa and ran to the word “pickles.”\n\nA chip check would give her away. So on Wednesday night, when she said she was in bed, she drove the dog to her sister’s farm and back: 124 miles in her own book, and one eaten hat.\n\nRocco was in Miami, Spencer needs the dog to get paid, and Elena asked for the check herself.\n\nPickles was very happy with the goats. Spencer still has the lamp."
+  },
+  "nights": [
+    {
+      "intro": "It is Thursday evening in Palm Beach, Florida, and you are a police detective with a sunburned neck. Old Bunny Vanderhoof has died and left thirty million dollars to her poodle, Duchess. Last night somebody took Duchess from her bed. Tomorrow at ten a vet will come to read the little chip under her skin. You drive past houses that cost more than your police station. Everybody on your list of suspects has more money than your city. You put on your best jacket. It has only one stain.",
+      "cliffhanger": "Then the son showed me the lamp. It was not even a nice lamp.",
+      "plate": { "title": "The pink mansion", "text": "You are standing in the garden in the evening. A wide pink mansion with many tall windows fills the back of the picture. In front of it lies a long blue pool, very still. Two palm trees stand beside the house and do not move at all. It is quiet. Somewhere inside, a bed for a dog is empty." },
+      "pages": [
+        {
+          "wheel": "ENRDAG",
+          "text": "The house was pink and {GRAND}, with more windows than my whole street. At the gate a yellow sign said “{DANGER}: Very Old Dog Crossing.” Spencer Hood, Bunny’s son, met me at the door, red with {ANGER}. “She left the dog thirty million dollars,” he said. “I got a lamp.” He was fifty years old, but he talked like a boy who got a bad {GRADE} on his math test.",
+          "words": {
+            "GRAND": { "type": "adjective", "def": "very big and impressive", "ex": "They live in a grand old house.", "pl": "okazały" },
+            "DANGER": { "type": "noun", "def": "a chance that something bad can happen", "ex": "The sign warned of danger.", "pl": "niebezpieczeństwo" },
+            "ANGER": { "type": "noun", "def": "a strong feeling of being very upset", "ex": "He shouted in anger.", "pl": "złość, gniew" },
+            "GRADE": { "type": "noun", "def": "a mark for school work", "ex": "She got a good grade in math.", "pl": "ocena" }
+          },
+          "bonus": { "word": "GEAR", "line": "Spencer’s golf gear stood by the door, because he did not plan to miss his game.", "type": "noun", "def": "the things you need for a sport or job", "ex": "He packed his camping gear.", "pl": "sprzęt, ekwipunek" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "DRAG": { "def": "To pull something heavy along the ground.", "pl": "ciągnąć, wlec" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "NEAR": { "def": "Close to.", "pl": "blisko" },
+            "RAGE": { "def": "a sudden, very strong anger", "pl": "wściekłość, furia" },
+            "RANG": { "def": "made the sound of a bell (past tense of ring)", "pl": "zadzwonił, rozbrzmiał" },
+            "READ": { "def": "To look at words and understand them.", "pl": "czytać" },
+            "RANGE": { "def": "a line of mountains", "pl": "pasmo (górskie)" },
+            "GARDEN": { "def": "a piece of land next to a house where people grow plants", "pl": "ogród" },
+            "AND": { "def": "A word that joins two things.", "pl": "i, oraz" }
+          }
+        },
+        {
+          "wheel": "LTSPEA",
+          "text": "The dog had her own room in soft {PASTEL} pink, like a box of candy. Spencer called her a little {PEST}, and she had bitten him twice. Her bath was still full of red rose {PETALS}. She ate from silver {PLATES}, and a cook made her lunch. I looked at my own lunch, a bag of chips from the gas station. Then I sat on her chair for a while, just to see what it was like.",
+          "words": {
+            "PASTEL": { "type": "adjective", "def": "pale and soft in color", "ex": "The baby’s room is painted in pastel blue.", "pl": "pastelowy" },
+            "PEST": { "type": "noun", "def": "an annoying person or animal", "ex": "My little brother is a pest.", "pl": "utrapienie, szkodnik" },
+            "PETALS": { "type": "noun", "def": "the soft colored parts of a flower", "ex": "Rose petals fell on the table.", "pl": "płatki kwiatów" },
+            "PLATES": { "type": "noun", "def": "flat dishes that you eat from", "ex": "She put the plates on the table.", "pl": "talerze" }
+          },
+          "bonus": { "word": "SEAT", "line": "Duchess also had her own seat at the dinner table, at the head of it.", "type": "noun", "def": "a place to sit", "ex": "Please take a seat.", "pl": "miejsce, siedzenie" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "LAST": { "def": "The one just before this one in time.", "pl": "ostatni, zeszły" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
+            "PAST": { "def": "the time before now", "pl": "przeszłość, przeszły" },
+            "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" }
+          }
+        },
+        {
+          "wheel": "ETDLAS",
+          "text": "Whitney Blake, the dog’s personal assistant, offered me {SALTED} peanuts, and they made me very thirsty. “I went to bed at nine with a headache,” she said, “and I slept until seven. Somebody came in to {STEAL} my baby.” The police had no {LEADS} at all, not one. She cried into a tissue for a long time. Then she ate an old, dry, {STALE} cracker from last week, made a face, and asked me if the police pay for snacks.",
+          "words": {
+            "SALTED": { "type": "adjective", "def": "with salt on it", "ex": "I like salted butter.", "pl": "solony" },
+            "STEAL": { "type": "verb", "def": "to take something that is not yours", "ex": "Someone tried to steal my bike.", "pl": "ukraść" },
+            "LEADS": { "type": "noun", "def": "facts that help the police find the answer", "ex": "The detective followed two leads.", "pl": "tropy, poszlaki" },
+            "STALE": { "type": "adjective", "def": "old and not fresh", "ex": "This bread is stale.", "pl": "czerstwy, nieświeży" }
+          },
+          "bonus": { "word": "EAST", "line": "On the east wall hung a big calendar with a red circle around Friday, the vet.", "type": "adjective", "def": "on the side where the sun comes up", "ex": "We sat on the east side of the house.", "pl": "wschodni" },
+          "extras": {
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "LAST": { "def": "The one just before this one in time.", "pl": "ostatni, zeszły" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" },
+            "SLED": { "def": "A small vehicle for sliding on snow.", "pl": "sanki" },
+            "TALE": { "def": "a story, often one that is told by speaking", "pl": "opowieść, historia" },
+            "DEALT": { "def": "past of deal: handled a matter with someone", "pl": "załatwił, poradził sobie" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is eight o'clock, still Thursday, and the sky over the pool is turning orange. Whitney has put Duchess's photo on a flyer with the word REWARD. Spencer is eating olives in his mother's chair. A lawyer is on her way, and she charges by the minute, so you hope she drives fast. You have been here two hours, and you already know that rich people lose things in a different way. They do not look under the sofa. They have people for that. Today those people are you.",
+      "cliffhanger": "“Duchess!” I called across the garden. “Don't bother,” said Spencer. “She never comes to that.”",
+      "plate": { "title": "By the pool", "text": "The evening sky is orange now over the pink mansion and the blue pool. A low white fence goes around the water. A long pool chair waits beside it, with nobody on it. A red ball lies in the grass. It is very peaceful, and a little too tidy for a house with a dog." },
+      "pages": [
+        {
+          "wheel": "DRNOWEF",
+          "text": "Over the fireplace hung a huge painting of Duchess, with a brown spot on her left ear. Bunny {OWNED} nine cars, but she loved this picture best. I compared it with new photos from a neighbor’s {DRONE}, which flew over the garden every morning. The spot was gone. “She lost it with age,” said Whitney. “Like a tan.” No {WONDER} she was tired, I thought, after a day like this. “I miss her so much,” she added. “Absence makes the heart grow {FONDER}.”",
+          "words": {
+            "OWNED": { "type": "verb", "def": "had something as your own; past of own", "ex": "He owned two houses.", "pl": "posiadał, miał" },
+            "DRONE": { "type": "noun", "def": "a small flying machine with a camera, with no person in it", "ex": "A drone took photos of the beach.", "pl": "dron" },
+            "WONDER": { "type": "noun", "def": "surprise; “no wonder” means it is not surprising", "ex": "No wonder you are tired.", "pl": "dziw; nic dziwnego" },
+            "FONDER": { "type": "adjective", "def": "feeling more love for someone or something", "ex": "I grew fonder of the old dog every day.", "pl": "bardziej przywiązany, czulszy" }
+          },
+          "bonus": { "word": "DONE", "line": "“Old dogs are done with spots,” Whitney said, and she did not look at me.", "type": "adjective", "def": "finished", "ex": "My homework is done.", "pl": "skończony" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
+            "FEW": { "def": "not many", "pl": "niewiele, kilka" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "NEW": { "def": "Not old.", "pl": "nowy" },
+            "NOD": { "def": "To move your head up and down.", "pl": "kiwnąć głową" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOW": { "def": "At this time.", "pl": "teraz" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
+            "DOWN": { "def": "From a higher place to a lower place, or along.", "pl": "w dół, wzdłuż" },
+            "DREW": { "def": "made a picture with a pen or pencil", "pl": "narysował, rysował" },
+            "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
+            "NODE": { "def": "a point where lines of a network meet", "pl": "węzeł (sieci)" },
+            "RODE": { "def": "went somewhere on a bicycle or horse by sitting on it", "pl": "jechała (rowerem lub konno)" }
+          }
+        },
+        {
+          "wheel": "GGEADTS",
+          "text": "The iron {GATES} were shut all night, and only the family and the staff knew the code. Whitney showed me the dog’s collar, a clever little {GADGET} that counted her steps. It was lying on the floor. “She is fourteen,” said Spencer, “but last week she jumped the pool fence and ate a whole sofa.” I wondered if the theft was {STAGED}, like a play. The hall smelled of {SAGE}, a plant that Whitney burns to chase away bad energy.",
+          "words": {
+            "GATES": { "type": "noun", "def": "doors in a fence or wall", "ex": "The gates of the park close at night.", "pl": "bramy" },
+            "GADGET": { "type": "noun", "def": "a small, clever machine or tool", "ex": "This gadget opens jars.", "pl": "gadżet, urządzenie" },
+            "STAGED": { "type": "adjective", "def": "planned to look real, but false", "ex": "The accident was staged.", "pl": "upozorowany, ustawiony" },
+            "SAGE": { "type": "noun", "def": "a plant with gray-green leaves, used in cooking", "ex": "Add some sage to the soup.", "pl": "szałwia" }
+          },
+          "bonus": { "word": "AGED", "line": "“That dog has aged backwards,” said Spencer. “I want her doctor.”", "type": "verb", "def": "got older; past of age", "ex": "He has aged a lot this year.", "pl": "postarzał się" },
+          "extras": {
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" },
+            "STAG": { "def": "a male deer with large horns", "pl": "jeleń" },
+            "STEAD": { "def": "The place of another person. In someone's stead means in their place.", "pl": "zamiast kogoś, w czyimś zastępstwie" },
+            "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" },
+            "GET": { "def": "To receive or obtain something.", "pl": "dostać, otrzymać" }
+          }
+        },
+        {
+          "wheel": "SDUIETO",
+          "text": "Duchess had a {SUITE} of three rooms with a small balcony. Whitney’s {DUTIES} were to walk her, brush her and read to her at night. For this she got $20,000 a month and the house, as long as Duchess lived. The only other bed for Whitney was at her sister’s goat farm, 62 miles away. The fridge showed two {DIETS}, one for the dog, with steak, and one for Whitney, without. The man who painted Duchess still sent bills from his {STUDIO}.",
+          "words": {
+            "SUITE": { "type": "noun", "def": "a set of rooms that belong together", "ex": "The hotel suite has two bedrooms.", "pl": "apartament" },
+            "DUTIES": { "type": "noun", "def": "things you must do as part of your job", "ex": "A nurse has many duties.", "pl": "obowiązki" },
+            "DIETS": { "type": "noun", "def": "plans of what you may eat", "ex": "Some diets do not allow sugar.", "pl": "diety" },
+            "STUDIO": { "type": "noun", "def": "a room where an artist works", "ex": "She paints in her studio.", "pl": "pracownia, studio" }
+          },
+          "bonus": { "word": "SIDE", "line": "By the bed, on Whitney’s side of the room, lay a bag of straw-colored dog treats.", "type": "noun", "def": "one of the two halves or edges of something", "ex": "He sat on my side of the bed.", "pl": "strona" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "DUST": { "def": "a fine dry powder that collects on things", "pl": "kurz" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "SUIT": { "def": "A jacket and pants or a skirt made from the same cloth.", "pl": "garnitur, kostium" },
+            "TIDE": { "def": "the rise and fall of the sea", "pl": "przypływ, odpływ" },
+            "OUTSIDE": { "def": "not in a building", "pl": "na zewnątrz" },
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
+            "DOES": { "def": "The form of 'do' used with he, she and it.", "pl": "robi" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is ten o'clock at night. The garden lights have come on by themselves, and they are very expensive lights. Rocco Conti, the dog hairdresser, has just arrived from Miami with a red ribbon and a lot of feelings. Duchess is his only client, so he is, in a way, out of work. The lawyer, Elena Ortega, has opened her laptop on the kitchen table. You have eaten twelve salted peanuts and one stale cracker. There are still twelve hours until the vet arrives, and nobody in this house looks ready.",
+      "cliffhanger": "On the new chew toy there were marks of two rows of perfect, white, strong teeth.",
+      "plate": { "title": "Garden at night", "text": "Night has come to the garden, and small lights shine on the grass. A tall rose bush stands near the wall of the house. A big striped umbrella is closed beside the pool. A round table waits under it with nothing on it. The pink mansion has a few warm windows lit." },
+      "pages": [
+        {
+          "wheel": "RSIOLFT",
+          "text": "Rocco still had shiny silver {FOILS} in his hair, like little baked potatoes, because he left the Miami dog hair contest in a hurry. He was there from Tuesday to Thursday, on live video. “I did not finish {FIRST},” he said. “I won second place.” He had brought roses from a {FLORIST} for Duchess and put them on her empty pillow. “If she is gone for good,” he said, “I will never win the prize for {TRIOS}. For pairs you need two dogs, for that you need three, and now I have none.”",
+          "words": {
+            "FOILS": { "type": "noun", "def": "thin sheets of metal used when coloring hair", "ex": "She sat with foils in her hair.", "pl": "folie do farbowania włosów" },
+            "FIRST": { "type": "adverb", "def": "before all others", "ex": "He finished first in the race.", "pl": "pierwszy, na pierwszym miejscu" },
+            "FLORIST": { "type": "noun", "def": "a person or shop that sells flowers", "ex": "I bought tulips from the florist.", "pl": "kwiaciarnia, florysta" },
+            "TRIOS": { "type": "noun", "def": "groups of three", "ex": "The singers stood in trios.", "pl": "trójki, tria" }
+          },
+          "bonus": { "word": "LIFT", "line": "Spencer had given Rocco a lift from the train station and charged him for the gas.", "type": "noun", "def": "a free ride in somebody’s car", "ex": "Can you give me a lift?", "pl": "podwózka" },
+          "extras": {
+            "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "FIST": { "def": "a hand with the fingers closed tightly together", "pl": "pięść" },
+            "FORT": { "def": "a small building or structure made to defend, or to play in", "pl": "fort, twierdza, kryjówka" },
+            "LIST": { "def": "a set of names or things written one after another.", "pl": "lista" },
+            "LOST": { "def": "Not knowing where you are or what to do.", "pl": "zagubiony" },
+            "RIOT": { "def": "A lot of different bright things, all mixed together.", "pl": "feeria, mieszanina" },
+            "SLOT": { "def": "a narrow opening for putting something in", "pl": "szczelina, otwór" },
+            "SOFT": { "def": "gentle to touch, not hard", "pl": "miękki" },
+            "SOIL": { "def": "The earth in which plants grow.", "pl": "gleba, ziemia" },
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
+            "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
+            "TOIL": { "def": "Hard work that takes a lot of time and effort.", "pl": "harówka, trud" },
+            "FROST": { "def": "A thin white layer of ice that forms on cold things.", "pl": "szron, przymrozek" },
+            "LOFTS": { "def": "Rooms or spaces at the top of a building, under the roof.", "pl": "poddasza, strychy" }
+          }
+        },
+        {
+          "wheel": "YTABDNS",
+          "text": "Elena Ortega, the lawyer, had a vet on {STANDBY} and a pile of papers held with rubber {BANDS}. “I control the money until the dog is found,” she said, “and I am paid by the hour. But the Friday check was my idea.” Spencer got $2,000 a month only while Duchess was at home. If she died or vanished, all the money went to a museum of spoons. “That is {NASTY},” said Spencer. He kicked off his {SANDY} shoes and lay down.",
+          "words": {
+            "STANDBY": { "type": "noun", "def": "ready to help or work when needed", "ex": "A doctor was on standby.", "pl": "pogotowie, w gotowości" },
+            "BANDS": { "type": "noun", "def": "thin loops of rubber that hold things together", "ex": "She tied the cards with rubber bands.", "pl": "gumki recepturki" },
+            "NASTY": { "type": "adjective", "def": "very unkind or unpleasant", "ex": "That was a nasty thing to say.", "pl": "paskudny, wredny" },
+            "SANDY": { "type": "adjective", "def": "covered with sand", "ex": "Take off your sandy shoes.", "pl": "zapiaszczony" }
+          },
+          "bonus": { "word": "STAB", "line": "I watched Spencer stab an olive with a tiny fork, very sadly.", "type": "verb", "def": "to push a sharp thing into something", "ex": "Stab the potato with a fork.", "pl": "dźgnąć, nakłuć" },
+          "extras": {
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "BAD": { "def": "not good; of low quality", "pl": "zły, niedobry" },
+            "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
+            "DAY": { "def": "Twenty-four hours; or the time when it is light.", "pl": "dzień" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SAY": { "def": "To speak words.", "pl": "mówić, powiedzieć" },
+            "STAY": { "def": "to remain in one place", "pl": "zostać, pozostać" },
+            "STAND": { "def": "to be on your feet", "pl": "stać" },
+            "AND": { "def": "A word that joins two things.", "pl": "i, oraz" },
+            "TAN": { "def": "Brown skin from the sun.", "pl": "opalenizna" },
+            "TABS": { "def": "small flat pieces that stick out, used to pull or hold something", "pl": "języczki, zakładki, uchwyty" }
+          }
+        },
+        {
+          "wheel": "ORETDLP",
+          "text": "The police had {ROPED} off the pool, to keep people out. Rocco sat beside me and looked at a new chew toy. “Duchess had one bad brown tooth,” he said. “I have not seen it in three years. I thought she used a good toothpaste.” He was quiet for a moment. “And she used to move slowly, like an {OLDER} lady at a bus {DEPOT}. Now she runs.” A {DROPLET} of pool water fell from the ball onto my shoe.",
+          "words": {
+            "ROPED": { "type": "verb", "def": "closed an area with a rope; past of rope", "ex": "They roped off the broken stairs.", "pl": "odgrodził liną" },
+            "OLDER": { "type": "adjective", "def": "having lived longer", "ex": "My older sister is a nurse.", "pl": "starszy" },
+            "DEPOT": { "type": "noun", "def": "a station where buses or trains stop or stay", "ex": "We met at the bus depot.", "pl": "zajezdnia, dworzec" },
+            "DROPLET": { "type": "noun", "def": "a very small drop of liquid", "ex": "A droplet of rain ran down the glass.", "pl": "kropelka" }
+          },
+          "bonus": { "word": "POET", "line": "“Three years ago she changed,” said Rocco, like a poet. “Her soul got lighter.”", "type": "noun", "def": "a person who writes poems", "ex": "He is a famous poet.", "pl": "poeta" },
+          "extras": {
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "TOP": { "def": "the highest part of something", "pl": "szczyt, wierzch" },
+            "DROP": { "def": "plants that farmers grow, or the amount they gather", "pl": "uprawa, plon" },
+            "LORD": { "def": "a man with power or a noble title", "pl": "pan, lord" },
+            "POLE": { "def": "a long thin piece of wood or metal; an end of the Earth's axis", "pl": "słup, drąg; biegun" },
+            "PORT": { "def": "a town by the sea where ships load and unload", "pl": "port" },
+            "RODE": { "def": "went somewhere on a bicycle or horse by sitting on it", "pl": "jechała (rowerem lub konno)" },
+            "ROLE": { "def": "the job or part that a person has", "pl": "rola, funkcja" },
+            "TOLD": { "def": "Past tense of tell: gave someone information in words.", "pl": "powiedział, powiedziała" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is one o'clock on Friday morning. Everyone has gone to bed except you and the lawyer, who is still charging. The vet comes in nine hours. You walk through the house in your socks, because the floors are too shiny for your shoes. So far you have a son with a lamp, a lawyer with a bill, a hairdresser with a ribbon and a very sad assistant. You also have a dog that is older than your car and jumps like a teenager. Something here does not add up, and it is not only the lawyer's bill.",
+      "cliffhanger": "“She already ate my hat,” said the message. Somebody was not as worried as she looked.",
+      "plate": { "title": "One in the morning", "text": "A round moon hangs over the pink mansion. Its pale twin floats in the still blue pool. A small stone bird bath stands in the grass. One lamp burns behind a window upstairs, and the rest of the house is dark. Nothing moves. The whole garden is waiting for the morning." },
+      "pages": [
+        {
+          "wheel": "LUCERTE",
+          "text": "Elena gave me a long {LECTURE} about wills, and I almost fell asleep. “A funny thing,” she said. “On Monday I ordered a sandwich and said, ‘Extra pickles.’ Duchess flew across the house with her ears {ERECT} and sat on my foot.” I asked why Whitney and Spencer never fight. “They made a {TRUCE},” she said, “so both could keep getting paid. To lose an old dog would be very {CRUEL} to them.”",
+          "words": {
+            "LECTURE": { "type": "noun", "def": "a long, serious talk that teaches or warns", "ex": "Dad gave me a lecture about money.", "pl": "wykład, kazanie" },
+            "ERECT": { "type": "adjective", "def": "standing straight up", "ex": "The dog’s ears were erect.", "pl": "postawiony, sterczący" },
+            "TRUCE": { "type": "noun", "def": "an agreement to stop fighting for a time", "ex": "The two boys made a truce.", "pl": "rozejm" },
+            "CRUEL": { "type": "adjective", "def": "causing pain on purpose or very hard to bear", "ex": "It is cruel to leave a dog in a hot car.", "pl": "okrutny" }
+          },
+          "bonus": { "word": "LURE", "line": "I tried to lure the lawyer to bed with the last peanuts, but she stayed.", "type": "verb", "def": "to get someone to come by offering something nice", "ex": "The smell lured me into the kitchen.", "pl": "zwabić" },
+          "extras": {
+            "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "CLUE": { "def": "a fact that helps solve a crime or puzzle", "pl": "wskazówka, trop" },
+            "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
+            "CURL": { "def": "a twisted or curved shape, such as of hair; to twist", "pl": "lok, zwijać się" },
+            "CUTE": { "def": "pretty in a sweet way", "pl": "uroczy, słodki" },
+            "REEL": { "def": "a round holder for thread or film; to stagger", "pl": "szpula; zataczać się" },
+            "RULE": { "def": "Something that says what you must or must not do.", "pl": "zasada, reguła" },
+            "TREE": { "def": "A tall plant with a trunk and branches.", "pl": "drzewo" },
+            "TRUE": { "def": "correct, and not false", "pl": "prawdziwe, prawda" },
+            "ELECT": { "def": "to choose a person by voting", "pl": "wybrać (w głosowaniu)" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
+            "CURT": { "def": "short and not friendly when you speak", "pl": "szorstki, oschły" }
+          }
+        },
+        {
+          "wheel": "SMEFHLI",
+          "text": "Whitney wrote every car trip in a little book, so that the estate would pay her back. The last line said: “Wednesday night, 124 {MILES}, drugstore.” The drugstore was five minutes away. Her white car was covered in mud, and {FLIES} buzzed around it. On the living room TV, old {FILMS} were playing. Spencer lay in front of them, fast asleep, and talked to {HIMSELF} about the lamp. I did not wake him.",
+          "words": {
+            "MILES": { "type": "noun", "def": "units of distance; one mile is about 1.6 kilometers", "ex": "We walked five miles.", "pl": "mile" },
+            "FLIES": { "type": "noun", "def": "small insects that buzz around", "ex": "Flies sat on the food.", "pl": "muchy" },
+            "FILMS": { "type": "noun", "def": "movies", "ex": "We watched two old films.", "pl": "filmy" },
+            "HIMSELF": { "type": "pronoun", "def": "the same man or boy who is doing the action", "ex": "He made breakfast for himself.", "pl": "siebie, sam ze sobą" }
+          },
+          "bonus": { "word": "ISLE", "line": "The drugstore was on this same little isle, so no trip to it can be long.", "type": "noun", "def": "a small island", "ex": "They live on a quiet isle.", "pl": "wysepka" },
+          "extras": {
+            "HIM": { "def": "Used for a man or boy after a verb.", "pl": "jego, jemu, go" },
+            "HIS": { "def": "Belonging to him.", "pl": "jego" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "FILE": { "def": "A tool with rough lines on it, used to smooth wood or metal.", "pl": "pilnik" },
+            "FISH": { "def": "An animal that lives and swims in water.", "pl": "ryba" },
+            "LIFE": { "def": "the time from birth to death, or the time that something lasts", "pl": "życie" },
+            "LIME": { "def": "A small green fruit like a lemon.", "pl": "limonka" },
+            "SELF": { "def": "Who you are as a person.", "pl": "jaźń, (samego) siebie" },
+            "SLIM": { "def": "Thin in a nice way.", "pl": "szczupły" },
+            "FLESH": { "def": "The soft, juicy part inside a fruit.", "pl": "miąższ" },
+            "SHELF": { "def": "A flat board on a wall to put things on.", "pl": "półka" },
+            "SLIME": { "def": "Something wet, thick and sticky.", "pl": "szlam, śluz" },
+            "SMILE": { "def": "A happy or kind look on the face, with the mouth turned up.", "pl": "uśmiech" }
+          }
+        },
+        {
+          "wheel": "TELXTEI",
+          "text": "The eaten sofa now lived in {EXILE} in the garage, far from the rest of the family. It was covered in a rare {TEXTILE}, a soft cloth from Italy, and it had a lot of tooth marks. In the hall hung a photo of Whitney at an {ELITE} dog club, only for the very best people. Under it was her job {TITLE}: “Chief Companion of Duchess.” Then her phone lit up on the table. It was from her sister, sent at 12:40 AM on Thursday.",
+          "words": {
+            "EXILE": { "type": "noun", "def": "being sent away from home", "ex": "The king lived in exile.", "pl": "wygnanie" },
+            "TEXTILE": { "type": "noun", "def": "cloth or fabric", "ex": "This textile is soft and strong.", "pl": "tkanina" },
+            "ELITE": { "type": "adjective", "def": "only for the richest or best people", "ex": "He goes to an elite club.", "pl": "elitarny" },
+            "TITLE": { "type": "noun", "def": "a name that shows a person’s job or rank", "ex": "Her title is head nurse.", "pl": "tytuł" }
+          },
+          "bonus": { "word": "TEXT", "line": "The text said: “She already ate my hat.”", "type": "noun", "def": "a written message on a phone", "ex": "I sent you a text.", "pl": "SMS, wiadomość" },
+          "extras": {
+            "EXIT": { "type": "noun", "def": "a way out", "ex": "The exit is on the left.", "pl": "wyjście" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TILE": { "def": "A flat piece of baked clay used to cover a roof or floor.", "pl": "dachówka, kafelek" },
+            "TILT": { "def": "To lean to one side.", "pl": "przechylać się, pochylać się" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" },
+            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is seven o'clock on Friday morning. The sun is up, the sprinklers are on, and you are wet from the knees down. In three hours the vet will walk in with a little machine that reads chips. Whitney has made coffee for everyone and looks very brave. Spencer is in a robe. Rocco has slept with foils on. You have not slept at all, but you have read a mileage book, and that is almost as restful. It is time to open some doors, and then to ask one simple question.",
+      "cliffhanger": "“Poor Duchess,” said Whitney, and wiped one dry eye. Outside, the vet's van turned in at the gates.",
+      "plate": { "title": "Before the vet", "text": "The morning sun comes up over the pink mansion. A soft dog bed lies empty on the grass near the pool. Next to it is a clean silver bowl. A garden hose is curled like a sleeping snake. The water in the pool shines. In a little while somebody will ring the bell." },
+      "pages": [
+        {
+          "wheel": "DPLNAEN",
+          "text": "I looked inside Whitney’s car. A piece of straw was stuck under the gas {PEDAL}, where the driver puts her foot, and white curly hairs covered the back seat. “That is from a day at the beach,” she said. In the kitchen the breakfast table was heavy, {LADEN} with fruit and eggs. “I {PLANNED} this all week for the vet,” she said, and smiled. I opened a small wooden {PANEL} in the hall wall. Behind it hung the key to the storage room.",
+          "words": {
+            "PEDAL": { "type": "noun", "def": "a part you push with your foot", "ex": "Press the brake pedal.", "pl": "pedał" },
+            "LADEN": { "type": "adjective", "def": "full of heavy things", "ex": "The tree was laden with apples.", "pl": "obładowany, uginający się" },
+            "PLANNED": { "type": "verb", "def": "decided before what to do; past of plan", "ex": "We planned a trip.", "pl": "zaplanował" },
+            "PANEL": { "type": "noun", "def": "a flat board that is part of a wall or door", "ex": "He took off the wooden panel.", "pl": "panel, płycina" }
+          },
+          "bonus": { "word": "LEAN", "line": "I had to lean on her car, because my legs were very tired.", "type": "verb", "def": "to rest your body against something", "ex": "Don’t lean on the wet paint.", "pl": "oprzeć się" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "NAP": { "def": "a short sleep", "pl": "drzemka" },
+            "PAN": { "def": "a metal pot for cooking", "pl": "patelnia, garnek" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PEN": { "def": "a tool for writing with ink; a small fenced area for animals", "pl": "długopis; zagroda" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "LAND": { "def": "the ground; an area of earth", "pl": "ląd, ziemia" },
+            "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
+            "LEAD": { "def": "to guide or show the way; a soft gray metal", "pl": "prowadzić; ołów" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "LEND": { "def": "to give something to someone for a short time", "pl": "pożyczać" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
+            "PANE": { "def": "one sheet of glass in a window or door", "pl": "szyba (w oknie)" },
+            "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
+            "PLANE": { "def": "a flat, light toy that flies when thrown, or an aircraft", "pl": "samolot, samolocik" },
+            "PLEAD": { "def": "To ask someone very strongly and with feeling for something.", "pl": "błagać, prosić" }
+          }
+        },
+        {
+          "wheel": "RATSEOG",
+          "text": "The {STORAGE} room smelled of old Christmas trees. In a shoebox I found an old red collar with years of dust on it. Under it lay a bill from a pet cemetery, dated three years ago: “One small stone, ‘Sleep well, old girl.’ Paid by W. Blake.” There was also a list of hotel {RATES} for dogs, never used. In the kitchen the cook put a {ROAST} in the oven. On the fridge was a photo of Whitney’s sister, laughing among her {GOATS}.",
+          "words": {
+            "STORAGE": { "type": "noun", "def": "a place where you keep things you do not use now", "ex": "Put the boxes in storage.", "pl": "przechowalnia, schowek" },
+            "RATES": { "type": "noun", "def": "prices for a service, for each hour or day", "ex": "The hotel rates are high.", "pl": "stawki, ceny" },
+            "ROAST": { "type": "noun", "def": "a large piece of meat cooked in the oven", "ex": "We had a roast on Sunday.", "pl": "pieczeń" },
+            "GOATS": { "type": "noun", "def": "farm animals with horns that give milk", "ex": "Goats like to eat everything.", "pl": "kozy" }
+          },
+          "bonus": { "word": "TORE", "line": "Spencer tore open the shoebox lid, hoping for money, and found only the collar.", "type": "verb", "def": "pulled something apart; past of tear", "ex": "He tore the letter.", "pl": "rozerwał" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "GATE": { "def": "a door in a fence or wall that you open to go through", "pl": "furtka, brama" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" }
+          }
+        },
+        {
+          "wheel": "SBOELGN",
+          "text": "I put the shoebox on the table, next to Bunny’s old {GLOBE}, a round map of the world. “A dog that jumps fences, loses a spot and grows new teeth,” I said. “That is not a miracle.” Spencer looked at Rocco. Rocco looked at Elena. “This money is not yours. It {BELONGS} to a dog,” I went on. “But to which one?” Whitney said she was only doing a good and {NOBLE} thing, like a prince in an old story. The chew toy and the steak {BONES} lay between us, waiting.",
+          "words": {
+            "GLOBE": { "type": "noun", "def": "a round model of the Earth", "ex": "He turned the globe and found Peru.", "pl": "globus" },
+            "BELONGS": { "type": "verb", "def": "is the property of someone", "ex": "This bag belongs to me.", "pl": "należy" },
+            "NOBLE": { "type": "adjective", "def": "good, honest and brave", "ex": "It was a noble act.", "pl": "szlachetny" },
+            "BONES": { "type": "noun", "def": "the hard parts inside a body", "ex": "The dog buried its bones.", "pl": "kości" }
+          },
+          "bonus": { "word": "GONE", "line": "The dust on the old collar showed that its owner had been gone for years.", "type": "adjective", "def": "not here any more", "ex": "The cake is all gone.", "pl": "nieobecny, zniknięty" },
+          "extras": {
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "LOG": { "def": "a thick piece of a cut tree trunk", "pl": "kłoda, pień" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "GLEN": { "def": "a narrow valley, often with a stream running through it", "pl": "dolina, wąwóz" },
+            "LENS": { "def": "A curved piece of clear glass in glasses or a camera.", "pl": "soczewka" },
+            "LONE": { "def": "alone, with no one else", "pl": "samotny" },
+            "LONG": { "def": "great in length or time", "pl": "długi" },
+            "LOSE": { "def": "To not be able to find something; or to not win.", "pl": "zgubić; przegrać" },
+            "NOSE": { "def": "The part of your face that you use to smell and breathe.", "pl": "nos" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "SONG": { "def": "A short piece of music with words, which people sing.", "pl": "piosenka, pieśń" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "poodle": { "type": "noun", "def": "a dog with thick curly hair", "pl": "pudel" },
+    "absence": { "type": "noun", "def": "being away", "pl": "nieobecność, rozłąka" },
+    "backwards": { "type": "adverb", "def": "in the opposite direction", "pl": "do tyłu, wstecz" },
+    "balcony": { "type": "noun", "def": "a small floor outside an upstairs window", "pl": "balkon" },
+    "drugstore": { "type": "noun", "def": "a shop that sells medicine and small things", "pl": "drogeria, apteka" },
+    "estate": { "type": "noun", "def": "all the money and things a dead person leaves", "pl": "majątek spadkowy" },
+    "mileage": { "type": "noun", "def": "the number of miles a car has driven", "pl": "przebieg, kilometrówka" },
+    "peanuts": { "type": "noun", "def": "small nuts that grow under the ground", "pl": "orzeszki ziemne" },
+    "personal": { "type": "adjective", "def": "for one person only", "pl": "osobisty" },
+    "pickles": { "type": "noun", "def": "small cucumbers kept in vinegar", "pl": "pikle, ogórki konserwowe" },
+    "shoebox": { "type": "noun", "def": "a box that new shoes come in", "pl": "pudełko po butach" },
+    "sprinklers": { "type": "noun", "def": "machines that spray water on grass", "pl": "zraszacze" },
+    "stain": { "type": "noun", "def": "a dirty mark that is hard to remove", "pl": "plama" },
+    "tissue": { "type": "noun", "def": "a soft paper for your nose or eyes", "pl": "chusteczka" }
+  }
+}
