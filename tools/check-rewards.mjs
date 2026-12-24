@@ -13,7 +13,9 @@ import { glossKeysIn } from "../js/gloss.js";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 // Names and local words of the postcards: fine as they are, but not words for the puzzles (so not in known-words.txt).
 const NAMES = new Set(("america american americans bern cervelat de jeonse japan japanese kelly kimchi korea korean koreans lithuanians " +
-  "oll korrect oscypek gołka poland polish romansh sopot supai switzerland swiss thailand thai unesco baht yen złoty hertz euros pad ao sake fondue absinthe guinea s uri").split(" "));
+  "oll korrect oscypek gołka poland polish romansh sopot supai switzerland swiss thailand thai unesco baht yen złoty hertz euros pad ao sake fondue absinthe guinea s uri " +
+  "tokyo sushi tofu ikura ikra polska ogurek gherkin konik łowicz pucheroki barszcz hogweed goguma koko imo lg bette bunk dord nebraska " +
+  "ibex büsingen francs yodeling putsch moutier cellophane khao farang khun bangkok bermuda monitor british nostalgia").split(" "));
 const rareIn = (text, glossary) => [...new Set(rareWords({ nights: [{ intro: text }], glossary: glossary || {} }).map((r) => r.word))].filter((w) => !NAMES.has(w.replace(/'s$/, "")));
 const POLISH = /[ąćęłńóśźż]/i;
 

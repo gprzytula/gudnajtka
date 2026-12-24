@@ -92,7 +92,7 @@
 | 🖼️ **Case picture** | Every case grows a small picture as you go, three pieces a night, and you see the whole picture when the case is closed. |
 | 🌱 **A short first case** | New players start with "The Pumpkin Cup", a one-night mini mystery, so they reach a first ending in one sitting. Then the five-night cases follow. |
 | 🗂️ **Case groups** | On the Cases page, cases are sorted into groups such as Christmas, Office, Party, Countryside and Road trip, so you can pick one for your mood. |
-| 💌 **Postcards** | 96 true, checked stories about Japan, Poland, South Korea, the USA, Switzerland and Thailand, to open with ink and tell at dinner. Each is in English and Polish, with a question to ask at the table and its source. |
+| 💌 **Postcards** | 192 true, checked stories about Japan, Poland, South Korea, the USA, Switzerland and Thailand, to open with ink and tell at dinner. Each is in English and Polish, with a question to ask at the table and its source. |
 | 💛 **A kind word for good night** | Miłe słowo na dobranoc: after every finished night, a short warm note for the wife and one for the husband, in English and Polish. Free, and the ones you opened are kept. |
 | 🔎 **Word hunt** | A side mode with no story: one letter wheel from a night you have already read, and 8 to 10 hidden words to find from the letters alone. The same always-visible meanings, Polish and letter hints as the logbook, and no clock. |
 | 🔁 **Review words** | An optional little warm-up of up to 5 words, starting the day after you find them: first the meaning, later the word itself from its Polish or from a sentence with a gap. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |

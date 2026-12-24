@@ -211,7 +211,7 @@ Each finished page earns one of 15 layers. The picture shows on the Plate screen
 
 ### Postcards
 
-True, surprising facts to tell at dinner. Six country tiles (Japan, Poland, South Korea, USA, Switzerland, Thailand), each with a stamp and "3 of 16". Choosing a tile shows the topic of its next postcard, the price and only that country's open postcards; choosing it again shows all. The order is the order in the file: no randomness, no daily offers.
+True, surprising facts to tell at dinner. Six country tiles (Japan, Poland, South Korea, USA, Switzerland, Thailand), each with a stamp and "3 of 32". Choosing a tile shows the topic of its next postcard, the price and only that country's open postcards; choosing it again shows all. The order is the order in the file: no randomness, no daily offers.
 
 A postcard shows country, topic, title, text, "Ask at the table" (a question for the people you are with), the same in Polish, and the source as plain text (no links: nothing leaves the app). Glossary words are tappable as in a story and join the Lexicon as "From a postcard".
 
