@@ -6,40 +6,21 @@
   <rect width="800" height="260" rx="22" fill="url(#bg)"/>
   <circle cx="60" cy="50" r="2" fill="#e8c48a" opacity="0.7"/><circle cx="130" cy="170" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="210" cy="40" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="300" cy="200" r="1.2" fill="#e8c48a" opacity="0.7"/><circle cx="640" cy="60" r="2" fill="#e8c48a" opacity="0.7"/><circle cx="720" cy="150" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="560" cy="210" r="1.2" fill="#e8c48a" opacity="0.7"/><circle cx="470" cy="40" r="1.5" fill="#e8c48a" opacity="0.7"/><circle cx="760" cy="40" r="1.2" fill="#e8c48a" opacity="0.7"/><circle cx="40" cy="200" r="1.2" fill="#e8c48a" opacity="0.7"/>
   <circle cx="190" cy="130" r="120" fill="url(#glow)"/>
-  <g transform="translate(90 30) scale(0.4)">
-    
-    <!-- star -->
-    <path d="M92 118 L98 136 L116 142 L98 148 L92 166 L86 148 L68 142 L86 136 Z" fill="#e8c48a"/>
-    <!-- ear tufts -->
-    <path d="M122 205 L108 150 L168 178 Z" fill="#b07a3c"/>
-    <path d="M390 205 L404 150 L344 178 Z" fill="#b07a3c"/>
-    <!-- body -->
-    <ellipse cx="256" cy="300" rx="152" ry="150" fill="#d9a35c"/>
-    <ellipse cx="256" cy="345" rx="100" ry="85" fill="#e8c48a"/>
-    <!-- face discs -->
-    <circle cx="203" cy="265" r="47" fill="#e8c48a"/>
-    <circle cx="309" cy="265" r="47" fill="#e8c48a"/>
-    <!-- sleepy eyes -->
-    <path d="M172 262 Q203 292 234 262" fill="none" stroke="#3a2a1a" stroke-width="11" stroke-linecap="round"/>
-    <path d="M278 262 Q309 292 340 262" fill="none" stroke="#3a2a1a" stroke-width="11" stroke-linecap="round"/>
-    <!-- beak -->
-    <path d="M243 290 Q256 286 269 290 Q265 312 256 318 Q247 312 243 290 Z" fill="#b07a3c"/>
-    <!-- nightcap -->
-    <path d="M112 214 C120 120 200 80 285 92 C352 102 398 140 424 214 C370 178 320 184 256 192 C196 200 150 206 112 214 Z" fill="#b07a3c"/>
-    <path d="M285 92 C352 102 398 140 424 214 C400 170 350 135 285 92 Z" fill="#3a2a1a" opacity="0.18"/>
-    <path d="M108 218 Q256 180 428 218" fill="none" stroke="#e8c48a" stroke-width="26" stroke-linecap="round"/>
-    <circle cx="438" cy="236" r="27" fill="#f5e6c8"/>
-    <!-- book -->
-    <path d="M140 384 Q198 366 256 388 L256 456 Q198 436 140 452 Z" fill="#f5e6c8"/>
-    <path d="M372 384 Q314 366 256 388 L256 456 Q314 436 372 452 Z" fill="#f5e6c8"/>
-    <path d="M256 388 L256 456" stroke="#b07a3c" stroke-width="5"/>
-    <g stroke="#b07a3c" stroke-width="5" stroke-linecap="round" opacity="0.7">
-      <path d="M166 402 Q198 394 230 406"/><path d="M166 422 Q198 414 230 426"/>
-      <path d="M282 406 Q314 394 346 402"/><path d="M282 426 Q314 414 346 422"/>
+  <!-- the fox from icons/fox.svg -->
+  <g transform="translate(82 27) scale(1.75)">
+    <path d="M88 27C74 12 45 9 26 28C6 48 7 82 28 99C50 116 84 113 99 94L78 78C66 87 50 86 41 76C32 65 33 49 44 41C56 32 70 35 80 43C92 46 96 36 88 27z" fill="#e2934a"/>
+    <path d="M88 27C80 18.5 68 13.5 57 13.5Q62 19 59 24Q66 25 64 34.5C70 35.5 75 39 80 43C92 46 96 36 88 27z" fill="#fff0d6"/>
+    <path d="M31 90C24 82 21 71 22 60" fill="none" stroke="#f3b06c" stroke-width="4" stroke-linecap="round"/>
+    <!-- head -->
+    <g transform="translate(0 2)">
+      <path d="M56 73L53 48Q54 44 58 47L73 58zM108 73L111 48Q110 44 106 47L91 58z" fill="#c06f30"/>
+      <path d="M59 66L57.5 53L68 60zM105 66L106.5 53L96 60z" fill="#5a2f1c"/>
+      <path d="M82 55C99 55 111 67 112 81C109 93 95 103 82 103C69 103 55 93 52 81C53 67 65 55 82 55z" fill="#e2934a"/>
+      <path d="M52 81C60 76 72 78 78 88Q82 92 86 88C92 78 104 76 112 81C109 93 95 103 82 103C69 103 55 93 52 81z" fill="#fff0d6"/>
+      <path d="M60.5 78q6.5 6.5 13 0M90.5 78q6.5 6.5 13 0" fill="none" stroke="#3a2415" stroke-width="3.6" stroke-linecap="round"/>
+      <g fill="#f0907c" opacity=".8"><ellipse cx="63" cy="88" rx="5.4" ry="3.8"/><ellipse cx="101" cy="88" rx="5.4" ry="3.8"/></g>
+      <ellipse cx="82" cy="91" rx="4.2" ry="3.2" fill="#3a2415"/>
     </g>
-    <!-- wings -->
-    <ellipse cx="128" cy="395" rx="30" ry="58" fill="#b07a3c" transform="rotate(14 128 395)"/>
-    <ellipse cx="384" cy="395" rx="30" ry="58" fill="#b07a3c" transform="rotate(-14 384 395)"/>
   </g>
   <text x="330" y="125" font-family="Georgia, 'Times New Roman', serif" font-size="68" fill="#e8c48a" letter-spacing="2">Gudnajtka</text>
   <text x="332" y="165" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" fill="#b07a3c">A quiet mystery for the end of the day.</text>

@@ -60,7 +60,7 @@ Only `app.js` and `wheel.js` build page elements. The rest is plain logic, with 
 
 | `view` | Function | Contents |
 |---|---|---|
-| `title` | `titleScreen` | Owl, current case and night, Begin / Continue, "Choose the next case" (after a closed case), Lexicon, Review words (when due), Word hunt, Cases, Postcards, Kind words (after the first finished night), Settings, Install app, ◆ balance |
+| `title` | `titleScreen` | Fox, current case and night, Begin / Continue, "Choose the next case" (after a closed case), Lexicon, Review words (when due), Word hunt, Cases, Postcards, Kind words (after the first finished night), Settings, Install app, ◆ balance |
 | `choose` | `chooseScreen` | Begun cases, then up to 3 new ones with a teaser, "See all cases" |
 | `shelf` | `shelfScreen` | One chip per group (Main cases, Christmas, Office, ...), opening on the group of the current case. Under it that group's cases with state, picture so far, stamp, "Reread the logbook" on closed ones |
 | `intro` | `introScreen` | Scene text, "Open the logbook" |
@@ -90,7 +90,7 @@ Over a screen, in `#layer`:
 
 ## 5. Look and feel
 
-A candle-lit detective's logbook: near-black warm ground, amber and sepia ink, paper with a torn edge, a sleepy owl on the title screen.
+A candle-lit detective's logbook: near-black warm ground, amber and sepia ink, paper with a torn edge, a sleeping fox on the title screen.
 
 ### Tokens (`:root` in `css/app.css`, use these and add no new colours)
 
@@ -138,9 +138,9 @@ A candle-lit detective's logbook: near-black warm ground, amber and sepia ink, p
 
 Focus rings stay visible, sheets trap focus, wheel letters work from the keyboard, and live text (clue, current word) uses `aria-live`. No special TalkBack work is planned.
 
-### Icon
+### Mascot and icon
 
-A crescent-moon G holding a candle flame. Source: `icons/icon.svg`; the maskable PNG uses a smaller scale (see the comment in the SVG).
+A fox asleep, curled into a crescent moon and a letter G. Title screen: `icons/fox.svg`. App icon: `icons/icon.svg`, the same fox on a dusk sky. Their colours are the one exception to the tokens above. After a change, export the PNGs again; the maskable PNG uses a smaller scale (see the comment in the SVG).
 
 ## 6. Playing a page
 

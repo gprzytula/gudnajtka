@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0b0a08"/><stop offset="1" stop-color="#1a140d"/>
-    </linearGradient>
-    <linearGradient id="moon" x1="1" y1="0.3" x2="0" y2="0.7">
-      <stop offset="0" stop-color="#e8b56c"/><stop offset="1" stop-color="#c48a45"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#f0b663" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#d9a35c" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3566"/><stop offset="1" stop-color="#221d3d"/></linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#bg)"/>
-  <!-- The G is a crescent moon; its crossbar is a candle holder. Drawn on a 100 x 100 grid.
-       maskable-512.png uses scale(5.12) here, to stay inside the round crop. -->
-  <g id="art" transform="translate(256 256) scale(5.8) translate(-48.5 -50)">
-    <circle cx="61.5" cy="43" r="27" fill="url(#glow)"/>
-    <path d="M74 26 A34 34 0 1 0 70 77.5 A34 34 0 0 0 80 66 V55 H50 Q46 59.5 50 64 H70 V75.66 A27 27 0 1 1 74 26 Z" fill="url(#moon)"/>
-    <path d="M62 27 C64 34 70 38 70 45 C70 50 66 53 61.5 53 C57 53 53 50 53 45 C53 39 60 35 62 27 Z" fill="#f6dfb0"/>
-    <path d="M62 40 C63 43 65.5 45 65.5 48 C65.5 51 63.5 53 61.5 53 C59.5 53 57.5 51 57.5 48 C57.5 45 61 43 62 40 Z" fill="#d9a35c"/>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <g fill="#f6dfb0"><path transform="translate(70 92) scale(3.2)" d="M0-5Q.9-.9 5 0Q.9 .9 0 5Q-.9 .9-5 0Q-.9-.9 0-5z"/><path transform="translate(448 70) scale(2.2)" d="M0-5Q.9-.9 5 0Q.9 .9 0 5Q-.9 .9-5 0Q-.9-.9 0-5z"/><path transform="translate(46 410) scale(1.8)" d="M0-5Q.9-.9 5 0Q.9 .9 0 5Q-.9 .9-5 0Q-.9-.9 0-5z"/><path transform="translate(468 170) scale(1.6)" d="M0-5Q.9-.9 5 0Q.9 .9 0 5Q-.9 .9-5 0Q-.9-.9 0-5z"/></g>
+  <!-- The fox from fox.svg. maskable-512.png uses scale(3.5) here and pulls the stars in by .8, to stay inside the round crop. -->
+  <g id="art" transform="translate(256 256) scale(4.1) translate(-61.5 -60)">
+    <path d="M88 27C74 12 45 9 26 28C6 48 7 82 28 99C50 116 84 113 99 94L78 78C66 87 50 86 41 76C32 65 33 49 44 41C56 32 70 35 80 43C92 46 96 36 88 27z" fill="#e2934a"/>
+    <path d="M88 27C80 18.5 68 13.5 57 13.5Q62 19 59 24Q66 25 64 34.5C70 35.5 75 39 80 43C92 46 96 36 88 27z" fill="#fff0d6"/>
+    <path d="M31 90C24 82 21 71 22 60" fill="none" stroke="#f3b06c" stroke-width="4" stroke-linecap="round"/>
+    <!-- head -->
+    <g transform="translate(0 2)">
+      <path d="M56 73L53 48Q54 44 58 47L73 58zM108 73L111 48Q110 44 106 47L91 58z" fill="#c06f30"/>
+      <path d="M59 66L57.5 53L68 60zM105 66L106.5 53L96 60z" fill="#5a2f1c"/>
+      <path d="M82 55C99 55 111 67 112 81C109 93 95 103 82 103C69 103 55 93 52 81C53 67 65 55 82 55z" fill="#e2934a"/>
+      <path d="M52 81C60 76 72 78 78 88Q82 92 86 88C92 78 104 76 112 81C109 93 95 103 82 103C69 103 55 93 52 81z" fill="#fff0d6"/>
+      <path d="M60.5 78q6.5 6.5 13 0M90.5 78q6.5 6.5 13 0" fill="none" stroke="#3a2415" stroke-width="3.6" stroke-linecap="round"/>
+      <g fill="#f0907c" opacity=".8"><ellipse cx="63" cy="88" rx="5.4" ry="3.8"/><ellipse cx="101" cy="88" rx="5.4" ry="3.8"/></g>
+      <ellipse cx="82" cy="91" rx="4.2" ry="3.2" fill="#3a2415"/>
+    </g>
   </g>
 </svg>

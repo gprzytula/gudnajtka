@@ -1,13 +1,13 @@
 // Release an update by bumping APP_VERSION. The app applies a new version
 // the next time it shows the title screen (never in the middle of a page).
-const APP_VERSION = '1.41.0';
+const APP_VERSION = '1.42.0';
 const CACHE = 'nightlog-' + APP_VERSION;
 
 const CORE = [
   './', 'index.html', 'css/app.css',
   'js/app.js', 'js/wheel.js', 'js/economy.js', 'js/store.js', 'js/lexicon.js', 'js/gloss.js', 'js/cosmetics.js', 'js/plate.js', 'js/letters.js', 'js/facts.js', 'js/kind.js', 'js/stamps.js', 'js/hunt.js', 'js/family.js', 'js/night.js', 'js/back.js', 'js/wheelhint.js', 'js/progress.js', 'js/notebook.js', 'data/facts.json', 'data/kind.json', 'data/also-words.txt',
   'manifest.webmanifest',
-  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'
+  'icons/icon.svg', 'icons/fox.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'
 ];
 
 self.addEventListener('install', (e) => {

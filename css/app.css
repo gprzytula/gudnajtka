@@ -69,12 +69,8 @@ button:disabled { opacity: .35; cursor: default; }
 .title .glow { position: absolute; }
 .topright { position: absolute !important; top: calc(10px); right: 14px; }
 .lamp { display: block; margin-bottom: 4px; }
-.owl .owl-body { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe-owl 7s ease-in-out infinite; }
-.owl .owl-eye { transform-box: fill-box; transform-origin: 50% 35%; animation: blink 10s ease-in-out infinite; }
-.owl .owl-lid { transform-box: fill-box; transform-origin: 50% 0; animation: lid 10s ease-in-out infinite; }
-@keyframes breathe-owl { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.012, 1.018); } }
-@keyframes blink { 0%, 90%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.08); } }
-@keyframes lid { 0%, 90%, 100% { transform: translateY(0); } 94% { transform: translateY(6px); } }
+.fox { transform-origin: 50% 100%; animation: breathe-fox 7s ease-in-out infinite; }
+@keyframes breathe-fox { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.012, 1.018); } }
 /* candle behind the logbook, dimmer each page (opacity set from JS) */
 .candle { position: absolute; left: 50%; top: 0; width: 140%; height: 70%; margin-left: -70%; pointer-events: none; z-index: 0; transition: opacity 1600ms ease-out; }
 .candle i { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 30%, rgba(217, 163, 92, .13), transparent 62%); animation: breathe 13s ease-in-out infinite, sway 11s ease-in-out -3s infinite; }
@@ -261,7 +257,7 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
-  .title .glow, .title .glow::after, .candle i, .owl .owl-body, .owl .owl-eye, .owl .owl-lid { animation: none; }
+  .title .glow, .title .glow::after, .candle i, .fox { animation: none; }
   .title .glow { opacity: .8; }
   .candle i { opacity: .8; }
 }

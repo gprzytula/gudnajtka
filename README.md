@@ -22,12 +22,12 @@
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/screenshots/title.png" alt="Title screen with a sleepy owl, the current case and the menu" width="200"></td>
+    <td align="center"><img src="docs/screenshots/title.png" alt="Title screen with a sleeping fox, the current case and the menu" width="200"></td>
     <td align="center"><img src="docs/screenshots/page.png" alt="A torn logbook page with blanks and a letter wheel" width="200"></td>
     <td align="center"><img src="docs/screenshots/card.png" alt="A word card with the meaning, an example and the Polish translation" width="200"></td>
   </tr>
   <tr>
-    <td align="center"><b>Hello, owl</b><br>your case, your ink</td>
+    <td align="center"><b>Hello, fox</b><br>your case, your ink</td>
     <td align="center"><b>The logbook</b><br>spin the wheel, fill the blanks</td>
     <td align="center"><b>Word card</b><br>meaning, example, Polish</td>
   </tr>

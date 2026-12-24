@@ -271,37 +271,11 @@ function setInkShown(glow) {
   if (glow && !reduce()) { n.classList.remove('glow'); void n.offsetWidth; n.classList.add('glow'); }
 }
 
-function owlSvg() {
-  const NS = 'http://www.w3.org/2000/svg';
-  const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
-  const svg = mk('svg', { viewBox: '60 60 400 410', width: '132', height: '135', 'aria-hidden': 'true', class: 'lamp owl' });
-  const body = mk('g', { class: 'owl-body' });
-  const eye = (cx) => {
-    const g = mk('g', { class: 'owl-eye' });
-    g.append(mk('ellipse', { cx, cy: '272', rx: '15', ry: '13', fill: '#3a2a1a' }));
-    return g;
-  };
-  body.append(
-    mk('path', { d: 'M122 205 L108 150 L168 178 Z', fill: '#b07a3c' }),
-    mk('path', { d: 'M390 205 L404 150 L344 178 Z', fill: '#b07a3c' }),
-    mk('ellipse', { cx: '256', cy: '300', rx: '152', ry: '150', fill: '#d9a35c' }),
-    mk('ellipse', { cx: '256', cy: '345', rx: '100', ry: '85', fill: '#e8c48a' }),
-    mk('circle', { cx: '203', cy: '265', r: '47', fill: '#e8c48a' }),
-    mk('circle', { cx: '309', cy: '265', r: '47', fill: '#e8c48a' }),
-    eye('203'), eye('309'),
-    mk('path', { d: 'M172 262 Q203 292 234 262', fill: 'none', stroke: '#3a2a1a', 'stroke-width': '11', 'stroke-linecap': 'round', class: 'owl-lid' }),
-    mk('path', { d: 'M278 262 Q309 292 340 262', fill: 'none', stroke: '#3a2a1a', 'stroke-width': '11', 'stroke-linecap': 'round', class: 'owl-lid' }),
-    mk('path', { d: 'M243 290 Q256 286 269 290 Q265 312 256 318 Q247 312 243 290 Z', fill: '#b07a3c' }),
-    mk('path', { d: 'M112 214 C120 120 200 80 285 92 C352 102 398 140 424 214 C370 178 320 184 256 192 C196 200 150 206 112 214 Z', fill: '#b07a3c' }),
-    mk('path', { d: 'M108 218 Q256 180 428 218', fill: 'none', stroke: '#e8c48a', 'stroke-width': '26', 'stroke-linecap': 'round' }),
-    mk('circle', { cx: '438', cy: '236', r: '27', fill: '#f5e6c8' }),
-    mk('path', { d: 'M140 384 Q198 366 256 388 L256 456 Q198 436 140 452 Z', fill: '#f5e6c8' }),
-    mk('path', { d: 'M372 384 Q314 366 256 388 L256 456 Q314 436 372 452 Z', fill: '#f5e6c8' }),
-    mk('path', { d: 'M256 388 L256 456', stroke: '#b07a3c', 'stroke-width': '5' }),
-    mk('ellipse', { cx: '128', cy: '395', rx: '30', ry: '58', fill: '#b07a3c', transform: 'rotate(14 128 395)' }),
-    mk('ellipse', { cx: '384', cy: '395', rx: '30', ry: '58', fill: '#b07a3c', transform: 'rotate(-14 384 395)' }));
-  svg.append(body);
-  return svg;
+/** The sleeping fox on the title screen. Decoration only, so no alt text. */
+function foxImg() {
+  const img = h('img', 'lamp fox');
+  img.src = 'icons/fox.svg'; img.alt = ''; img.width = 152; img.height = 140; img.draggable = false;
+  return img;
 }
 
 // ---------------------------------------------------------------- title
@@ -337,7 +311,7 @@ function titleScreen() {
   const s = screen('center title');
   s.append(h('div', 'glow'));
   const top = h('div', 'topright', inkEl());
-  s.append(top, owlSvg(), h('h1', '', 'Gudnajtka'), h('p', 'tagline', 'A quiet mystery for the end of the day.'));
+  s.append(top, foxImg(), h('h1', '', 'Gudnajtka'), h('p', 'tagline', 'A quiet mystery for the end of the day.'));
 
   const c = curCase();
   const st = caseStatus();
