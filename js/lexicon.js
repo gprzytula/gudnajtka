@@ -2,9 +2,9 @@
 import { nextOpening } from './night.js';
 
 /** Adds a word. Returns true if it is new to the Lexicon. New words are first due for review the next day (5:00).
- *  story = tapped in the story text (not a wheel word); hunt = found in a word hunt;
+ *  story = tapped in the story text (not a wheel word); card = tapped on a postcard; hunt = found in a word hunt;
  *  extra = an extra word of a page: listed, but reviewed only if the player asks (setPractise). */
-export function add(S, word, info, meta, self, { story, hunt, extra, now = Date.now() } = {}) {
+export function add(S, word, info, meta, self, { story, card, hunt, extra, now = Date.now() } = {}) {
   info = info || {};
   const texts = { type: info.type || '', def: info.def || '', ex: info.ex || '', pl: info.pl || '' };
   const old = S.lexicon[word];
@@ -20,6 +20,7 @@ export function add(S, word, info, meta, self, { story, hunt, extra, now = Date.
   }
   const e = S.lexicon[word] = { case: meta.case, night: meta.night, self: !!self, t: now, ...texts };
   if (story) e.story = true;   // a hard word met in the story text, not a puzzle word
+  if (card) e.card = true;
   if (hunt) e.hunt = true;
   if (extra) e.extra = true;
   else e.due = nextOpening(new Date(now));

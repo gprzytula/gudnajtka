@@ -8,7 +8,7 @@ The player is a Polish adult reading plain B1 English at bedtime. Everything ser
 
 | Workstream | Read first | Then, only if needed |
 |---|---|---|
-| **1. Cases**: stories, word texts, Polish, pictures, haiku | the matching skill: `write-case` (new case), `fix-case` (make a case easier), `write-haiku` | `docs/WRITING-CASES.md` (story and language rules), `docs/CASE-FORMAT.md` (JSON formats) |
+| **1. Cases**: stories, word texts, Polish, pictures, postcards, goodnight notes | the matching skill: `write-case` (new case), `fix-case` (make a case easier), `write-facts` (postcards, goodnight notes) | `docs/WRITING-CASES.md` (story and language rules), `docs/CASE-FORMAT.md` (JSON formats) |
 | **2. App design**: screens, buttons, animation, ink, storage, offline | `DESIGN.md` | the code it points to |
 
 What is still open: `docs/ROADMAP.md`.
@@ -52,7 +52,7 @@ Release = bump `APP_VERSION` in `sw.js` (needed for content too, everything is c
 ```
 index.html css/ js/ sw.js manifest.webmanifest icons/   the app (deployed)
 cases/      index.json (play order), <id>.json, <id>.plate.json (deployed)
-data/       haiku.json, also-words.txt (deployed)
+data/       facts.json (postcards), kind.json (goodnight notes), also-words.txt (deployed)
 tools/      checker, wordkit, dev server, word lists (dev only)
 tests/      node:test unit tests, dev-case.json (dev only)
 docs/       WRITING-CASES.md, CASE-FORMAT.md, ROADMAP.md, README images

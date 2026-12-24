@@ -80,7 +80,7 @@ test('damaged parked places are dropped; older saves get an empty list', () => {
   assert.deepEqual(s.parked, { a: ok, e: { ...ok, unlockAt: null } });
   assert.deepEqual(store.sanitise({ v: 6, parked: [] }).parked, {});
   const old = store.sanitise({ v: 5, ink: 9, case: 'a', night: 3 });
-  assert.deepEqual([old.v, old.ink, old.night, old.parked], [6, 9, 3, {}]);
+  assert.deepEqual([old.v, old.ink, old.night, old.parked], [7, 9, 3, {}]);
 });
 
 test('notebook: only clues that were found and suspicions from earlier nights', () => {

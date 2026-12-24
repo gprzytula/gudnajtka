@@ -1,6 +1,6 @@
 # Gudnajtka: app design
 
-The spec for the app: screens, look, rules of play, ink, saved data, offline. It describes how things are now; change it together with the code. Case, picture and haiku file formats are in [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md).
+The spec for the app: screens, look, rules of play, ink, saved data, offline. It describes how things are now; change it together with the code. Case, picture, postcard and note file formats are in [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md).
 
 Contents: [1 Principles](#1-principles) · [2 One night](#2-one-night) · [3 Where things live](#3-where-things-live) · [4 Screens](#4-screens) · [5 Look and feel](#5-look-and-feel) · [6 Playing a page](#6-playing-a-page) · [7 Ink](#7-ink) · [8 Lexicon and review](#8-lexicon-and-review) · [9 Case order and the 5:00 lock](#9-case-order-and-the-500-lock) · [10 Side features](#10-side-features) · [11 Saved data](#11-saved-data) · [12 Offline and security](#12-offline-and-security) · [13 How to](#13-how-to)
 
@@ -21,7 +21,7 @@ Intro ─► Page 1 ─► Page 2 ─► Page 3 ─► Plate ─► Theory ─�
 - Each page: 4 blanks, 1 hidden bonus word, one wheel (6 letters on night 1, then 7).
 - Plate: the case picture grows by 3 pieces. Skipped if the case has no picture.
 - Theory: pick a suspect or "Not sure yet". On the last night it is the final accusation: that night's cliffhanger shows at the top as the last clue, then Solution, then Case closed.
-- Good night: the cliffhanger (a fixed closing line once the case is solved), ink earned tonight, fade to black.
+- Good night: the cliffhanger (a fixed closing line once the case is solved), ink earned tonight, a kind word for her and for him, fade to black.
 
 Progress is saved after every word, so the app can be closed at any time.
 
@@ -40,7 +40,9 @@ Progress is saved after every word, so the app can be closed at any time.
 | `js/night.js` | When the next night opens |
 | `js/family.js` | Word families: HELPS counts as HELP |
 | `js/hunt.js` | Word hunt: targets, eligible pages, checking, reward |
-| `js/haiku.js` | Haiku shelf: table, buy, good-night pick |
+| `js/facts.js` | Postcards: countries, topics, tiles, buy, entry check |
+| `js/kind.js` | Goodnight notes: whose turn, tonight's notes, notes kept, entry check |
+| `js/stamps.js` | Small drawings: country stamps, the envelope |
 | `js/plate.js` | Case picture: validation, pieces earned |
 | `js/cosmetics.js` | Ink shop catalogue, buy and equip, case-closed summary |
 | `js/notebook.js` | What the Notes sheet shows |
@@ -58,7 +60,7 @@ Only `app.js` and `wheel.js` build page elements. The rest is plain logic, with 
 
 | `view` | Function | Contents |
 |---|---|---|
-| `title` | `titleScreen` | Owl, current case and night, Begin / Continue, "Choose the next case" (after a closed case), Lexicon, Review words (when due), Word hunt, Cases, Haiku, Settings, Install app, ◆ balance |
+| `title` | `titleScreen` | Owl, current case and night, Begin / Continue, "Choose the next case" (after a closed case), Lexicon, Review words (when due), Word hunt, Cases, Postcards, Kind words (after the first finished night), Settings, Install app, ◆ balance |
 | `choose` | `chooseScreen` | Begun cases, then up to 3 new ones with a teaser, "See all cases" |
 | `shelf` | `shelfScreen` | One chip per group (Main cases, Christmas, Office, ...), opening on the group of the current case. Under it that group's cases with state, picture so far, stamp, "Reread the logbook" on closed ones |
 | `intro` | `introScreen` | Scene text, "Open the logbook" |
@@ -67,13 +69,14 @@ Only `app.js` and `wheel.js` build page elements. The rest is plain logic, with 
 | `theory` | `theoryScreen` | Suspects, "Reread the pages", Notes; last night: Accuse |
 | `solution` | `solutionScreen` | Who it was and why |
 | `closed` | `closedScreen` | Ledger (nights, words, ink, who you named), CASE CLOSED stamp, full picture, "Put it on the shelf", "Reread the logbook" |
-| `goodnight` | `goodnightScreen` | Closing text, ink tonight, optional haiku, fade |
+| `goodnight` | `goodnightScreen` | Closing text, ink tonight, a kind word (section 10), fade |
 | `read` | `readScreen` | A closed case, read-only: one part per night, then the answer. Clues not found are marked "A clue you missed". Earns nothing |
 | `lexicon` | `lexiconScreen` | Section 8 |
 | `review` | `reviewScreen` | Section 8 |
 | `hunt` | `huntScreen` | Section 10 |
-| `haiku`, `slip` | `haikuScreen`, `slipScreen` | Section 10 |
-| `settings` | `settingsScreen` | Show Polish while solving, text size, dimming, light the letters, haiku at good night, "I am not sleeping, play next", Ink shop, backup, reset (two taps), version |
+| `postcards`, `postcard` | `postcardsScreen`, `postcardScreen` | Section 10 |
+| `kind` | `kindScreen` | Section 10 |
+| `settings` | `settingsScreen` | Show Polish while solving, text size, dimming, light the letters, who the kind word is for, "I am not sleeping, play next", Ink shop, backup, reset (two taps), version |
 
 Over a screen, in `#layer`:
 
@@ -83,7 +86,7 @@ Over a screen, in `#layer`:
 | Help sheet | `openHelp`, `fillHelp` | The 3 kinds of help (section 7) for the chosen blank |
 | Notes sheet | `openNotes` | Clues found, earlier suspicions, suspects. Never says which clues are missing |
 
-**Back button:** closes the sheet, then the card, then goes to the menu (`slip` goes to the shelf, `read` to where it was opened), and leaves the app only from the title. `SCREEN_DEPTH` in `app.js` holds the depth of each screen: title 0, `slip` and `read` 2, all others 1.
+**Back button:** closes the sheet, then the card, then goes to the menu (`postcard` goes to the postcards, `read` to where it was opened), and leaves the app only from the title. `SCREEN_DEPTH` in `app.js` holds the depth of each screen: title 0, `postcard` and `read` 2, all others 1.
 
 ## 5. Look and feel
 
@@ -129,7 +132,7 @@ A candle-lit detective's logbook: near-black warm ground, amber and sepia ink, p
 
 - Calm and slow, about 400 to 1200 ms, opacity and transform. No loops that catch the eye.
 - Under `prefers-reduced-motion` everything is instant: CSS does it globally, JS checks `reduce()`.
-- Each step of the night dims about 8% more (`dimLevel()`), scaled by the Dimming setting. The good-night veil starts after 6 seconds and takes 14.
+- Each step of the night dims about 8% more (`dimLevel()`), scaled by the Dimming setting. The good-night veil starts after 6 seconds (30 when there is a note to read) and takes 14; a tap starts it over.
 
 ### Accessibility
 
@@ -171,7 +174,7 @@ Ink drops (◆) are the only currency. All numbers live in `ECONOMY` in `js/econ
 | Blank | 2 | | Polish translation (free while "Show Polish" is on) | 2 |
 | Blank with no help | +1 | | Reveal a letter (the player picks the cell) | 3 |
 | Bonus word | 4 | | Reveal the word (no ink for it) | 8 |
-| Extra word, first time ever | 1 | | Unseal a haiku | 20 |
+| Extra word, first time ever | 1 | | Open a postcard | 20 |
 | Page finished | 1 | | Ink colour | 20 |
 | Night finished | 4 | | Stamp style | 25 |
 
@@ -182,7 +185,7 @@ Ink drops (◆) are the only currency. All numbers live in `ECONOMY` in `js/econ
 
 ## 8. Lexicon and review
 
-**Lexicon:** every word found, with meaning, Polish, case and night. Search; sort by newest, A-Z or by night. Marks: found yourself, helped, "From the story", "From a word hunt", learned. "Too simple, hide" moves a word to "Hidden simple words", from where it can be brought back.
+**Lexicon:** every word found, with meaning, Polish, case and night. Search; sort by newest, A-Z or by night. Marks: found yourself, helped, "From the story", "From a postcard", "From a word hunt", learned. "Too simple, hide" moves a word to "Hidden simple words", from where it can be brought back.
 
 **Review words:** an optional warm-up of up to 5 due words. Answers: "I remembered" or "Not yet".
 
@@ -206,9 +209,18 @@ None of these is ever needed for the story.
 
 Each finished page earns one of 15 layers. The picture shows on the Plate screen (new pieces fade in one after another), as a thumbnail on the shelf, and complete on the case-closed page. It is built with `createElementNS` from the shape list, never from markup. Colours come from the classes `ink`, `ink2`, `wash`, `glow`.
 
-### Haiku shelf
+### Postcards
 
-Classic Japanese haiku to unseal with ink. Six sealed slips lie on the table, one per theme (Roads and journeys, Stillness, Small creatures, Kind and funny, Moon, rain and sky, Last things); a bought one is replaced by the next of its theme. A sealed slip shows only its theme. An open slip shows Japanese, romaji, English, Polish, "What it may mean" and the poet, and can be read again at any time. No randomness, no daily offers. With "Haiku at good night" on, one owned haiku shows on the good-night screen, with no repeat within 7 nights if enough are owned.
+True, surprising facts to tell at dinner. Six country tiles (Japan, Poland, South Korea, USA, Switzerland, Thailand), each with a stamp and "3 of 16". Choosing a tile shows the topic of its next postcard, the price and only that country's open postcards; choosing it again shows all. The order is the order in the file: no randomness, no daily offers.
+
+A postcard shows country, topic, title, text, "Ask at the table" (a question for the people you are with), the same in Polish, and the source as plain text (no links: nothing leaves the app). Glossary words are tappable as in a story and join the Lexicon as "From a postcard".
+
+### A kind word for good night (Miłe słowo na dobranoc)
+
+Every finished night brings one warm note for the wife and one for the husband, in English and Polish. They are free: kindness is never sold for ink. On the good-night screen they lie as two envelopes, "For her" and "For him"; with one reader chosen in Settings (Wife and husband / Wife / Husband / Off) the note is open at once.
+
+- One note each per night, in file order. A note nobody opened comes back the next night. When all are read, the one read longest ago returns.
+- "Kind words" in the menu keeps the opened notes, and tonight's envelopes until the next night is finished.
 
 ### Word hunt
 
