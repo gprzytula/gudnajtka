@@ -1500,7 +1500,7 @@ function shelfScreen() {
     }
     s.append(chips);
     const shut = open.cases.filter(c => S.done.includes(c.id)).length;
-    s.append(h('p', 'sub', `${open.cases.length} ${open.cases.length === 1 ? 'case' : 'cases'}, ${shut} closed.${open.id ? ' Open them in any order.' : ''}`));
+    list.append(h('p', 'sub', `${open.cases.length} ${open.cases.length === 1 ? 'case' : 'cases'}, ${shut} closed.${open.id ? ' Open them in any order.' : ''}`));
   }
   for (const c of open.cases) {
     const done = S.done.includes(c.id);

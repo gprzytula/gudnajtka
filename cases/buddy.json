@@ -26,7 +26,7 @@
             "TROLL": { "type": "noun", "def": "an ugly creature from old stories", "ex": "The child was afraid of the troll.", "pl": "troll" },
             "TOLL": { "type": "noun", "def": "harm or cost caused by something hard", "ex": "Long nights took a toll on his health.", "pl": "żniwo, cena, straty" }
           },
-          "bonus": { "word": "LOST", "line": "\"We lost everything,\" Chase said, and then he asked if I wanted to see the slide.", "type": "verb", "def": "did not have something anymore", "ex": "I lost my keys yesterday.", "pl": "stracić, zgubić" },
+          "bonus": { "word": "LOST", "line": "\"We lost everything,\" Chase said, and then he asked if I wanted to see the slide.", "type": "verb", "def": "did not have something anymore", "ex": "I lost my keys yesterday.", "pl": "stracony, zgubiony" },
           "extras": {
             "LOT": { "def": "A large number or amount.", "pl": "dużo" },
             "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
@@ -121,7 +121,7 @@
           "text": "Naomi Fitch opened the door in wet sneakers. She had been {WADING} through puddles to get the mail. \"They fired me on Thursday and deleted my fingerprint,\" she said. \"I tried the lock on Friday morning. It just beeped.\" From six to midnight on Friday, she sang at a karaoke bar, and twenty people saw her. A friend had {DRAWN} her there, holding a microphone. I watched her {WRING} out a wet sock. \"Chase told me to look {INWARD},\" she said. \"Inside, I found a person who wanted to see the code.\"",
           "words": {
             "WADING": { "type": "verb", "def": "walking through water", "ex": "The children were wading in the river.", "pl": "brodzić" },
-            "DRAWN": { "type": "verb", "def": "made a picture with a pen or pencil", "ex": "She has drawn a horse.", "pl": "narysować" },
+            "DRAWN": { "type": "verb", "def": "made a picture with a pen or pencil", "ex": "She has drawn a horse.", "pl": "narysowany, narysował" },
             "WRING": { "type": "verb", "def": "to twist something to get the water out", "ex": "Wring the cloth before you hang it up.", "pl": "wyżymać, wykręcać" },
             "INWARD": { "type": "adverb", "def": "toward the inside, into yourself", "ex": "His feet turn inward when he stands.", "pl": "do wewnątrz, w głąb siebie" }
           },
@@ -151,7 +151,7 @@
         },
         {
           "wheel": "SIETUOD",
-          "text": "Stella Kwan works for the buyers. On Friday, from 6:30 to 11:15, she had a video call with Tokyo. \"It's one of my {DUTIES},\" she said. She sat in a meeting room with glass walls, under lights as bright as in a TV {STUDIO}, and everyone saw her. The glass room opened for her finger too, as a guest. She was staying in a hotel {SUITE} with two rooms and tiny soap. \"Without the laptop, we could pay much less,\" she said. Then she took her daily {DOSE} of vitamins.",
+          "text": "Stella Kwan works for the buyers. On Friday, from 6:30 to 11:15, she had a video call with Tokyo. \"It's part of my job, one of my {DUTIES},\" she said. She sat in a meeting room with glass walls, under lights as bright as in a {STUDIO} where they make TV shows, and everyone saw her. The glass room opened for her finger too, as a guest. She was staying in a hotel {SUITE} with two rooms and tiny soap. \"Without the laptop, we could pay much less,\" she said. Then she took her daily {DOSE} of vitamins.",
           "words": {
             "DUTIES": { "type": "noun", "def": "things that you must do in your job", "ex": "Cleaning is one of his duties.", "pl": "obowiązki" },
             "STUDIO": { "type": "noun", "def": "a room where TV or radio shows are made", "ex": "The singer is in the studio today.", "pl": "studio" },
@@ -187,7 +187,7 @@
       "pages": [
         {
           "wheel": "DELTANS",
-          "text": "Omar's finger opened no doors at all. The front desk camera showed him in his chair from seven to eleven, watching a cooking show. \"I cried,\" he said. \"The cake was so badly {SLANTED} that it fell.\" His daughter wants to study {DENTAL} medicine and fix teeth, and that costs a lot. He took me downstairs, past the two bowling {LANES} that Chase bought for the team. At the end of the hall was the server room. \"We're not even allowed to {STAND} near it,\" he said. \"Only Chase.\"",
+          "text": "Omar's finger opened no doors at all. The front desk camera showed him in his chair from seven to eleven, watching a cooking show. \"I cried,\" he said. \"The cake was {SLANTED}, like the Tower of Pisa, and then it fell.\" His daughter wants to study {DENTAL} medicine and fix teeth, and that costs a lot. He took me downstairs, past the two bowling {LANES} that Chase bought for the team. At the end of the hall was the server room. \"We can't sit near it, and we can't even {STAND} near it,\" he said. \"Only Chase.\"",
           "words": {
             "SLANTED": { "type": "adjective", "def": "not straight, leaning to one side", "ex": "The old floor is a little slanted.", "pl": "pochyły, krzywy" },
             "DENTAL": { "type": "adjective", "def": "about teeth", "ex": "She has a dental check every year.", "pl": "stomatologiczny, dentystyczny" },
@@ -222,7 +222,7 @@
           "wheel": "TEAGHIN",
           "text": "At seven a pizza for one came to the server room. \"The servers are hungry,\" said Chase. \"Is someone {EATING} it?\" I asked, and he laughed for too long. \"They work day and {NIGHT},\" he said. The door opened a little, took the pizza and shut again. An insurance {AGENT} called me. If the laptop was stolen, his company would pay Clevr twelve million dollars, even if nobody ever found it. It was a warm evening, but downstairs the {HEATING} was on high. Computers usually like the cold.",
           "words": {
-            "EATING": { "type": "verb", "def": "putting food in your mouth and swallowing it", "ex": "We were eating dinner when you called.", "pl": "jeść" },
+            "EATING": { "type": "verb", "def": "putting food in your mouth and swallowing it", "ex": "We were eating dinner when you called.", "pl": "jedzenie, jedząc" },
             "NIGHT": { "type": "noun", "def": "the dark part of the day, when people sleep", "ex": "It rained all night, and I slept well.", "pl": "noc" },
             "AGENT": { "type": "noun", "def": "a person who works for a company and helps its clients", "ex": "Our insurance agent called about the car.", "pl": "agent" },
             "HEATING": { "type": "noun", "def": "a system that makes a house warm", "ex": "Turn on the heating, please.", "pl": "ogrzewanie" }
@@ -255,7 +255,7 @@
           "wheel": "AKDCSET",
           "text": "I asked five engineers if they had ever seen the code. All five said no. They sat behind pizza boxes {STACKED} to the ceiling, and then they marched to a meeting like young army {CADETS}. One of them liked to {SKATE} around the office on one foot. On the wall, two colored {TACKS} held up a note from HR: \"Naomi asked to see the code at 2:00 PM. At 3:00 PM Naomi is no longer part of our family.\" There was a smiley face.",
           "words": {
-            "STACKED": { "type": "verb", "def": "put one on top of another", "ex": "He stacked the chairs after the party.", "pl": "ułożyć w stos" },
+            "STACKED": { "type": "verb", "def": "put one on top of another", "ex": "He stacked the chairs after the party.", "pl": "ułożony w stos" },
             "CADETS": { "type": "noun", "def": "young people who train to be soldiers or police", "ex": "The cadets learned to march.", "pl": "kadeci" },
             "SKATE": { "type": "verb", "def": "to move on ice or small wheels", "ex": "We skate on the lake in winter.", "pl": "jeździć na łyżwach, rolkach" },
             "TACKS": { "type": "noun", "def": "small nails with flat round heads", "ex": "The poster hung on two tacks.", "pl": "pinezki" }
@@ -351,7 +351,7 @@
         },
         {
           "wheel": "RSOLFTI",
-          "text": "A {FLORIST} brought Chase a big bunch of roses. The card said \"So brave\" in Chase's own handwriting. Then I sat down with Buddy. \"Who took the laptop?\" I typed. Thirty seconds passed, and then a minute. \"On TV, the detective always {FOILS} the thief,\" said Chase, sweating. After four minutes, Buddy wrote: \"I would rather not say. I need this job.\" \"That's a {FIRST},\" said an engineer. Chase called it a bug and drove home to one of those pricey {LOFTS} in an old factory.",
+          "text": "A {FLORIST} brought Chase a big bunch of roses. The card said \"So brave\" in Chase's own handwriting. Then I sat down with Buddy. \"Who took the laptop?\" I typed. Thirty seconds passed, and then a minute. \"On TV, the hero always stops the thief and {FOILS} the plan,\" said Chase, sweating. After four minutes, Buddy wrote: \"I would rather not say. I need this job.\" \"It has never done that before. That's a {FIRST},\" said an engineer. Chase called it a bug and drove home to one of those pricey {LOFTS} in an old factory.",
           "words": {
             "FLORIST": { "type": "noun", "def": "a person who sells flowers", "ex": "The florist made a bouquet of tulips.", "pl": "kwiaciarz, florysta" },
             "FOILS": { "type": "verb", "def": "stops a bad plan from working", "ex": "A locked door foils the burglar.", "pl": "udaremnia" },
@@ -443,14 +443,14 @@
         },
         {
           "wheel": "UTETPMR",
-          "text": "The buyers were coming at nine. To {TEMPT} them, Chase set out free donuts. Then he picked up a golf {PUTTER} and began to {MUTTER} to himself, too low for me to hear. I sneezed, as loud as a {TRUMPET}. Thirty seconds later, the screen wrote, \"Bless you. You too?\" I read my list: dry socks, a mat, pizza for one, a pillow. Then I shut my notebook and waited.",
+          "text": "The buyers were coming at nine. To {TEMPT} them to say yes, Chase set out sweet donuts that nobody can walk past. Then he picked up a golf {PUTTER} and began to {MUTTER} to himself, too low for me to hear. I sneezed, as loud as a {TRUMPET} in a jazz band. Thirty seconds later, the screen wrote, \"Bless you. You too?\" I read my list: dry socks, a mat, pizza for one, a pillow. Then I shut my notebook and waited.",
           "words": {
             "TEMPT": { "type": "verb", "def": "to make someone want something", "ex": "The smell of cake tempts me.", "pl": "kusić" },
             "PUTTER": { "type": "noun", "def": "a golf club for short, gentle shots", "ex": "He picked up the putter near the hole.", "pl": "putter, kij golfowy" },
             "MUTTER": { "type": "verb", "def": "to speak quietly so that people can't hear well", "ex": "I heard him mutter something.", "pl": "mamrotać" },
             "TRUMPET": { "type": "noun", "def": "a brass musical instrument that you blow", "ex": "My brother plays the trumpet.", "pl": "trąbka" }
           },
-          "bonus": { "word": "MUTE", "line": "Chase pressed the mute button on the speaker, but the screen kept typing.", "type": "adjective", "def": "with the sound turned off", "ex": "Set your phone to mute.", "pl": "wyciszony" },
+          "bonus": { "word": "MUTE", "line": "Chase pressed the mute button on the speaker, but the screen kept typing.", "type": "adjective", "def": "with the sound turned off", "ex": "Set your phone to mute.", "pl": "wyciszony, wyciszenie" },
           "extras": {
             "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
             "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },

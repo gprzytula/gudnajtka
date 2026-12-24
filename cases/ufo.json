@@ -128,7 +128,7 @@
         },
         {
           "wheel": "ICNOPAT",
-          "text": "Wes Holloway makes a podcast about aliens. In June he was nearly broke, and now he has 60,000 listeners. Every Thursday from 9:30 to 11:30 he films live in the parking lot and never leaves the screen. I watched every video. There is not much {ACTION}, and he has only one {TOPIC}. Behind him, Zane always sits on a truck, looking bored. Wes drinks a green {TONIC} to help him hear space. At one {POINT}, he burps.",
+          "text": "Wes Holloway makes a podcast about aliens. In June he was nearly broke, and now he has 60,000 listeners. Every Thursday from 9:30 to 11:30 he films live in the parking lot and never leaves the screen. I watched every video. There is not much {ACTION}, and he only talks about one {TOPIC}, which is aliens. Behind him, Zane always sits on a truck, looking bored. Wes drinks a green {TONIC} to help him hear space. At one {POINT}, he burps.",
           "words": {
             "ACTION": { "type": "noun", "def": "things that happen or that people do", "ex": "The film has a lot of action.", "pl": "akcja" },
             "TOPIC": { "type": "noun", "def": "the thing that people talk or write about", "ex": "What is the topic of the lesson?", "pl": "temat" },
@@ -205,7 +205,7 @@
           "words": {
             "LEAVING": { "type": "verb", "def": "going away from a place", "ex": "We are leaving at six.", "pl": "wyjeżdżający, wychodzący" },
             "ALIVE": { "type": "adjective", "def": "living, or full of energy", "ex": "The music made me feel alive.", "pl": "żywy, pełen życia" },
-            "GIVEN": { "type": "verb", "def": "past form of give", "ex": "She has given me her address.", "pl": "dać (dany)" },
+            "GIVEN": { "type": "verb", "def": "past form of give", "ex": "She has given me her address.", "pl": "dany, dał" },
             "VEGAN": { "type": "adjective", "def": "made without meat, milk or eggs", "ex": "This cake is vegan.", "pl": "wegański" }
           },
           "bonus": { "word": "NAIL", "line": "She stuck each receipt on a long nail behind the desk, in order.", "type": "noun", "def": "a thin metal pin that you hit into wood", "ex": "Hang the picture on that nail.", "pl": "gwóźdź" },
@@ -234,7 +234,7 @@
         },
         {
           "wheel": "LMEFHIS",
-          "text": "The south road went to the grain store and nowhere else. I walked two {MILES} of it in the sun and found deep, new truck tracks. I asked Glenn about them. “Tourists,” he said, and then he repeated it to {HIMSELF}, to see how it sounded. Tourists here drove small cars and wanted to make {FILMS} of the north sky. His office was full of books about houses in Arizona. When I asked about them, he gave me his first {SMILE}, and he looked surprised that he had one.",
+          "text": "The south road went to the grain store and nowhere else. I walked two {MILES} of it in the sun and found deep, new truck tracks. I asked Glenn about them. “Tourists,” he said, and then he repeated it to {HIMSELF}, to see how it sounded. Tourists here drove small cars and wanted to make {FILMS} of the north sky with their phones. His office was full of books about houses in Arizona. When I asked about them, he gave me his first {SMILE}, and he looked surprised that he had one.",
           "words": {
             "MILES": { "type": "noun", "def": "units of distance, each about 1.6 kilometers", "ex": "The town is ten miles away.", "pl": "mile" },
             "HIMSELF": { "type": "pronoun", "def": "the same man that was just named", "ex": "He made himself a sandwich.", "pl": "do siebie, sobie" },
@@ -261,7 +261,7 @@
         },
         {
           "wheel": "AYNCRSO",
-          "text": "A farm boy named Cody, who is ten, could see the grain tower from his bed. It had a glass strip, so you could see how full it was. Every day he drew it with {CRAYONS}. “The yellow only goes down on Fridays,” he said. His big sister looked at me with {SCORN}. “Aliens are {SCARY},” she said, “and you’re asking about coloring.” Cody gave me an {ACORN} from his pocket, because I had listened.",
+          "text": "A farm boy named Cody, who is ten, could see the grain tower from his bed. It had a glass strip, so you could see how full it was. Every day he drew it with {CRAYONS}. “The yellow only goes down on Fridays,” he said. His big sister looked at me with {SCORN}. “Aliens are {SCARY},” she said, “and you’re asking about coloring.” Cody gave me an {ACORN} from the big oak tree, because I had listened.",
           "words": {
             "CRAYONS": { "type": "noun", "def": "colored wax sticks for drawing", "ex": "The child has a box of crayons.", "pl": "kredki świecowe" },
             "SCORN": { "type": "noun", "def": "the feeling that someone or something is stupid", "ex": "She looked at my old car with scorn.", "pl": "pogarda" },
@@ -317,7 +317,7 @@
           "wheel": "AIWNSGT",
           "text": "On the north hill, I found a wet receipt stuck to a fence. It was for four big drones and green lamps, paid by “GM Farm Services.” A note on it said that you can set the time, and the drones will fly alone. I showed Glenn. “General Motors makes everything now,” he said. “You’re {WASTING} my time.” He pulled his belt up over his {WAIST}. “I’m no {SAINT},” he said, “but I’m no thief.” Then he sat on his porch {SWING} and said nothing more.",
           "words": {
-            "WASTING": { "type": "verb", "def": "using something badly, for no good result", "ex": "Stop wasting water.", "pl": "marnować" },
+            "WASTING": { "type": "verb", "def": "using something badly, for no good result", "ex": "Stop wasting water.", "pl": "marnując, marnowanie" },
             "WAIST": { "type": "noun", "def": "the middle part of the body, above the hips", "ex": "She tied a sweater around her waist.", "pl": "talia, pas" },
             "SAINT": { "type": "noun", "def": "a very good and holy person", "ex": "My grandma was a saint.", "pl": "święty" },
             "SWING": { "type": "noun", "def": "a hanging seat that moves back and forth", "ex": "The child sat on the swing.", "pl": "huśtawka" }
@@ -392,7 +392,7 @@
           "words": {
             "PERFECT": { "type": "adjective", "def": "as good as it can be", "ex": "It was a perfect day for a walk.", "pl": "idealny, doskonały" },
             "ERECT": { "type": "verb", "def": "to build something that stands up", "ex": "They will erect a new fence.", "pl": "wznieść, postawić" },
-            "CREPT": { "type": "verb", "def": "moved slowly and quietly, so nobody would notice", "ex": "The cat crept into the room.", "pl": "zakradłem się, skradać się" },
+            "CREPT": { "type": "verb", "def": "moved slowly and quietly, so nobody would notice", "ex": "The cat crept into the room.", "pl": "zakradł się, skradał się" },
             "CREEP": { "type": "noun", "def": "an unpleasant, strange person", "ex": "A creep was looking through the window.", "pl": "typ, dziwak (obraźliwie)" }
           },
           "bonus": { "word": "PEER", "line": "I stopped at the corner to peer down the dark south road.", "type": "verb", "def": "to look hard because it is difficult to see", "ex": "She had to peer through the fog.", "pl": "wypatrywać, przyglądać się" },
