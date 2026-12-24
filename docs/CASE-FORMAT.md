@@ -53,7 +53,7 @@ The JSON formats and limits. `node tools/check-cases.mjs` enforces them (CI runs
 
 At least one blank uses every wheel letter (night 2: the longest blank has 6 letters). The wheel is never a blank spelled in order.
 
-Across cases: a core or bonus word may come back only 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`; cases in groups count as positions). The checker warns when the average core word length is more than 0.15 below the case before it.
+Across cases: a core or bonus word may come back only 10 or more cases later (`REUSE_GAP` in `tools/check-cases.mjs` and `tools/wordkit.mjs`; cases in groups count as positions, but two cases of different groups are not compared, because groups are played in any order). The checker warns when the average core word length is more than 0.15 below the case before it.
 
 ## Picture: `cases/<id>.plate.json`
 

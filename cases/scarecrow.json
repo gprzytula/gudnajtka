@@ -1,0 +1,484 @@
+{
+  "id": "scarecrow",
+  "title": "The Walking Scarecrow",
+  "suspects": [
+    { "id": "boyd", "name": "Boyd Larkin", "line": "Earl's friendly neighbor, with the next field. He brings Earl soup." },
+    { "id": "kendra", "name": "Kendra Maddox", "line": "Earl's granddaughter, a nurse. She wants him to sell and move to the city." },
+    { "id": "jesse", "name": "Jesse Alvarado", "line": "He works on Earl's farm. He once put a hat on a cow, and the cow liked it." },
+    { "id": "diane", "name": "Diane Shaw", "line": "She buys land for a wind energy company. Her shoes are very clean." }
+  ],
+  "solution": {
+    "suspect": "boyd",
+    "text": "The scarecrow never moved, and the spider web proved it. The fence moved. Boyd moved the posts into Earl's field, three rows of corn in all, to own the ground for Diane's tower. That is why the soil was soft, the tractor hit it and Earl needed fewer steps. Neil measured it, so Boyd hit him. Boyd's dog was at the vet, so he did not stay home with it. Kendra was at the hospital, Jesse was keeping score with a broken foot, and Diane was in Topeka. Earl got his land back, and an apology soup, which he has not opened."
+  },
+  "nights": [
+    {
+      "intro": "It is Thursday, October, and you are on a corn farm near Salina, Kansas. You came from the city to help, and you wore your best shoes. They are not your best shoes anymore. Last night somebody hit a man from the county on the head. He is alive, but he remembers nothing. Earl Maddox, who is 81, wants to talk about something else first. He says that his scarecrow walks at night. His family smiles sadly. Earl pours you coffee that could remove paint. You sit down on the porch and listen.",
+      "cliffhanger": "Earl looks out at his field and says, \"Tonight it will come closer.\"",
+      "plate": { "title": "The scarecrow", "text": "This is Earl's field in Kansas. It is flat and quiet, and the sky is very big. In the middle stands the scarecrow, with his arms open, as if he is waiting for a hug. He wears an old hat and a small smile. He does not look like somebody who goes for walks." },
+      "pages": [
+        {
+          "wheel": "ORSHEC",
+          "text": "Earl got up at five every day to do his {CHORES} on the farm. Then he walked from the fence to the scarecrow and counted. On Monday it was forty steps, on Tuesday thirty-nine, and this morning thirty-seven. He wrote each number on the barn door, like the {SCORE} of a ball game. \"My family thinks I'm crazy,\" he said. \"I {CHOSE} to tell them anyway.\" He did not look like a brave {HERO}. He looked like a man in two sweaters.",
+          "words": {
+            "CHORES": { "type": "noun", "def": "small jobs that you do often at home or on a farm", "ex": "Feeding the cows is one of my chores.", "pl": "obowiązki, prace w gospodarstwie" },
+            "SCORE": { "type": "noun", "def": "the number of points in a game", "ex": "What was the score of the game?", "pl": "wynik" },
+            "CHOSE": { "type": "verb", "def": "decided on one thing and not another", "ex": "She chose the red coat.", "pl": "wybrał, postanowił" },
+            "HERO": { "type": "noun", "def": "a very brave person that people admire", "ex": "The firefighter was a hero.", "pl": "bohater" }
+          },
+          "bonus": { "word": "CORE", "line": "He ate an apple on the way and threw the core at the fence, which did not complain.", "type": "noun", "def": "the middle part of an apple, with the seeds", "ex": "He threw the apple core away.", "pl": "ogryzek" },
+          "extras": {
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "ECHO": { "def": "A sound that comes back from a wall or hill.", "pl": "echo" },
+            "HOSE": { "def": "A long soft pipe that carries water.", "pl": "wąż ogrodowy, szlauch" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SHOE": { "def": "A covering you wear on your foot, usually with a hard sole.", "pl": "but, pantofel" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "HORSE": { "def": "a large animal with four legs that people ride", "pl": "koń" },
+            "SHORE": { "def": "The land at the edge of the sea.", "pl": "brzeg, wybrzeże" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        },
+        {
+          "wheel": "ELTSEF",
+          "text": "We walked out to look. Big farms in Kansas owned whole {FLEETS} of new trucks, but Earl owned one, and it was older than me. The scarecrow stood on a pole, with arms of {STEEL} pipe. I searched the dry ground around it for footprints. There were none, only Earl's. \"Maybe a person only {FEELS} that things move,\" I said gently. \"I don't feel. I count,\" said Earl. Then he turned {LEFT}, toward the house, and I stood alone with the crows.",
+          "words": {
+            "FLEETS": { "type": "noun", "def": "large groups of cars, trucks or ships of one owner", "ex": "The city has two fleets of buses.", "pl": "floty (pojazdów)" },
+            "STEEL": { "type": "noun", "def": "a very strong gray metal", "ex": "The bridge is made of steel.", "pl": "stal" },
+            "FEELS": { "type": "verb", "def": "has an idea or a feeling inside", "ex": "He feels that something is wrong.", "pl": "czuje, ma wrażenie" },
+            "LEFT": { "type": "noun", "def": "the side opposite to right", "ex": "Turn left at the church.", "pl": "lewo" }
+          },
+          "bonus": { "word": "SELF", "line": "His old self, said his family, never talked to a bag of straw.", "type": "noun", "def": "who a person really is, with their nature", "ex": "Today she is her happy self again.", "pl": "ja, własna osoba" },
+          "extras": {
+            "FEE": { "def": "Money you pay for a service.", "pl": "opłata" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "FELT": { "def": "a thick cloth made of pressed wool; past of feel", "pl": "filc, poczuł" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "SLEET": { "def": "Rain mixed with snow.", "pl": "deszcz ze śniegiem" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" }
+          }
+        },
+        {
+          "wheel": "UREEFS",
+          "text": "The man from the county was Neil Crane, a surveyor. His job was to measure land. Earl found him that morning next to his truck. Earl's granddaughter Kendra wanted him to sell the farm and move to the city, but he said he would {REFUSE} forever. \"I {REUSE} everything,\" he said, and showed me forty old coffee cans. Outside, the corn looked like a yellow sea, but without fish or {REEFS}. A neighbor, Boyd, came over with {FREE} soup, so we ate it.",
+          "words": {
+            "REFUSE": { "type": "verb", "def": "to say that you will not do something", "ex": "I refuse to get up before six.", "pl": "odmawiać" },
+            "REUSE": { "type": "verb", "def": "to use something again", "ex": "We reuse these bags every week.", "pl": "używać ponownie" },
+            "REEFS": { "type": "noun", "def": "lines of rock or coral just under the sea", "ex": "The ship hit the reefs.", "pl": "rafy" },
+            "FREE": { "type": "adjective", "def": "costing no money", "ex": "The coffee is free today.", "pl": "darmowy" }
+          },
+          "bonus": { "word": "FUSE", "line": "Kendra said that Earl had a short fuse, and he proved it at once.", "type": "noun", "def": "a short fuse means that a person gets angry fast", "ex": "My boss has a short fuse.", "pl": "lont (krótki lont: nerwowość)" },
+          "extras": {
+            "SURF": { "def": "waves of the sea that break near the beach", "pl": "fale przybrzeżne" },
+            "FEE": { "def": "Money you pay for a service.", "pl": "opłata" },
+            "FUR": { "def": "The soft hair of an animal.", "pl": "futro, sierść" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "SURE": { "def": "certain; confident", "pl": "pewny" },
+            "USER": { "def": "a person who uses something", "pl": "użytkownik" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Thursday night. Neil is at the hospital with a big bandage, and he asks everybody what day it is. The doctor says that somebody hit him on Wednesday, between nine and eleven at night. So now you have a real crime, and also a scarecrow. You would like to keep them apart. Earl lends you rubber boots. They are two sizes too big, and there is a sock in one of them. You walk out into the field with a flashlight, past the cow. The cow is wearing a hat.",
+      "cliffhanger": "Out in the dark, the tractor turns on its own lights.",
+      "plate": { "title": "In the corn", "text": "Now you can see the rows of corn on the left. They are tall and dry, and they talk quietly when the wind comes. Between the scarecrow and one corn plant there is a spider web. The spider is not at home. You stand next to the scarecrow for a while. He is easy company." },
+      "pages": [
+        {
+          "wheel": "LAOSCRL",
+          "text": "Jesse, the farm worker, stood by the cow. He had a broken foot since Monday, and a big white bandage. He fixed the {COLLAR} on the cow's shirt, and then he sang Christmas {CAROLS} to it, in October. I asked him where the scarecrow went at night. \"Ask the {LOCALS},\" he said. \"They live here.\" He did not look up from his phone. He just kept on reading and let the news {SCROLL} past his thumb.",
+          "words": {
+            "COLLAR": { "type": "noun", "def": "the part of a shirt around the neck", "ex": "His shirt collar was dirty.", "pl": "kołnierz" },
+            "CAROLS": { "type": "noun", "def": "songs that people sing at Christmas", "ex": "We sang carols by the tree.", "pl": "kolędy" },
+            "LOCALS": { "type": "noun", "def": "people who live in a place", "ex": "The locals know the best cafe.", "pl": "miejscowi" },
+            "SCROLL": { "type": "verb", "def": "to move text or pictures on a screen", "ex": "Scroll down to see more.", "pl": "przewijać" }
+          },
+          "bonus": { "word": "ALSO", "line": "Boyd said he was home with his dog on Wednesday night, and also that the dog could tell me so.", "type": "adverb", "def": "too, as well", "ex": "She also likes tea.", "pl": "również, także" },
+          "extras": {
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "CALL": { "def": "A talk on the telephone.", "pl": "telefon, rozmowa telefoniczna" },
+            "COAL": { "def": "black rock that is burned to make heat", "pl": "węgiel" },
+            "ORAL": { "def": "Spoken, not written.", "pl": "ustny" },
+            "ROLL": { "def": "something rolled up into the shape of a tube", "pl": "rolka, zwój" },
+            "SCAR": { "def": "a mark left on the skin after a cut has healed", "pl": "blizna" },
+            "SOAR": { "def": "to rise high into the air", "pl": "szybować, wznosić się" },
+            "CORAL": { "def": "a hard pink or white material made by tiny sea animals", "pl": "koral" },
+            "SOLAR": { "def": "Of or from the sun.", "pl": "słoneczny" }
+          }
+        },
+        {
+          "wheel": "RNSDEOW",
+          "text": "Earl's scarecrow pole stood deep in the hard ground. Between the pole and a corn plant there was an old spider web, full of dust. It had not been broken for weeks. Kendra said Earl's mind would only {WORSEN} every week. \"I have {SWORN} on my late wife's picture,\" Earl said. \"It moves.\" Last week his tractor drove itself by GPS, on the same line as last year, and hit the fence. \"Stupid machine,\" said Earl. It had never done that before, not even when it {SNOWED}. Jesse {SNORED} in the hay all afternoon.",
+          "words": {
+            "WORSEN": { "type": "verb", "def": "to become worse", "ex": "The weather will worsen tonight.", "pl": "pogarszać się" },
+            "SWORN": { "type": "verb", "def": "promised very seriously that something is true", "ex": "I have sworn to keep the secret.", "pl": "przysiągł" },
+            "SNOWED": { "type": "verb", "def": "snow fell from the sky", "ex": "It snowed all night.", "pl": "padał śnieg" },
+            "SNORED": { "type": "verb", "def": "made loud noises while sleeping", "ex": "Grandpa snored on the sofa.", "pl": "chrapał" }
+          },
+          "bonus": { "word": "DOWN", "line": "I touched the spider web, and old dust came down on my boots like snow.", "type": "adverb", "def": "to a lower place", "ex": "The cat climbed down from the roof.", "pl": "w dół, na dół" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "NEW": { "def": "Not old.", "pl": "nowy" },
+            "NOD": { "def": "To move your head up and down.", "pl": "kiwnąć głową" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOW": { "def": "At this time.", "pl": "teraz" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "OWN": { "def": "To have something that belongs to you.", "pl": "posiadać; własny" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
+            "DONE": { "def": "Finished.", "pl": "skończony, zrobiony" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "DREW": { "def": "made a picture with a pen or pencil", "pl": "narysował, rysował" },
+            "NEWS": { "def": "Information about recent things that have happened.", "pl": "wiadomości, nowiny" },
+            "NODE": { "def": "A small knot or lump in a thread or a stem.", "pl": "węzełek, sęk" }
+          }
+        },
+        {
+          "wheel": "NIRDOOS",
+          "text": "Kendra was a nurse who worked at night. On Wednesday she was on her shift from seven in the evening to seven in the morning. The hospital keeps a record of her card, at every one of the {DOORS}. Twelve patients saw her. One was a blood {DONOR} who fainted. \"I like {INDOOR} work,\" she told me. \"It is warm, and nobody steals corn.\" Then she added, \"In my family, only one person {IRONS} a uniform, and it's me.\"",
+          "words": {
+            "DOORS": { "type": "noun", "def": "what you open to go into a room", "ex": "Please close the doors.", "pl": "drzwi" },
+            "DONOR": { "type": "noun", "def": "a person who gives blood or money to help", "ex": "The donor gave blood on Friday.", "pl": "dawca" },
+            "INDOOR": { "type": "adjective", "def": "inside a building", "ex": "The hotel has an indoor pool.", "pl": "wewnętrzny, pod dachem" },
+            "IRONS": { "type": "verb", "def": "makes clothes flat with a hot tool", "ex": "He irons his shirts on Sunday.", "pl": "prasuje" }
+          },
+          "bonus": { "word": "SOON", "line": "\"Grandpa will move soon,\" said Kendra, and Earl said that he would not.", "type": "adverb", "def": "in a short time", "ex": "Dinner will be ready soon.", "pl": "wkrótce" },
+          "extras": {
+            "ODOR": { "def": "a smell, often a bad one", "pl": "zapach, woń" },
+            "RIDS": { "def": "makes a place free of something bad", "pl": "pozbywa się, uwalnia" },
+            "RODS": { "def": "long thin sticks of metal or wood", "pl": "pręty, wędki" },
+            "NODS": { "def": "moves the head down and up to say yes", "pl": "kiwa głową" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SON": { "def": "A person's male child.", "pl": "syn" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Friday morning. The sun is up, the coffee is strong, and Earl has already walked to the scarecrow. Thirty-seven steps again. He is not happy, but he is very sure. You start to like him. A man who counts every day is not a man who forgets things. You walk along the fence with him. Boyd waves from his side of it and shows you a new shovel. It is a nice shovel. You have never been so interested in a shovel. Then you take out your notebook.",
+      "cliffhanger": "Earl counts the corn, and then he counts it again.",
+      "plate": { "title": "A long fence", "text": "On the right there is a long wooden fence, and behind it Boyd's field begins. The soil around the posts is dark and soft. On the left you can see Earl's barn, with one small light under the roof. Earl is probably in there, putting labels on things." },
+      "pages": [
+        {
+          "wheel": "GAULRRE",
+          "text": "Around every fence post the soil was fresh and soft. \"Boyd is repairing my fence,\" said Earl. \"He is such a good neighbor.\" I asked how often he did it. \"Oh, he is very {REGULAR},\" said Earl. \"Every night this week.\" The holes looked {LARGER} than a fence post needs. Out here in the {RURAL} part of Kansas, people help each other for free. I did not. I measured one hole with a plastic {RULER} from Earl's kitchen, and then I wrote the number down.",
+          "words": {
+            "REGULAR": { "type": "adjective", "def": "happening often, at the same times", "ex": "I am a regular customer.", "pl": "regularny" },
+            "LARGER": { "type": "adjective", "def": "bigger", "ex": "I need a larger size.", "pl": "większy" },
+            "RURAL": { "type": "adjective", "def": "in the countryside, not in the city", "ex": "They live in a rural area.", "pl": "wiejski" },
+            "RULER": { "type": "noun", "def": "a flat tool for measuring", "ex": "Draw a line with a ruler.", "pl": "linijka" }
+          },
+          "bonus": { "word": "GLUE", "line": "Boyd's soup was so thick that it could be used as glue, and I ate two bowls.", "type": "noun", "def": "a sticky thing that holds things together", "ex": "Put glue on the paper.", "pl": "klej" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RUG": { "def": "a small carpet on the floor", "pl": "dywanik" },
+            "GALE": { "def": "a very strong wind", "pl": "wichura, silny wiatr" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "LURE": { "def": "To make someone come by offering something nice.", "pl": "zwabić" },
+            "RAGE": { "def": "a sudden, very strong anger", "pl": "wściekłość, furia" },
+            "RARE": { "def": "Not often seen or found.", "pl": "rzadki" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "REAR": { "def": "The back part of something.", "pl": "tył, tylna część" },
+            "URGE": { "def": "to strongly encourage someone to do something", "pl": "nalegać, nakłaniać" },
+            "GLARE": { "def": "strong, bright light that hurts the eyes", "pl": "blask, oślepiające światło" },
+            "REGAL": { "def": "grand, like a king or queen", "pl": "królewski, dostojny" },
+            "ERR": { "def": "to make a mistake", "pl": "mylić się, popełniać błąd" }
+          }
+        },
+        {
+          "wheel": "AECNTIR",
+          "text": "Diane Shaw buys land for a wind energy company. She said that a tall tower would go up at the edge of these two fields. The owner of that strip would get $400,000. \"I'm not {CERTAIN} who owns it,\" she said, \"so I asked the county to measure it. A measure is {NICER} than a fight.\" On Wednesday she gave a talk on wind in Topeka, two hours away, until eleven. Two hundred people heard it. Some came by {TRAIN}. She smiled and drank a cup of peach {NECTAR}.",
+          "words": {
+            "CERTAIN": { "type": "adjective", "def": "sure about something", "ex": "I am certain that I locked the door.", "pl": "pewny" },
+            "NICER": { "type": "adjective", "def": "more pleasant", "ex": "Today the weather is nicer.", "pl": "milszy, przyjemniejszy" },
+            "TRAIN": { "type": "noun", "def": "vehicles that go on rails", "ex": "The train is late again.", "pl": "pociąg" },
+            "NECTAR": { "type": "noun", "def": "thick sweet juice made from fruit", "ex": "I love peach nectar.", "pl": "nektar" }
+          },
+          "bonus": { "word": "RAIN", "line": "\"Rain or not, the tower goes up in spring,\" she told Earl, who did not offer her soup.", "type": "noun", "def": "water that falls from clouds", "ex": "We walked home in the rain.", "pl": "deszcz" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAN": { "def": "to be able to do something; a metal container for food", "pl": "móc; puszka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "CANE": { "def": "A stick that helps a person to walk.", "pl": "laska" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" }
+          }
+        },
+        {
+          "wheel": "STROSIE",
+          "text": "Earl told me many {STORIES}. One was about his {SISTER}, who moved to Chicago and now calls on Sundays. Then he said something important. \"Between the fence and the scarecrow there are fourteen rows of corn. I planted them.\" We counted them twice. There were eleven. \"Crows,\" said Boyd from the other side, where the corn looked very full. In Earl's shed, every can had a label, because he could not {RESIST} a new pen. A man who {SORTS} his screws by size can count to fourteen.",
+          "words": {
+            "STORIES": { "type": "noun", "def": "things that people tell about what happened", "ex": "Tell me stories about your trip.", "pl": "opowieści, historie" },
+            "SISTER": { "type": "noun", "def": "a girl or woman with the same parents as you", "ex": "My sister lives in Boston.", "pl": "siostra" },
+            "SORTS": { "type": "verb", "def": "puts things into groups", "ex": "She sorts the mail every morning.", "pl": "sortuje" },
+            "RESIST": { "type": "verb", "def": "to say no to something that you want", "ex": "I can't resist fresh cookies.", "pl": "oprzeć się, powstrzymać się" }
+          },
+          "bonus": { "word": "RIOT", "line": "\"If the county hears about this, there will be a riot,\" said Earl, who had never been in one.", "type": "noun", "def": "a crowd that makes trouble and noise", "ex": "The police stopped the riot.", "pl": "zamieszki" },
+          "extras": {
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
+            "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
+            "TIRE": { "def": "To become sleepy or without energy.", "pl": "męczyć się, zmęczyć" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "TOSS": { "def": "To throw something lightly.", "pl": "rzucić" },
+            "TRIO": { "def": "A group of three.", "pl": "trójka, trio" },
+            "RITES": { "def": "Special actions that people do at a certain time, often for old customs.", "pl": "obrzędy, rytuały" },
+            "STORE": { "def": "A room or place where things are kept.", "pl": "magazyn, schowek" },
+            "TRIES": { "def": "Makes an effort to do something.", "pl": "próbuje, stara się" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Friday evening. You drank coffee at the diner, where the waitress calls everybody Sweetie. Now you sit in Earl's kitchen, which smells of soup. There are three pots on the stove, all from Boyd. You do not ask why one man makes so much soup. Earl is asleep in his chair with his hat on. On the fridge there are photos, bills and a coupon for a free car wash. You decide to read every one of them, because you have nothing else to do.",
+      "cliffhanger": "Boyd knocks on the door with a fourth pot, and his hands are red.",
+      "plate": { "title": "The oak tree", "text": "A big old oak stands behind the fence. Earl's tractor is waiting near the barn. It looks innocent. A shovel leans against the fence, and it is shiny and new. The evening is slow and soft. Somewhere far away a train goes by, and then you can hear the corn again." },
+      "pages": [
+        {
+          "wheel": "SLUTREB",
+          "text": "Earl had no {BUTLERS} to bring him tea, so I made it myself. Then I read the bowling paper from the county. It listed every {RESULT} from Wednesday night. Under the names it said: score keeper, J. Alvarado, from eight to midnight. The bowling {RULES} say that the keeper may not leave the chair. Jesse's bandage was also very big, and he could not carry fence posts. \"I ate two {TUBES} of potato chips there,\" he told me. \"It was a great night.\"",
+          "words": {
+            "BUTLERS": { "type": "noun", "def": "men who work as the main servants in a house", "ex": "Rich people in old movies have butlers.", "pl": "kamerdynerzy" },
+            "RESULT": { "type": "noun", "def": "the final score or end of something", "ex": "What was the result of the game?", "pl": "wynik" },
+            "RULES": { "type": "noun", "def": "what you may and may not do", "ex": "Read the rules first.", "pl": "zasady" },
+            "TUBES": { "type": "noun", "def": "long round containers", "ex": "She bought two tubes of cream.", "pl": "tubki, tuby" }
+          },
+          "bonus": { "word": "STUB", "line": "Jesse kept a ticket stub from the bowling alley, because it had a coupon on the back.", "type": "noun", "def": "the small part of a ticket that you keep", "ex": "Keep your ticket stub.", "pl": "odcinek biletu" },
+          "extras": {
+            "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
+            "BUS": { "def": "a large vehicle that carries many passengers on roads", "pl": "autobus" },
+            "BUT": { "def": "used to show a difference or contrast", "pl": "ale, lecz" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "RUB": { "def": "to move your hand over something with pressure", "pl": "trzeć, pocierać" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TUB": { "def": "a round container; a bath", "pl": "wanienka, pojemnik" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "BELT": { "def": "a strip of cloth or leather worn around the waist", "pl": "pas" },
+            "BEST": { "def": "Better than all the others.", "pl": "najlepszy" },
+            "BLUE": { "def": "the color of the sky or the sea", "pl": "niebieski" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "LURE": { "def": "To make someone come by offering something nice.", "pl": "zwabić" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RUST": { "def": "A reddish-brown coating that forms on old iron when it gets wet.", "pl": "rdza" },
+            "SURE": { "def": "certain; confident", "pl": "pewny" },
+            "TRUE": { "def": "correct, and not false", "pl": "prawdziwe, prawda" },
+            "USER": { "def": "a person who uses something", "pl": "użytkownik" },
+            "BURST": { "def": "To start doing something suddenly, like crying.", "pl": "wybuchnąć" },
+            "RUSTLE": { "def": "A soft sound of paper or leaves moving.", "pl": "szelest" }
+          }
+        },
+        {
+          "wheel": "RNMGTEA",
+          "text": "A fridge {MAGNET} held an old photo. It showed Earl, young, between the fence and a big oak tree. The oak stood on Earl's side, with fourteen rows of corn. \"That oak gives Boyd a lot of shade now,\" said Earl, waking up. In the picture Earl wore one {GARMENT} that I will never forget, a bright orange shirt. \"We planted on a {GREAT} day,\" he said. \"The county gave me a {GRANT}, some money, to plant the trees.\" Then he closed his eyes again.",
+          "words": {
+            "MAGNET": { "type": "noun", "def": "a piece of metal that sticks to iron", "ex": "The magnet holds my list on the fridge.", "pl": "magnes" },
+            "GARMENT": { "type": "noun", "def": "a piece of clothing", "ex": "Hang each garment on a hook.", "pl": "część garderoby" },
+            "GREAT": { "type": "adjective", "def": "very good", "ex": "We had a great time.", "pl": "świetny, wspaniały" },
+            "GRANT": { "type": "noun", "def": "money from the government for a special job", "ex": "The school got a grant for books.", "pl": "dotacja" }
+          },
+          "bonus": { "word": "MEANT", "line": "Earl said that he meant to show me that photo on Monday, but then he forgot who I was.", "type": "verb", "def": "wanted or planned to do something", "ex": "I meant to call you.", "pl": "zamierzał, chciał" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "GEM": { "def": "a beautiful stone, used in rings", "pl": "klejnot, kamień szlachetny" },
+            "MAN": { "def": "An adult male person.", "pl": "mężczyzna" },
+            "MAT": { "def": "A small piece of material on the floor.", "pl": "mata, wycieraczka" },
+            "MEN": { "def": "More than one man.", "pl": "mężczyźni" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "GAME": { "def": "an activity played for fun, with rules", "pl": "gra" },
+            "GATE": { "def": "a door in a fence or wall that you open to go through", "pl": "furtka, brama" }
+          }
+        },
+        {
+          "wheel": "DPTSOEP",
+          "text": "Boyd {STOPPED} by with soup at seven. His hands had big fresh blisters. \"From stirring,\" he said, and {TOPPED} my bowl with more cheese. I looked at the spoon. It was made of wood and it was very small. He said that he had just picked up a new shovel at the train {DEPOT}. Then he {POSED} for a photo next to Earl, smiling like a good neighbor. I took it. His hands were in it too.",
+          "words": {
+            "STOPPED": { "type": "verb", "def": "came for a short visit, with by", "ex": "She stopped by after work.", "pl": "wpadł z wizytą" },
+            "TOPPED": { "type": "verb", "def": "put something on the top of food", "ex": "He topped the pizza with mushrooms.", "pl": "posypał, przybrał" },
+            "DEPOT": { "type": "noun", "def": "a place where goods or trains are kept", "ex": "The boxes wait at the depot.", "pl": "magazyn, zajezdnia" },
+            "POSED": { "type": "verb", "def": "stood still for a photo", "ex": "The dog posed for the camera.", "pl": "pozował" }
+          },
+          "bonus": { "word": "STEP", "line": "\"Watch the step,\" said Boyd, and he nearly fell on it himself.", "type": "noun", "def": "one part of stairs", "ex": "Be careful on the step.", "pl": "stopień" },
+          "extras": {
+            "POET": { "def": "a person who writes poems", "pl": "poeta" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "POP": { "def": "to make a short, sharp sound", "pl": "strzelić, trzasnąć" },
+            "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "PEST": { "def": "An animal or insect that causes trouble.", "pl": "szkodnik" },
+            "POST": { "def": "A strong piece of wood or metal set upright in the ground.", "pl": "słup, słupek" },
+            "SPOT": { "def": "a small mark; to see", "pl": "plama, plamka; dostrzec" },
+            "DOES": { "def": "The form of 'do' used with he, she and it.", "pl": "robi" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Saturday morning, early and cold. You stand on the porch with your coffee and your big boots. Earl is out in the field, counting. The number is still thirty-seven. You called the vet and the hospital and the bowling alley, and now your phone is almost dead. Somewhere in this story is a man or a woman who is good at digging and bad at lying. Neil's truck is still by the road. A police officer asks you to look inside it one more time. You put down your cup and go.",
+      "cliffhanger": "Everybody is in the kitchen now, and there is one pot of soup that nobody wants.",
+      "plate": { "title": "Early morning", "text": "The moon is still up, big and pale. A crow has come to sit on the scarecrow's arm, and two more are flying home. By the fence stands one last pot of soup, still warm. Nobody wants it. The scarecrow smiles at the field, and he does not move at all." },
+      "pages": [
+        {
+          "wheel": "WHLASLO",
+          "text": "I called the vet in town about Boyd's dog, Biscuit. The vet said that Biscuit stayed at her clinic on Wednesday, the whole night, with a sore paw, and he was still there. She said she {ALLOWS} no visitors after six, and nobody came. I walked down the long white {HALLS} to see the dog. He wore a little {SHAWL} on his back. His water bowl was wide and {SHALLOW}. He did not look as if he had spent the evening watching a ball game with anybody.",
+          "words": {
+            "ALLOWS": { "type": "verb", "def": "lets someone do something", "ex": "My boss allows us to go home early.", "pl": "pozwala" },
+            "HALLS": { "type": "noun", "def": "long passages in a building", "ex": "The halls of the school were empty.", "pl": "korytarze" },
+            "SHAWL": { "type": "noun", "def": "a piece of cloth worn around the shoulders", "ex": "Grandma put on her shawl.", "pl": "szal" },
+            "SHALLOW": { "type": "adjective", "def": "not deep", "ex": "The river is shallow here.", "pl": "płytki" }
+          },
+          "bonus": { "word": "WASH", "line": "The vet asked if I came to wash the dog, because of my boots.", "type": "verb", "def": "to clean with water", "ex": "I wash my car on Sunday.", "pl": "myć" },
+          "extras": {
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "HOW": { "def": "in what way or to what degree", "pl": "jak" },
+            "LAW": { "def": "a rule made by a government that everyone must follow", "pl": "prawo" },
+            "LOW": { "def": "not high; near the ground", "pl": "niski" },
+            "OWL": { "def": "a night bird with large eyes that hoots", "pl": "sowa" },
+            "SAW": { "def": "Past tense of see; or a tool for cutting wood.", "pl": "zobaczył; piła" },
+            "WAS": { "def": "The past form of 'be' used with I, he, she and it.", "pl": "był, była" },
+            "WHO": { "def": "which person or people", "pl": "kto" },
+            "ALSO": { "def": "As well; too.", "pl": "także, też" },
+            "SHOW": { "def": "to let something be seen; a performance", "pl": "pokazać, pokaz" },
+            "SLOW": { "def": "not fast", "pl": "wolny, powolny" },
+            "WALL": { "def": "a tall upright structure of stone or brick around a garden", "pl": "mur" },
+            "SHALL": { "def": "will; used in formal or old-fashioned speech", "pl": "będzie, będę (formalnie)" },
+            "LASH": { "def": "an eyelash; also a hit with a whip", "pl": "rzęsa; uderzenie biczem" }
+          }
+        },
+        {
+          "wheel": "ERILCGA",
+          "text": "Back at the farm, Earl said {GRACE} before breakfast. Boyd's soup smelled of so much {GARLIC} that even the cow stepped back. Earl called himself an old {RELIC}. \"Nobody listens to me,\" he said. I listened. I asked about the fence. \"That fence never goes anywhere,\" said Boyd quickly. \"It's slower than a {GLACIER}, a river of ice.\" Then I looked at Boyd's small spoon again, and he looked at his hands.",
+          "words": {
+            "GRACE": { "type": "noun", "def": "a short thank-you to God before a meal", "ex": "Dad says grace at dinner.", "pl": "modlitwa przed posiłkiem" },
+            "GARLIC": { "type": "noun", "def": "a plant with a strong taste, used in cooking", "ex": "I put garlic in the sauce.", "pl": "czosnek" },
+            "RELIC": { "type": "noun", "def": "a very old thing from the past", "ex": "That radio is a relic.", "pl": "relikt, zabytek" },
+            "GLACIER": { "type": "noun", "def": "a huge, slow river of ice", "ex": "The glacier moves very slowly.", "pl": "lodowiec" }
+          },
+          "bonus": { "word": "LARGE", "line": "He poured himself a large bowl and did not eat one spoon of it.", "type": "adjective", "def": "big", "ex": "I live in a large house.", "pl": "duży" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
+            "GALE": { "def": "a very strong wind", "pl": "wichura, silny wiatr" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "GIRL": { "def": "a young female child", "pl": "dziewczynka" },
+            "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
+            "RACE": { "def": "To run or move fast to see who is first.", "pl": "ścigać się" },
+            "RAGE": { "def": "a sudden, very strong anger", "pl": "wściekłość, furia" },
+            "RAIL": { "def": "A bar beside steps or along an edge that you hold on to.", "pl": "poręcz, balustrada" }
+          }
+        },
+        {
+          "wheel": "TARMEIG",
+          "text": "In Neil's truck, under the seat, I found his notebook. The last page had a little dirt and {GRIME} on it. It said, \"Fence wrong. Tell Earl.\" I had a clear {IMAGE} of Wednesday night in my head. Neil was measuring, and somebody saw him write. Some birds {MIGRATE} to the south in October. Until this week, I thought that fences did not. There was {MERIT} in Earl's story after all. I asked everyone to sit down in the kitchen.",
+          "words": {
+            "GRIME": { "type": "noun", "def": "thick dirt that is hard to clean", "ex": "The window was covered in grime.", "pl": "brud" },
+            "IMAGE": { "type": "noun", "def": "a picture, also one in your mind", "ex": "I have a clear image of the house.", "pl": "obraz" },
+            "MIGRATE": { "type": "verb", "def": "to move to another place for a season", "ex": "Many birds migrate in the fall.", "pl": "migrować, odlatywać" },
+            "MERIT": { "type": "noun", "def": "a good quality that makes something worth attention", "ex": "Your idea has some merit.", "pl": "zaleta, słuszność" }
+          },
+          "bonus": { "word": "MATE", "line": "Even the crow had gone home to its mate, but the suspects could not leave.", "type": "noun", "def": "the partner of a bird or animal", "ex": "The swan stayed with its mate.", "pl": "partner (zwierzęcia)" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "GEM": { "def": "a beautiful stone, used in rings", "pl": "klejnot, kamień szlachetny" },
+            "MAT": { "def": "A small piece of material on the floor.", "pl": "mata, wycieraczka" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "GAME": { "def": "an activity played for fun, with rules", "pl": "gra" },
+            "GATE": { "def": "a door in a fence or wall that you open to go through", "pl": "furtka, brama" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "ITEM": { "def": "one thing from a set or a list", "pl": "przedmiot, rzecz" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "scarecrow": { "type": "noun", "def": "a figure like a person that stands in a field to keep birds away", "pl": "strach na wróble" },
+    "surveyor": { "type": "noun", "def": "a person whose job is to measure land", "pl": "geodeta" },
+    "corn": { "type": "noun", "def": "a tall plant with yellow seeds that people eat", "pl": "kukurydza" },
+    "blister": { "type": "noun", "def": "a small painful bubble on the skin", "pl": "pęcherz, odcisk" },
+    "clinic": { "type": "noun", "def": "a place where a doctor or a vet helps the sick", "pl": "przychodnia, lecznica" },
+    "coupon": { "type": "noun", "def": "a small paper that gives you a lower price", "pl": "kupon" },
+    "diner": { "type": "noun", "def": "a simple, cheap American restaurant", "pl": "bar, jadłodajnia" },
+    "apology": { "type": "noun", "def": "words that say you are sorry", "pl": "przeprosiny" },
+    "alley": { "type": "noun", "def": "a bowling alley is a place where people play bowling", "pl": "kręgielnia (bowling alley)" }
+  }
+}

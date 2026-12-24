@@ -1,0 +1,538 @@
+{
+  "id": "motel",
+  "title": "The Man in Room Nine",
+  "suspects": [
+    { "id": "wayne", "name": "Wayne Purcell", "line": "A quiet man in room nine. He sells vacuum cleaners and paid in cash." },
+    { "id": "sylvia", "name": "Sylvia Hammond", "line": "A friendly travel writer in room six. She lends everybody her pen." },
+    { "id": "arturo", "name": "Arturo Medina", "line": "He lost $18,000 to Lenny at cards in Reno. He is in room two." },
+    { "id": "kim", "name": "Kim Ostrander", "line": "The motel owner. She has unpaid bills and a key to every room." }
+  ],
+  "solution": {
+    "suspect": "sylvia",
+    "text": "Sylvia did it: she is no travel writer, but a woman who follows big winners out of Reno, where her pen came from. After two she went next door, hit Lenny with the lamp, and hid his money inside her guidebook, which is hollow.\n\nDale really did see a nine. Door six had lost its top screw, so when it slammed, the 6 swung around and hung as a 9. That is why the pizza for room nine came to her door, too. The real room nine is around the corner, where nobody in a truck can see it.\n\nWayne was on the radio, Arturo was in a police cell, and Kim was losing at checkers with me. Sylvia thought of everything, except how to use a nail file on a screw."
+  },
+  "nights": [
+    {
+      "intro": "You are on vacation, and your car is broken. You are a detective, but this week you promised not to be one. The Starlight Motel stands on an empty desert road near Tonopah, Nevada. Its sign says ARLIGHT MOT. It has ten rooms, a pool with no water and a very loud ice machine. You have room four, next to the ice machine. At seven in the morning Kim, the owner, knocks on your door. The man in room seven is dead. You ask for coffee first. You are on vacation.",
+      "pages": [
+        {
+          "wheel": "MSSETA",
+          "text": "Lenny Vargas, a card player, had won $60,000 in Reno, and now he lay dead in room seven. Somebody had hit him with the lamp. His jacket was ripped open along the {SEAMS}, where it had been sewn, and the money was gone. \"Careful,\" said Kim, and gave me a cup of coffee. \"It still {STEAMS}.\" On the table a glass held two rose {STEMS} with no flowers. \"He was a good guest,\" said Kim. \"He paid. In this business that is a great {ASSET}.\"",
+          "words": {
+            "SEAMS": { "type": "noun", "def": "lines where cloth is sewn together", "ex": "My old pants split at the seams.", "pl": "szwy" },
+            "STEAMS": { "type": "verb", "def": "gives off a hot cloud of water", "ex": "The soup steams in the bowl.", "pl": "paruje" },
+            "STEMS": { "type": "noun", "def": "the long thin parts that hold flowers", "ex": "Cut the stems before you put them in water.", "pl": "łodygi" },
+            "ASSET": { "type": "noun", "def": "something useful and valuable", "ex": "A good memory is a great asset.", "pl": "atut, zaleta" }
+          },
+          "bonus": { "word": "MEATS", "line": "In Lenny's little fridge there were only cold meats and a bottle of whiskey.", "type": "noun", "def": "kinds of food from animals", "ex": "The store sells cold meats.", "pl": "wędliny, mięsa" },
+          "extras": {
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "MAT": { "def": "A small piece of material on the floor.", "pl": "mata, wycieraczka" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "MASS": { "def": "a large amount of something", "pl": "masa" },
+            "MAST": { "def": "A tall pole that holds the sails on a boat.", "pl": "maszt" },
+            "MATE": { "def": "a friend; a close companion", "pl": "przyjaciel, kumpel" },
+            "MESS": { "def": "a dirty or untidy state", "pl": "bałagan" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" },
+            "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" },
+            "TAME": { "def": "not wild; used to being around people", "pl": "oswojony, udomowiony" },
+            "TEAM": { "def": "A group of people who play or work together.", "pl": "drużyna, zespół" },
+            "ATE": { "def": "Past tense of eat.", "pl": "jadł, zjadł" }
+          }
+        },
+        {
+          "wheel": "NVSTEE",
+          "text": "I asked Kim to tell me the {EVENTS} of the night, one after another. She was so {TENSE} that she broke her pencil. \"I gave Lenny number {SEVEN} for the view,\" she said. Rooms one to eight look at the parking lot. Nine and ten are around the corner, by the empty pool, so they have no view at all. Nobody had heard anything, because the air {VENTS} in the walls rattle all night. So Lenny got a fine view of cars and one big truck.",
+          "words": {
+            "EVENTS": { "type": "noun", "def": "things that happen", "ex": "She told me about the events of the day.", "pl": "wydarzenia" },
+            "TENSE": { "type": "adjective", "def": "nervous and not relaxed", "ex": "He felt tense before the test.", "pl": "spięty, zdenerwowany" },
+            "SEVEN": { "type": "number", "def": "the number after six", "ex": "The week has seven days.", "pl": "siedem" },
+            "VENTS": { "type": "noun", "def": "openings that let air in or out", "ex": "Cold air came from the vents.", "pl": "otwory wentylacyjne, kratki" }
+          },
+          "bonus": { "word": "VEST", "line": "I walked outside in my socks and my vest, and I stepped on a small rusty screw.", "type": "noun", "def": "a short top with no sleeves", "ex": "He wore a vest over his shirt.", "pl": "kamizelka" },
+          "extras": {
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "EVEN": { "def": "Used to show something is surprising.", "pl": "nawet" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
+            "SENT": { "def": "past of send: made something go to a person", "pl": "wysłał, wysłała" },
+            "TEEN": { "def": "a young person between 13 and 19", "pl": "nastolatek" }
+          }
+        },
+        {
+          "wheel": "DASELT",
+          "text": "Arturo Medina, from room two, was eating {SALTED} peanuts for breakfast. He had played cards with Lenny in Reno. \"He {DEALT} the cards, and I lost eighteen thousand dollars,\" he said. Sylvia Hammond, from room six, gave me a smile and her pen. She writes about travel. She also gave me a bag of {DATES}, the sweet fruit of a palm tree. I had no {LEADS}, not one clue, so I took six. Wayne Purcell, from room nine, did not come out.",
+          "words": {
+            "SALTED": { "type": "adjective", "def": "with salt on it", "ex": "I like salted butter.", "pl": "solony" },
+            "DEALT": { "type": "verb", "def": "gave cards to the players", "ex": "She dealt the cards quickly.", "pl": "rozdał (karty)" },
+            "DATES": { "type": "noun", "def": "sweet brown fruit from a palm tree", "ex": "We ate dates after dinner.", "pl": "daktyle" },
+            "LEADS": { "type": "noun", "def": "clues that may help solve a crime", "ex": "The police have no leads yet.", "pl": "tropy, poszlaki" }
+          },
+          "bonus": { "word": "TALE", "line": "Big Dale, a truck driver who slept in the parking lot, said he had a tale for me.", "type": "noun", "def": "a story", "ex": "Grandma told us a tale.", "pl": "opowieść" },
+          "extras": {
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "LAST": { "def": "The one just before this one in time.", "pl": "ostatni, zeszły" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "SEAT": { "def": "Something you sit on.", "pl": "siedzenie, miejsce" },
+            "SLED": { "def": "A small vehicle for sliding on snow.", "pl": "sanki" },
+            "DELTA": { "def": "the flat land at the mouth of a river, where it splits into many small streams", "pl": "delta (ujście rzeki)" },
+            "LEAST": { "def": "Not less than; at the very minimum.", "pl": "co najmniej, przynajmniej" }
+          }
+        }
+      ],
+      "cliffhanger": "\"I saw who did it,\" said Dale, with his mouth full. \"I saw the room number, too.\"",
+      "plate": { "title": "The Starlight Motel", "text": "The motel stands alone next to a desert road. It is long and low, with a flat roof and a row of doors that all look the same. Behind it there are only hills and more hills. In the daytime it is hot. At night it is so quiet that you can hear the paint falling off." }
+    },
+    {
+      "intro": "The sheriff is two hours away, so the case is yours. You did not want it. Kim put you in charge because you have a badge and nothing to do. Your car is still broken. The tow truck man says Thursday, and he does not say which one. Dale is sitting at the only table with three plates. He saw something at ten after two, and he is very sure about it. In your experience, very sure people are a lot of work. You get your notebook and a cold drink. It is going to be a long, warm day.",
+      "pages": [
+        {
+          "wheel": "ESADHRC",
+          "text": "\"At 2:10 a person in a hat came out of Lenny's door,\" said Dale. \"They went into a room, the door went bang, and there was a big nine under the light.\" He swore it on his truck, and that truck is {SACRED} to him. We {SHARED} a bag of chips, half each. Then the wind took my hat, and I {CHASED} it across the parking lot. When I came back, Wayne sat at his window. He was playing solitaire with a deck of old {CARDS}. He had a long black bag, and he would not open it.",
+          "words": {
+            "SACRED": { "type": "adjective", "def": "holy, very special and respected", "ex": "The mountain is sacred to them.", "pl": "święty" },
+            "SHARED": { "type": "verb", "def": "used or had something together", "ex": "We shared a large pizza.", "pl": "dzielił się, podzielił" },
+            "CHASED": { "type": "verb", "def": "ran after something to catch it", "ex": "The dog chased the ball.", "pl": "gonił, ścigał" },
+            "CARDS": { "type": "noun", "def": "small stiff papers used in games", "ex": "We played cards all evening.", "pl": "karty" }
+          },
+          "bonus": { "word": "SCAR", "line": "Wayne had a scar on his chin, and he said that a vacuum cleaner did it.", "type": "noun", "def": "a mark left on skin after a cut", "ex": "He has a scar on his arm.", "pl": "blizna" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" },
+            "CARE": { "def": "to feel concern about someone; looking after someone", "pl": "troska, troszczyć się" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "CASH": { "def": "Money in notes and coins.", "pl": "gotówka" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DASH": { "def": "a short fast run; a short line (-)", "pl": "pęd, myślnik" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" }
+          }
+        },
+        {
+          "wheel": "TDBREAH",
+          "text": "I knew where Kim was at two. She was at the front desk with me, losing at checkers, from 1:30 to 3:00. I could not sleep, and she could not win. This morning she looked at her unpaid bills with deep {HATRED}. Sylvia had just {BATHED}, and her hair was still wet. \"I took a sleeping pill at midnight,\" she said, without stopping to take a {BREATH}. Then she offered me some {BREAD} and cold pizza. \"Best pizza I never ordered. A boy brought it to my door at eight. He was very sure.\"",
+          "words": {
+            "HATRED": { "type": "noun", "def": "a very strong feeling of not liking", "ex": "He looked at the alarm clock with hatred.", "pl": "nienawiść" },
+            "BATHED": { "type": "verb", "def": "washed in a bath", "ex": "The baby was bathed and put to bed.", "pl": "wykąpała się" },
+            "BREATH": { "type": "noun", "def": "air that you take in and let out", "ex": "Take a deep breath.", "pl": "oddech, dech" },
+            "BREAD": { "type": "noun", "def": "food made from flour and baked", "ex": "I bought fresh bread.", "pl": "chleb" }
+          },
+          "bonus": { "word": "HEAD", "line": "Her sun hat was so big that it gave shade to her head and half of mine.", "type": "noun", "def": "the top part of your body", "ex": "She put a hat on her head.", "pl": "głowa" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "BAD": { "def": "not good; of low quality", "pl": "zły, niedobry" },
+            "BAR": { "def": "a long piece of wood or metal; a place to buy drinks", "pl": "drąg, bar" },
+            "BAT": { "def": "a club for hitting a ball; a flying animal like a mouse", "pl": "kij; nietoperz" },
+            "BED": { "def": "A piece of furniture you sleep on.", "pl": "łóżko" },
+            "BET": { "def": "to risk money on the result of something", "pl": "zakład, założyć się" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "BARE": { "def": "Empty, with nothing covering it.", "pl": "goły, nagi" },
+            "BEAD": { "def": "a small round piece of glass, wood or plastic with a hole in it", "pl": "koralik" },
+            "BEAR": { "def": "A large, furry animal; also a soft toy shaped like one.", "pl": "niedźwiedź, miś" },
+            "BEAT": { "def": "one hit or sound in a series that repeats, like a heartbeat", "pl": "takt, uderzenie" }
+          }
+        },
+        {
+          "wheel": "SSTERIP",
+          "text": "Lenny had been on the phone with his {SISTER} in Ohio until two o'clock. At 2:30 the newspaper man saw his door standing open. So it happened in between. Then I talked to Wayne through his window. \"Did you hear anything?\" \"No,\" he said. \"But I ordered a pizza with {STRIPS} of bacon to room nine, and it never came.\" He put his hand on his heart and looked as honest as a {PRIEST}. Then he walked a few {STEPS} back and pulled the curtain.",
+          "words": {
+            "SISTER": { "type": "noun", "def": "a girl with the same parents as you", "ex": "My sister lives in Boston.", "pl": "siostra" },
+            "STRIPS": { "type": "noun", "def": "long thin pieces", "ex": "Cut the paper into strips.", "pl": "paski" },
+            "PRIEST": { "type": "noun", "def": "a person who leads a church service", "ex": "The priest rang the church bell.", "pl": "ksiądz, kapłan" },
+            "STEPS": { "type": "noun", "def": "the movements of your feet when you walk", "ex": "The door is only a few steps away.", "pl": "kroki" }
+          },
+          "bonus": { "word": "TIPS", "line": "The pizza boy later told Kim that room nine gives very good tips.", "type": "noun", "def": "extra money you give for good service", "ex": "The waiter got big tips.", "pl": "napiwki" },
+          "extras": {
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIT": { "def": "a deep hole in the ground", "pl": "dół, jama" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "PEST": { "def": "An animal or insect that causes trouble.", "pl": "szkodnik" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
+            "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
+            "TIRE": { "def": "To become sleepy or without energy.", "pl": "męczyć się, zmęczyć" },
+            "TRIP": { "def": "a journey to a place and back", "pl": "podróż, wycieczka" },
+            "PRESS": { "def": "to push something hard", "pl": "ściskać, naciskać" }
+          }
+        }
+      ],
+      "cliffhanger": "Wayne slides the chain on his door. Then, under his bed, the long black bag begins to hum.",
+      "plate": { "title": "The big truck", "text": "Now you can see the sign with the star. Half of its letters do not work. Dale's big truck is parked in front of the doors, and he is asleep in it with his boots on. Between two of the rooms stands the ice machine. It is the only one here who works at night." }
+    },
+    {
+      "intro": "It is your second day at the Starlight Motel. It is a hundred degrees, and your car has not moved. You slept with a bag of ice on your chest. You have a dead card player, a missing $60,000 and a truck driver with very good eyes. Dale says that he saw a nine. Room nine has a man with a long black bag. That sounds simple. Simple things make you nervous, because you have worked for the police for a long time. You also have a sunburn on one arm. You put on a long sleeve and go to look around.",
+      "pages": [
+        {
+          "wheel": "REOSHRT",
+          "text": "Arturo could not have done it. The police caught him at 11:50, driving at 112 miles an hour, and kept him in a cell until six. An officer showed me the jail {ROSTER}, a list of who slept there, and his name was on it. Arturo is a big man in a small jacket, with sleeves much {SHORTER} than his arms. He had lost one boot and could not find the {OTHER} one. \"In Reno a woman in a hat sat behind Lenny all night,\" he said. \"She never played.\" Then he wished for a sandy {SHORE}, but the sea is far away.",
+          "words": {
+            "ROSTER": { "type": "noun", "def": "a list of names of people", "ex": "Her name is on the work roster.", "pl": "lista, grafik" },
+            "SHORTER": { "type": "adjective", "def": "less long or less tall", "ex": "This road is shorter than that one.", "pl": "krótszy" },
+            "OTHER": { "type": "adjective", "def": "the second one of two", "ex": "I found one sock, but not the other one.", "pl": "drugi, inny" },
+            "SHORE": { "type": "noun", "def": "the land next to the sea or a lake", "ex": "We walked along the shore.", "pl": "brzeg" }
+          },
+          "bonus": { "word": "HOSE", "line": "Kim was filling a bucket with a hose, because nothing else was going into the pool.", "type": "noun", "def": "a long soft tube for water", "ex": "Water the grass with the hose.", "pl": "wąż (ogrodowy)" },
+          "extras": {
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "HOT": { "def": "Having a high temperature.", "pl": "gorący" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "HERO": { "def": "a person who is admired for great courage or great skill", "pl": "bohater" },
+            "HOST": { "def": "A person who has guests at their home.", "pl": "gospodarz" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SHOE": { "def": "A covering you wear on your foot, usually with a hard sole.", "pl": "but, pantofel" },
+            "SHOT": { "def": "A try at something, or one photograph.", "pl": "próba; ujęcie" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "HORSE": { "def": "a large animal with four legs that people ride", "pl": "koń" },
+            "STORE": { "def": "A room or place where things are kept.", "pl": "magazyn, schowek" },
+            "THOSE": { "def": "Plural of that: the people or things over there.", "pl": "tamte, ci" },
+            "ERR": { "def": "to make a mistake", "pl": "mylić się, popełniać błąd" }
+          }
+        },
+        {
+          "wheel": "POPESRT",
+          "text": "In the office a {POSTER} of the ocean was taped to the wall. Kim keeps a book by old {POETS}, full of poems about rain. Under it I found the maid's list of forty things to fix. Number one was the pool {STOPPER}, the plug that keeps the water in. Number twelve said, \"Fix the number, door 6.\" Number forty said, \"Everything.\" The maid quit in May. Somebody had tied the pool gate shut with two thick {ROPES}, so nobody could fall into the empty hole.",
+          "words": {
+            "POSTER": { "type": "noun", "def": "a large picture or sign on a wall", "ex": "There is a movie poster in his room.", "pl": "plakat" },
+            "POETS": { "type": "noun", "def": "people who write poems", "ex": "Many poets write about love.", "pl": "poeci" },
+            "STOPPER": { "type": "noun", "def": "a plug that keeps water or drink inside", "ex": "Pull the stopper out of the bath.", "pl": "korek, zatyczka" },
+            "ROPES": { "type": "noun", "def": "very thick strong strings", "ex": "They tied the boat with ropes.", "pl": "liny, sznury" }
+          },
+          "bonus": { "word": "PEST", "line": "Dale followed me everywhere, like a pest, and kept saying that he saw a nine.", "type": "noun", "def": "a very annoying person or animal", "ex": "My little brother can be a pest.", "pl": "natręt, utrapienie" },
+          "extras": {
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "POP": { "def": "to make a short, sharp sound", "pl": "strzelić, trzasnąć" },
+            "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "TOP": { "def": "the highest part of something", "pl": "szczyt, wierzch" },
+            "PORT": { "def": "a town by the sea where ships load and unload", "pl": "port" },
+            "POSE": { "def": "To stand or sit in a certain way so that someone can take your photo.", "pl": "pozować" },
+            "POST": { "def": "A strong piece of wood or metal set upright in the ground.", "pl": "słup, słupek" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SORE": { "def": "Painful.", "pl": "obolały, bolesny" },
+            "SORT": { "def": "A kind or type of thing.", "pl": "rodzaj, gatunek" },
+            "SPOT": { "def": "a small mark; to see", "pl": "plama, plamka; dostrzec" },
+            "STEP": { "def": "one flat part of stairs or a path that you put your foot on", "pl": "stopień" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" },
+            "PORES": { "def": "Very small holes in skin or in paper.", "pl": "pory" },
+            "PROPS": { "def": "pieces of wood that hold something up or open", "pl": "podpórki, podpory" },
+            "PROSE": { "def": "ordinary written language, not poetry", "pl": "proza" }
+          }
+        },
+        {
+          "wheel": "SGTENAI",
+          "text": "At night I walked along the doors to clear my head. Five, nine, seven. I stopped. Either the heat was {TEASING} me, or I was too tired to count. I had been {EATING} nothing but ice all day. I went around the corner and climbed over the metal {GATES} to the pool. There sat Wayne on the diving board, in red {SATIN} pajamas, as shiny as a new car. He was talking on his phone in a very low voice. When he saw me, he said goodbye fast and ran inside.",
+          "words": {
+            "TEASING": { "type": "verb", "def": "playing a joke on someone to annoy them", "ex": "Stop teasing your brother.", "pl": "droczyć się, nabierać" },
+            "EATING": { "type": "verb", "def": "putting food in your mouth and swallowing it", "ex": "He is eating an apple.", "pl": "jedzenie, jedząc" },
+            "GATES": { "type": "noun", "def": "doors in a fence or wall", "ex": "The park gates close at night.", "pl": "bramy, furtki" },
+            "SATIN": { "type": "noun", "def": "a smooth shiny cloth", "ex": "She wore a satin dress.", "pl": "satyna" }
+          },
+          "bonus": { "word": "SENT", "line": "My boss sent me a message that said, \"Are you having a relaxing time?\"", "type": "verb", "def": "made something go to another person", "ex": "I sent him a message.", "pl": "wysłał" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "GAIN": { "def": "To get more of something.", "pl": "zyskać" },
+            "NEAT": { "def": "tidy and carefully done", "pl": "schludny, staranny" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
+            "SAGE": { "def": "a gray-green herb used to flavor food or make tea", "pl": "szałwia" },
+            "SANG": { "def": "Past tense of sing.", "pl": "śpiewał" }
+          }
+        }
+      ],
+      "cliffhanger": "Kim shows you the guest book. Next to room nine, in neat blue letters, it says \"George Washington.\"",
+      "plate": { "title": "Night in the desert", "text": "The stars are out, and there are more of them than you remember from the city. A cactus stands by the road with one arm up, as if it has a question. On the small table there is one last piece of pizza. Nobody wants it, and nobody wants to throw it away." }
+    },
+    {
+      "intro": "It is your third day. Your car now has a new problem, which the tow truck man calls \"lizards.\" You did not sleep well. Last night you counted sheep, and then you counted doors, and the doors came out wrong. Somewhere in this motel there is $60,000 in cash. That is more than you make in a year, and it is probably lying in somebody's sock. You decide to be polite to everybody today and look at their socks. First you need coffee. Kim says it is the last of the good kind. It was never good.",
+      "pages": [
+        {
+          "wheel": "ASTEEWR",
+          "text": "Wayne finally talked. His name really is Wayne, but he signed in as George Washington because his mother-in-law is suing him. While he was showing her a vacuum cleaner, it sucked up her husband's ashes. \"At 1:55 I called a night radio show,\" he said. \"I talked on the air until 2:35.\" I called the station. It was true. The host said it was a terrible {WASTE} of time. Wayne sat in a wool {SWEATER}, in all that heat, drinking {SWEET} tea with three spoons of sugar. He {WATERS} a plastic plant every morning.",
+          "words": {
+            "WASTE": { "type": "noun", "def": "a bad use of time, money or things", "ex": "That movie was a waste of time.", "pl": "strata, marnowanie" },
+            "SWEATER": { "type": "noun", "def": "a warm top with long sleeves", "ex": "Put on a sweater, it is cold.", "pl": "sweter" },
+            "SWEET": { "type": "adjective", "def": "tasting like sugar", "ex": "The cake is very sweet.", "pl": "słodki" },
+            "WATERS": { "type": "verb", "def": "gives water to a plant", "ex": "She waters her flowers every day.", "pl": "podlewa" }
+          },
+          "bonus": { "word": "WARS", "line": "The radio host had lived through two wars, but never through a night like that.", "type": "noun", "def": "big fights between countries", "ex": "The book is about two wars.", "pl": "wojny" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RAW": { "def": "Not cooked.", "pl": "surowy" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SAW": { "def": "Past tense of see; or a tool for cutting wood.", "pl": "zobaczył; piła" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "WAS": { "def": "The past form of 'be' used with I, he, she and it.", "pl": "był, była" },
+            "WET": { "def": "Covered with water.", "pl": "mokry" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "RATE": { "def": "How fast or how often something happens; a price.", "pl": "tempo; stawka" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" }
+          }
+        },
+        {
+          "wheel": "TODSIRE",
+          "text": "I called the travel magazine that Sylvia writes for. Two {EDITORS}, the people who check every story, had never heard of her. They {SORTED} through all their files, from A to Z. I walked to room six with a long, fast {STRIDE}. Sylvia stood on a chair, putting a new screw in her door number with a nail file. \"I like to help,\" she said. Her bags were already packed and {STORED} behind the door. She lent me her pen. It said \"Silver Lady Casino, Reno.\" She told me that she had come from Utah.",
+          "words": {
+            "EDITORS": { "type": "noun", "def": "people who check and fix writing before it is printed", "ex": "The editors changed the title.", "pl": "redaktorzy" },
+            "SORTED": { "type": "verb", "def": "looked through things and put them in order", "ex": "He sorted the letters by name.", "pl": "przejrzał i posegregował" },
+            "STRIDE": { "type": "noun", "def": "a long step when you walk", "ex": "He crossed the room in one stride.", "pl": "krok, długi krok" },
+            "STORED": { "type": "verb", "def": "put away to keep for later", "ex": "We stored the boxes in the garage.", "pl": "schowany, przechowany" }
+          },
+          "bonus": { "word": "DIRT", "line": "The new screw was shiny, but the old door around it was black with dirt.", "type": "noun", "def": "dust or mud that makes things not clean", "ex": "There is dirt on your shoes.", "pl": "brud" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "DIET": { "def": "the food a person usually eats", "pl": "dieta, sposób odżywiania" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "RIOT": { "def": "A lot of different bright things, all mixed together.", "pl": "feeria, mieszanina" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "RODE": { "def": "went somewhere on a bicycle or horse by sitting on it", "pl": "jechała (rowerem lub konno)" },
+            "ROSE": { "def": "A flower with a sweet smell; or past tense of rise.", "pl": "róża; wzeszedł" },
+            "SIDE": { "def": "one of the two parts on the left or right of something", "pl": "strona, bok" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" }
+          }
+        },
+        {
+          "wheel": "AJRNITO",
+          "text": "At lunch we all went to the burger {JOINT} across the road. Dale ate his whole {RATION} of fries and then mine. Sylvia paid for everybody. She opened her fat book, \"Nevada by Road,\" and pulled out a new $100 bill. \"My bookmark,\" she said. I have never seen her read that book. Dale told us that he once worked as a {JANITOR} and cleaned school floors, so he knows when something is not clean. Sylvia said she had a {TRAIN} to catch in the morning.",
+          "words": {
+            "JOINT": { "type": "noun", "def": "a cheap, simple place to eat", "ex": "We had lunch at a pizza joint.", "pl": "knajpa, bar" },
+            "RATION": { "type": "noun", "def": "the amount of food that one person gets", "ex": "Each hiker ate a daily ration.", "pl": "racja, porcja" },
+            "JANITOR": { "type": "noun", "def": "a person who cleans and takes care of a building", "ex": "The janitor mopped the hall.", "pl": "woźny, dozorca" },
+            "TRAIN": { "type": "noun", "def": "a line of cars that travels on rails", "ex": "The train leaves at noon.", "pl": "pociąg" }
+          },
+          "bonus": { "word": "TRIO", "line": "Arturo, Dale and Wayne sang together as a trio, and it was very bad.", "type": "noun", "def": "a group of three", "ex": "The trio played jazz.", "pl": "trio" },
+          "extras": {
+            "JAR": { "type": "noun", "def": "a glass container with a lid", "ex": "The cookies are in the jar.", "pl": "słoik" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
+            "IRON": { "def": "A hard, strong metal, used to make tools and stoves.", "pl": "żelazo" },
+            "RAIN": { "def": "Water that falls from clouds.", "pl": "deszcz" },
+            "RIOT": { "def": "A lot of different bright things, all mixed together.", "pl": "feeria, mieszanina" },
+            "TORN": { "def": "pulled or ripped apart so that it has a split or hole", "pl": "podarty, rozdarty" },
+            "RATIO": { "def": "the number of one thing compared with another", "pl": "stosunek, proporcja" },
+            "TAN": { "def": "Brown skin from the sun.", "pl": "opalenizna" }
+          }
+        }
+      ],
+      "cliffhanger": "Sylvia says good night to everybody. Her taxi to the station comes at eight in the morning.",
+      "plate": { "title": "Waiting outside", "text": "A packed suitcase stands by the wall. Somebody has left a big sun hat on the back of a chair. The moon has come up over the motel, round and yellow. It looks down at the parking lot, the truck and the little doors. It has seen everything, of course, but nobody asks the moon." }
+    },
+    {
+      "intro": "It is seven in the morning. Sylvia's taxi comes at eight. Your car is fixed, of course, now that you have something better to do. You have one hour, a notebook and a very tired face. Dale is asleep in his truck with his boots on the window. Kim is making coffee that she cannot pay for. You think about people who are very sure. A boy is very sure about a pizza. A driver is very sure about a number. Maybe they are both right. You knock on the door of the truck.",
+      "pages": [
+        {
+          "wheel": "OINENPS",
+          "text": "Dale let me climb into his truck. \"The door only {OPENS} from the outside,\" he said, so I was stuck. A toy tree hung from the mirror, to make the truck smell like {PINES}. It did not work. Dale talked about his {PENSION}, the money he will get when he is old. He wants to spend it on two {PONIES}, very small horses. Then I asked him to show me how he sat at 2:10. I sat in the same seat. I saw rooms one to eight. I could not see one inch of the pool side.",
+          "words": {
+            "OPENS": { "type": "verb", "def": "moves so that you can go in or out", "ex": "The store opens at nine.", "pl": "otwiera się" },
+            "PINES": { "type": "noun", "def": "tall trees with long thin leaves like needles", "ex": "Pines stay green all winter.", "pl": "sosny" },
+            "PENSION": { "type": "noun", "def": "money paid to you when you stop working because you are old", "ex": "Grandpa lives on his pension.", "pl": "emerytura" },
+            "PONIES": { "type": "noun", "def": "small horses", "ex": "The children rode the ponies.", "pl": "kucyki" }
+          },
+          "bonus": { "word": "POSE", "line": "Dale took a pose like a hero, because he had seen a crime.", "type": "noun", "def": "a way of standing for a picture", "ex": "She held the pose for the photo.", "pl": "poza" },
+          "extras": {
+            "INN": { "def": "a small old hotel with a pub", "pl": "gospoda, zajazd" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "PEN": { "def": "a tool for writing with ink; a small fenced area for animals", "pl": "długopis; zagroda" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIN": { "def": "a small pointed metal object; to fasten with it", "pl": "szpilka; przypinać" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "NINE": { "def": "the number 9", "pl": "dziewięć" },
+            "NONE": { "def": "Not one; not any.", "pl": "żaden, ani jeden" },
+            "NOSE": { "def": "The part of your face that you use to smell and breathe.", "pl": "nos" },
+            "SPIN": { "def": "To turn round and round quickly.", "pl": "kręcić się, wirować" },
+            "NOISE": { "def": "A sound, often a loud or unwanted one.", "pl": "hałas, hałasy" },
+            "POISE": { "def": "A calm and steady way of moving or behaving.", "pl": "opanowanie, wdzięk" },
+            "SNIPE": { "def": "a small brown bird with a long thin beak, found near water.", "pl": "kszyk" },
+            "SPINE": { "def": "the long back edge of a book, where the pages are held", "pl": "grzbiet (książki)" }
+          }
+        },
+        {
+          "wheel": "INMORFU",
+          "text": "The sheriff arrived in a brown {UNIFORM} with coffee down the front. \"Please {INFORM} me about everything,\" he said. Then he sat down and closed his eyes. Lenny's sister called again. She said she would {MOURN} him for a long time, and then she asked about the money. Sylvia stood by her bags and checked the time. \"I don't want to miss my train for a {MINOR} thing,\" she said. \"Murder is not a small thing,\" said Kim. \"It is very bad for business.\"",
+          "words": {
+            "UNIFORM": { "type": "noun", "def": "special clothes for a job", "ex": "The nurse wore a white uniform.", "pl": "mundur, uniform" },
+            "INFORM": { "type": "verb", "def": "to tell someone facts", "ex": "Please inform us of any change.", "pl": "poinformować" },
+            "MOURN": { "type": "verb", "def": "to feel very sad because someone has died", "ex": "We mourn our old friend.", "pl": "opłakiwać" },
+            "MINOR": { "type": "adjective", "def": "small and not important", "ex": "It was a minor mistake.", "pl": "drobny, mało ważny" }
+          },
+          "bonus": { "word": "FIRM", "line": "Sylvia shook the sheriff's hand, and her handshake was firm and friendly.", "type": "adjective", "def": "strong and steady", "ex": "He has a firm handshake.", "pl": "mocny, pewny" },
+          "extras": {
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "FUN": { "def": "enjoyable activity or enjoyment", "pl": "zabawa" },
+            "FUR": { "def": "The soft hair of an animal.", "pl": "futro, sierść" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "OUR": { "def": "belonging to us", "pl": "nasz" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "FORM": { "def": "the shape of something; a paper to fill in with information", "pl": "kształt, formularz" },
+            "FOUR": { "def": "the number 4", "pl": "cztery" },
+            "FROM": { "def": "showing where something starts or comes from", "pl": "z, od" },
+            "INFO": { "def": "short for information; facts about something", "pl": "informacje" },
+            "IRON": { "def": "A hard, strong metal, used to make tools and stoves.", "pl": "żelazo" },
+            "NORM": { "def": "the usual way that things are done", "pl": "norma" },
+            "RUIN": { "def": "To damage something so that it is no good.", "pl": "zniszczyć, popsuć" },
+            "FORUM": { "def": "a meeting where people talk about things that affect them", "pl": "forum, zebranie" }
+          }
+        },
+        {
+          "wheel": "NTIOSNE",
+          "text": "We all stood in the parking lot. The {TENSION} was so high that nobody drank their coffee. Arturo threw an old {TENNIS} ball at the wall until Kim took it away. Wayne's phone played two short {TONES}, and he did not answer. Sylvia remembered something in her room, went in and came out again. Then she pulled the door shut very hard, as she always does. A small shiny screw rolled to my shoe. In the truck, Dale sat as still as a {STONE}. Then he rubbed his eyes.",
+          "words": {
+            "TENSION": { "type": "noun", "def": "a nervous feeling before something happens", "ex": "There was tension in the room.", "pl": "napięcie" },
+            "TENNIS": { "type": "noun", "def": "a game with rackets and a small ball", "ex": "They play tennis on Sunday.", "pl": "tenis" },
+            "TONES": { "type": "noun", "def": "short sounds, for example from a phone", "ex": "I heard two tones from my phone.", "pl": "sygnały, tony" },
+            "STONE": { "type": "noun", "def": "a small piece of rock", "ex": "He threw a stone into the lake.", "pl": "kamień" }
+          },
+          "bonus": { "word": "NINE", "line": "I counted the doors from one to eight, looking very carefully for a nine.", "type": "number", "def": "the number after eight", "ex": "The store opens at nine.", "pl": "dziewięć" },
+          "extras": {
+            "INN": { "def": "a small old hotel with a pub", "pl": "gospoda, zajazd" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
+            "NONE": { "def": "Not one; not any.", "pl": "żaden, ani jeden" },
+            "NOSE": { "def": "The part of your face that you use to smell and breathe.", "pl": "nos" },
+            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
+            "SENT": { "def": "past of send: made something go to a person", "pl": "wysłał, wysłała" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "NOISE": { "def": "A sound, often a loud or unwanted one.", "pl": "hałas, hałasy" },
+            "TONNE": { "def": "A weight of one thousand kilograms.", "pl": "tona" },
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" }
+          }
+        }
+      ],
+      "cliffhanger": "\"Hey,\" says Dale from the truck. \"There's my nine!\"",
+      "plate": { "title": "The row of doors", "text": "A taxi is waiting by the road. The small lamps over the doors are still on, although it is almost morning. You look at the doors one by one, slowly. One number is not quite right, and a small screw lies on the ground. Then you yawn. It has been a long vacation." }
+    }
+  ],
+  "glossary": {
+    "vacuum": { "type": "noun", "def": "a vacuum cleaner is a machine that pulls dirt off the floor", "pl": "odkurzacz (vacuum cleaner)" },
+    "cleaner": { "type": "noun", "def": "a machine or a person that cleans", "pl": "odkurzacz, sprzątacz" },
+    "guidebook": { "type": "noun", "def": "a book that tells travelers about a place", "pl": "przewodnik (książka)" },
+    "cell": { "type": "noun", "def": "a small locked room for a prisoner", "pl": "cela" },
+    "checkers": { "type": "noun", "def": "a board game with round pieces", "pl": "warcaby" },
+    "rusty": { "type": "adjective", "def": "covered with brown material from old, wet metal", "pl": "zardzewiały" },
+    "peanuts": { "type": "noun", "def": "small nuts that people eat as a snack", "pl": "orzeszki ziemne" },
+    "sheriff": { "type": "noun", "def": "the head police officer of an area in the US", "pl": "szeryf" },
+    "tow": { "type": "verb", "def": "to pull a broken car with a truck", "pl": "holować; tow truck: laweta, pomoc drogowa" },
+    "bacon": { "type": "noun", "def": "thin pieces of salty meat from a pig", "pl": "bekon, boczek" },
+    "bookmark": { "type": "noun", "def": "something that shows your page in a book", "pl": "zakładka do książki" },
+    "burger": { "type": "noun", "def": "meat in a round bun", "pl": "burger" },
+    "handshake": { "type": "noun", "def": "taking someone's hand to greet them", "pl": "uścisk dłoni" },
+    "lizards": { "type": "noun", "def": "small animals with four legs, a long tail and dry skin", "pl": "jaszczurki" },
+    "quit": { "type": "verb", "def": "left a job", "pl": "odeszła z pracy, rzuciła pracę" },
+    "solitaire": { "type": "noun", "def": "a card game for one person", "pl": "pasjans" },
+    "sucked": { "type": "verb", "def": "pulled something in with air", "pl": "wciągnął, wessał" },
+    "suing": { "type": "verb", "def": "asking a court to make someone pay", "pl": "pozywa do sądu" }
+  }
+}

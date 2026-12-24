@@ -28,6 +28,8 @@ Haiku drawings often fail with floating roofs and shapes that do not read as any
 - Add `wash` areas for sky bands, water, ground so the scene has depth; use `ink2` for dark masses (hills, roofs, shadows). One `glow` focal point.
 - Re-read your numbers: every coordinate between 0 and 300 (x) and 0 and 200 (y); no shape left out in empty space.
 
+**If the nights in `cases/<id>.json` already have a `plate` caption** (case written by one agent), do not write captions. Draw what they say: layers 1-3 show the things of caption 1, layers 4-6 those of caption 2, and so on. The whole is still ONE picture of ONE place, so leave out things that do not fit in it.
+
 ## The captions `drafts/<id>/captions.json`
 
 A JSON array of 5 objects `{ "title": "...", "text": "..." }`, one per night (shown after page 3 of that night, with that night's 3 new pieces). Title 2 to 5 words. Text 40 to 70 words, plain modern B1 English, short sentences, American spelling, calm with dry humor, present tense. Describe only what the picture shows and what the player already knows by the end of that night. Never name the culprit before the story does. No hard words (use plain words; if you need a rare word, use a simpler one).

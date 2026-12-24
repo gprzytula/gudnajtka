@@ -1,0 +1,472 @@
+{
+  "id": "reindeer",
+  "title": "Forty Thousand Lights",
+  "suspects": [
+    { "id": "duane", "name": "Duane Foley", "line": "The sweet retired neighbor across the street. He has 38,000 lights and always comes second." },
+    { "id": "trish", "name": "Trish Bannister", "line": "A neighbor with an internet show about lights. Two years ago she cut Walt's cable." },
+    { "id": "cody", "name": "Cody Pickett", "line": "Walt's nephew. He gets the house, and he owes money for his truck." },
+    { "id": "marlene", "name": "Marlene Hodge", "line": "President of the street committee. She has sent Walt 114 letters about noise and light." }
+  ],
+  "solution": {
+    "suspect": "duane",
+    "text": "Duane did it. For three years, a cable under the snow gave his house power from Walt's house, so Walt paid for both. That is why both houses went dark in the same second, and Duane's bill was only $61. The warm cable melted a straight line across the road, and on Tuesday Walt measured the power and wrote down \"38,000!!\", the number of Duane's lights. Duane would have to pay back $21,000 and go on TV as a cheater, so he hit Walt, dropped the reindeer on him and laid its bolts in a neat row. He said he was asleep, but at ten somebody pressed his color button. Trish was live on her show, Cody was plowing the highway, and Marlene was still talking at city hall. Duane asked if he could keep the second prize."
+  },
+  "nights": [
+    {
+      "intro": "It is Tuesday, a little before midnight, ten days before Christmas. Your own Christmas decorations are one string of lights, and it is broken. You drive to Maple Court, a dead-end street of nine houses near Knoxville, Tennessee. Every December the houses here fight for the best lights, and a TV station pays the winner $25,000. The man who reads the weather on TV says you can see this street from space. You can certainly see it from the highway. Your eyes hurt. A police officer gives you dark glasses and a candy cane. It is midnight, and it is brighter than noon. You feel strangely awake.",
+      "cliffhanger": "You climb the ladder to the roof. There lie four bolts, side by side in a neat row.",
+      "plate": { "title": "Maple Court", "text": "Maple Court is a small street with nine houses. On the left is Walt's house. On the right, on the other side of the road, is Duane's. Tonight both of them are quiet. There is snow on the ground, and you can almost hear it. It is the first time this month that the street is dark." },
+      "pages": [
+        {
+          "wheel": "OLEVSI",
+          "text": "Walt Pickett had won the lights contest nine times. Now he lay in his front yard, under his own plastic reindeer. \"It fell off the roof,\" everybody said. \"A sad accident.\" I hoped so, because an accident is easy, and I didn't want to {SOLVE} anything. Walt still had a jar of green {OLIVES} in his coat pocket. He never got to eat them. The ground under him was hard {SOIL} and ice. Nine families, who share their daily {LIVES} on this street, stood around in pajamas.",
+          "words": {
+            "SOLVE": { "type": "verb", "def": "to find the answer to a problem or a crime", "ex": "It took us a week to solve the problem.", "pl": "rozwiązać" },
+            "OLIVES": { "type": "noun", "def": "small green or black fruits that are salty", "ex": "I put olives on my pizza.", "pl": "oliwki" },
+            "SOIL": { "type": "noun", "def": "the earth in which plants grow", "ex": "The soil in our garden is very dry.", "pl": "ziemia, gleba" },
+            "LIVES": { "type": "noun", "def": "more than one life", "ex": "Firefighters save lives every day.", "pl": "życie, losy" }
+          },
+          "bonus": { "word": "EVIL", "line": "A woman in a bathrobe told me that all these lights are evil, and then she asked for my name.", "type": "adjective", "def": "very bad and cruel", "ex": "The movie has an evil king.", "pl": "zły, nikczemny" },
+          "extras": {
+            "LOVE": { "type": "verb", "def": "to like very much", "pl": "kochać" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "LOSE": { "def": "To not be able to find something; or to not win.", "pl": "zgubić; przegrać" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "VEIL": { "def": "a thin piece of cloth that covers a face or a thing", "pl": "welon, zasłona" }
+          }
+        },
+        {
+          "wheel": "KAESFL",
+          "text": "Across the street lived Duane Foley, a sweet retired man with 38,000 lights. He stood by his mailbox and cried. He held a cup of cocoa in both hands, and big {FLAKES} of snow fell into it. \"Walt was my best friend,\" he said. I asked to see the roof. \"Be careful,\" said Duane. \"That old ladder isn't {SAFE}.\" He pulled a metal {FLASK} from his coat and put a little something in his cocoa. Even his tears looked real, not {FAKE}, and there were a lot of them.",
+          "words": {
+            "FLAKES": { "type": "noun", "def": "small thin pieces of snow", "ex": "Big white flakes fell all night.", "pl": "płatki" },
+            "SAFE": { "type": "adjective", "def": "not likely to hurt you", "ex": "Is this old bridge safe?", "pl": "bezpieczny" },
+            "FLASK": { "type": "noun", "def": "a small flat bottle for a drink", "ex": "He carries a flask in his pocket.", "pl": "piersiówka, butelka" },
+            "FAKE": { "type": "adjective", "def": "not real", "ex": "She wore a fake fur coat.", "pl": "fałszywy, sztuczny" }
+          },
+          "bonus": { "word": "FLEA", "line": "Duane said that Walt never hurt anybody, not even a flea.", "type": "noun", "def": "a tiny jumping insect that bites animals", "ex": "My dog scratched because of a flea.", "pl": "pchła" },
+          "extras": {
+            "LEAK": { "type": "noun", "def": "a hole that lets water out", "pl": "przeciek" },
+            "LAKES": { "type": "noun", "def": "large areas of water with land around them", "pl": "jeziora" },
+            "ASK": { "def": "To say something to get an answer.", "pl": "pytać, prosić" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "LEAF": { "def": "A flat green part of a plant that grows on a branch.", "pl": "liść" },
+            "SAKE": { "def": "Used in 'for the sake of': for the good of.", "pl": "wzgląd, dobro" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "SELF": { "def": "Who you are as a person.", "pl": "jaźń, (samego) siebie" },
+            "FALSE": { "def": "not true or not real; wrong", "pl": "fałszywy, mylny" }
+          }
+        },
+        {
+          "wheel": "RCDIET",
+          "text": "The lights were giving me a headache, so I pulled Walt's main plug out of the wall. Walt's house went dark. In the very same second, Duane's house across the street went dark, too. Duane had not moved. His cup was still in both hands. \"I turned them off for Walt,\" he said, and he {CRIED} again. The neighbors found it beautiful and gave him {CREDIT} for being so kind. Cody, Walt's nephew, drove up in a truck with fuzzy {DICE} on the mirror and a lot of {DIRT} on the doors.",
+          "words": {
+            "CRIED": { "type": "verb", "def": "had tears coming from your eyes", "ex": "The baby cried all night.", "pl": "płakał" },
+            "CREDIT": { "type": "noun", "def": "praise for something good", "ex": "She got credit for the idea.", "pl": "uznanie, zasługa" },
+            "DICE": { "type": "noun", "def": "small cubes with dots, used in games", "ex": "We roll the dice in this game.", "pl": "kości do gry" },
+            "DIRT": { "type": "noun", "def": "mud or dust that makes things not clean", "ex": "Wash the dirt off your shoes.", "pl": "brud" }
+          },
+          "bonus": { "word": "DIET", "line": "Duane said that he was on a diet, and then he ate my candy cane.", "type": "noun", "def": "a plan for what you eat, often to lose weight", "ex": "I am on a diet this month.", "pl": "dieta" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "RICE": { "def": "small white grains that people eat", "pl": "ryż" },
+            "RIDE": { "def": "To sit on a horse or bike and travel.", "pl": "jechać (konno, rowerem)" },
+            "TIDE": { "def": "the rise and fall of the sea", "pl": "przypływ, odpływ" },
+            "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
+            "TIRE": { "def": "To become sleepy or without energy.", "pl": "męczyć się, zmęczyć" },
+            "CIDER": { "def": "A drink made from apples.", "pl": "cydr" },
+            "TRIED": { "def": "made an effort to do something, or tested whether something works", "pl": "próbował, próbowała" },
+            "DIRECT": { "def": "tell people where to go or what to do", "pl": "kierować, pokierować" },
+            "RID": { "def": "to make a place free of something you do not want", "pl": "pozbyć się, uwolnić od" },
+            "DIRE": { "def": "very bad or serious", "pl": "tragiczny, fatalny" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Wednesday morning. You have slept two hours in your car. In the morning light, Maple Court looks like a normal street that lost a fight with a hardware store. The doctor calls while you drink your coffee. \"Walt was hit on the back of the head,\" she says, \"before the reindeer landed on him.\" So it is not an accident. Walt waved at the TV station's car at 9:30 last night. A woman walking her dog found him at 10:45. You write both times on a napkin and go inside Walt's house, where it is warm.",
+      "cliffhanger": "Duane brings you a plate of cookies. \"I was asleep by nine,\" he says, although you have not asked.",
+      "plate": { "title": "Two houses", "text": "There is a warm light in the windows of both houses now. In the snow stands one small reindeer with a shiny nose. It is made of plastic, like the big one, but it has never hurt anybody. It looks at you in a friendly way. You decide to trust it for now." },
+      "pages": [
+        {
+          "wheel": "MIUACLS",
+          "text": "Marlene Hodge is the president of the street committee. She has sent Walt 114 letters about noise and light, and she still {MAILS} him copies, in case he lost one. \"His lights blink to loud {MUSIC},\" she said. \"It's Christmas songs at midnight!\" But on Tuesday night she was at a city meeting about light. She spoke for 70 minutes, and twelve people suffered. The city clerk {CLAIMS} that Marlene didn't leave the room until eleven. She told me that a cup of hot tea usually {CALMS} her down. It had not worked.",
+          "words": {
+            "MAILS": { "type": "verb", "def": "sends by post", "ex": "He mails a card to his aunt every year.", "pl": "wysyła pocztą" },
+            "MUSIC": { "type": "noun", "def": "sounds made with voices or instruments", "ex": "I listen to music in the car.", "pl": "muzyka" },
+            "CLAIMS": { "type": "verb", "def": "says that something is true", "ex": "He claims that he saw a bear.", "pl": "twierdzi" },
+            "CALMS": { "type": "verb", "def": "makes someone less angry or worried", "ex": "A warm bath calms me down.", "pl": "uspokaja" }
+          },
+          "bonus": { "word": "SLIM", "line": "Marlene is tall and slim, and she carries a bag of stamps everywhere.", "type": "adjective", "def": "thin in a nice way", "ex": "She is tall and slim.", "pl": "szczupły" },
+          "extras": {
+            "CLAM": { "type": "noun", "def": "a sea animal in a hard shell", "pl": "małż" },
+            "MUSICAL": { "type": "noun", "def": "a play with songs", "pl": "musical" },
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
+            "SAIL": { "def": "To travel on water in a boat; or the cloth that catches the wind.", "pl": "żeglować; żagiel" },
+            "SLAM": { "def": "to shut with a loud noise", "pl": "trzasnąć" },
+            "SLUM": { "def": "a poor, crowded part of a town", "pl": "slumsy, nędzna dzielnica" }
+          }
+        },
+        {
+          "wheel": "KMGNRAI",
+          "text": "Walt was the {KING} of Christmas here, but he kept his papers in an old shoe box. His December electric bill was $2,900. In the {MARGIN}, next to the number, he had written that he had called the power company four times. Under the bill were the contest rules. First prize is $25,000 and second is $7,000. Anybody who is caught cheating pays back every dollar. I spilled my coffee while {MAKING} copies, and not one {GRAIN} of sugar was in it.",
+          "words": {
+            "KING": { "type": "noun", "def": "a man who rules a country", "ex": "The king lives in a big palace.", "pl": "król" },
+            "MARGIN": { "type": "noun", "def": "the empty space at the side of a page", "ex": "She wrote a note in the margin.", "pl": "margines" },
+            "MAKING": { "type": "verb", "def": "creating or producing something", "ex": "I am making soup.", "pl": "robiąc" },
+            "GRAIN": { "type": "noun", "def": "a very small hard piece, like sand or sugar", "ex": "He found a grain of sand in his shoe.", "pl": "ziarnko, ziarno" }
+          },
+          "bonus": { "word": "RANK", "line": "Walt had a list with the rank of every house, and he put himself first.", "type": "noun", "def": "a position in a list from best to worst", "ex": "What is your rank in the game?", "pl": "miejsce, pozycja" },
+          "extras": {
+            "MARK": { "type": "noun", "def": "a spot or sign on something", "pl": "znak, ślad" },
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "INK": { "def": "colored liquid used for writing or printing", "pl": "atrament, tusz" },
+            "MAN": { "def": "An adult male person.", "pl": "mężczyzna" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "GAIN": { "def": "To get more of something.", "pl": "zyskać" },
+            "GRIN": { "def": "a wide smile", "pl": "szeroki uśmiech" },
+            "MAIN": { "def": "Most important.", "pl": "główny" },
+            "RAIN": { "def": "Water that falls from clouds.", "pl": "deszcz" },
+            "RANG": { "def": "made the sound of a bell (past tense of ring)", "pl": "zadzwonił, rozbrzmiał" },
+            "RING": { "def": "A circle of metal worn on a finger; to make a bell sound.", "pl": "pierścionek; dzwonić" },
+            "RINK": { "def": "a flat area for skating", "pl": "lodowisko" }
+          }
+        },
+        {
+          "wheel": "SEOTMUC",
+          "text": "Duane moved here three years ago, and every year he has won second place. He showed me his electric bill. It was $61. \"I have special light bulbs,\" he said proudly. It was a {CUSTOM} on the street: every December, everybody showed off their bill. Over his door hung silver stars and {COMETS} with long tails. He was as quiet as a {MOUSE} while I read the bill. \"Walt's electric man {COMES} on Friday,\" he said. Then he turned a little pink.",
+          "words": {
+            "CUSTOM": { "type": "noun", "def": "something people always do", "ex": "It is a custom to give gifts.", "pl": "zwyczaj" },
+            "COMETS": { "type": "noun", "def": "bright objects in space with a long tail", "ex": "We saw two comets in the telescope.", "pl": "komety" },
+            "MOUSE": { "type": "noun", "def": "a small animal with a long tail", "ex": "A mouse ran across the floor.", "pl": "mysz" },
+            "COMES": { "type": "verb", "def": "arrives or visits", "ex": "The bus comes at eight.", "pl": "przychodzi" }
+          },
+          "bonus": { "word": "MOST", "line": "Duane told me that he has the most cheerful house on the street, and he said it twice.", "type": "adjective", "def": "the largest number or amount", "ex": "Who has the most points?", "pl": "najbardziej, najwięcej" },
+          "extras": {
+            "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
+            "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "COST": { "def": "The money you pay for something.", "pl": "koszt; kosztować" },
+            "CUTE": { "def": "pretty or sweet in a charming way", "pl": "słodki, uroczy" },
+            "MUST": { "def": "Used when something is needed or very important.", "pl": "musieć" },
+            "MUTE": { "def": "a small device that makes a musical instrument quieter", "pl": "tłumik" },
+            "SOME": { "def": "A number or amount of something.", "pl": "trochę, kilka" },
+            "STEM": { "def": "The long part of a plant that holds the flowers.", "pl": "łodyga" },
+            "SCOUT": { "def": "a young member of a group that learns outdoor skills and helps others", "pl": "harcerz, harcerka" },
+            "COSTUME": { "def": "clothes that someone wears to look like a character", "pl": "strój, kostium" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Wednesday evening. Every house is lit up again, except two: Walt's, and Duane's, out of respect. The street looks like a birthday cake that somebody set on fire. You buy a gas station sandwich and eat it in your car. It is not a good sandwich. You have four neighbors with four reasons to hate a plastic reindeer. Each of them had a different Tuesday night. A good detective listens to all of them. A tired detective listens too, but with his eyes half closed. You put on your dark glasses, walk up to the first door and knock. Somebody inside turns down a Christmas song.",
+      "cliffhanger": "Trish turns her laptop to you. \"Walt's lights stayed the same all night,\" she says, \"but look at the house across the road.\"",
+      "plate": { "title": "The lights", "text": "The lights are on again in this picture, because that is how everybody remembers the street. They run along both roofs and across both yards. There is a mailbox by the road for the letters from the committee. It is a strong mailbox. It has to be. You put your dark glasses on." },
+      "pages": [
+        {
+          "wheel": "AEGNERL",
+          "text": "Cody Pickett gets Walt's house now, and he owes a lot of money for his truck. \"We {AGREE} on that,\" he said. He didn't try to hide it. He drives a snow plow for the city. On Tuesday the plow's GPS showed him on the highway from eight until midnight, moving a very {LARGE} pile of snow. His boss is a tiny woman who shouts like an army {GENERAL}, and she sees everything with the eyes of an {EAGLE}. She showed me the map. Cody stayed on the road all night.",
+          "words": {
+            "AGREE": { "type": "verb", "def": "to have the same opinion", "ex": "I agree with you.", "pl": "zgadzać się" },
+            "LARGE": { "type": "adjective", "def": "big", "ex": "They have a large house.", "pl": "duży" },
+            "GENERAL": { "type": "noun", "def": "a very high officer in an army", "ex": "The general gave the order.", "pl": "generał" },
+            "EAGLE": { "type": "noun", "def": "a large bird with very good eyes", "ex": "An eagle flew over the lake.", "pl": "orzeł" }
+          },
+          "bonus": { "word": "GALE", "line": "Cody said that the wind on the highway was almost a gale, and the plow did not care.", "type": "noun", "def": "a very strong wind", "ex": "A gale blew the roof off the shed.", "pl": "wichura" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "GLEN": { "def": "a narrow valley, often with a stream running through it", "pl": "dolina, wąwóz" },
+            "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
+            "LEAN": { "def": "to bend or tilt the body to one side", "pl": "pochylać się, chudy" },
+            "NEAR": { "def": "Close to.", "pl": "blisko" },
+            "RAGE": { "def": "a sudden, very strong anger", "pl": "wściekłość, furia" },
+            "RANG": { "def": "made the sound of a bell (past tense of ring)", "pl": "zadzwonił, rozbrzmiał" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "REEL": { "def": "a round holder for thread or film; to stagger", "pl": "szpula; zataczać się" },
+            "ANGEL": { "def": "a spirit with wings, often shown in pictures and carvings", "pl": "anioł" },
+            "ANGER": { "def": "a strong feeling when you are very cross", "pl": "gniew, złość" },
+            "ANGLE": { "def": "A slope, or the way something leans.", "pl": "kąt, pochylenie" }
+          }
+        },
+        {
+          "wheel": "EEHTMLS",
+          "text": "Duane told me that he had been asleep in front of the TV since nine. The {THEME} of the movie was a lost dog. Then he showed me his workshop. \"All {THESE} tools here are in perfect order,\" he said. He laid out four screwdrivers in a straight line while he talked. A row of bike {HELMETS} hung on the wall, all facing the same way. Outside, {SLEET} began to fall, half rain and half snow. Duane wiped every drop off his window.",
+          "words": {
+            "THEME": { "type": "noun", "def": "the main subject of a story or show", "ex": "The theme of the movie is family.", "pl": "motyw, temat" },
+            "THESE": { "type": "pronoun", "def": "the ones near you (more than one)", "ex": "These are my keys.", "pl": "te" },
+            "HELMETS": { "type": "noun", "def": "hard hats that protect your head", "ex": "We wear helmets when we ride bikes.", "pl": "kaski" },
+            "SLEET": { "type": "noun", "def": "rain mixed with snow", "ex": "The road is wet with sleet.", "pl": "deszcz ze śniegiem" }
+          },
+          "bonus": { "word": "HEEL", "line": "One of Duane's slippers had a hole in the heel, and it was wet inside.", "type": "noun", "def": "the back part of your foot", "ex": "My heel hurts.", "pl": "pięta" },
+          "extras": {
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "MEET": { "def": "To see and talk to someone for the first time or by plan.", "pl": "spotkać" },
+            "MELT": { "def": "to change from solid to liquid because of heat", "pl": "topnieć, rozpuszczać się" },
+            "SEEM": { "def": "To look or feel a certain way.", "pl": "wydawać się" },
+            "STEM": { "def": "The long part of a plant that holds the flowers.", "pl": "łodyga" },
+            "THEE": { "def": "An old word for 'you'.", "pl": "ciebie, ci (archaiczne)" },
+            "THEM": { "def": "The people or things we talk about.", "pl": "ich, im" },
+            "SHEET": { "def": "a flat piece of paper", "pl": "arkusz, kartka" },
+            "STEEL": { "def": "a hard, strong metal, often used for tools and bowls", "pl": "stal" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" }
+          }
+        },
+        {
+          "wheel": "APERTCH",
+          "text": "Trish Bannister runs an internet show about lights. On Tuesday she was live from nine until eleven, with no break, and two hundred people watched. She also keeps a {CHART} of Walt's lights in a spreadsheet. Two years ago she cut his cable. \"One small {PATCH} fixed it,\" she said. She ate {PEACH} pie from the dish and talked fast, like a person reading the last {CHAPTER} of a book. \"Duane's bulbs are the same as mine,\" she said. \"Everybody buys them at Hank's Hardware.\"",
+          "words": {
+            "CHART": { "type": "noun", "def": "a picture that shows numbers in a clear way", "ex": "The chart shows our sales.", "pl": "wykres" },
+            "PATCH": { "type": "noun", "def": "a small piece that covers a hole", "ex": "Mom sewed a patch on my jeans.", "pl": "łata" },
+            "PEACH": { "type": "noun", "def": "a soft round fruit with orange skin", "ex": "I ate a juicy peach.", "pl": "brzoskwinia" },
+            "CHAPTER": { "type": "noun", "def": "one part of a book", "ex": "I read one chapter every night.", "pl": "rozdział" }
+          },
+          "bonus": { "word": "CART", "line": "Trish said that she saw Duane at Hank's with a cart full of bulbs, the cheap kind.", "type": "noun", "def": "a small wagon that you push in a store", "ex": "She filled her cart with food.", "pl": "wózek" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Thursday morning. You have watched two hours of Trish's show. She showed every one of her 9,000 lights and named most of them. Her window looks right at the road. Behind her, all night, you can see Duane's house. At ten o'clock sharp, something changes there. You watch it four times. It is the most exciting thing that happens in the whole show. Then you go outside with your coffee. Fresh snow fell last night, and it is white and smooth everywhere. Almost everywhere. You stop on the sidewalk and look down at the road.",
+      "cliffhanger": "Your phone rings, and it is Jen, the woman with the dog. \"Tomorrow they want to light up Walt's house one last time,\" she says.",
+      "plate": { "title": "The road", "text": "Between the two houses a thin dark line runs across the road, where the snow has gone. Over the roofs the stars are out, but they have a hard job here. Somebody has made two small snowmen, one for each side of the street. They look at each other, and neither of them says anything." },
+      "pages": [
+        {
+          "wheel": "NNSEIPR",
+          "text": "A woman called Jen Ortiz found Walt at 10:45 while she walked her dog. She had also passed at ten. \"Duane's house turned red right in front of me,\" she said. \"I thought it was the police, but I didn't hear a {SIREN}.\" Her dog sat down under the {PINES} and would not move. She had a small wind {SPINNER} from Walt in her yard, one that turns around all day. \"He was kind,\" she said. \"You only had to get past the loud part to see the {INNER} man.\"",
+          "words": {
+            "SIREN": { "type": "noun", "def": "a device that makes a loud warning sound", "ex": "I heard a police siren.", "pl": "syrena" },
+            "PINES": { "type": "noun", "def": "tall trees with needles", "ex": "Pines stay green all winter.", "pl": "sosny" },
+            "SPINNER": { "type": "noun", "def": "a toy or decoration that turns around", "ex": "The wind turned the spinner fast.", "pl": "wiatraczek" },
+            "INNER": { "type": "adjective", "def": "inside, deep in the middle", "ex": "She has a calm inner voice.", "pl": "wewnętrzny" }
+          },
+          "bonus": { "word": "PENS", "line": "The woman said that Walt kept three pens in his shirt pocket, for the judges.", "type": "noun", "def": "things you write with using ink", "ex": "I need two pens.", "pl": "długopisy" },
+          "extras": {
+            "INN": { "def": "a small old hotel with a pub", "pl": "gospoda, zajazd" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIN": { "def": "a small pointed metal object; to fasten with it", "pl": "szpilka; przypinać" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "NINE": { "def": "the number 9", "pl": "dziewięć" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "REINS": { "def": "Long straps held in the hands to guide a horse.", "pl": "lejce" },
+            "RESIN": { "def": "A sticky liquid from some trees, like pine. It goes hard when it dries.", "pl": "żywica" },
+            "RINSE": { "def": "To wash something quickly with clean water.", "pl": "opłukać, przepłukać" },
+            "SNIPE": { "def": "a small brown bird with a long thin beak, found near water.", "pl": "kszyk" },
+            "SPINE": { "def": "the long back edge of a book, where the pages are held", "pl": "grzbiet (książki)" },
+            "SPIRE": { "def": "The tall pointed top of a church tower.", "pl": "iglica, strzelista wieża" }
+          }
+        },
+        {
+          "wheel": "NOICMSR",
+          "text": "I asked Duane to show me how he changed the color. His control box has one button and no timer at all. Usually, one press turns white to {CRIMSON}, a very dark red. Tonight his lights stayed off, out of respect. Next to it the box showed little {ICONS}, a hand and a button, so even a child could get it. \"They're automatic,\" said Duane. \"Very smart lights.\" He paid for them with {COINS} from a jar, he said. It was only a {MINOR} detail, but I wrote it down.",
+          "words": {
+            "CRIMSON": { "type": "adjective", "def": "a deep dark red color", "ex": "The sky turned crimson at sunset.", "pl": "karmazynowy, ciemnoczerwony" },
+            "ICONS": { "type": "noun", "def": "small pictures on a screen or box", "ex": "Click on the icons on the screen.", "pl": "ikonki, piktogramy" },
+            "COINS": { "type": "noun", "def": "small round pieces of metal money", "ex": "I have some coins in my pocket.", "pl": "monety" },
+            "MINOR": { "type": "adjective", "def": "small and not very important", "ex": "It is only a minor problem.", "pl": "drobny, mniej ważny" }
+          },
+          "bonus": { "word": "CORN", "line": "His kitchen smelled of popcorn, and a bag of corn lay on the counter.", "type": "noun", "def": "a tall plant with yellow seeds that you eat", "ex": "We grow corn on the farm.", "pl": "kukurydza" },
+          "extras": {
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "IRON": { "def": "A hard, strong metal, used to make tools and stoves.", "pl": "żelazo" },
+            "NORM": { "def": "the usual way that things are done", "pl": "norma" },
+            "MICRO": { "def": "very, very small", "pl": "mikroskopijny, bardzo mały" },
+            "SCORN": { "def": "a feeling that someone or something is not worth respect", "pl": "pogarda" },
+            "SONIC": { "def": "about sound", "pl": "dźwiękowy" }
+          }
+        },
+        {
+          "wheel": "SNASPOI",
+          "text": "Across the white road ran a thin line with no snow at all. It was wet and dark, as straight as a bridge that {SPANS} a river. It went from Walt's garage to Duane's house. In Walt's drawer I found a small box that measures electricity, and a note: \"38,000!!\" \"That's how many new lights he wanted,\" said Cody. \"He had a {PASSION} for them.\" He sat down at Walt's {PIANO} and played one note. On the roof, a little wooden wheel {SPINS} in the wind, around and around.",
+          "words": {
+            "SPANS": { "type": "verb", "def": "goes from one side to the other", "ex": "A wooden bridge spans the river.", "pl": "rozciąga się, łączy brzegi" },
+            "PASSION": { "type": "noun", "def": "a very strong love for something", "ex": "Music is her passion.", "pl": "pasja" },
+            "PIANO": { "type": "noun", "def": "a big instrument with black and white keys", "ex": "She plays the piano.", "pl": "pianino, fortepian" },
+            "SPINS": { "type": "verb", "def": "turns around very fast", "ex": "The wheel spins in the wind.", "pl": "kręci się" }
+          },
+          "bonus": { "word": "OASIS", "line": "The warm dry line in the road was a little oasis for the neighbor's cat.", "type": "noun", "def": "a place with water and plants in a desert", "ex": "The camels rested at the oasis.", "pl": "oaza" },
+          "extras": {
+            "NAP": { "def": "a short sleep", "pl": "drzemka" },
+            "PAN": { "def": "a metal pot for cooking", "pl": "patelnia, garnek" },
+            "PIN": { "def": "a small pointed metal object; to fasten with it", "pl": "szpilka; przypinać" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "PAIN": { "def": "an unpleasant hurt feeling in the body", "pl": "ból" },
+            "PASS": { "def": "to go past; to give something to someone", "pl": "przechodzić; podać" },
+            "SNAP": { "def": "to break suddenly; to take a quick photo", "pl": "pęknąć; zrobić szybkie zdjęcie" },
+            "SOAP": { "def": "a product used with water to wash", "pl": "mydło" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Friday evening. The whole street is standing in Walt's yard with candles, as if candles were needed here. Somebody has put a big photo of Walt by the mailbox, and in it he holds a golden reindeer prize. Marlene wears black and carries a new letter. Trish is filming. Cody has brought a folding chair. Duane is not here. He went to Hank's Hardware for new bulbs, and he said he would be back in an hour. You are standing next to Walt's main plug. It is lying on the snow, and nobody has touched it since Tuesday night.",
+      "cliffhanger": "Behind you, tires crunch on the snow. Everybody stops talking, and you open your notebook.",
+      "plate": { "title": "One last time", "text": "Walt's old ladder lies in the snow, and his main plug is lying next to it. The moon is over the road, round and yellow. It is the only light here that is free. Soon the neighbors will go home, one after another. The snow will fall, and the street will sleep." },
+      "pages": [
+        {
+          "wheel": "OARVGFE",
+          "text": "Marlene spoke first. She said that she {FORGAVE} Walt for all his lights, though he had never asked. Her voice was very {GRAVE}, serious and slow. A man said that Walt was so honest that he could never {FORGE} a signature. We stood by a small {GROVE} of little trees that Walt planted, each with a red bow. Then Cody held up the photo and said, \"Uncle Walt would want us to plug it in.\" Everybody turned and looked at me.",
+          "words": {
+            "FORGAVE": { "type": "verb", "def": "stopped being angry at someone", "ex": "I forgave him for the broken cup.", "pl": "wybaczyła" },
+            "GRAVE": { "type": "adjective", "def": "very serious", "ex": "The doctor had a grave face.", "pl": "poważny" },
+            "FORGE": { "type": "verb", "def": "to copy something in order to cheat", "ex": "It is a crime to forge a signature.", "pl": "podrobić" },
+            "GROVE": { "type": "noun", "def": "a small group of trees", "ex": "We had a picnic in the grove.", "pl": "gaj, zagajnik" }
+          },
+          "bonus": { "word": "GAVE", "line": "Cody said that Walt gave him his first flashlight, and Cody still has it.", "type": "verb", "def": "let someone have something", "ex": "She gave me a book.", "pl": "dał" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AGO": { "def": "in the past, a certain time before now", "pl": "temu" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FOG": { "def": "thick cloud near the ground that blocks the view", "pl": "mgła" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "FARE": { "def": "The money you pay for a bus or train trip.", "pl": "opłata za przejazd" },
+            "FEAR": { "def": "The feeling you have when you think something bad may happen.", "pl": "strach, obawa" },
+            "FROG": { "def": "a small green animal that jumps and lives in water", "pl": "żaba" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "OVER": { "def": "above something, or across from one side to the other", "pl": "nad, ponad" },
+            "RAGE": { "def": "a sudden, very strong anger", "pl": "wściekłość, furia" },
+            "RAVE": { "def": "to talk about something with great praise and enthusiasm", "pl": "zachwycać się, wychwalać" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        },
+        {
+          "wheel": "DRSOLLA",
+          "text": "I put the plug back in. Walt's 40,000 lights came on, and in the same second Duane's house came on, too. Duane was at the store, miles away. Nobody was at his house. A dozen little electric {DOLLS} of Santa's helpers began to wave on his lawn. The whole street saw it. Trish said the word I was thinking. \"His lights run on Walt's power!\" For three years Walt had paid for {LOADS} of extra light, thousands of {DOLLARS}. Nobody digs up {ROADS} at Christmas, so nobody saw a cable.",
+          "words": {
+            "DOLLS": { "type": "noun", "def": "toys that look like people", "ex": "The girl has many dolls.", "pl": "lalki" },
+            "LOADS": { "type": "noun", "def": "a very large amount", "ex": "We have loads of time.", "pl": "mnóstwo" },
+            "ROADS": { "type": "noun", "def": "ways for cars to drive on", "ex": "The roads are icy today.", "pl": "drogi" },
+            "DOLLARS": { "type": "noun", "def": "American money", "ex": "The coat costs fifty dollars.", "pl": "dolary" }
+          },
+          "bonus": { "word": "SOLAR", "line": "Duane had once told me that his lights were solar, and it was snowing when he said it.", "type": "adjective", "def": "using power from the sun", "ex": "We have solar lamps in the yard.", "pl": "słoneczny" },
+          "extras": {
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "OLD": { "def": "Having lived or existed for a long time.", "pl": "stary" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "ALSO": { "def": "As well; too.", "pl": "także, też" },
+            "LORD": { "def": "a man with power or a noble title", "pl": "pan, lord" },
+            "ORAL": { "def": "Spoken, not written.", "pl": "ustny" },
+            "ROLL": { "def": "something rolled up into the shape of a tube", "pl": "rolka, zwój" },
+            "SOAR": { "def": "to rise high into the air", "pl": "szybować, wznosić się" },
+            "SODA": { "def": "a kind of bread made with baking soda, not yeast", "pl": "chleb sodowy" },
+            "SOLD": { "def": "Past tense of sell.", "pl": "sprzedał" }
+          }
+        },
+        {
+          "wheel": "ORAMTSF",
+          "text": "The contest wants two {FORMATS}, a paper one and an online one, and Walt had filled in neither yet. Duane had filled in both {FORMS}, and in big letters he wrote \"winner\" on them in advance. \"Walt was very {SMART},\" said Cody. \"He grew up on {FARMS} with cows and pigs, where people count every penny.\" On Tuesday Walt counted 38,000. Somebody on this street badly needed him to keep quiet about it. I took out my notebook and waited for the car.",
+          "words": {
+            "FORMATS": { "type": "noun", "def": "ways that something is arranged", "ex": "The book comes in two formats.", "pl": "formaty" },
+            "FORMS": { "type": "noun", "def": "papers with spaces that you fill in", "ex": "Please sign these forms.", "pl": "formularze" },
+            "SMART": { "type": "adjective", "def": "clever", "ex": "She is a smart student.", "pl": "bystry, sprytny" },
+            "FARMS": { "type": "noun", "def": "land where people grow food or keep animals", "ex": "There are many farms here.", "pl": "farmy, gospodarstwa" }
+          },
+          "bonus": { "word": "ROAMS", "line": "I know that Jen's dog roams the whole street, and it knows every plug.", "type": "verb", "def": "walks around with no plan", "ex": "The cat roams the yard at night.", "pl": "wałęsa się" },
+          "extras": {
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FAT": { "def": "oily substance in food; not thin", "pl": "tłuszcz, gruby" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "MAT": { "def": "A small piece of material on the floor.", "pl": "mata, wycieraczka" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "ATOM": { "def": "a very tiny part of something, too small to see", "pl": "atom" },
+            "FAST": { "def": "At a high speed; quickly.", "pl": "szybko" },
+            "FOAM": { "def": "a mass of small soft bubbles", "pl": "piana" },
+            "FORT": { "def": "a small building or structure made to defend, or to play in", "pl": "fort, twierdza, kryjówka" },
+            "FROM": { "def": "showing where something starts or comes from", "pl": "z, od" },
+            "MAST": { "def": "A tall pole that holds the sails on a boat.", "pl": "maszt" },
+            "MOAT": { "def": "A deep ditch of water around a castle.", "pl": "fosa" },
+            "MOST": { "def": "the largest part of a group; more than half", "pl": "większość, najwięcej" },
+            "RAFT": { "def": "a flat boat made of logs or planks tied together", "pl": "tratwa" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "reindeer": { "type": "noun", "def": "a deer with big horns that lives in cold places", "pl": "renifer" },
+    "bolts": { "type": "noun", "def": "thick metal pins that hold things together", "pl": "śruby" },
+    "cane": { "type": "noun", "def": "a stick; a candy cane is a sweet in this shape", "pl": "laska (cukrowa)" },
+    "committee": { "type": "noun", "def": "a small group of people who make decisions", "pl": "komitet" },
+    "lawn": { "type": "noun", "def": "the short grass around a house", "pl": "trawnik" },
+    "plow": { "type": "noun", "def": "a machine or truck that pushes snow off the road", "pl": "pług śnieżny" },
+    "plowing": { "type": "verb", "def": "clearing snow off the road", "pl": "odśnieżający pługiem" },
+    "popcorn": { "type": "noun", "def": "corn that is heated until it pops", "pl": "popcorn" },
+    "bathrobe": { "type": "noun", "def": "a soft coat that you wear at home", "pl": "szlafrok" },
+    "signature": { "type": "noun", "def": "your name written by your own hand", "pl": "podpis" },
+    "spreadsheet": { "type": "noun", "def": "a table of numbers on a computer", "pl": "arkusz kalkulacyjny" },
+    "fuzzy": { "type": "adjective", "def": "soft, with short hair on it", "pl": "puszysty" },
+    "automatic": { "type": "adjective", "def": "working by itself", "pl": "automatyczny" },
+    "blink": { "type": "verb", "def": "to go on and off quickly", "pl": "migać" }
+  }
+}

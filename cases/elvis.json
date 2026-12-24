@@ -1,0 +1,513 @@
+{
+  "id": "elvis",
+  "title": "It Was the King",
+  "suspects": [
+    { "id": "randy", "name": "Randy", "line": "He is the young Elvis. Barry paid him in coupons." },
+    { "id": "duke", "name": "Duke", "line": "He is the old Elvis, 71. Barry wanted to replace him with a machine." },
+    { "id": "tina", "name": "Tina", "line": "She is the lady Elvis, with the best voice of the three. Barry sold her song." },
+    { "id": "mitch", "name": "Mitch", "line": "He does the chapel's books. He wears gray and brings donuts." }
+  ],
+  "solution": {
+    "suspect": "mitch",
+    "text": "Mitch did it, because Mitch's last name is King.\n\nBarry never used first names. He said “the Garcia” and “the Boyle,” so “the King” meant Mitch King, not Elvis. The old brass sign on the back door still says M. King.\n\nMK Services was Mitch's own company, like the MK on his parking space. It took $160,000 for cleaning that nobody did. Barry found out that evening, and Mitch hit him with the cupid. Mitch was not in bed at eleven: he bought donuts across the street at 12:55.\n\nRandy was on video with the couple from Ohio. Duke was in the elevator with a guard. Tina was singing for two hundred people.\n\nWhen they took him away, Mitch asked for a receipt for the donuts."
+  },
+  "nights": [
+    {
+      "intro": "It is one o'clock at night in Las Vegas, and you are a detective on the night shift. You have been divorced twice, and both weddings were right here, in the Little Pink Chapel. Every singer here is dressed as Elvis, the famous singer, the King of rock and roll. You know the carpet. You know the smell. Barry Finkel, the owner, is on his office floor, and a marble cupid lies next to him. You do not feel romantic. You ask for coffee, and you get a coupon for coffee. It expired in June.",
+      "cliffhanger": "You play Barry's message again. “It was the King...” Then there is only the hum of the pink sign.",
+      "plate": { "title": "The Little Pink Chapel", "text": "The chapel is small and pink, and it is open all day and all night. It has two windows and a round door, and behind it stand the tall hotels of Las Vegas. You know this door very well. You have walked through it twice in a good suit. Neither time ended well." },
+      "pages": [
+        {
+          "wheel": "ARPSEG",
+          "text": "Barry lay behind his desk, next to a marble cupid as big as a ham. On the desk was a bowl of fruit: a yellow {PEAR} and purple {GRAPES}, all made of wax. I opened his appointment book, but the last {PAGES} were empty. His phone was still in his {GRASP}, held tight in his fingers. His last call was to the police. “It was the King,” he said, and then nothing more.",
+          "words": {
+            "PEAR": { "type": "noun", "def": "a sweet fruit, thin at the top and round at the bottom", "ex": "She ate a ripe pear.", "pl": "gruszka" },
+            "GRAPES": { "type": "noun", "def": "small round fruit that grow in bunches", "ex": "We bought red grapes.", "pl": "winogrona" },
+            "PAGES": { "type": "noun", "def": "the sheets of paper in a book", "ex": "This book has many pages.", "pl": "strony, kartki" },
+            "GRASP": { "type": "noun", "def": "a tight hold with the hand", "ex": "The rope slipped from my grasp.", "pl": "uścisk, chwyt" }
+          },
+          "bonus": { "word": "RAGE", "line": "His face was still red, as if he had spent his last hour in a rage.", "type": "noun", "def": "very strong anger", "ex": "He shouted in a rage.", "pl": "wściekłość, szał" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "GAP": { "def": "an empty space between things", "pl": "luka, przerwa" },
+            "GAS": { "def": "Something like air that is not liquid or solid.", "pl": "gaz" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "SAG": { "def": "to sink down in the middle", "pl": "obwisnąć" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "REAP": { "def": "To cut and gather a crop.", "pl": "żąć, zbierać plony" },
+            "SAGE": { "def": "a gray-green herb used to flavor food or make tea", "pl": "szałwia" },
+            "SPAR": { "def": "to practise fighting or argue playfully", "pl": "sparować, kłócić się" },
+            "SPARE": { "def": "Extra and kept for when you need it.", "pl": "zapasowy" },
+            "SPEAR": { "def": "a long, thin stick with a sharp point; here, a thin line of light", "pl": "włócznia; smuga (światła)" }
+          }
+        },
+        {
+          "wheel": "LMPESA",
+          "text": "Out front, under a plastic {PALM} tree, a poster showed all three singers, and each one was called THE KING. Randy, the young one, said Barry paid him in coupons for free {MEALS} at a buffet. Duke, the old one, is 71. He walked in and let the door {SLAM} so hard that a photo fell. Tina, the lady Elvis, gave me a short {SAMPLE} of her voice, just one line, and it was the best thing in the building.",
+          "words": {
+            "PALM": { "type": "noun", "def": "a tall tree with big leaves at the top, found in warm places", "ex": "A palm tree grew by the pool.", "pl": "palma" },
+            "MEALS": { "type": "noun", "def": "the food you eat at breakfast, lunch or dinner", "ex": "I cook three meals a day.", "pl": "posiłki" },
+            "SLAM": { "type": "verb", "def": "to shut with a loud noise", "ex": "Please don't slam the door.", "pl": "trzasnąć" },
+            "SAMPLE": { "type": "noun", "def": "a small part that shows what the rest is like", "ex": "She gave me a sample of the cake.", "pl": "próbka" }
+          },
+          "bonus": { "word": "LAMP", "line": "A pink lamp in the shape of a guitar was still on in the hall.", "type": "noun", "def": "a thing that gives light", "ex": "Turn off the lamp.", "pl": "lampa" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "MAP": { "def": "A drawing that shows where places are.", "pl": "mapa" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "LAME": { "def": "unable to walk well; weak or poor", "pl": "kulawy, słaby" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "MALE": { "def": "of the sex that does not have babies", "pl": "męski, samiec" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
+            "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "SEAM": { "def": "the line where two pieces of cloth or paper are joined", "pl": "szew" },
+            "SLAP": { "def": "to hit with an open hand", "pl": "uderzyć otwartą dłonią; klaps" },
+            "AMPLE": { "def": "more than enough; plenty", "pl": "obfity, wystarczający" },
+            "LAPSE": { "def": "A short moment when you forget something or make a small mistake.", "pl": "chwilowe zapomnienie, luka w pamięci" },
+            "MAPLE": { "def": "a tree with broad leaves that turn red in autumn", "pl": "klon" }
+          }
+        },
+        {
+          "wheel": "ECRDLU",
+          "text": "At half past one, a man in a gray suit came in. “Mitch, just the numbers guy,” he said. He told me that he went home at eleven, because he is a boring man. His voice was so soft that the chapel cat {CURLED} up and fell asleep. “Barry could be {CRUEL},” said Tina. “He sold my song and never paid me.” Randy said something {RUDE} about coupons. I wrote down “The King” and waited for a second {CLUE}.",
+          "words": {
+            "CURLED": { "type": "verb", "def": "bent the body into a round shape", "ex": "The dog curled up on the bed.", "pl": "zwinął się w kłębek" },
+            "CRUEL": { "type": "adjective", "def": "happy to hurt other people", "ex": "It was a cruel joke.", "pl": "okrutny" },
+            "RUDE": { "type": "adjective", "def": "not polite", "ex": "It is rude to point.", "pl": "niegrzeczny" },
+            "CLUE": { "type": "noun", "def": "a fact that helps solve a crime or puzzle", "ex": "The police found a clue.", "pl": "wskazówka, trop" }
+          },
+          "bonus": { "word": "CURE", "line": "I had a headache, and the only cure in the chapel was bad coffee.", "type": "noun", "def": "something that makes a sick person well", "ex": "Sleep is a good cure.", "pl": "lekarstwo" },
+          "extras": {
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "LURE": { "def": "To make someone come by offering something nice.", "pl": "zwabić" },
+            "RULE": { "def": "Something that says what you must or must not do.", "pl": "zasada, reguła" },
+            "CRUDE": { "def": "simple and rough, not neat or detailed", "pl": "prymitywny, niedbały" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is two o'clock. A couple in matching shirts knocks on the door and asks if you do weddings. You say you only do the other thing. You sit down in the front row, under a paper bell, with your notebook. Barry shouted at everybody over the intercom at a quarter past twelve. He fired them all, which he did about once a week. By one o'clock he was dead. So you need to know where four people were for those forty-five minutes. Randy says he has a video. He says it with tears in his eyes.",
+      "cliffhanger": "Duke says, “Barry had another paper in that desk. He hid it when I walked in.”",
+      "plate": { "title": "The neon heart", "text": "A big neon heart shines over the door. Next to the chapel there is a plastic palm tree, which needs no water and no love. A long car is waiting for the next happy couple. Tonight there will be no couple. The heart shines anyway, because nobody knows where the switch is." },
+      "pages": [
+        {
+          "wheel": "NASTELP",
+          "text": "Randy's video started at ten past twelve and ran until one. He was marrying a couple from Ohio the whole time, in tight white {PANTS}. A girl threw a rose {PETAL} on his shoe, and he cried. He cried more than the bride did. Then he showed me his last coupon, fixed to a note with a metal {STAPLE}. “Barry had big {PLANS} for this place,” he said. “None of them had money for me.”",
+          "words": {
+            "PANTS": { "type": "noun", "def": "clothes for the legs and hips", "ex": "His pants were too tight.", "pl": "spodnie" },
+            "PETAL": { "type": "noun", "def": "one of the colored parts of a flower", "ex": "A petal fell from the rose.", "pl": "płatek" },
+            "STAPLE": { "type": "noun", "def": "a small bent wire that holds papers together", "ex": "The pages are held by a staple.", "pl": "zszywka" },
+            "PLANS": { "type": "noun", "def": "ideas about what to do later", "ex": "We have plans for summer.", "pl": "plany" }
+          },
+          "bonus": { "word": "SLAP", "line": "On the video, the bride's mother gave him a little slap to make him stop crying.", "type": "noun", "def": "a hit with an open hand", "ex": "She gave him a slap.", "pl": "klaps, policzek" },
+          "extras": {
+            "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "NAP": { "def": "a short sleep", "pl": "drzemka" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "PAN": { "def": "a metal pot for cooking", "pl": "patelnia, garnek" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PEN": { "def": "a tool for writing with ink; a small fenced area for animals", "pl": "długopis; zagroda" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
+            "LAST": { "def": "The one just before this one in time.", "pl": "ostatni, zeszły" }
+          }
+        },
+        {
+          "wheel": "IGNVAER",
+          "text": "Duke said that Barry had {GIVEN} him two weeks' notice. Barry wanted to buy a machine, an Elvis made of light that never gets old. “The man was {RAVING} mad,” Duke said. “A machine doesn't bow.” Then he told me that he is {VEGAN} now, so he eats no meat, except for bacon. When I asked if he was angry enough to kill, he called me {NAIVE}. “Young man,” he said, “I'm too old to lift a cupid.”",
+          "words": {
+            "GIVEN": { "type": "verb", "def": "handed or offered something to somebody", "ex": "She has given me a key.", "pl": "dał" },
+            "RAVING": { "type": "adverb", "def": "completely, wildly, as in the words “raving mad”", "ex": "He is raving mad.", "pl": "kompletnie (oszalały)" },
+            "VEGAN": { "type": "adjective", "def": "eating no meat, eggs or milk", "ex": "My sister is vegan.", "pl": "wegański, weganin" },
+            "NAIVE": { "type": "adjective", "def": "too ready to believe things", "ex": "Don't be so naive.", "pl": "naiwny" }
+          },
+          "bonus": { "word": "GAIN", "line": "Duke had nothing to gain from Barry's death, because the machine was already ordered.", "type": "verb", "def": "to get something good", "ex": "What do you gain by lying?", "pl": "zyskać" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "VAN": { "def": "a small vehicle for carrying goods", "pl": "furgonetka" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "GAVE": { "def": "gave; past of give", "pl": "dał, dała" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "GRIN": { "def": "a wide smile", "pl": "szeroki uśmiech" },
+            "NEAR": { "def": "Close to.", "pl": "blisko" },
+            "RAGE": { "def": "a sudden, very strong anger", "pl": "wściekłość, furia" },
+            "RAIN": { "def": "Water that falls from clouds.", "pl": "deszcz" },
+            "RANG": { "def": "made the sound of a bell (past tense of ring)", "pl": "zadzwonił, rozbrzmiał" },
+            "RING": { "def": "A circle of metal worn on a finger; to make a bell sound.", "pl": "pierścionek; dzwonić" },
+            "VAIN": { "def": "too proud of how you look or what you can do", "pl": "próżny" },
+            "VEIN": { "def": "a tube in the body that carries blood back to the heart", "pl": "żyła" }
+          }
+        },
+        {
+          "wheel": "CESRDNA",
+          "text": "Playing cards lay all over the office floor, but the king of hearts was right by Barry's hand, as if somebody had put it there with great {CARE}. Tina looked {SCARED}. “The king,” she whispered. “It's one of us.” But a {DANCER} from the bar next door told me that Barry played solitaire, a card game for one, every single night. She once {RACED} him, and she finished first while he was still looking for a red six. Men like that drop things, I thought. I took a picture of it anyway.",
+          "words": {
+            "CARE": { "type": "noun", "def": "serious attention, so that nothing goes wrong", "ex": "She carried the hot soup with great care.", "pl": "staranność, ostrożność" },
+            "SCARED": { "type": "adjective", "def": "afraid", "ex": "I was scared of the dark.", "pl": "przestraszony" },
+            "DANCER": { "type": "noun", "def": "a person who dances, often as a job", "ex": "She is a ballet dancer.", "pl": "tancerka, tancerz" },
+            "RACED": { "type": "verb", "def": "tried to be faster than somebody", "ex": "I raced my brother home.", "pl": "ścigała się" }
+          },
+          "bonus": { "word": "SAND", "line": "Under the cards I found sand from the fake beach in the photo room.", "type": "noun", "def": "the tiny grains on a beach", "ex": "The sand was warm.", "pl": "piasek" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "CAN": { "def": "to be able to do something; a metal container for food", "pl": "móc; puszka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "ACRE": { "def": "a unit of land area, about 0.4 hectares", "pl": "akr" },
+            "CANE": { "def": "A stick that helps a person to walk.", "pl": "laska" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "DARE": { "def": "To be brave enough to do something.", "pl": "odważyć się" },
+            "DEAR": { "def": "Loved by someone; also used at the start of a letter.", "pl": "drogi, kochany" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "NEAR": { "def": "Close to.", "pl": "blisko" },
+            "CARD": { "def": "A flat piece of plastic or paper that opens a door or gate.", "pl": "karta, przepustka" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is three o'clock. You step outside for air. The air is warm and smells like fries. Across the street, a donut shop is still open, and its sign has lost the letter N. You think about your second wife, who said you never noticed anything. You notice that the neon heart is broken on one side. You notice a man asleep in a tuxedo. Then you go back in, because the chapel has a desk full of paper, and paper does not sing.",
+      "cliffhanger": "The accounts say the chapel pays for cleaning every month. You look at the carpet for a long time.",
+      "plate": { "title": "Behind the car", "text": "The sky is full of stars, but in this city nobody looks up. Two empty cans are tied to the back of the long car, for good luck. A street lamp hums on the left. It is the slow part of the night. Even the chapel looks a little sleepy." },
+      "pages": [
+        {
+          "wheel": "KMDASEC",
+          "text": "The doctor called: Barry had been {SMACKED} on the head, once, very hard. I went out back to think. A trash can was full of old wedding {CAKES}, and one parking space had the letters MK painted on it. I decided it meant Marriage Kissing. Then a {MASKED} groom, dressed as a wrestler, asked if we were still open. I sent him home. Inside, I found six {DECKS} of cards in Barry's drawer, and he had not thrown a single one away.",
+          "words": {
+            "SMACKED": { "type": "verb", "def": "hit hard with a flat sound", "ex": "The ball smacked the wall.", "pl": "walnięty, uderzony" },
+            "CAKES": { "type": "noun", "def": "sweet baked food, often for parties", "ex": "We made two cakes.", "pl": "torty, ciasta" },
+            "MASKED": { "type": "adjective", "def": "wearing a cover over the face", "ex": "A masked man ran past.", "pl": "zamaskowany" },
+            "DECKS": { "type": "noun", "def": "full sets of playing cards", "ex": "He owns many decks of cards.", "pl": "talie kart" }
+          },
+          "bonus": { "word": "MAKE", "line": "I asked the coffee machine to make me a cup, and it asked for a coupon.", "type": "verb", "def": "to create or prepare something", "ex": "I will make dinner.", "pl": "zrobić" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "ASK": { "def": "To say something to get an answer.", "pl": "pytać, prosić" },
+            "MAD": { "def": "very angry; crazy", "pl": "wściekły, szalony" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "CAME": { "def": "past of come", "pl": "przyszedł, przyszła" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "DESK": { "def": "a table for writing or working at", "pl": "biurko" },
+            "MADE": { "def": "Past tense of make: caused something to be a certain way.", "pl": "sprawił, uczynił" },
+            "SACK": { "def": "a large bag made of cloth or paper", "pl": "worek" },
+            "SAKE": { "def": "Used in 'for the sake of': for the good of.", "pl": "wzgląd, dobro" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" },
+            "SEAM": { "def": "the line where two pieces of cloth or paper are joined", "pl": "szew" }
+          }
+        },
+        {
+          "wheel": "LHPSEAC",
+          "text": "In the casino next door, a guard said that Duke was stuck in their elevator from twelve until ten past one. “I was with him,” he said. “He sang to eleven people.” There are forty wedding {CHAPELS} on this street, and Duke had asked all of them for a job. In the elevator he ate a ripe {PEACH} from his pocket. People cried into their tissues until the floor had {HEAPS} of them, big wet piles. “Time {HEALS} everything,” the guard said, “but not that singing.”",
+          "words": {
+            "CHAPELS": { "type": "noun", "def": "small churches, or rooms for weddings and prayer", "ex": "The town has two chapels.", "pl": "kaplice" },
+            "PEACH": { "type": "noun", "def": "a soft round fruit with a fuzzy skin", "ex": "This peach is sweet.", "pl": "brzoskwinia" },
+            "HEAPS": { "type": "noun", "def": "large untidy piles", "ex": "There were heaps of leaves.", "pl": "stosy, sterty" },
+            "HEALS": { "type": "verb", "def": "makes a hurt place healthy again", "ex": "A cut heals in a week.", "pl": "leczy, goi" }
+          },
+          "bonus": { "word": "HELP", "line": "Duke had pushed the help button forty times, and only the singing answered.", "type": "noun", "def": "something that makes a job or problem easier", "ex": "I need your help.", "pl": "pomoc" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "ACHE": { "def": "to feel a steady pain", "pl": "boleć" },
+            "CAPE": { "def": "A loose coat with no sleeves, worn over the shoulders.", "pl": "peleryna" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "CASH": { "def": "Money in notes and coins.", "pl": "gotówka" },
+            "CLAP": { "def": "to hit your hands together to make a sound", "pl": "klaskać" },
+            "EACH": { "def": "every one of a group, taken one by one", "pl": "każdy" },
+            "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "PACE": { "def": "the speed at which someone walks or moves", "pl": "tempo, krok" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
+            "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" }
+          }
+        },
+        {
+          "wheel": "TMAEDSE",
+          "text": "Back in the office, I {SEATED} myself in Barry's chair and opened the accounts. Every month the chapel paid $4,000 to a company called MK Services for cleaning. That was forty months, or $160,000. The carpet had old gum on it, and nobody had {STEAMED} it in years. Tina said that Barry often {TEASED} Mitch about his gray suits, and Mitch never got angry. “He's so calm,” she said. “Like a lion that somebody has {TAMED}.”",
+          "words": {
+            "SEATED": { "type": "verb", "def": "sat down, or put someone on a seat", "ex": "She seated the guests near the door.", "pl": "posadził, usiadł" },
+            "STEAMED": { "type": "verb", "def": "cleaned or cooked with hot steam", "ex": "He steamed the carpet.", "pl": "wyczyścił parą" },
+            "TEASED": { "type": "verb", "def": "made fun of somebody in a playful or unkind way", "ex": "They teased him about his hat.", "pl": "drażnił, dokuczał" },
+            "TAMED": { "type": "verb", "def": "made a wild animal calm and easy to control", "ex": "He tamed the wild horse.", "pl": "oswojony" }
+          },
+          "bonus": { "word": "STEM", "line": "On the desk stood one plastic rose with a bent stem.", "type": "noun", "def": "the long thin part that holds a flower", "ex": "Cut the stem short.", "pl": "łodyga" },
+          "extras": {
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "MAD": { "def": "very angry; crazy", "pl": "wściekły, szalony" },
+            "MAT": { "def": "A small piece of material on the floor.", "pl": "mata, wycieraczka" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "MADE": { "def": "Past tense of make: caused something to be a certain way.", "pl": "sprawił, uczynił" },
+            "MAST": { "def": "A tall pole that holds the sails on a boat.", "pl": "maszt" },
+            "MATE": { "def": "a friend; a close companion", "pl": "przyjaciel, kumpel" },
+            "MEAT": { "def": "The flesh of animals that people eat.", "pl": "mięso" },
+            "MEET": { "def": "To see and talk to someone for the first time or by plan.", "pl": "spotkać" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" },
+            "SEAM": { "def": "the line where two pieces of cloth or paper are joined", "pl": "szew" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is four o'clock in the morning. The pink sign has gone off on its timer, and the chapel looks like a normal building, which is worse. Randy is asleep on a pile of veils. Duke is doing his hip exercises. Mitch is making neat rows of coffee cups, because he likes things neat. You watch him for a while. He is very good at it. He says he only does the numbers, and he does them at home, until eleven. Then you go to read the walls. In this place, the walls have notes.",
+      "cliffhanger": "Under the organ you find a printed page: “MK Services. Address: the same as ours.”",
+      "plate": { "title": "The parking space", "text": "The windows of the hotels are still bright. People there do not sleep. In front of the chapel somebody has painted two letters on a parking space. By the wall stands a trash can full of paper flowers. They were used once, for eleven minutes, and then somebody else got married." },
+      "pages": [
+        {
+          "wheel": "FCTOARY",
+          "text": "Tina told me that the chapel works like a {FACTORY}: one couple goes in, one couple comes out, a wedding every {FORTY} minutes. Barry was {CRAFTY} about money, and he charged extra for a second song. He charged extra for a happy song, too. Randy said he only stayed because he wanted to be a movie {ACTOR} one day, and crying on video is good practice. Mitch said nothing. He counted the cups twice.",
+          "words": {
+            "FACTORY": { "type": "noun", "def": "a building where things are made by machines", "ex": "My dad works in a car factory.", "pl": "fabryka" },
+            "FORTY": { "type": "number", "def": "the number 40", "ex": "He is forty years old.", "pl": "czterdzieści" },
+            "CRAFTY": { "type": "adjective", "def": "clever at getting what you want, often by tricks", "ex": "The crafty fox waited.", "pl": "chytry, przebiegły" },
+            "ACTOR": { "type": "noun", "def": "a person who plays a part in films or plays", "ex": "The actor forgot his lines.", "pl": "aktor" }
+          },
+          "bonus": { "word": "FACT", "line": "It is a fact that nobody has ever seen Mitch dance, not even at a wedding.", "type": "noun", "def": "something that is true", "ex": "This is a fact.", "pl": "fakt" },
+          "extras": {
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "COT": { "def": "A small bed for a baby.", "pl": "łóżeczko" },
+            "CRY": { "def": "to shed tears from sadness", "pl": "płakać, krzyczeć" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FAT": { "def": "oily substance in food; not thin", "pl": "tłuszcz, gruby" },
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "OAR": { "def": "A long pole used to row a boat.", "pl": "wiosło" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "TOY": { "def": "an object for children to play with", "pl": "zabawka" },
+            "TRY": { "def": "To make an effort to do something.", "pl": "próbować" },
+            "CART": { "def": "a simple open vehicle with two wheels, pulled or pushed by hand", "pl": "wózek, taczka, fura" },
+            "COAT": { "def": "A piece of clothing with sleeves that you wear over other clothes outside.", "pl": "płaszcz" },
+            "FORT": { "def": "a small building or structure made to defend, or to play in", "pl": "fort, twierdza, kryjówka" },
+            "RAFT": { "def": "a flat boat made of logs or planks tied together", "pl": "tratwa" }
+          }
+        },
+        {
+          "wheel": "OBWELSL",
+          "text": "On the note board, Barry had written: “Tell the Garcia to wash the car.” Garcia is the driver. “Barry never used first names,” said Randy Boyle. “He called me the Boyle, and Tina was the Moss.” I leaned on the old organ with both {ELBOWS}. It gets air from a {BELLOWS}, which sighed under me. A smaller note hung {BELOW} the first one: “Buy ice.” Duke asked for that ice, because his feet had started to {SWELL} after the elevator.",
+          "words": {
+            "ELBOWS": { "type": "noun", "def": "the joints in the middle of your arms", "ex": "Keep your elbows off the table.", "pl": "łokcie" },
+            "BELLOWS": { "type": "noun", "def": "a bag that pushes air into an organ or a fire", "ex": "He pumped the bellows.", "pl": "miech" },
+            "BELOW": { "type": "adverb", "def": "lower, under something", "ex": "Read the line below.", "pl": "poniżej" },
+            "SWELL": { "type": "verb", "def": "to get bigger, often after an injury", "ex": "My ankle began to swell.", "pl": "puchnąć" }
+          },
+          "bonus": { "word": "BOWLS", "line": "The hall table held three bowls of free mints, and all of them were old.", "type": "noun", "def": "round deep dishes", "ex": "We need two bowls.", "pl": "miski" },
+          "extras": {
+            "LOW": { "def": "not high; near the ground", "pl": "niski" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "OWL": { "def": "a night bird with large eyes that hoots", "pl": "sowa" },
+            "SEW": { "def": "to join cloth with a needle and thread", "pl": "szyć" },
+            "WEB": { "def": "a net of threads made by a spider; the internet", "pl": "pajęczyna; sieć" },
+            "BELL": { "def": "A metal object that makes a ringing sound.", "pl": "dzwon, dzwonek" },
+            "BLOW": { "def": "To send out air from your mouth.", "pl": "dmuchać" },
+            "LOSE": { "def": "To not be able to find something; or to not win.", "pl": "zgubić; przegrać" },
+            "SELL": { "def": "To give something to someone for money.", "pl": "sprzedawać" },
+            "SLOW": { "def": "not fast", "pl": "wolny, powolny" },
+            "SOLE": { "def": "The bottom of a shoe; only.", "pl": "podeszwa; jedyny" },
+            "WELL": { "def": "In a good way; also a deep hole for water.", "pl": "dobrze; studnia" }
+          }
+        },
+        {
+          "wheel": "ERSTUHT",
+          "text": "Duke was right about the desk. In the bottom drawer was a bank paper that Barry had {THRUST} in there, fast and hard, so it was all bent. Across the top, in red pen, he wrote: “MK?? Tonight I find out.” The first light came through a broken window {SHUTTER}. I did not {UTTER} a word for a whole minute, which is a record for me. Somebody in this chapel was not telling the {TRUTH}, and it was not the cupid.",
+          "words": {
+            "THRUST": { "type": "verb", "def": "pushed something quickly and with force", "ex": "He thrust the letter into his pocket.", "pl": "wepchnął" },
+            "SHUTTER": { "type": "noun", "def": "a wooden or metal cover for a window", "ex": "The shutter banged in the wind.", "pl": "okiennica" },
+            "UTTER": { "type": "verb", "def": "to say something or make a sound", "ex": "She didn't utter a word.", "pl": "wypowiedzieć" },
+            "TRUTH": { "type": "noun", "def": "what is true", "ex": "Tell me the truth.", "pl": "prawda" }
+          },
+          "bonus": { "word": "HURT", "line": "My back hurt, so I sat down on the bench where brides wait.", "type": "verb", "def": "to feel pain", "ex": "My head hurts.", "pl": "boleć" },
+          "extras": {
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "HUT": { "def": "A small simple building.", "pl": "chata, szałas" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RUSH": { "def": "to move or do something very quickly", "pl": "pędzić, pośpiech" },
+            "RUST": { "def": "A reddish-brown coating that forms on old iron when it gets wet.", "pl": "rdza" },
+            "SURE": { "def": "certain; confident", "pl": "pewny" },
+            "TEST": { "def": "A set of questions or a check to see what someone knows or how something works.", "pl": "test, sprawdzian" },
+            "THUS": { "def": "In this way; so.", "pl": "tak, zatem" },
+            "TRUE": { "def": "correct, and not false", "pl": "prawdziwe, prawda" },
+            "USER": { "def": "a person who uses something", "pl": "użytkownik" },
+            "TRUST": { "def": "to believe that a person is good and honest", "pl": "ufać, wierzyć" },
+            "USHER": { "def": "a person who shows people to their seats in a church or hall", "pl": "osoba prowadząca gości na miejsca (np. w kościele)" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is eight o'clock, and the sun is already too bright. You have not slept, and you look like your own wedding photos. Mitch went out and came back with a box of donuts, which is a very kind thing to do. Everybody says so. The first couple of the day is waiting in the parking lot with their grandmother. You have one hour before the police captain calls. You wash your face in the bride's bathroom, fix your tie and go to work.",
+      "cliffhanger": "You put Barry's phone on the table and play the message one last time. Everyone holds very still.",
+      "plate": { "title": "Donuts", "text": "A box of donuts stands on a small table by the wall. Next to the door hangs a poster of a man in a white suit, with one arm in the air. The moon is low over the hotels. Soon the first couple of the day will arrive. You hope that they are sure." },
+      "pages": [
+        {
+          "wheel": "PRSYALE",
+          "text": "At the Lucky Horseshoe Bar, I watched the {REPLAY} from their camera. Tina sang from twelve until five past one, for two hundred people. Her white suit was covered in fake {PEARLS}, which shone like little moons. A man at table six threw the {PARSLEY} from his plate at her, green bit by green bit. She kept singing. Between songs, she fixed her big hair with a can of hair {SPRAY}. So the best voice in the chapel had two hundred witnesses.",
+          "words": {
+            "REPLAY": { "type": "noun", "def": "showing a recorded video again", "ex": "We watched the replay of the goal.", "pl": "powtórka" },
+            "PEARLS": { "type": "noun", "def": "small round white stones used as jewelry", "ex": "She wore a string of pearls.", "pl": "perły" },
+            "PARSLEY": { "type": "noun", "def": "a green plant used to decorate or flavor food", "ex": "Add some parsley to the soup.", "pl": "pietruszka" },
+            "SPRAY": { "type": "noun", "def": "liquid that comes out of a can in tiny drops", "ex": "This hair spray smells nice.", "pl": "lakier w sprayu, spray" }
+          },
+          "bonus": { "word": "PEAS", "line": "The bartender gave me a bag of frozen peas to hold on my head.", "type": "noun", "def": "small round green vegetables", "ex": "I like peas with rice.", "pl": "groszek" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "LAY": { "def": "To put something down gently.", "pl": "położyć" },
+            "PAY": { "def": "To give money for something.", "pl": "płacić" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "SAY": { "def": "To speak words.", "pl": "mówić, powiedzieć" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "YES": { "def": "A word you use to agree.", "pl": "tak" },
+            "EASY": { "def": "Not difficult.", "pl": "łatwy" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "PALE": { "def": "Light in color; without much color.", "pl": "blady, jasny" },
+            "PEAR": { "def": "A sweet fruit, wide at the bottom and narrow at the top.", "pl": "gruszka" },
+            "PLAY": { "def": "To do something for fun, like a game.", "pl": "bawić się, grać" },
+            "PLEA": { "def": "a strong, urgent request", "pl": "błaganie, prośba" },
+            "PRAY": { "def": "To speak to God, or to hope for something very much.", "pl": "modlić się" },
+            "PREY": { "def": "an animal that another animal hunts", "pl": "ofiara, zdobycz" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "REAP": { "def": "To cut and gather a crop.", "pl": "żąć, zbierać plony" }
+          }
+        },
+        {
+          "wheel": "EACDESP",
+          "text": "Mitch's donuts sat in the box, evenly {SPACED}, with the same gap between them. “Fresh this morning,” he said. The sticker said 12:55 AM, from the shop across the street. Duke ate three with great {SPEED}, so fast that I barely saw them go. I took one to the back hall for some {PEACE} and quiet. There, one corner of an Elvis poster had {ESCAPED} its tape. Under it, a brass sign on a door said M. King, Tax Help. I ate my donut.",
+          "words": {
+            "SPACED": { "type": "verb", "def": "placed with gaps in between", "ex": "The chairs were spaced far apart.", "pl": "rozstawione" },
+            "SPEED": { "type": "noun", "def": "how fast something moves", "ex": "The car gained speed.", "pl": "szybkość" },
+            "PEACE": { "type": "noun", "def": "calm and quiet", "ex": "I want some peace.", "pl": "spokój" },
+            "ESCAPED": { "type": "verb", "def": "got free from something", "ex": "The bird escaped from its cage.", "pl": "uciekł, uwolnił się" }
+          },
+          "bonus": { "word": "EASE", "line": "Mitch sat in Barry's chair with great ease, as if he had tried it before.", "type": "noun", "def": "no effort or worry", "ex": "She passed the test with ease.", "pl": "łatwość, swoboda" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "CAPE": { "def": "A loose coat with no sleeves, worn over the shoulders.", "pl": "peleryna" },
+            "CASE": { "def": "a box or container for holding things", "pl": "pudełko, walizka" },
+            "DEEP": { "def": "going far down or far in", "pl": "głęboki" },
+            "PACE": { "def": "the speed at which someone walks or moves", "pl": "tempo, krok" },
+            "SEED": { "def": "A small hard part of a plant from which a new plant grows.", "pl": "nasiono" },
+            "CEASE": { "def": "to stop", "pl": "ustać, przestać" },
+            "SPADE": { "def": "a tool with a flat blade for digging", "pl": "łopata" }
+          }
+        },
+        {
+          "wheel": "SEDMANS",
+          "text": "“This is {MADNESS},” said Duke. “He said the King, and we are all the King!” I said that a dying man does not read posters. He says what he {MEANS}. I also said that every month the chapel {SENDS} $4,000 to somebody for cleaning that never happens. I had not {NAMED} anyone yet. Randy started to cry, just in case. Tina held her breath. Mitch passed around the napkins, one for each person, very neatly.",
+          "words": {
+            "MADNESS": { "type": "noun", "def": "crazy behavior or a crazy situation", "ex": "It is madness to swim there.", "pl": "szaleństwo" },
+            "MEANS": { "type": "verb", "def": "wants to say or show", "ex": "What he means is simple.", "pl": "ma na myśli, znaczy" },
+            "SENDS": { "type": "verb", "def": "makes something go to another place or person", "ex": "She sends money home.", "pl": "wysyła" },
+            "NAMED": { "type": "verb", "def": "said who a person is", "ex": "He named the thief.", "pl": "wymienił, wskazał" }
+          },
+          "bonus": { "word": "MESS", "line": "The chapel was still a mess, and now I knew why that mattered.", "type": "noun", "def": "a dirty or untidy state", "ex": "Your room is a mess.", "pl": "bałagan" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "MAD": { "def": "very angry; crazy", "pl": "wściekły, szalony" },
+            "MAN": { "def": "An adult male person.", "pl": "mężczyzna" },
+            "MEN": { "def": "More than one man.", "pl": "mężczyźni" },
+            "SAD": { "def": "Unhappy.", "pl": "smutny" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "MADE": { "def": "Past tense of make: caused something to be a certain way.", "pl": "sprawił, uczynił" },
+            "MASS": { "def": "a large amount of something", "pl": "masa" },
+            "MEND": { "def": "to repair something that is broken or damaged", "pl": "naprawić, załatać" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" },
+            "SAND": { "def": "the tiny grains on a beach", "pl": "piasek" },
+            "SEAM": { "def": "the line where two pieces of cloth or paper are joined", "pl": "szew" },
+            "SEDAN": { "def": "A car with four doors and a closed back.", "pl": "sedan" },
+            "AND": { "def": "A word that joins two things.", "pl": "i, oraz" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "cupid": { "type": "noun", "def": "a small statue or picture of a child with wings, who stands for love", "pl": "amorek, kupidyn" },
+    "coupon": { "type": "noun", "def": "a piece of paper that lets you pay less or get something free", "pl": "kupon" },
+    "buffet": { "type": "noun", "def": "a meal where you take food yourself from a long table", "pl": "bufet, szwedzki stół" },
+    "guy": { "type": "noun", "def": "a man", "pl": "facet, gość" },
+    "expired": { "type": "adjective", "def": "too old to use; its date has passed", "pl": "przeterminowany" },
+    "intercom": { "type": "noun", "def": "a system for talking to people in other rooms", "pl": "interkom" },
+    "bacon": { "type": "noun", "def": "thin, salty meat from a pig", "pl": "bekon" },
+    "solitaire": { "type": "noun", "def": "a card game that one person plays alone", "pl": "pasjans" },
+    "tuxedo": { "type": "noun", "def": "a black suit for very special evenings", "pl": "smoking" },
+    "accounts": { "type": "noun", "def": "records of all the money a business gets and pays", "pl": "księgi rachunkowe, rachunki" },
+    "groom": { "type": "noun", "def": "a man who is getting married", "pl": "pan młody" },
+    "wrestler": { "type": "noun", "def": "a person who fights by holding and throwing, as a sport", "pl": "zapaśnik" },
+    "casino": { "type": "noun", "def": "a place where people play games for money", "pl": "kasyno" },
+    "tissue": { "type": "noun", "def": "a soft thin paper for your nose or eyes", "pl": "chusteczka" },
+    "veil": { "type": "noun", "def": "thin cloth that a bride wears on her head", "pl": "welon" },
+    "bartender": { "type": "noun", "def": "a person who makes and serves drinks at a bar", "pl": "barman" }
+  }
+}

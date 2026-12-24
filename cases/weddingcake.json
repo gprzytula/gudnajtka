@@ -1,0 +1,519 @@
+{
+  "id": "weddingcake",
+  "title": "The Fourth Layer",
+  "suspects": [
+    { "id": "celeste", "name": "Celeste Monroe", "line": "The wedding planner. She is calm, perfect and thinks of everything. She set the cake table herself." },
+    { "id": "travis", "name": "Travis Ballard", "line": "The groom's brother and best man. He lost money on horses, and he has lost the rings twice." },
+    { "id": "loretta", "name": "Loretta Hughes", "line": "A rich aunt. She was not allowed to bring her parrot, so she wanted her check back." },
+    { "id": "felipe", "name": "Felipe Santos", "line": "The singer in the band. He has not been paid, and he went to his van twice." }
+  ],
+  "solution": {
+    "suspect": "celeste",
+    "text": "Celeste took the money, and it never left the garden. Joanne baked three layers, so the fourth was foam with fake frosting, which did not melt and did not bring ants. In the dark, Celeste moved the cash from the box into that layer, to take it home in her freezer box. That is why she moved the knife to the bottom. She said she was in the kitchen with Joanne, but Joanne had left at six. Travis was on film, Loretta was on the desk camera, and Felipe was on stage. Celeste's company was broke, and this was her third tall cake. She still says that the top is for the first anniversary. She will spend hers in a Georgia prison, without cake."
+  },
+  "nights": [
+    {
+      "intro": "It is June in Savannah, and it is ninety-three degrees. You are a detective, but tonight you are only a wedding guest. Brianna is marrying Seth in a hotel garden, in front of 180 people. You are at table nineteen, next to the kitchen door. It is the table for people nobody can explain. There is a dentist, a man who sells boats, and a woman who says she came with the flowers. The waiters hit your chair every time they pass. You do not mind. From here you get the food first, and you can see the cake. You are very interested in the cake.",
+      "cliffhanger": "The hotel locks the gates. Somewhere inside them is $42,000, and you are still looking at the cake.",
+      "plate": { "title": "The cake", "text": "This is the hotel garden in Savannah. On a long white table stands the wedding cake. It has four layers, and it is almost as tall as the bride. You look at it for a while. It is a warm evening, and the trees are full of small sounds. The cake says nothing." },
+      "pages": [
+        {
+          "wheel": "NCREIP",
+          "text": "The groom wore a white suit and stood like a {PRINCE} in an old story. Guests threw {RICE} at him, and most of it went down my collar. It was so hot that the green peaches on the tables began to {RIPEN} before dinner. The cake stood by the dance floor. It had four layers. I counted them twice, and then I asked a waiter what a cake like that costs. \"More than your car,\" he said. \"And it is {NICER} than your car, too.\" Celeste, the planner, fixed it alone and let nobody help.",
+          "words": {
+            "PRINCE": { "type": "noun", "def": "the son of a king or queen", "ex": "The prince lived in a big castle.", "pl": "książę" },
+            "RICE": { "type": "noun", "def": "small white grains that people cook and eat", "ex": "We had rice with the fish.", "pl": "ryż" },
+            "RIPEN": { "type": "verb", "def": "to become ready to eat", "ex": "Bananas ripen fast in the sun.", "pl": "dojrzewać" },
+            "NICER": { "type": "adjective", "def": "better, or more pleasant to look at", "ex": "This hotel is nicer than the last one.", "pl": "ładniejszy, milszy" }
+          },
+          "bonus": { "word": "PIER", "line": "Past the trees I could see a wooden pier, where a boat waited for the happy couple.", "type": "noun", "def": "a long platform that goes out into water", "ex": "We walked to the end of the pier.", "pl": "molo, pomost" },
+          "extras": {
+            "EPIC": { "type": "adjective", "def": "very big and exciting", "ex": "It was an epic trip.", "pl": "epicki, niezwykły" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "PEN": { "def": "a tool for writing with ink; a small fenced area for animals", "pl": "długopis; zagroda" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIN": { "def": "a small pointed metal object; to fasten with it", "pl": "szpilka; przypinać" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "PINE": { "def": "a tall tree with thin green needles that stay green all year.", "pl": "sosna" },
+            "PRICE": { "def": "The money you must pay for something.", "pl": "cena" }
+          }
+        },
+        {
+          "wheel": "OIGNWR",
+          "text": "On the table next to the cake stood a white box with a slot. It held $42,000 in cash from the guests. Travis, the best man, watched it with a wide {GRIN}. He was a {GROWN} man, but his mother still tied his tie. He told me that he came to this wedding {OWING} $9,000 to a man named Big Lou. \"Horses,\" he said. Later he wanted to take the bride across the pond by {ROWING} a little boat, but one oar sank.",
+          "words": {
+            "GRIN": { "type": "noun", "def": "a big smile that shows your teeth", "ex": "He had a silly grin on his face.", "pl": "szeroki uśmiech" },
+            "GROWN": { "type": "adjective", "def": "no longer a child; adult", "ex": "A grown man can cook his own dinner.", "pl": "dorosły" },
+            "OWING": { "type": "verb", "def": "having to pay money back to someone", "ex": "He left town owing money to friends.", "pl": "będąc winnym (pieniądze)" },
+            "ROWING": { "type": "verb", "def": "moving a boat with oars", "ex": "They were rowing across the lake.", "pl": "wiosłowanie, wiosłując" }
+          },
+          "bonus": { "word": "IRON", "line": "His shirt had clearly not met an iron since Easter.", "type": "noun", "def": "a hot tool that makes clothes flat", "ex": "Use an iron on that shirt.", "pl": "żelazko" },
+          "extras": {
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOW": { "def": "At this time.", "pl": "teraz" },
+            "OWN": { "def": "To have something that belongs to you.", "pl": "posiadać; własny" },
+            "WIN": { "def": "to be first or successful in a game or race", "pl": "wygrać" },
+            "WON": { "def": "Past tense of win.", "pl": "wygrał, wygrała" },
+            "GOWN": { "def": "a long dress or robe", "pl": "suknia, szata" },
+            "RING": { "def": "A circle of metal worn on a finger; to make a bell sound.", "pl": "pierścionek; dzwonić" },
+            "WING": { "def": "the part of a bird that lets it fly", "pl": "skrzydło" },
+            "WORN": { "def": "Damaged or thin because it has been used a lot.", "pl": "zniszczony, wytarty" },
+            "WRING": { "def": "to twist something to get the water out", "pl": "wyżymać, wykręcać" },
+            "WRONG": { "def": "Not correct, or not as it should be.", "pl": "zły, błędny, niewłaściwy" }
+          }
+        },
+        {
+          "wheel": "ETPRIS",
+          "text": "The {PRIEST} married them at five and sweated through his white collar. Celeste fixed the bride's veil in one move. I need three {TRIES} to put on a sock. A long {STRIP} of blue tape showed everyone where to stand. Aunt Loretta stood off it on purpose. She was not allowed to bring her parrot, so, out of {SPITE}, she wanted her check back. Then the lights went low for the first dance. When they came up, the white box was gone.",
+          "words": {
+            "PRIEST": { "type": "noun", "def": "a person who leads church services", "ex": "The priest blessed the new house.", "pl": "ksiądz" },
+            "TRIES": { "type": "noun", "def": "times that you try to do something", "ex": "He passed the test after two tries.", "pl": "próby" },
+            "STRIP": { "type": "noun", "def": "a long, thin piece of something", "ex": "She cut a strip of paper.", "pl": "pasek" },
+            "SPITE": { "type": "noun", "def": "a wish to hurt or annoy someone", "ex": "He hid my keys out of spite.", "pl": "złośliwość" }
+          },
+          "bonus": { "word": "SITE", "line": "The hotel called its garden a wedding site, but it was mostly mosquitoes.", "type": "noun", "def": "a place used for something", "ex": "This is a good site for a picnic.", "pl": "miejsce, teren" },
+          "extras": {
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIT": { "def": "a deep hole in the ground", "pl": "dół, jama" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TIP": { "def": "a helpful hint, or the pointed end of something", "pl": "wskazówka, koniuszek" },
+            "PEST": { "def": "An animal or insect that causes trouble.", "pl": "szkodnik" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "REST": { "def": "To relax; the time you relax.", "pl": "odpoczywać; odpoczynek" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "STEP": { "def": "one flat part of stairs or a path that you put your foot on", "pl": "stopień" },
+            "STIR": { "def": "To move a spoon round in a liquid.", "pl": "mieszać" },
+            "TIER": { "def": "one level in a set of layers", "pl": "poziom, piętro" },
+            "TIRE": { "def": "To become sleepy or without energy.", "pl": "męczyć się, zmęczyć" },
+            "TRIP": { "def": "a journey to a place and back", "pl": "podróż, wycieczka" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is nine o'clock, and the gates are still closed. The manager has searched every car, every bag and one very angry baby. A guard has looked inside the tuba. Nothing. The bride's mother says that the party will go on, because she paid for it. So the band plays, and 180 people pretend to have fun. You go back to table nineteen. The dentist wants to know if you have a theory. You have no theory. You have a fork, and you have been watching the cake all evening. It is nearly time.",
+      "cliffhanger": "The couple have eaten their first piece. The top of the cake has not been touched at all.",
+      "plate": { "title": "Small lights", "text": "Warm lights hang between two posts, and the frosting shines under them. A long knife is lying on the table, ready for the couple. Behind you, the band is playing something slow. You have been good today. You have smiled at people whom you do not know. You think that you deserve a big piece." },
+      "pages": [
+        {
+          "wheel": "EPAOTLD",
+          "text": "The manager {TAPED} a paper to the gate: NOBODY LEAVES. Guards looked in every pocket and every {PLEAT} of every dress. Dinner was already {PLATED}, so 180 fish sat in the kitchen and waited. The man who sells boats began to {PLEAD} with a guard. \"My babysitter costs twelve dollars an hour,\" he said. \"Please.\" The guard did not care. He asked Felipe, the singer, why he had gone to his van at eight. \"Dry shirt,\" said Felipe. \"And at nine, a sandwich.\"",
+          "words": {
+            "TAPED": { "type": "verb", "def": "stuck with tape", "ex": "She taped a note to the door.", "pl": "przykleił taśmą" },
+            "PLEAT": { "type": "noun", "def": "a flat fold in cloth", "ex": "Her skirt had one deep pleat.", "pl": "zakładka, plisa" },
+            "PLATED": { "type": "verb", "def": "put on plates, ready to serve", "ex": "The chef plated the food.", "pl": "wyłożone na talerze" },
+            "PLEAD": { "type": "verb", "def": "to ask for something in a very strong way", "ex": "Don't make me plead for help.", "pl": "błagać" }
+          },
+          "bonus": { "word": "LOAD", "line": "In the band's van they found a load of old cables and no money at all.", "type": "noun", "def": "a large amount of things to carry", "ex": "The truck had a heavy load.", "pl": "ładunek" },
+          "extras": {
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "LAD": { "def": "a boy or young man", "pl": "chłopak" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LOT": { "def": "A large number or amount.", "pl": "dużo" },
+            "OAT": { "def": "a grass plant whose grain is eaten as food", "pl": "owies" },
+            "OLD": { "def": "Having lived or existed for a long time.", "pl": "stary" },
+            "PAT": { "def": "to touch gently with the flat hand", "pl": "poklepać" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PET": { "def": "an animal kept at home for company", "pl": "zwierzątko domowe" },
+            "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
+            "TAP": { "def": "to hit lightly; also a water tap", "pl": "stuknąć, kran" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "TOP": { "def": "the highest part of something", "pl": "szczyt, wierzch" },
+            "DATE": { "def": "The day, month and year of something.", "pl": "data" },
+            "DEAL": { "def": "an agreement between people; to handle something", "pl": "umowa; załatwiać" },
+            "LATE": { "def": "After the usual or expected time.", "pl": "późny, spóźniony" }
+          }
+        },
+        {
+          "wheel": "EDIDFNE",
+          "text": "The search {ENDED} at nine thirty with nothing. Seth's father said it was a low {DEED}, to steal from a bride. Travis said he did not do it, and nobody stood up to {DEFEND} him. Then came the cake. Seth raised the knife toward the top, and Celeste quickly moved his hand down. \"Always the bottom, honey,\" she said. \"It is good luck.\" \"Really?\" asked Seth. \"Yes, {INDEED},\" said Celeste, and she smiled like a nurse.",
+          "words": {
+            "ENDED": { "type": "verb", "def": "came to a finish", "ex": "The movie ended at ten.", "pl": "skończyło się" },
+            "DEED": { "type": "noun", "def": "something that a person does", "ex": "Helping her was a good deed.", "pl": "czyn, uczynek" },
+            "DEFEND": { "type": "verb", "def": "to speak or fight to protect someone", "ex": "Friends defend each other.", "pl": "bronić" },
+            "INDEED": { "type": "adverb", "def": "really; yes, that is true", "ex": "It was indeed a long day.", "pl": "rzeczywiście, istotnie" }
+          },
+          "bonus": { "word": "NEED", "line": "I did not need a second piece of lemon cake, but I took one.", "type": "verb", "def": "to must have something", "ex": "I need a glass of water.", "pl": "potrzebować" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
+            "FEE": { "def": "Money you pay for a service.", "pl": "opłata" },
+            "DINE": { "def": "To eat dinner.", "pl": "jeść obiad, jeść kolację" },
+            "FEED": { "def": "To give food to a person or animal.", "pl": "karmić" },
+            "FIND": { "def": "To discover something you were looking for.", "pl": "znaleźć" },
+            "FINE": { "def": "Very good; or thin; or well.", "pl": "dobry, świetny; cienki" },
+            "DENIED": { "def": "Said that something was not true.", "pl": "zaprzeczył" },
+            "DEFINED": { "def": "stated clearly and exactly", "pl": "określone, jasno zdefiniowane" }
+          }
+        },
+        {
+          "wheel": "VRSEALE",
+          "text": "I called Joanne, the baker. \"I set it up at six and went home,\" she said. \"A baker who stays gets asked to {SERVE} it.\" She was proud of all three layers, lemon, with little green {LEAVES} made of sugar. She sent me her bill. It did not {REVEAL} anything new: three layers, lemon, $900. I thought that $900 was a lot. While we talked, I pulled the {LEVER} on the coffee machine, and hot water ran into my shoe.",
+          "words": {
+            "SERVE": { "type": "verb", "def": "to give food to people", "ex": "They serve dinner at seven.", "pl": "podawać" },
+            "LEAVES": { "type": "noun", "def": "the flat green parts of a plant", "ex": "The leaves turn yellow in fall.", "pl": "liście" },
+            "REVEAL": { "type": "verb", "def": "to show something that was hidden", "ex": "The test will reveal the answer.", "pl": "ujawnić" },
+            "LEVER": { "type": "noun", "def": "a handle that you push or pull to work a machine", "ex": "Pull the lever to start it.", "pl": "dźwignia, wajcha" }
+          },
+          "bonus": { "word": "VASE", "line": "The woman who came with the flowers took a vase from our table and left.", "type": "noun", "def": "a pot for cut flowers", "ex": "She put roses in a vase.", "pl": "wazon" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "ELSE": { "def": "Other than the person or thing already mentioned.", "pl": "inny, jeszcze (np. nikt inny)" },
+            "EVER": { "def": "At any time.", "pl": "kiedykolwiek" },
+            "RAVE": { "def": "to talk about something with great praise and enthusiasm", "pl": "zachwycać się, wychwalać" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "REEL": { "def": "a round holder for thread or film; to stagger", "pl": "szpula; zataczać się" },
+            "SALE": { "def": "The act of selling something.", "pl": "sprzedaż, wyprzedaż" },
+            "SAVE": { "def": "To keep something for someone, so that no one else takes it.", "pl": "zachować, zarezerwować" },
+            "SEAL": { "def": "A sea animal with smooth fur; or to close tightly.", "pl": "foka; zapieczętować" },
+            "VEAL": { "def": "meat from a young cow", "pl": "cielęcina" },
+            "EASEL": { "def": "A wooden stand that holds a board or painting while an artist works.", "pl": "sztaluga, statyw malarski" },
+            "ERASE": { "def": "To take writing away so that it cannot be seen.", "pl": "zetrzeć, wymazać" },
+            "LASER": { "def": "a thin, very bright beam of light used to point at things", "pl": "laser" },
+            "LEASE": { "def": "A written agreement to rent a building or land for a set time.", "pl": "umowa najmu, dzierżawa" },
+            "SLAVE": { "def": "a person owned by another person and forced to work", "pl": "niewolnik" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is ten thirty, and it is still eighty-nine degrees. The paper on the gate is getting soft. Guests are lying on chairs with their shoes off. You have eaten two pieces of cake from the bottom layer. They were very good. Now you have your notebook and a glass of iced tea. Three people have been in your mind all evening: a best man with debts, an aunt with a temper, and a singer with no money. You do not suspect the planner much. She has offered you a fan. That was kind of her.",
+      "cliffhanger": "Celeste is standing in front of the cake. She will not let anybody touch the top.",
+      "plate": { "title": "Two chairs", "text": "Two garden chairs stand on the left and on the right. They are empty now, because everybody has gone to look for shade. A line of ants is walking up the cake, one after another, very politely. On the grass stands a pot of flowers. The ants have the best table at this wedding." },
+      "pages": [
+        {
+          "wheel": "YRTCENU",
+          "text": "It was the hottest June in a {CENTURY}. The two mothers called a {TRUCE} and shared one fan. A guard stood at the {ENTRY} gate and ate ice from a bucket. Felipe clipped a little {TUNER} on his guitar, to check each string. He sang all through the first dance, and he played softly under the father's speech. All 180 of us saw him. \"The planner will pay me next week,\" he told me. She had said that for three weeks.",
+          "words": {
+            "CENTURY": { "type": "noun", "def": "a time of one hundred years", "ex": "The house is a century old.", "pl": "wiek, stulecie" },
+            "TRUCE": { "type": "noun", "def": "an agreement to stop fighting for a time", "ex": "The kids called a truce.", "pl": "rozejm" },
+            "ENTRY": { "type": "noun", "def": "the place where you go in", "ex": "The entry door was open.", "pl": "wejście" },
+            "TUNER": { "type": "noun", "def": "a tool that helps set the sound of an instrument", "ex": "He used a tuner on his violin.", "pl": "stroik, tuner" }
+          },
+          "bonus": { "word": "RENT", "line": "His rent was due on Monday, and he said it with his whole chest.", "type": "noun", "def": "money you pay to live in a home", "ex": "The rent is due today.", "pl": "czynsz" },
+          "extras": {
+            "YET": { "type": "adverb", "def": "until now", "ex": "He is not here yet.", "pl": "jeszcze" },
+            "CRY": { "def": "to shed tears from sadness", "pl": "płakać, krzyczeć" },
+            "CUT": { "def": "to make an opening or divide something with a sharp tool", "pl": "ciąć, kroić" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TRY": { "def": "To make an effort to do something.", "pl": "próbować" },
+            "CURE": { "def": "a medicine or treatment that makes an illness go away", "pl": "lekarstwo; wyleczyć" },
+            "CUTE": { "def": "pretty or sweet in a charming way", "pl": "słodki, uroczy" },
+            "TRUE": { "def": "correct, and not false", "pl": "prawdziwe, prawda" },
+            "TURN": { "def": "to move in a circle or change direction", "pl": "skręcać, obracać" },
+            "CURT": { "def": "short and not friendly when you speak", "pl": "szorstki, oschły" },
+            "TERN": { "def": "A white sea bird with a forked tail.", "pl": "rybitwa" }
+          }
+        },
+        {
+          "wheel": "SLEGIUT",
+          "text": "Aunt Loretta had an alibi, and it was loud. From 8:25 to 8:55 she stood at the hotel desk, on camera, and shouted about her room. She wanted a bigger {SUITE}, because hers had the {UGLIEST} lamp in Georgia. \"I am a {GUEST},\" she said, \"not a prisoner.\" Travis sat alone with his face in his hands. He looked sick with {GUILT}. \"Did you take the box?\" I asked. \"No,\" he said. \"I can't even hold on to two rings.\"",
+          "words": {
+            "SUITE": { "type": "noun", "def": "a set of rooms in a hotel", "ex": "They booked a suite for the night.", "pl": "apartament" },
+            "UGLIEST": { "type": "adjective", "def": "the least nice to look at", "ex": "It was the ugliest hat in the shop.", "pl": "najbrzydszy" },
+            "GUEST": { "type": "noun", "def": "a person you invite to a place", "ex": "We have a guest for dinner.", "pl": "gość" },
+            "GUILT": { "type": "noun", "def": "the bad feeling after doing something wrong", "ex": "He felt guilt for the lie.", "pl": "poczucie winy" }
+          },
+          "bonus": { "word": "GLUE", "line": "She also asked the clerk for glue, because she planned to repair the lamp herself.", "type": "noun", "def": "a sticky thing that holds pieces together", "ex": "I fixed the cup with glue.", "pl": "klej" },
+          "extras": {
+            "GUISE": { "type": "noun", "def": "a false look that hides the truth", "ex": "He came in the guise of a waiter.", "pl": "przebranie, pozór" },
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "TUG": { "def": "To pull something hard.", "pl": "szarpnąć, ciągnąć" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "GUST": { "def": "A short, strong rush of wind.", "pl": "podmuch" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "LEST": { "def": "so that something does not happen; in case", "pl": "żeby nie, aby nie" },
+            "LIST": { "def": "a set of names or things written one after another.", "pl": "lista" },
+            "SITE": { "def": "The place where something is or happens.", "pl": "miejsce" },
+            "SLUG": { "def": "A soft, slow animal with no shell, often found in gardens.", "pl": "ślimak nagi" },
+            "SUIT": { "def": "A jacket and pants or a skirt made from the same cloth.", "pl": "garnitur, kostium" },
+            "TILE": { "def": "A flat piece of baked clay used to cover a roof or floor.", "pl": "dachówka, kafelek" },
+            "GET": { "def": "To receive or obtain something.", "pl": "dostać, otrzymać" },
+            "ITS": { "def": "Belonging to a thing or an animal.", "pl": "jego, jej (o rzeczy lub zwierzęciu)" },
+            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" }
+          }
+        },
+        {
+          "wheel": "STAEIMK",
+          "text": "Then I saw something strange. The frosting on the lower layers slid down like wet paint. The top layer stayed perfect. Ants came across my cold {STEAK} and marched up the cake. They visited the three lower layers and stopped there. Ants do not make that kind of {MISTAKE} with sugar. Children in the garden flew {KITES} in a tiny wind. The fountain was so warm that {STEAM} came off it. I drank my tea and thought about frosting.",
+          "words": {
+            "STEAK": { "type": "noun", "def": "a thick piece of meat", "ex": "He ordered a steak and fries.", "pl": "stek" },
+            "MISTAKE": { "type": "noun", "def": "something that is done wrong", "ex": "I made a mistake in the date.", "pl": "błąd, pomyłka" },
+            "KITES": { "type": "noun", "def": "light toys that fly on a long string", "ex": "The kites flew high.", "pl": "latawce" },
+            "STEAM": { "type": "noun", "def": "the hot mist that comes from hot water", "ex": "Steam rose from the soup.", "pl": "para" }
+          },
+          "bonus": { "word": "MASK", "line": "By now the heat had turned the bride's mother's makeup into a sad mask.", "type": "noun", "def": "something that covers your face", "ex": "The actor wore a mask.", "pl": "maska" },
+          "extras": {
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "ASK": { "def": "To say something to get an answer.", "pl": "pytać, prosić" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "KIT": { "def": "a set of tools or equipment for a job", "pl": "zestaw, komplet" },
+            "MAT": { "def": "A small piece of material on the floor.", "pl": "mata, wycieraczka" },
+            "MET": { "def": "Past tense of meet.", "pl": "spotkał, spotkali" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SIT": { "def": "To rest with your bottom on a seat.", "pl": "siedzieć, siadać" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "TIE": { "def": "A strip of cloth worn round the neck; to fasten with a knot.", "pl": "krawat; wiązać" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "ITEM": { "def": "one thing from a set or a list", "pl": "przedmiot, rzecz" },
+            "MAKE": { "def": "to build, create or produce something", "pl": "robić, zrobić" },
+            "MAST": { "def": "A tall pole that holds the sails on a boat.", "pl": "maszt" },
+            "MATE": { "def": "a friend; a close companion", "pl": "przyjaciel, kumpel" },
+            "MEAT": { "def": "The flesh of animals that people eat.", "pl": "mięso" },
+            "MIST": { "def": "a thin cloud of tiny drops of water, close to the ground", "pl": "mgiełka, lekka mgła" },
+            "SAKE": { "def": "Used in 'for the sake of': for the good of.", "pl": "wzgląd, dobro" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is nearly midnight. The band has stopped, and the drummer is asleep on the drums. The manager says that the police are coming, but they are busy with a man and an alligator. So you still have some time. A waiter has just found something under the cake table. It was behind the long white cloth, where nobody looked, because everybody was looking in cars. You put down your fork. You wipe your hands on the dentist's napkin. He does not notice. It is time to stand up.",
+      "cliffhanger": "\"Where was I during the first dance?\" says Celeste. \"In the kitchen, with Joanne, the baker.\"",
+      "plate": { "title": "Under the table", "text": "An open white box lies on the grass, and there is nothing in it. On the right stands a blue freezer box, and its lid is open. The moon has come up over the garden. The music is over, and people are talking quietly. It is still too hot to think fast, so you think slowly." },
+      "pages": [
+        {
+          "wheel": "EFLEARW",
+          "text": "The white box was under the cake table. It was open and empty. Next to it lay half a vanilla {WAFER} and one of the little green sugar leaves. So the thief had never walked away with the box. The candle by the cake gave a sudden {FLARE} of light, and I saw Celeste watching me. \"I only care about the couple's {WELFARE},\" she said. There were {FEWER} people around us now, and she sounded very sure of herself.",
+          "words": {
+            "WAFER": { "type": "noun", "def": "a thin, dry cookie", "ex": "I put a wafer on the ice cream.", "pl": "wafel, andrut" },
+            "FLARE": { "type": "noun", "def": "a sudden bright light or flame", "ex": "The match gave a flare.", "pl": "błysk, rozbłysk" },
+            "WELFARE": { "type": "noun", "def": "the health and happiness of a person", "ex": "She cares about the welfare of her dog.", "pl": "dobro, pomyślność" },
+            "FEWER": { "type": "adjective", "def": "not as many", "ex": "There are fewer cars at night.", "pl": "mniej" }
+          },
+          "bonus": { "word": "FLAW", "line": "Celeste looked at me and quickly found one flaw in my tie.", "type": "noun", "def": "a small thing that is wrong", "ex": "The vase has one flaw.", "pl": "wada, skaza" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FEE": { "def": "Money you pay for a service.", "pl": "opłata" },
+            "LAW": { "def": "a rule made by a government that everyone must follow", "pl": "prawo" },
+            "RAW": { "def": "Not cooked.", "pl": "surowy" },
+            "WAR": { "def": "Fighting between countries.", "pl": "wojna" },
+            "FARE": { "def": "The money you pay for a bus or train trip.", "pl": "opłata za przejazd" },
+            "FEAR": { "def": "The feeling you have when you think something bad may happen.", "pl": "strach, obawa" },
+            "FEEL": { "def": "to touch or sense something; to have an emotion", "pl": "czuć" },
+            "FLEA": { "def": "A very small jumping insect that lives on animals.", "pl": "pchła" },
+            "FLEW": { "def": "moved through the air; past of fly", "pl": "leciał, fruwał" },
+            "FREE": { "def": "Not costing money; not shut in.", "pl": "darmowy; wolny" },
+            "LEAF": { "def": "A flat green part of a plant that grows on a branch.", "pl": "liść" },
+            "REAL": { "def": "True; not imagined or false.", "pl": "prawdziwy" },
+            "REEF": { "def": "a line of rock or coral near the surface of the sea", "pl": "rafa" },
+            "REEL": { "def": "a round holder for thread or film; to stagger", "pl": "szpula; zataczać się" },
+            "WEAR": { "def": "To have clothes or shoes on your body.", "pl": "nosić, mieć na sobie" },
+            "WERE": { "def": "past form of 'be' used with you, we and they", "pl": "byli, były" }
+          }
+        },
+        {
+          "wheel": "ERSHAET",
+          "text": "\"The top is for their first anniversary,\" said Celeste. \"It is an old tradition. I promised to keep it for one year.\" She had even bought them a blue freezer box herself. She laid a clean {SHEET} over the top layer. Waiters offered to carry it, one, two, {THREE} of them, and she sent each one away. The patio {HEATERS} stood cold and useless around us. Behind a {SHEER} white curtain, thin as smoke, the freezer box was already waiting with its lid open.",
+          "words": {
+            "SHEET": { "type": "noun", "def": "a large, thin piece of cloth", "ex": "Put a clean sheet on the bed.", "pl": "prześcieradło, płachta" },
+            "THREE": { "type": "number", "def": "the number 3", "ex": "I have three cats.", "pl": "trzy" },
+            "HEATERS": { "type": "noun", "def": "machines that make a place warm", "ex": "We turned on the heaters.", "pl": "grzejniki" },
+            "SHEER": { "type": "adjective", "def": "very thin, so you can see through it", "ex": "She wore a sheer scarf.", "pl": "przezroczysty, prześwitujący" }
+          },
+          "bonus": { "word": "THEE", "line": "A silver card on the freezer box said, \"To thee and thine, for one year of love.\"", "type": "pronoun", "def": "an old word for \"you\"", "ex": "I give thee this ring.", "pl": "ciebie, tobie (dawniej)" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "ASH": { "def": "the gray powder left after something burns", "pl": "popiół" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "EAT": { "def": "To take food into your mouth.", "pl": "jeść" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "HER": { "def": "Belonging to a woman or girl; the woman we talked about.", "pl": "jej; ją, jej" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "SAT": { "def": "Past tense of sit.", "pl": "siedział, usiadł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "TEA": { "def": "A hot drink made from leaves.", "pl": "herbata" },
+            "THE": { "def": "A word used before a noun that is known.", "pl": "rodzajnik określony (w polskim brak odpowiednika)" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "EAST": { "def": "The direction where the sun comes up.", "pl": "wschód" },
+            "HARE": { "def": "an animal like a large rabbit with long ears and long legs", "pl": "zając" },
+            "HATE": { "def": "To dislike something very much.", "pl": "nienawidzić" }
+          }
+        },
+        {
+          "wheel": "IEGRLAF",
+          "text": "I watched the wedding film on the camera man's laptop. Travis danced with Grandma June from 8:30 to 8:50, all through the speech. Grandma was 91 and looked {FRAIL}, but she never let go of him. She wore a tall hat and looked {REGAL}, like an old queen. Travis watched himself with real {GRIEF}, because he dances like a shopping cart. Then I looked at the freezer box again. On its side Celeste had written {FRAGILE} in big red letters.",
+          "words": {
+            "FRAIL": { "type": "adjective", "def": "weak and thin, often from old age", "ex": "My frail uncle walks slowly.", "pl": "wątły, słaby" },
+            "REGAL": { "type": "adjective", "def": "like a king or queen", "ex": "The cat has a regal look.", "pl": "królewski, dostojny" },
+            "GRIEF": { "type": "noun", "def": "a very deep sadness", "ex": "She cried with grief.", "pl": "żal, rozpacz" },
+            "FRAGILE": { "type": "adjective", "def": "easy to break", "ex": "Glass is fragile.", "pl": "kruchy, delikatny" }
+          },
+          "bonus": { "word": "LEAF", "line": "One magnolia leaf fell on the laptop, and Grandma ate it before I could stop her.", "type": "noun", "def": "a flat green part of a plant", "ex": "A leaf fell from the tree.", "pl": "liść" },
+          "extras": {
+            "AGE": { "def": "How old someone or something is.", "pl": "wiek" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
+            "LEG": { "def": "The part of the body you walk on.", "pl": "noga" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "RAG": { "def": "A piece of old, torn cloth.", "pl": "szmata, łachman" },
+            "FAIR": { "def": "A big event where people sell things, show their work and have fun.", "pl": "targi, kiermasz" },
+            "FARE": { "def": "The money you pay for a bus or train trip.", "pl": "opłata za przejazd" },
+            "FEAR": { "def": "The feeling you have when you think something bad may happen.", "pl": "strach, obawa" },
+            "FILE": { "def": "A tool with rough lines on it, used to smooth wood or metal.", "pl": "pilnik" },
+            "FIRE": { "def": "The heat and light made when something burns.", "pl": "ogień, pożar" },
+            "FLEA": { "def": "A very small jumping insect that lives on animals.", "pl": "pchła" },
+            "GALE": { "def": "a very strong wind", "pl": "wichura, silny wiatr" },
+            "GEAR": { "def": "The clothes and tools you need for an activity.", "pl": "sprzęt, ekwipunek" },
+            "GIRL": { "def": "a young female child", "pl": "dziewczynka" },
+            "LIFE": { "def": "the time from birth to death, or the time that something lasts", "pl": "życie" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is one in the morning. The police are still with the alligator. Only the family, the band, the planner and table nineteen are left. Nobody at table nineteen knows how to leave. You have a bakery bill in your pocket, a phone with a dead battery and a head full of frosting. The money has not left this garden. You are almost sure of that. A thief with a good plan does not run. A thief with a good plan waits, stays polite, and offers you a fan. You drink some water and stand up.",
+      "cliffhanger": "You take the baker's bill out of your pocket. It says three layers, and she went home at six.",
+      "plate": { "title": "Late", "text": "The stars are out, and the garden is almost empty. A paper bill hangs on the left, and it is a short one. On top of the cake stand two small sugar people, hand in hand. They have not moved all evening. They are the only ones here who do not want to go home." },
+      "pages": [
+        {
+          "wheel": "CTRYAIH",
+          "text": "I got up from my {CHAIR} and made some calls. Loretta was still awake. \"This family is not a {CHARITY},\" she said. \"I want my check.\" I called a waiter, a big man with {HAIRY} arms, and asked him to stay near the cake. My collar was full of rice and very {ITCHY}. Celeste gave me her business card, so that I could send her a friend. It said that she had planned sixty perfect weddings. It did not say how they ended.",
+          "words": {
+            "CHAIR": { "type": "noun", "def": "a seat for one person, with a back", "ex": "Sit on this chair.", "pl": "krzesło" },
+            "CHARITY": { "type": "noun", "def": "a group that gives help to people in need", "ex": "He gave money to charity.", "pl": "organizacja charytatywna" },
+            "HAIRY": { "type": "adjective", "def": "covered with a lot of hair", "ex": "My dog has hairy ears.", "pl": "włochaty, owłosiony" },
+            "ITCHY": { "type": "adjective", "def": "making you want to scratch", "ex": "This sweater is itchy.", "pl": "swędzący, drapiący" }
+          },
+          "bonus": { "word": "YACHT", "line": "Her card showed a white yacht, but I had seen her arrive on the bus.", "type": "noun", "def": "a large, expensive boat", "ex": "The rich man has a yacht.", "pl": "jacht" },
+          "extras": {
+            "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ART": { "def": "Painting, drawing and other creative work.", "pl": "sztuka" },
+            "CAR": { "def": "A road vehicle with four wheels.", "pl": "samochód" },
+            "CAT": { "def": "A small furry pet animal.", "pl": "kot" },
+            "CRY": { "def": "to shed tears from sadness", "pl": "płakać, krzyczeć" },
+            "HAT": { "def": "Something you wear on your head.", "pl": "kapelusz, czapka" },
+            "HAY": { "def": "dried grass used to feed animals", "pl": "siano" },
+            "HIT": { "def": "To strike something with force.", "pl": "uderzyć" },
+            "RAT": { "def": "A small animal like a large mouse.", "pl": "szczur" },
+            "RAY": { "def": "A thin line of light.", "pl": "promień" },
+            "TRY": { "def": "To make an effort to do something.", "pl": "próbować" },
+            "ARCH": { "def": "A curved shape over a door or a gate.", "pl": "łuk, sklepienie" },
+            "CART": { "def": "a simple open vehicle with two wheels, pulled or pushed by hand", "pl": "wózek, taczka, fura" },
+            "CHAT": { "def": "to talk in a friendly, informal way", "pl": "gawędzić, pogadać" },
+            "CITY": { "def": "a large, busy town", "pl": "miasto" },
+            "RICH": { "def": "having a lot of money or wealth", "pl": "bogaty" },
+            "TRAY": { "def": "A flat board for carrying cups and plates.", "pl": "taca, tacka" },
+            "CHART": { "def": "A sheet with lines, pictures or numbers that shows information.", "pl": "wykres, tabela" }
+          }
+        },
+        {
+          "wheel": "RNEFUOT",
+          "text": "Forty-two thousand dollars was a {FORTUNE}, especially to somebody with none. The man at the {FRONT} desk told me that the hotel had never received the deposit. Brianna had paid it to Celeste in March. Celeste's company was broke. Then I searched for her other weddings. \"How {OFTEN} does a guest steal the money box?\" I asked my phone. At her weddings, twice. Both times the cake was very tall. Both times Celeste drove the top home by the back {ROUTE}.",
+          "words": {
+            "FORTUNE": { "type": "noun", "def": "a very large amount of money", "ex": "The house cost a fortune.", "pl": "fortuna, majątek" },
+            "FRONT": { "type": "adjective", "def": "at the part that faces forward", "ex": "Use the front door.", "pl": "frontowy, przedni" },
+            "OFTEN": { "type": "adverb", "def": "many times", "ex": "I often walk to work.", "pl": "często" },
+            "ROUTE": { "type": "noun", "def": "the way from one place to another", "ex": "This route is shorter.", "pl": "trasa, droga" }
+          },
+          "bonus": { "word": "FORT", "line": "The boat man told me about an old fort near the city, but nobody asked him.", "type": "noun", "def": "a strong building made to defend a place", "ex": "The kids built a fort.", "pl": "fort" },
+          "extras": {
+            "FOR": { "def": "used to show who gets or receives something", "pl": "dla" },
+            "FUN": { "def": "enjoyable activity or enjoyment", "pl": "zabawa" },
+            "FUR": { "def": "The soft hair of an animal.", "pl": "futro, sierść" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "OUR": { "def": "belonging to us", "pl": "nasz" },
+            "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "RUN": { "def": "to move quickly on your feet", "pl": "biegać" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "FERN": { "def": "A green plant with feathery leaves and no flowers.", "pl": "paproć" },
+            "FOUR": { "def": "the number 4", "pl": "cztery" },
+            "NOTE": { "def": "A short message or a written word.", "pl": "notatka, liścik" },
+            "RENT": { "def": "Money you pay to use a house or room; or to pay to use something.", "pl": "czynsz; wynajmować" },
+            "TONE": { "def": "The quality of a sound, for example warm or sharp.", "pl": "barwa, ton" },
+            "TORE": { "def": "Past tense of tear: pulled something apart.", "pl": "rozerwał, rozdarł" }
+          }
+        },
+        {
+          "wheel": "IREPOMV",
+          "text": "The waiter had just eaten the {PRIME} rib and felt strong. He used to be a furniture {MOVER}, so he knew what heavy things felt like. He lifted the top layer before anybody could stop him. Celeste told him not to try to {IMPROVE} her work. \"It is very light for a cake,\" he said, and he shook it gently. It rustled. In a {MOVIE}, the music would stop now. Here, only the drummer woke up. Somebody behind me dropped a glass.",
+          "words": {
+            "PRIME": { "type": "adjective", "def": "of the best kind, often said about meat", "ex": "We had prime beef.", "pl": "pierwszorzędny (prime rib: antrykot wołowy)" },
+            "MOVER": { "type": "noun", "def": "a person whose job is to carry furniture", "ex": "The mover lifted the sofa.", "pl": "tragarz, pracownik przeprowadzek" },
+            "IMPROVE": { "type": "verb", "def": "to make something better", "ex": "I want to improve my English.", "pl": "poprawić, ulepszyć" },
+            "MOVIE": { "type": "noun", "def": "a story that you watch on a screen", "ex": "We saw a funny movie.", "pl": "film" }
+          },
+          "bonus": { "word": "OVER", "line": "I looked at the waiter and knew that the long night was almost over.", "type": "adverb", "def": "finished", "ex": "The party is over.", "pl": "skończony" },
+          "extras": {
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "MORE": { "def": "A greater amount or number.", "pl": "więcej" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "POEM": { "def": "a piece of writing in lines, often with rhythm", "pl": "wiersz" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "ROPE": { "def": "thick strong string used for pulling or tying", "pl": "lina, sznur" },
+            "PROVE": { "def": "To show that something is true, with facts or evidence.", "pl": "udowodnić" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "alligator": { "def": "a large animal with a long mouth that lives in rivers", "pl": "aligator" },
+    "anniversary": { "def": "the same day, one year or more after an important event", "pl": "rocznica" },
+    "deposit": { "def": "money you pay first to keep a place or thing for you", "pl": "zaliczka" },
+    "groom": { "def": "a man on his wedding day", "pl": "pan młody" },
+    "ants": { "def": "very small insects that love sugar", "pl": "mrówki" },
+    "babysitter": { "def": "a person who takes care of children for money", "pl": "opiekunka do dzieci" },
+    "brianna": { "def": "a woman's name; here, the bride", "pl": "Brianna (imię panny młodej)" },
+    "fountain": { "def": "a thing that shoots water up into the air", "pl": "fontanna" },
+    "magnolia": { "def": "a tree with big white flowers", "pl": "magnolia" },
+    "makeup": { "def": "colors that you put on your face", "pl": "makijaż" },
+    "mosquitoes": { "def": "small flying insects that bite", "pl": "komary" },
+    "oar": { "def": "a long flat stick for moving a boat", "pl": "wiosło" },
+    "parrot": { "def": "a colorful bird that can copy words", "pl": "papuga" },
+    "patio": { "def": "a flat place outside, where you can sit", "pl": "taras, patio" },
+    "rustled": { "def": "made a soft sound, like dry paper", "pl": "zaszeleścił" },
+    "slot": { "def": "a narrow opening to put something in", "pl": "szpara, otwór" },
+    "thine": { "def": "an old word for \"yours\"", "pl": "twoi, twoje (dawniej)" },
+    "tuba": { "def": "a very large brass instrument with a low sound", "pl": "tuba" },
+    "veil": { "def": "a thin cloth that a bride wears on her head", "pl": "welon" }
+  }
+}

@@ -255,17 +255,19 @@ if (draftArg) {
 }
 
 // Cross-case checks: a core/bonus word may come back only REUSE_GAP or more cases later
-// (in play order). Seeing an old word again months later works as review.
+// (in index order). Seeing an old word again months later works as review. Two cases of different groups are not
+// compared: groups are opened in any order, so their distance in the index says nothing about play order.
 const REUSE_GAP = 10;   // keep in sync with tools/wordkit.mjs
-const seen = new Map();
+const groupOf = new Map((index?.cases || []).map((e) => [e.id, e.group]));
+const seen = new Map();   // word -> its uses so far
 results.forEach((r, ci) => {
-  const mine = new Map();
+  const mine = new Map(), group = groupOf.get(r.id);
   for (const { w, loc, kind } of r.words) {
-    const prev = seen.get(w);
+    const prev = (seen.get(w) || []).findLast((p) => !p.group || !group || p.group === group);
     if (prev && ci - prev.ci < REUSE_GAP) fail("cross-case", `${kind} word ${w} at ${loc} was used as ${prev.kind} word at ${prev.loc}, only ${ci - prev.ci} case(s) earlier (needs ${REUSE_GAP})`);
-    mine.set(w, { loc, kind, ci });
+    mine.set(w, { loc, kind, ci, group });
   }
-  for (const [w, v] of mine) seen.set(w, v);
+  for (const [w, v] of mine) seen.set(w, [...(seen.get(w) || []), v]);
 });
 // Averages wobble from case to case; only a clear drop (more than this) is worth a warning.
 const DIFFICULTY_SLACK = 0.15;

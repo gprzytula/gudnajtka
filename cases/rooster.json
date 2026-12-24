@@ -1,0 +1,465 @@
+{
+  "id": "rooster",
+  "title": "The Rooster Who Knew Too Much",
+  "suspects": [
+    { "id": "clay", "name": "Clay Abernathy", "line": "June’s nephew. He looks after the old barn for the family, and he says that he sleeps very well." },
+    { "id": "patty", "name": "Patty Sizemore", "line": "A nurse who lives next door. She has not slept since March, and she wrote a petition against the bird." },
+    { "id": "dwight", "name": "Dwight Embry", "line": "A retired judge. He offered $500 for the rooster, “for soup.”" },
+    { "id": "shawn", "name": "Shawn Ratliff", "line": "He runs a small hotel next door. His guests give him bad reviews because of the bird." }
+  ],
+  "solution": {
+    "suspect": "clay",
+    "text": "Clay did it, and Colonel was not stolen for his noise: he was an alarm.\n\nAt night Clay took Roy’s bourbon from the barn, barrel by barrel, sold it, and left cold tea behind. His truck lights hit the little window at three, so Colonel thought that it was morning, except on Sundays, when Clay was in Louisville. When June promised at supper to find out why he crowed, the bird had to go.\n\nClay did not sleep at Dustin’s on Tuesday, because Dustin was in Mexico. Patty and the judge were at the hospital all night, and Shawn was with his wedding guests until six.\n\nWe found Colonel on a farm outside town, fat and happy. June kept the new alarm clock, the only honest thing that Clay ever gave her."
+  },
+  "nights": [
+    {
+      "intro": "Your captain is angry with you, because you parked in her spot twice. So she does not give you the bank robbery. She gives you the Rooster Case. It is spring in the hills near Bardstown, Kentucky. Somebody has stolen Colonel, the loudest rooster in the county, from June Abernathy’s farm. For two months he crowed at three every night. The whole road hated him, and there is a petition with 41 names on it. All 41 have the same motive: sleep. You yawn, take your coffee and drive out to meet them.",
+      "cliffhanger": "“It’s funny,” said June. “On Monday at supper I told my family that I would find out why he crowed at three.”",
+      "plate": { "title": "Quiet at last", "text": "June’s farm, seen from the road. A small henhouse stands in front, with one little square window. Behind it is a big old barn with a wide door. A thin moon hangs over the roof. Everything is quiet, for the first time since March." },
+      "pages": [
+        {
+          "wheel": "SOLODF",
+          "text": "June Abernathy met me at her gate in a yellow robe. After her husband Roy died, she {SOLD} all the cows for cash and kept the hens and Colonel. “He only ate his favorite {FOODS},” she said. “Corn, melon and cheese.” She fed him at eight on Tuesday, and by five he was gone. Every spring the creek {FLOODS} the low road, but even the water did not wake people the way he did. She showed me the petition. It had two {FOLDS} from somebody’s back pocket.",
+          "words": {
+            "FLOODS": { "type": "verb", "def": "covers dry land with water", "ex": "The river floods the fields every year.", "pl": "zalewa" },
+            "FOLDS": { "type": "noun", "def": "lines where paper or cloth was bent", "ex": "The map was torn along the folds.", "pl": "zgięcia" },
+            "FOODS": { "type": "noun", "def": "kinds of things that people or animals eat", "ex": "Soft foods are good for old dogs.", "pl": "potrawy, rodzaje jedzenia" },
+            "SOLD": { "type": "verb", "def": "gave something to a person for money", "ex": "He sold his old car.", "pl": "sprzedał" }
+          },
+          "bonus": { "word": "FOOL", "line": "“Until March he crowed at six, like a normal bird,” said June, “and I’m no fool, so something happened to him.”", "type": "noun", "def": "a silly person", "ex": "I felt like a fool.", "pl": "głupiec" },
+          "extras": {
+            "SOLO": { "type": "noun", "def": "something done by one person", "pl": "solo" },
+            "OLD": { "def": "Having lived or existed for a long time.", "pl": "stary" },
+            "LOO": { "def": "a toilet (British, informal)", "pl": "toaleta (potocznie, brytyjskie)" }
+          }
+        },
+        {
+          "wheel": "EISCLK",
+          "text": "Patty Sizemore, the nurse next door, opened her door with a {SILK} sleep mask on her head. “I have not slept since March,” she said. Her grass was very tall, so I asked how she cut it. She showed me a {SICKLE}, an old curved knife, and that did not help her case. On the way back, the mud was so {SLICK} that I fell twice. While I lay there, her dog came to {LICK} my face. He looked tired, too.",
+          "words": {
+            "SICKLE": { "type": "noun", "def": "a tool with a curved blade for cutting grass", "ex": "He cut the weeds with a sickle.", "pl": "sierp" },
+            "SLICK": { "type": "adjective", "def": "smooth and easy to slip on", "ex": "The floor was wet and slick.", "pl": "śliski" },
+            "LICK": { "type": "verb", "def": "to touch something with the tongue", "ex": "Cats lick their paws.", "pl": "lizać" },
+            "SILK": { "type": "noun", "def": "a soft, smooth, shiny cloth", "ex": "She wore a scarf made of silk.", "pl": "jedwab" }
+          },
+          "bonus": { "word": "LIKE", "line": "“I didn’t take him,” said Patty, “but I’d like to shake the hand of the person who did.”", "type": "verb", "def": "to enjoy or want something", "ex": "I would like a coffee.", "pl": "chcieć, lubić" },
+          "extras": {
+            "SICK": { "type": "adjective", "def": "not healthy", "pl": "chory" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "SLICE": { "def": "A thin, flat piece cut from something.", "pl": "kawałek, plaster" }
+          }
+        },
+        {
+          "wheel": "NDSIKR",
+          "text": "Judge Dwight Embry, who stopped working years ago, sat on his porch with two cold {DRINKS}, both for him. He had earplugs of all {KINDS}: wax, foam and cotton. “That bird crowed at three exactly,” he said. “Every night, but never on Sunday.” Even the little {KIDS} on this road looked as tired as old men, he said. I asked if he would {RISK} going to jail for a bowl of soup. He thought about it too long.",
+          "words": {
+            "DRINKS": { "type": "noun", "def": "liquids in a glass or cup for drinking", "ex": "We ordered two drinks.", "pl": "napoje, drinki" },
+            "KINDS": { "type": "noun", "def": "types or sorts of something", "ex": "The store sells many kinds of bread.", "pl": "rodzaje" },
+            "KIDS": { "type": "noun", "def": "children", "ex": "The kids are playing outside.", "pl": "dzieci, dzieciaki" },
+            "RISK": { "type": "verb", "def": "to do something that could end badly", "ex": "Don’t risk your job for that.", "pl": "ryzykować" }
+          },
+          "bonus": { "word": "SINK", "line": "His big soup pot was already standing next to the sink, clean and waiting.", "type": "noun", "def": "the bowl in a kitchen where you wash dishes", "ex": "Put the cups in the sink.", "pl": "zlew" },
+          "extras": {
+            "INK": { "def": "colored liquid used for writing or printing", "pl": "atrament, tusz" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "RINK": { "def": "a flat area for skating", "pl": "lodowisko" },
+            "SKIN": { "def": "the outer layer that covers the body", "pl": "skóra" },
+            "RIDS": { "def": "makes a place free of something bad", "pl": "pozbywa się, uwalnia" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Wednesday afternoon, and you have slept one hour in your car. Your captain has sent you a picture of a chicken dinner. So far you have a missing bird and three people who wanted him gone. Each of them says the same thing: they were somewhere else. In your notebook you have written the time of the crime: between eight on Tuesday evening and five on Wednesday morning. That is a long time. You buy a second coffee and start to check where everybody was, one at a time.",
+      "cliffhanger": "June’s nephew Clay brought me coffee. “On Sundays I play cards in Louisville and sleep there,” he said, “so don’t ask me about Sundays.”",
+      "plate": { "title": "A tree and a fence", "text": "It is the same farm, and now the sun is up. A big old tree stands at the side of the yard, with wide arms. A long wooden fence runs along the road. Far behind the barn, three round green hills rest under the sky." },
+      "pages": [
+        {
+          "wheel": "PCLAENI",
+          "text": "Shawn Ratliff’s hotel was built to look {ALPINE}, like a ski house in the Alps, although Kentucky has no Alps. He showed me his reviews. “One star,” he read. “Bird.” In {PLAIN} English, he hated Colonel. On Tuesday he had a wedding. At four in the morning the guests began to {CLAP} for the band, and then Shawn cleaned until six while they watched him. One wooden {PANEL} in the wall was broken, where the best man had tried to dance through it.",
+          "words": {
+            "ALPINE": { "type": "adjective", "def": "like the high mountains in Europe", "ex": "They stayed in an alpine village.", "pl": "alpejski" },
+            "PLAIN": { "type": "adjective", "def": "simple and easy to understand", "ex": "Tell me in plain words.", "pl": "prosty, jasny" },
+            "PANEL": { "type": "noun", "def": "a flat piece that is part of a wall or door", "ex": "The door has a glass panel.", "pl": "płyta, panel" },
+            "CLAP": { "type": "verb", "def": "to hit your hands together to show you like something", "ex": "People began to clap after the song.", "pl": "klaskać" }
+          },
+          "bonus": { "word": "LINE", "line": "At nine the next morning there was a line of guests at the desk, and all of them had seen Shawn with his broom.", "type": "noun", "def": "people who wait one behind another", "ex": "There was a long line at the bank.", "pl": "kolejka" },
+          "extras": {
+            "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
+            "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
+            "CAN": { "def": "to be able to do something; a metal container for food", "pl": "móc; puszka" },
+            "CAP": { "def": "a soft hat with a flat top", "pl": "czapka, nakrętka" },
+            "ICE": { "def": "frozen water, cold and hard", "pl": "lód" },
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "LIP": { "def": "one of the two soft parts around your mouth", "pl": "warga" },
+            "NAP": { "def": "a short sleep", "pl": "drzemka" },
+            "PAN": { "def": "a metal pot for cooking", "pl": "patelnia, garnek" },
+            "PEA": { "def": "A small round green vegetable.", "pl": "groch, groszek" },
+            "PEN": { "def": "a tool for writing with ink; a small fenced area for animals", "pl": "długopis; zagroda" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "PIN": { "def": "a small pointed metal object; to fasten with it", "pl": "szpilka; przypinać" },
+            "CANE": { "def": "A stick that helps a person to walk.", "pl": "laska" },
+            "CAPE": { "def": "A loose coat with no sleeves, worn over the shoulders.", "pl": "peleryna" },
+            "LACE": { "def": "thin cloth with patterns of holes", "pl": "koronka" },
+            "LANE": { "def": "a narrow road or one line of traffic", "pl": "wąska uliczka, pas ruchu" },
+            "LEAN": { "def": "to bend or tilt the body to one side", "pl": "pochylać się, chudy" },
+            "LEAP": { "def": "a big jump from one place to another", "pl": "skok" },
+            "NAIL": { "def": "a small pointed piece of metal; the hard part at the end of a finger", "pl": "gwóźdź, paznokieć" }
+          }
+        },
+        {
+          "wheel": "EFRAMNI",
+          "text": "I drove to the hospital on {MAIN} Street, where Patty works. The vending machine was empty, as if there had been a {FAMINE} and nobody had eaten for a year. The man at the front desk had a {MARINE} Corps tattoo and a list of the night staff. Patty had worked on Tuesday from 7 PM to 7 AM. An old coal {MINER} in the waiting room agreed. “She took my blood at two,” he said, “and again at four.”",
+          "words": {
+            "MARINE": { "type": "adjective", "def": "belonging to soldiers who serve at sea and on land", "ex": "He joined the Marine Corps.", "pl": "dotyczący piechoty morskiej" },
+            "FAMINE": { "type": "noun", "def": "a time when there is very little food for many people", "ex": "Many people died in the famine.", "pl": "głód, klęska głodu" },
+            "MINER": { "type": "noun", "def": "a person who works under the ground to dig coal or gold", "ex": "His father was a coal miner.", "pl": "górnik" },
+            "MAIN": { "type": "adjective", "def": "the biggest or most important", "ex": "The bank is on the main road.", "pl": "główny" }
+          },
+          "bonus": { "word": "FERN", "line": "The only living thing at the nurses’ desk was a fern, and Patty had written that she watered it at three.", "type": "noun", "def": "a green plant with long leaves and no flowers", "ex": "A fern likes shade and water.", "pl": "paproć" },
+          "extras": {
+            "AIM": { "def": "What you want to do or get.", "pl": "cel" },
+            "AIR": { "def": "What we breathe.", "pl": "powietrze" },
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ARM": { "def": "The part of the body between your shoulder and your hand.", "pl": "ręka (ramię)" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "FAN": { "def": "A person who likes a singer, team or star very much.", "pl": "fan, wentylator" },
+            "FAR": { "def": "A long way away.", "pl": "daleko" },
+            "MAN": { "def": "An adult male person.", "pl": "mężczyzna" },
+            "MEN": { "def": "More than one man.", "pl": "mężczyźni" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "FAIR": { "def": "A big event where people sell things, show their work and have fun.", "pl": "targi, kiermasz" },
+            "FAME": { "def": "Being known by many people.", "pl": "sława" },
+            "FARE": { "def": "The money you pay for a bus or train trip.", "pl": "opłata za przejazd" },
+            "FARM": { "def": "land with buildings where animals and crops are kept", "pl": "gospodarstwo rolne, farma" },
+            "FEAR": { "def": "The feeling you have when you think something bad may happen.", "pl": "strach, obawa" },
+            "FINE": { "def": "Very good; or thin; or well.", "pl": "dobry, świetny; cienki" },
+            "FIRE": { "def": "The heat and light made when something burns.", "pl": "ogień, pożar" },
+            "FIRM": { "def": "strong and steady", "pl": "mocny, pewny" }
+          }
+        },
+        {
+          "wheel": "FEODSNT",
+          "text": "Dr. Bell, the animal doctor, listened and gave two slow {NODS} of her head. “A rooster crows when he sees light,” she said. “Sun, lamp, anything. He thinks that it’s morning.” I {NOTED} that in my book. But June has no street lamp. Then I read Patty’s petition again. It was typed in three different {FONTS}, and the biggest letters said SOUP. At home, Patty had put pillows on her windows to {SOFTEN} the noise. It did not work.",
+          "words": {
+            "SOFTEN": { "type": "verb", "def": "to make something less strong or loud", "ex": "Thick curtains soften the noise.", "pl": "złagodzić, stłumić" },
+            "NOTED": { "type": "verb", "def": "wrote something down to remember it", "ex": "I noted the address.", "pl": "zanotowałem" },
+            "NODS": { "type": "noun", "def": "small moves of the head up and down that mean yes", "ex": "He answered with two quick nods.", "pl": "skinienia głową" },
+            "FONTS": { "type": "noun", "def": "styles of letters on a computer", "ex": "This page uses two fonts.", "pl": "czcionki" }
+          },
+          "bonus": { "word": "FOND", "line": "“June was very fond of him,” said the doctor, “and I hoped that somebody was feeding him.”", "type": "adjective", "def": "liking someone or something a lot", "ex": "She is fond of her old dog.", "pl": "przywiązany, lubiący" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "DOT": { "def": "A very small round mark.", "pl": "kropka" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "FED": { "def": "Past tense of feed.", "pl": "nakarmił" },
+            "NET": { "def": "A cloth of crossed strings with holes, for catching fish.", "pl": "sieć" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "ONE": { "def": "The number 1.", "pl": "jeden" },
+            "SET": { "def": "To put something in a place.", "pl": "położyć, ustawić" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "TEN": { "def": "The number 10.", "pl": "dziesięć" },
+            "TOE": { "def": "One of the five parts at the end of your foot.", "pl": "palec u nogi" },
+            "DENT": { "def": "a small hollow made by a blow", "pl": "wgniecenie" },
+            "DONE": { "def": "Finished.", "pl": "skończony, zrobiony" },
+            "DOSE": { "def": "A measured amount of medicine.", "pl": "dawka" },
+            "NEST": { "def": "A home that a bird makes for its eggs.", "pl": "gniazdo" },
+            "NODE": { "def": "A small knot or lump in a thread or a stem.", "pl": "węzełek, sęk" },
+            "NOSE": { "def": "The part of your face that you use to smell and breathe.", "pl": "nos" },
+            "SEND": { "def": "To make something go to someone.", "pl": "wysłać" },
+            "SENT": { "def": "past of send: made something go to a person", "pl": "wysłał, wysłała" },
+            "TEND": { "def": "to look after something or someone with care", "pl": "opiekować się" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Wednesday evening, and the hills are turning blue. June has given you a bed on her porch, because your captain says that you may not come back without a bird. The road is very quiet. Shawn was busy with a wedding, and Patty was at work. That leaves a judge with a soup pot, and maybe some people you have not thought about. You eat one of June’s biscuits, which is as big as your hand, and you decide to look at the ground. The ground does not lie to captains.",
+      "cliffhanger": "Clay called me. “On Tuesday night I wasn’t even here,” he said. “I slept at my friend Dustin’s place in Louisville.”",
+      "plate": { "title": "The barn road", "text": "The farm is turning blue in the evening. A dirt road leads from the street to the barn door. On the road there are two deep tire tracks, side by side. By the gate, a small mailbox leans on its post, because somebody has driven into it." },
+      "pages": [
+        {
+          "wheel": "NSLDSEE",
+          "text": "Judge Embry was also at the hospital on Tuesday, with a new knee, and Patty looked after him. His list of complaints was {ENDLESS}: the soup, the pillow, the nurse. “He never stopped, all night,” said Patty. So the judge was clear. On the way back, the fog was so {DENSE} that I hit June’s mailbox. By the henhouse I found a few sunflower {SEEDS}, Colonel’s favorite snack. It made no {SENSE}. Why would a thief who hates a bird feed him?",
+          "words": {
+            "ENDLESS": { "type": "adjective", "def": "having no end", "ex": "The meeting felt endless.", "pl": "niekończący się" },
+            "SENSE": { "type": "noun", "def": "a clear and reasonable meaning", "ex": "His story makes no sense.", "pl": "sens" },
+            "SEEDS": { "type": "noun", "def": "small things from which new plants grow", "ex": "Birds love to eat seeds.", "pl": "nasiona, ziarna" },
+            "DENSE": { "type": "adjective", "def": "very thick, hard to see through", "ex": "We drove through dense fog.", "pl": "gęsty" }
+          },
+          "bonus": { "word": "ELSE", "line": "Whoever took him had brought him a treat, and nobody else on this road even liked him.", "type": "adverb", "def": "other than the one already said", "ex": "Nobody else was there.", "pl": "inny, jeszcze ktoś" },
+          "extras": {
+            "DEN": { "def": "The home of a wild animal.", "pl": "legowisko, nora" },
+            "END": { "def": "The last part of something.", "pl": "koniec" },
+            "LED": { "def": "Past tense of lead.", "pl": "prowadził" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "LEND": { "def": "to give something to someone for a short time", "pl": "pożyczać" },
+            "LENS": { "def": "A curved piece of clear glass in glasses or a camera.", "pl": "soczewka" },
+            "LESS": { "def": "a smaller amount", "pl": "mniej" },
+            "NEED": { "def": "to have to have something in order to do a task", "pl": "potrzeba; potrzebować" },
+            "SEND": { "def": "To make something go to someone.", "pl": "wysłać" },
+            "SLED": { "def": "A small vehicle for sliding on snow.", "pl": "sanki" },
+            "EEL": { "def": "A long thin fish like a snake.", "pl": "węgorz" }
+          }
+        },
+        {
+          "wheel": "HFUFSEL",
+          "text": "Clay showed me the old barn. “Sixty barrels of Roy’s bourbon,” he said. “I look after them.” On a {SHELF} I saw eight big boxes of tea bags. “I like iced tea,” he said, and his face began to {FLUSH}. Then he took out a deck of cards and began to {SHUFFLE} it. His truck smelled of gas, oil and other {FUELS}. By the door I saw fresh tire tracks. “I come here to feed the cats,” he said. I did not see a cat.",
+          "words": {
+            "SHUFFLE": { "type": "verb", "def": "to mix playing cards", "ex": "Please shuffle the cards.", "pl": "tasować" },
+            "FLUSH": { "type": "verb", "def": "to become red in the face", "ex": "He began to flush with shame.", "pl": "zarumienić się" },
+            "SHELF": { "type": "noun", "def": "a flat board on a wall where you put things", "ex": "The books are on the top shelf.", "pl": "półka" },
+            "FUELS": { "type": "noun", "def": "things that are burned to make a car or machine run", "ex": "Gas and diesel are fuels.", "pl": "paliwa" }
+          },
+          "bonus": { "word": "LUSH", "line": "Behind the barn the grass was lush and green, except for two brown tracks where a truck had passed many times.", "type": "adjective", "def": "growing thick and healthy", "ex": "The garden was lush after the rain.", "pl": "bujny, soczysty" },
+          "extras": {
+            "SHE": { "def": "The woman or girl we talked about.", "pl": "ona" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "FUSE": { "def": "a short fuse means that a person gets angry fast", "pl": "lont (krótki lont: nerwowość)" },
+            "SELF": { "def": "Who you are as a person.", "pl": "jaźń, (samego) siebie" },
+            "FLESH": { "def": "The soft, juicy part inside a fruit.", "pl": "miąższ" }
+          }
+        },
+        {
+          "wheel": "IRDOWRE",
+          "text": "June was so {WORRIED} about Colonel that she could not eat. “Cats?” she said. “I haven’t had a cat since Roy died.” That was {WEIRD}. I looked through the only window of the henhouse and saw one thing: the dirt road to the barn. Not the house, not the street. Then a {RIDER} on a brown horse stopped to ask about the $500. I sent him to the judge and put my notes in {ORDER}, from first to last.",
+          "words": {
+            "WORRIED": { "type": "adjective", "def": "unhappy because you think something bad may happen", "ex": "I was worried about my son.", "pl": "zmartwiony" },
+            "RIDER": { "type": "noun", "def": "a person who rides a horse or a bike", "ex": "The rider got off the horse.", "pl": "jeździec" },
+            "ORDER": { "type": "noun", "def": "the way things are arranged one after another", "ex": "Put the files in order.", "pl": "porządek, kolejność" },
+            "WEIRD": { "type": "adjective", "def": "very strange", "ex": "I heard a weird noise.", "pl": "dziwny" }
+          },
+          "bonus": { "word": "WORD", "line": "June gave me her word that only she and Clay had a key to the barn.", "type": "noun", "def": "a promise", "ex": "I give you my word.", "pl": "słowo" },
+          "extras": {
+            "DIE": { "def": "To stop living.", "pl": "umrzeć" },
+            "OWE": { "def": "To have to pay someone money.", "pl": "być winnym, być dłużnym" },
+            "RED": { "def": "The color of blood.", "pl": "czerwony" },
+            "ROD": { "def": "A long thin stick or bar.", "pl": "pręt, kij" },
+            "ROW": { "def": "A line of people or things; to move a boat with oars.", "pl": "rząd; wiosłować" },
+            "DREW": { "def": "made a picture with a pen or pencil", "pl": "narysował, rysował" },
+            "RODE": { "def": "went somewhere on a bicycle or horse by sitting on it", "pl": "jechała (rowerem lub konno)" },
+            "WIDE": { "def": "as far open as possible", "pl": "szeroko, na oścież" },
+            "WIRE": { "def": "a thin, long piece of metal, like a string", "pl": "drut, przewód" },
+            "WORE": { "def": "Past tense of wear.", "pl": "nosił, miał na sobie" },
+            "DRIER": { "def": "More dry; with less water on it.", "pl": "suchszy" },
+            "DEW": { "def": "Tiny drops of water on grass in the morning.", "pl": "rosa" },
+            "ERR": { "def": "to make a mistake", "pl": "mylić się, popełniać błąd" },
+            "ORE": { "def": "Rock that contains metal.", "pl": "ruda" },
+            "RID": { "def": "to make a place free of something you do not want", "pl": "pozbyć się, uwolnić od" },
+            "DIRE": { "def": "very bad or serious", "pl": "tragiczny, fatalny" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Thursday morning. For two nights nobody on this road has woken at three. Patty has slept so long that her hospital called the police, and that was you. Shawn has a five-star review. The judge has put his soup pot away. Everybody is happy except June, who keeps looking at the empty spot on the fence. You have promised her that you will find her bird. You have also promised your captain. Only one of them said thank you. You pull on your shoes and go to work.",
+      "cliffhanger": "Clay gave June a big new alarm clock. “Now you won’t need that bird,” he said, and he sounded very sure.",
+      "plate": { "title": "For Roy", "text": "The farm is warm and calm. On the left stands June’s white house with a wide porch. A rocking chair waits on the porch, and nobody is in it. Next to the barn door sits one old round barrel, full of something brown." },
+      "pages": [
+        {
+          "wheel": "SNEEARK",
+          "text": "Without Colonel, the hens fought for the top {RANKS}, like soldiers without a chief. I got down on my {KNEES} to look under the henhouse. A black {SNAKE} looked back at me, and I got up very fast. Then I found the print of a {SNEAKER}, a running shoe, in the mud. It was a size twelve. I wrote that down, too, although half the men in Kentucky have big feet and the other half have bigger ones.",
+          "words": {
+            "SNEAKER": { "type": "noun", "def": "a soft sports shoe", "ex": "I lost one sneaker at the gym.", "pl": "trampek, but sportowy" },
+            "KNEES": { "type": "noun", "def": "the joints in the middle of your legs", "ex": "I fell and hurt my knees.", "pl": "kolana" },
+            "RANKS": { "type": "noun", "def": "higher or lower places in a group or army", "ex": "He rose through the ranks.", "pl": "stopnie, szeregi" },
+            "SNAKE": { "type": "noun", "def": "a long animal with no legs", "ex": "A snake lay in the grass.", "pl": "wąż" }
+          },
+          "bonus": { "word": "KEEN", "line": "“Clay was very keen to buy that alarm clock,” said the man at the hardware store, “so June would still get up on time.”", "type": "adjective", "def": "wanting very much to do something", "ex": "She is keen to learn.", "pl": "chętny, zapalony" },
+          "extras": {
+            "ARE": { "def": "The form of 'be' used with you, we and they.", "pl": "jesteś, jesteśmy, są" },
+            "ASK": { "def": "To say something to get an answer.", "pl": "pytać, prosić" },
+            "EAR": { "def": "The part of the body you hear with.", "pl": "ucho" },
+            "ERA": { "def": "A long period of time in history.", "pl": "epoka, era" },
+            "RAN": { "def": "Past tense of run.", "pl": "biegł, pobiegł" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },
+            "EARN": { "def": "To get money for the work you do.", "pl": "zarabiać" },
+            "EASE": { "def": "A feeling of comfort, without difficulty.", "pl": "łatwość; ulga" },
+            "NEAR": { "def": "Close to.", "pl": "blisko" },
+            "RAKE": { "def": "To smooth or clean soil or leaves with a tool that has metal teeth.", "pl": "grabić, wygrabiać" },
+            "SAKE": { "def": "Used in 'for the sake of': for the good of.", "pl": "wzgląd, dobro" },
+            "SANK": { "def": "went down under water or into something; past of sink", "pl": "zatonął, opadł" },
+            "SEEK": { "def": "To look for something.", "pl": "szukać" },
+            "ERASE": { "def": "To take writing away so that it cannot be seen.", "pl": "zetrzeć, wymazać" },
+            "SNARE": { "def": "A trap for catching small animals.", "pl": "sidło, pułapka" },
+            "SNEAK": { "def": "to move quietly so no one sees you", "pl": "skradać się" },
+            "SNEER": { "def": "A mean smile or look that shows you do not respect something.", "pl": "szyderczy uśmiech, drwina" }
+          }
+        },
+        {
+          "wheel": "CLGSONI",
+          "text": "Clay drove up in a new truck. He looked tired and very happy. I saw a long red feather {CLING} to his sweater. “It’s from a hat,” he said. I called the truck dealer, the one with two stone {LIONS} by his door. “Clay came in on Wednesday, just before {CLOSING} time,” said the dealer, “and paid in cash.” I tried to use {LOGIC}. Where does a man who looks after an old barn get that much money?",
+          "words": {
+            "CLOSING": { "type": "noun", "def": "the time when a store shuts for the day", "ex": "We arrived at closing time.", "pl": "zamknięcie" },
+            "LIONS": { "type": "noun", "def": "big wild cats; the males have manes", "ex": "Two stone lions stand by the library.", "pl": "lwy" },
+            "CLING": { "type": "verb", "def": "to stick to something and not fall off", "ex": "Wet leaves cling to my boots.", "pl": "przylegać, czepiać się" },
+            "LOGIC": { "type": "noun", "def": "clear and careful thinking", "ex": "Use logic to solve it.", "pl": "logika" }
+          },
+          "bonus": { "word": "COINS", "line": "“He once paid me in coins from his car,” said the dealer, “but this time he had a bag of hundred-dollar bills.”", "type": "noun", "def": "small round pieces of metal money", "ex": "I have a few coins in my pocket.", "pl": "monety" },
+          "extras": {
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "LOG": { "def": "a thick piece of a cut tree trunk", "pl": "kłoda, pień" },
+            "OIL": { "def": "A thick liquid used for cooking or for machines.", "pl": "olej" },
+            "SON": { "def": "A person's male child.", "pl": "syn" },
+            "COIL": { "def": "a loop or spiral of rope or wire; to wind in loops", "pl": "zwój; zwijać" },
+            "ICON": { "def": "a small picture or sign", "pl": "ikona" },
+            "LONG": { "def": "great in length or time", "pl": "długi" },
+            "SIGN": { "def": "A mark or signal that shows that something is there.", "pl": "ślad, oznaka" },
+            "SING": { "def": "To make music with your voice.", "pl": "śpiewać" },
+            "SOIL": { "def": "The earth in which plants grow.", "pl": "gleba, ziemia" },
+            "SONG": { "def": "A short piece of music with words, which people sing.", "pl": "piosenka, pieśń" },
+            "SLING": { "def": "A band of cloth that holds a hurt arm against your body.", "pl": "temblak, usztywnienie na temblaku" },
+            "SONIC": { "def": "about sound", "pl": "dźwiękowy" }
+          }
+        },
+        {
+          "wheel": "NITOPOR",
+          "text": "In the evening June said that it was her wedding anniversary. She opened the oldest barrel, marked ROY in big black {PRINT}. “Five thousand dollars a barrel,” she said, and she poured me a large {PORTION}. It tasted like tea. I don’t know much about bourbon, so I had only one {OPTION}: I said thank you. Then a {TROOP} of Girl Scouts came to sell cookies, and June gave them money and no drinks.",
+          "words": {
+            "PORTION": { "type": "noun", "def": "an amount of food or drink for one person", "ex": "I ate a large portion of pie.", "pl": "porcja" },
+            "OPTION": { "type": "noun", "def": "a thing that you can choose", "ex": "We had no other option.", "pl": "opcja, wyjście" },
+            "PRINT": { "type": "noun", "def": "letters that are printed or written clearly", "ex": "The title was in big print.", "pl": "druk" },
+            "TROOP": { "type": "noun", "def": "a group of scouts or soldiers", "ex": "A troop of scouts camped here.", "pl": "zastęp, oddział" }
+          },
+          "bonus": { "word": "ONTO", "line": "“Roy loved this one best,” said June, and she held onto her glass for a long time.", "type": "preposition", "def": "used with hold to mean not let go", "ex": "Hold onto the rail.", "pl": "trzymać się (czegoś)" },
+          "extras": {
+            "NOR": { "def": "And not (used after 'neither').", "pl": "ani" },
+            "NOT": { "def": "A word that makes a sentence negative.", "pl": "nie" },
+            "PIN": { "def": "a small pointed metal object; to fasten with it", "pl": "szpilka; przypinać" },
+            "PIT": { "def": "a deep hole in the ground", "pl": "dół, jama" },
+            "POT": { "def": "a deep round container for cooking or for plants", "pl": "garnek, doniczka" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "ROT": { "def": "To go bad slowly, like old food.", "pl": "gnić, psuć się" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
+            "TIP": { "def": "a helpful hint, or the pointed end of something", "pl": "wskazówka, koniuszek" },
+            "TOO": { "def": "also; more than needed", "pl": "też; zbyt" },
+            "TOP": { "def": "the highest part of something", "pl": "szczyt, wierzch" },
+            "IRON": { "def": "A hard, strong metal, used to make tools and stoves.", "pl": "żelazo" },
+            "POOR": { "def": "with little money", "pl": "biedny" },
+            "PORT": { "def": "a town by the sea where ships load and unload", "pl": "port" },
+            "RIOT": { "def": "A lot of different bright things, all mixed together.", "pl": "feeria, mieszanina" },
+            "ROOT": { "def": "the part of a plant under the ground", "pl": "korzeń" },
+            "TORN": { "def": "pulled or ripped apart so that it has a split or hole", "pl": "podarty, rozdarty" },
+            "TRIO": { "def": "A group of three.", "pl": "trójka, trio" },
+            "TRIP": { "def": "a journey to a place and back", "pl": "podróż, wycieczka" },
+            "POINT": { "def": "to show something with a finger", "pl": "wskazywać" }
+          }
+        }
+      ]
+    },
+    {
+      "intro": "It is Friday, and you have not been home in three days. Your captain has stopped sending pictures. You have a notebook full of small things: tea bags, sunflower seeds, a red feather, a new truck, a sneaker print. None of them crows. June brings you eggs and asks if you know who did it. You say that you are close. Then you go to the barn to think, because the porch has a rocking chair, and you know what happens to you in rocking chairs.",
+      "cliffhanger": "June looked at the little window and then at the barn road. “So what did my bird see, all those nights?” she asked.",
+      "plate": { "title": "Three in the morning", "text": "It is night again on the farm. A small car stands on the road, and its two front lights point at the henhouse. A young rooster stands on the fence with his beak wide open. The big barn door is open, and it is dark inside." },
+      "pages": [
+        {
+          "wheel": "EBNUAMS",
+          "text": "At noon I stood in the barn and looked up at the old wooden {BEAMS} that hold the roof. One warm {SUNBEAM} came through a hole and landed on my nose. June had bought a young rooster to {AMUSE} the hens. So far he had crowed at six, like a normal bird. I called Dr. Bell. “So he’s quiet at night?” she said. “That just {MEANS} that his nights are dark.” I looked at my car for a long time.",
+          "words": {
+            "SUNBEAM": { "type": "noun", "def": "a line of light from the sun", "ex": "A sunbeam fell across the bed.", "pl": "promień słońca" },
+            "AMUSE": { "type": "verb", "def": "to make someone smile or enjoy the time", "ex": "He told jokes to amuse us.", "pl": "rozbawić, zabawiać" },
+            "MEANS": { "type": "verb", "def": "shows or is a sign of something", "ex": "A red light means stop.", "pl": "oznacza" },
+            "BEAMS": { "type": "noun", "def": "long thick pieces of wood that hold a roof", "ex": "The house has old wooden beams.", "pl": "belki" }
+          },
+          "bonus": { "word": "BEANS", "line": "Clay’s friend Dustin sent me a photo of himself eating beans in Mexico, where he had been all week.", "type": "noun", "def": "seeds or pods that are eaten as food", "ex": "We had rice and beans.", "pl": "fasola" },
+          "extras": {
+            "BUS": { "def": "a large vehicle that carries many passengers on roads", "pl": "autobus" },
+            "MAN": { "def": "An adult male person.", "pl": "mężczyzna" },
+            "MEN": { "def": "More than one man.", "pl": "mężczyźni" },
+            "SEA": { "def": "The large area of salt water.", "pl": "morze" },
+            "SUM": { "def": "the total you get when numbers are added together", "pl": "suma" },
+            "SUN": { "def": "the bright star that gives us light and heat", "pl": "słońce" },
+            "USE": { "def": "to employ something for a purpose; the way something is used", "pl": "używać; użycie" },
+            "BASE": { "def": "the bottom or main part of something", "pl": "podstawa, baza" },
+            "MENU": { "def": "a list of food you can choose in a restaurant", "pl": "menu, karta dań" },
+            "NAME": { "def": "A word that people use to call a person, a place or a thing.", "pl": "nazwa, imię" },
+            "SAME": { "def": "Not different.", "pl": "ten sam, taki sam" },
+            "SEAM": { "def": "the line where two pieces of cloth or paper are joined", "pl": "szew" }
+          }
+        },
+        {
+          "wheel": "GIULTNF",
+          "text": "That night I sat in my car {UNTIL} three o’clock. Somebody down the road was practicing the flute, and the soft {FLUTING} almost put me to sleep. I ate a whole bag of June’s cookies and felt no {GUILT}. The barn wall next to me was black with {FUNGI}, cousins of the mushroom. At three I switched on my headlights and pointed them at the little window. The young rooster jumped up and began to sing as loud as he could.",
+          "words": {
+            "FLUTING": { "type": "noun", "def": "the sound of a flute being played", "ex": "We heard soft fluting from the park.", "pl": "granie na flecie" },
+            "FUNGI": { "type": "noun", "def": "living things such as mushrooms", "ex": "Fungi grow on wet wood.", "pl": "grzyby" },
+            "UNTIL": { "type": "preposition", "def": "up to a certain time", "ex": "I slept until nine.", "pl": "aż do" },
+            "GUILT": { "type": "noun", "def": "the bad feeling after doing something wrong", "ex": "She felt guilt about the lie.", "pl": "poczucie winy" }
+          },
+          "bonus": { "word": "LIFT", "line": "Patty threw open her window and shouted that she would lift my car and throw it in the creek.", "type": "verb", "def": "to move something up", "ex": "Can you lift this box?", "pl": "podnieść" },
+          "extras": {
+            "FIG": { "def": "A sweet soft fruit with many small seeds.", "pl": "figa" },
+            "FIT": { "def": "The right size and shape; healthy and strong.", "pl": "pasować; sprawny" },
+            "FUN": { "def": "enjoyable activity or enjoyment", "pl": "zabawa" },
+            "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
+            "GUN": { "def": "a weapon that shoots bullets", "pl": "pistolet, broń palna" },
+            "NUT": { "def": "a hard seed with a shell that people eat", "pl": "orzech, nakrętka" },
+            "TIN": { "def": "A metal box for food; a soft gray metal.", "pl": "puszka; cyna" },
+            "TUG": { "def": "To pull something hard.", "pl": "szarpnąć, ciągnąć" },
+            "GIFT": { "def": "Something you give to someone as a present.", "pl": "prezent, dar" },
+            "GULF": { "def": "A large area of sea that goes into the land.", "pl": "zatoka" },
+            "LUNG": { "def": "The part of the body you breathe with.", "pl": "płuco" },
+            "UNIT": { "def": "one single thing used as a measure", "pl": "jednostka" },
+            "FLING": { "def": "to throw something loosely or quickly", "pl": "rzucać, cisnąć" },
+            "FLINT": { "def": "A hard gray stone that makes sparks.", "pl": "krzemień" },
+            "FLUNG": { "def": "threw something quickly and with force", "pl": "rzucił, cisnął" },
+            "GLINT": { "def": "A small flash of light.", "pl": "błysk, iskra" },
+            "UNFIT": { "def": "Not healthy or not good enough.", "pl": "niezdolny, w słabej formie" },
+            "LIT": { "def": "Past tense of light: made something burn or shine.", "pl": "zapalił, oświetlił" }
+          }
+        },
+        {
+          "wheel": "PPIRSEL",
+          "text": "June ran out with only one {SLIPPER} on. “He crowed!” she said. “Because of your lights!” We went into the barn. With my {PLIERS} I pulled the plug out of a barrel and dipped in a cup. A small {RIPPLE} ran across the top. It was cold tea. So were the next ten. “You are in great {PERIL},” said June. “Patty is coming with a shovel.” I did not move. Somebody had sold Roy’s bourbon and left me the tea.",
+          "words": {
+            "SLIPPER": { "type": "noun", "def": "a soft shoe that you wear at home", "ex": "I found one slipper under the bed.", "pl": "kapeć" },
+            "PLIERS": { "type": "noun", "def": "a tool for holding and pulling small things", "ex": "Use pliers to pull the nail.", "pl": "szczypce, kombinerki" },
+            "RIPPLE": { "type": "noun", "def": "a small wave on water", "ex": "The stone made a ripple.", "pl": "zmarszczka na wodzie" },
+            "PERIL": { "type": "noun", "def": "great danger", "ex": "The ship was in peril.", "pl": "niebezpieczeństwo" }
+          },
+          "bonus": { "word": "LIPS", "line": "The neighbors all came out to shout at me, but one of them only moved their lips and stared at the barn.", "type": "noun", "def": "the two soft edges of your mouth", "ex": "She put a finger to her lips.", "pl": "usta, wargi" },
+          "extras": {
+            "LIE": { "def": "To say something that is not true.", "pl": "kłamać; kłamstwo" },
+            "PIE": { "def": "Baked food with a pastry crust.", "pl": "placek, tarta" },
+            "RIP": { "def": "To tear something quickly.", "pl": "rozerwać, rozedrzeć" },
+            "SIP": { "def": "To drink a little at a time.", "pl": "pić małymi łykami" },
+            "SIR": { "def": "A polite word for a man.", "pl": "proszę pana, pan" },
+            "ISLE": { "def": "An island.", "pl": "wyspa" },
+            "PIER": { "def": "A wooden platform that reaches out over water.", "pl": "pomost, molo" },
+            "PILE": { "def": "a number of things put one on top of another", "pl": "stos, kupa" },
+            "PIPE": { "def": "a tube for smoking tobacco, with a small bowl at one end", "pl": "fajka" },
+            "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
+            "RISE": { "def": "To go up.", "pl": "wznosić się, rosnąć" },
+            "SLIP": { "def": "to slide by accident; a small mistake", "pl": "poślizgnąć się; pomyłka" },
+            "SPIRE": { "def": "The tall pointed top of a church tower.", "pl": "iglica, strzelista wieża" }
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "bourbon": { "type": "noun", "def": "a strong brown drink from Kentucky, made mostly from corn", "pl": "bourbon (amerykańska whiskey)" },
+    "barrel": { "type": "noun", "def": "a big round wooden box for drinks", "pl": "beczka" },
+    "anniversary": { "type": "noun", "def": "a day when you remember something from years ago", "pl": "rocznica" },
+    "corn": { "type": "noun", "def": "a tall plant with yellow seeds that you can eat", "pl": "kukurydza" },
+    "creek": { "type": "noun", "def": "a small river", "pl": "strumień, rzeczka" },
+    "dipped": { "type": "verb", "def": "put something into a liquid for a moment", "pl": "zanurzyłem" },
+    "earplugs": { "type": "noun", "def": "small soft things that you put in your ears to block noise", "pl": "zatyczki do uszu" },
+    "hardware": { "type": "noun", "def": "tools and things for fixing a house", "pl": "artykuły żelazne" },
+    "headlights": { "type": "noun", "def": "the big lights at the front of a car", "pl": "reflektory" },
+    "henhouse": { "type": "noun", "def": "a small house where chickens sleep", "pl": "kurnik" },
+    "hen": { "type": "noun", "def": "a female chicken", "pl": "kura" },
+    "motive": { "type": "noun", "def": "a reason for doing a crime", "pl": "motyw" },
+    "petition": { "type": "noun", "def": "a paper that many people sign to ask for something", "pl": "petycja" },
+    "robe": { "type": "noun", "def": "a long loose coat that you wear at home", "pl": "szlafrok" },
+    "ski": { "type": "adjective", "def": "used for sliding on snow as a sport", "pl": "narciarski" },
+    "sunflower": { "type": "noun", "def": "a very tall plant with a big yellow flower", "pl": "słonecznik" },
+    "tire": { "type": "noun", "def": "the rubber ring around a wheel", "pl": "opona" },
+    "vending": { "type": "noun", "def": "selling from a machine; a vending machine sells snacks", "pl": "sprzedaż z automatu" }
+  }
+}
