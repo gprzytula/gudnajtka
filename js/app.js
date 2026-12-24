@@ -6,7 +6,9 @@ import { usedLetters } from './letters.js';
 import { glossSplit, glossEntry } from './gloss.js';
 import * as cos from './cosmetics.js';
 import * as plate from './plate.js';
-import * as hk from './haiku.js';
+import * as facts from './facts.js';
+import * as kind from './kind.js';
+import { STAMPS, ENVELOPE } from './stamps.js';
 import * as hunt from './hunt.js';
 import * as prog from './progress.js';
 import { notes } from './notebook.js';
@@ -40,9 +42,11 @@ let sheetEl = null, scrimEl = null;
 let installEvent = null;
 let lexQ = '', lexSort = 'new';
 let rev = { words: [], i: 0, shown: false };
-let haikuData = [];          // data/haiku.json (empty if it failed to load)
+let factData = [];           // data/facts.json: the postcards (empty if it failed to load)
+let kindData = [];           // data/kind.json: the goodnight notes (empty if it failed to load)
 let alsoWords = new Set();   // data/also-words.txt: ordinary words answered softly (empty if it failed to load)
-let slipId = null, glossOverride = null, tonight = null;
+let cardId = null;           // the postcard on the screen
+let glossOverride = null;    // the glossary of that postcard, used in place of the case's
 let H = null;                // word hunt in view: { cur, page, c, night, targets, pool } (see huntScreen)
 let R = null;                // closed case being reread: { c, part, from }; part is a night, or nights.length for the answer
 let lastAlso = '';           // the last accepted non-target word, shown softly under the hunt slots
@@ -98,8 +102,8 @@ function openGloss(key) {
   const info = glossEntry(glossary(), key);
   if (!info) return;
   const word = key.toUpperCase();
-  const isNew = glossOverride ? false : lex.add(S, word, info, meta(), false, { story: true });   // haiku words stay out of the Lexicon
-  if (!glossOverride) save();
+  const isNew = lex.add(S, word, info, meta(), false, glossOverride ? { card: true } : { story: true });
+  save();
   showCard(word, info, isNew);
 }
 function later(fn, ms) { timers.push(setTimeout(fn, reduce() ? 0 : ms)); }
@@ -179,7 +183,7 @@ async function loadCases() {
 // ---------------------------------------------------------------- rendering core
 const SCREENS = { title: titleScreen, intro: introScreen, page: pageScreen, plate: plateScreen, theory: theoryScreen,
   solution: solutionScreen, closed: closedScreen, goodnight: goodnightScreen, lexicon: lexiconScreen, settings: settingsScreen,
-  shelf: shelfScreen, review: reviewScreen, haiku: haikuScreen, slip: slipScreen, hunt: huntScreen,
+  shelf: shelfScreen, review: reviewScreen, postcards: postcardsScreen, postcard: postcardScreen, kind: kindScreen, hunt: huntScreen,
   choose: chooseScreen, read: readScreen };
 
 function go(v) { view = v; render(); if (v === 'title') applyUpdate(); }
@@ -220,14 +224,14 @@ function render() {
 }
 
 // ---- Android Back: closes the Help sheet or card first, then leads to the menu (js/back.js)
-const SCREEN_DEPTH = { title: 0, slip: 2, read: 2 };   // a haiku slip and a reread case sit above the screen they came from; every other screen sits above the title
+const SCREEN_DEPTH = { title: 0, postcard: 2, read: 2 };   // a postcard and a reread case sit above the screen they came from; every other screen sits above the title
 const back = createBack(window, {
   depth: () => (SCREEN_DEPTH[view] ?? 1) + (cardEl ? 1 : 0) + (sheetEl ? 1 : 0),
   closeTop() {
     if (sheetEl) return closeSheet();
     if (cardEl) return dismissCard();
     if (view === 'hunt') sel = null;
-    go(view === 'slip' ? 'haiku' : view === 'read' ? R.from : 'title');
+    go(view === 'postcard' ? 'postcards' : view === 'read' ? R.from : 'title');
   }
 });
 // Waits until the current handler is done, so closing one card to open the next is not seen as a change.
@@ -349,7 +353,8 @@ function titleScreen() {
     lex.dueCount(S) > 0 && btn('Review words', startReview),
     huntButton(),
     cases.length > 1 && btn('Cases', () => go('shelf')),
-    haikuData.length > 0 && btn('Haiku', () => go('haiku')),
+    factData.length > 0 && btn('Postcards', () => go('postcards')),
+    kindData.length > 0 && (S.kind.tonight || S.kind.got.length > 0) && btn('Kind words', () => go('kind')),
     btn('Settings', () => go('settings')));
   s.append(row);
   if (!huntKeys().length) s.append(h('p', 'sub huntnote', 'Finish your first night to open the word hunt.'));
@@ -747,8 +752,8 @@ function showCard(word, info, isNew) {
   if (isNew) c.append(h('p', 'new', '★ new in your Lexicon'));
   // The card stays until the player closes it, so there is time to read the meaning and the Polish.
   const row = h('div', 'cardbtns', btn('Got it', () => dismissCard(), 'link'));
-  if (!glossOverride) row.append(practiseBtn(word) || '');
-  if (!glossOverride && S.lexicon[word] && !S.lexicon[word].hidden) {
+  row.append(practiseBtn(word) || '');
+  if (S.lexicon[word] && !S.lexicon[word].hidden) {
     row.append(btn('Too simple, skip Lexicon', () => { lex.hide(S, word); save(); dismissCard(); }, 'link'));
   }
   c.append(row);
@@ -1094,6 +1099,25 @@ function foundTarget(word, revealed) {
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const SHAPE_ATTRS = { circle: ['cx', 'cy', 'r'], ellipse: ['cx', 'cy', 'rx', 'ry'], rect: ['x', 'y', 'w', 'h'],
   line: ['x1', 'y1', 'x2', 'y2'], path: ['d'], polyline: ['points'], polygon: ['points'] };
+function drawShapes(parent, shapes) {
+  for (const sh of shapes) {
+    const el = document.createElementNS(SVG_NS, sh.t);
+    const attr = (k) => (sh.t === 'rect' ? { w: 'width', h: 'height' }[k] || k : k);
+    for (const k of SHAPE_ATTRS[sh.t]) el.setAttribute(attr(k), String(sh[k]));
+    el.setAttribute('class', sh.c);
+    if (sh.c === 'ink') el.setAttribute('stroke-width', String(sh.sw || 1.8));
+    parent.append(el);
+  }
+}
+/** A small drawing from js/stamps.js. Decoration only: the text next to it says the same. */
+function smallSvg(shapes, cls) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 64 64');
+  svg.setAttribute('class', 'plate ' + cls);
+  svg.setAttribute('aria-hidden', 'true');
+  drawShapes(svg, shapes);
+  return svg;
+}
 /** Draws layers [0, count) of a plate. Layers from `from` on start hidden (class "fresh") so they can fade in. */
 function plateSvg(p, count, from, cls) {
   const svg = document.createElementNS(SVG_NS, 'svg');
@@ -1105,14 +1129,7 @@ function plateSvg(p, count, from, cls) {
   p.layers.slice(0, count).forEach((layer, i) => {
     const g = document.createElementNS(SVG_NS, 'g');
     g.setAttribute('class', 'layer' + (i >= from ? ' fresh' : ''));
-    for (const sh of layer) {
-      const el = document.createElementNS(SVG_NS, sh.t);
-      const attr = (k) => (sh.t === 'rect' ? { w: 'width', h: 'height' }[k] || k : k);
-      for (const k of SHAPE_ATTRS[sh.t]) el.setAttribute(attr(k), String(sh[k]));
-      el.setAttribute('class', sh.c);
-      if (sh.c === 'ink') el.setAttribute('stroke-width', String(sh.sw || 1.8));
-      g.append(el);
-    }
+    drawShapes(g, layer);
     svg.append(g);
     if (i >= from) fresh.push(g);
   });
@@ -1140,73 +1157,124 @@ function plateScreen() {
   return s;
 }
 
-// ---------------------------------------------------------------- haiku shelf
-const SEASON_NAME = { spring: 'Spring', summer: 'Summer', autumn: 'Autumn', winter: 'Winter' };
-let picked = null;
-function haikuScreen() {
+// ---------------------------------------------------------------- postcards (true facts about six countries)
+let country = null;          // the chosen tile
+function postcardsScreen() {
   const s = screen('listscreen');
-  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Haiku shelf')));
-  const box = h('div', 'setbox haikubox');
-  const bal = h('p', 'shopbal', `You have ${S.ink} ◆`);
-  box.append(bal, h('p', 'odesc', 'Haiku are very short poems from Japan. Each slip costs ' + ECONOMY.haiku.price + ' ◆ to unseal. There is no hurry, and the puzzles never need them.'));
-  const slips = h('div', 'slips');
+  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Postcards')));
+  const box = h('div', 'setbox postbox');
+  const price = ECONOMY.postcard;
+  box.append(h('p', 'shopbal', `You have ${S.ink} ◆`),
+    h('p', 'odesc', `True stories from six countries, good to tell at dinner. Opening one costs ${price} ◆. The puzzles never need them.`));
+  if (S.facts.gift) box.append(h('p', 'odesc giftnote', `The haiku shelf is closed. Your haiku were turned back into ink: +${S.facts.gift} ◆.`));
+  const tiles = h('div', 'tiles');
   const info = h('div', 'shopinfo');
+  const list = h('div', 'postlist');
   const draw = () => {
-    const sealed = hk.table(S, haikuData);
-    if (picked && !sealed.some(x => x.id === picked)) picked = null;
-    bal.textContent = `You have ${S.ink} ◆`;
-    slips.replaceChildren(...sealed.map(x => {
-      const b = h('button', 'slip' + (picked === x.id ? ' on' : ''), h('span', 'slipseal', '封'), h('span', 'slipseason', hk.themeName(x.theme)));
+    const rows = facts.table(S, factData);
+    tiles.replaceChildren(...rows.map(t => {
+      const b = h('button', 'tile' + (country === t.id ? ' on' : ''), h('span', 'poststamp', smallSvg(STAMPS[t.id], '')), h('span', 'tilename', t.name), h('span', 'tilecount', `${t.open} of ${t.total}`));
       b.type = 'button';
-      b.setAttribute('aria-pressed', String(picked === x.id));
-      b.setAttribute('aria-label', 'Sealed haiku, ' + hk.themeName(x.theme));
-      b.onclick = () => { picked = x.id; draw(); };
+      b.setAttribute('aria-pressed', String(country === t.id));
+      b.setAttribute('aria-label', `${t.name}, ${t.open} of ${t.total} postcards open`);
+      b.onclick = () => { country = country === t.id ? null : t.id; draw(); };
       return b;
     }));
+    const t = rows.find(x => x.id === country);
     info.replaceChildren();
-    if (!sealed.length) info.append(h('p', 'odesc', haikuData.length ? 'Every slip is unsealed. More will come.' : ''));
-    if (picked) {
-      const price = ECONOMY.haiku.price;
+    if (!t) info.append(h('p', 'odesc', 'Choose a country.'));
+    else if (!t.next) info.append(h('p', 'odesc', `Every postcard from ${t.name} is open.`));
+    else {
+      info.append(h('p', 'odesc', `The next postcard from ${t.name}: ${facts.TOPICS[t.next.topic]}.`));
       if (S.ink >= price) {
-        info.append(btn(`Unseal this slip for ${price} ◆`, () => {
-          if (hk.buy(S, haikuData, picked).ok) { slipId = picked; picked = null; save(); go('slip'); }
+        info.append(btn(`Open it for ${price} ◆`, () => {
+          if (facts.buy(S, factData, t.next.id).ok) { S.facts.gift = 0; save(); openPostcard(t.next.id); }
         }, 'primary'));
       } else info.append(h('p', 'odesc', `You need ${price - S.ink} more ◆. Ink comes with every word you find.`));
     }
+    const mine = facts.mine(S, factData, country);
+    list.replaceChildren();
+    if (mine.length) list.append(h('h3', 'lexgroup', t ? `Your postcards from ${t.name} (${mine.length})` : `Your postcards (${mine.length})`));
+    mine.forEach(x => {
+      const b = h('button', 'mine', h('span', 'minetitle', x.en.title), h('span', 'minesub', `${facts.countryName(x.country)}, ${facts.TOPICS[x.topic]}`));
+      b.type = 'button';
+      b.onclick = () => openPostcard(x.id);
+      list.append(b);
+    });
   };
   draw();
-  box.append(slips, info);
-  const mine = S.haiku.owned.map(id => hk.byId(haikuData, id)).filter(Boolean);
-  if (mine.length) {
-    box.append(h('h3', 'lexgroup', `Your haiku (${mine.length})`));
-    mine.slice().reverse().forEach(x => {
-      const b = h('button', 'mine', h('span', 'minejp', x.ja[0]), h('span', 'mineen', x.en[0]));
-      b.type = 'button';
-      b.onclick = () => { slipId = x.id; go('slip'); };
-      box.append(b);
-    });
-  }
+  box.append(tiles, info, list);
   s.append(box);
   return s;
 }
+function openPostcard(id) { cardId = id; go('postcard'); }
 
-function slipScreen() {
-  const x = hk.owns(S, slipId) ? hk.byId(haikuData, slipId) : null;
-  if (!x) { view = 'haiku'; return haikuScreen(); }
+function postcardScreen() {
+  const x = facts.owns(S, cardId) ? facts.byId(factData, cardId) : null;
+  if (!x) { view = 'postcards'; return postcardsScreen(); }
   glossOverride = x.glossary || {};
-  const s = screen('center slipscreen');
-  const lines = (arr, cls, lang) => { const d = h('div', cls); if (lang) d.lang = lang; arr.forEach(t => d.append(h('p', '', t))); return d; };
-  const meaning = h('p', 'story small');
-  glossText(meaning, x.meaning, new Set());
-  const en = h('div', 'slipen');
   const seen = new Set();
-  x.en.forEach(t => { const p = h('p', ''); glossText(p, t, seen); en.append(p); });
-  s.append(h('p', 'kicker', x.kigo ? x.kigo[0].toUpperCase() + x.kigo.slice(1) : SEASON_NAME[x.season]),
-    lines(x.ja, 'slipja', 'ja'), lines(x.romaji, 'sliprom'), en,
-    lines(x.pl, 'slippl', 'pl'),
-    h('h3', 'lexgroup', 'What it may mean'), meaning,
-    h('p', 'sub', `${x.poet}, ${x.life}`),
-    btn('Back to the shelf', () => go('haiku'), 'primary'));
+  const line = (tag, cls, text) => { const p = h(tag, cls); glossText(p, text, seen); return p; };
+  const pl = h('div', 'postpl', h('h3', '', x.pl.title), h('p', '', x.pl.text), h('p', 'postask', x.pl.ask));
+  pl.lang = 'pl';
+  const s = screen('center postscreen');
+  s.append(h('article', 'postcard',
+    h('div', 'posthead', h('p', 'kicker', facts.countryName(x.country), h('br'), facts.TOPICS[x.topic]), h('span', 'poststamp', smallSvg(STAMPS[x.country], ''))),
+    h('h2', '', x.en.title), line('p', 'posttext', x.en.text),
+    h('p', 'kicker askhead', 'Ask at the table'), line('p', 'postask', x.en.ask),
+    pl,
+    h('p', 'postsource', 'Source: ' + x.source.name)),
+    btn('Back to the postcards', () => go('postcards'), 'primary'));
+  return s;
+}
+
+// ---------------------------------------------------------------- a kind word for good night
+const FOR = { wife: 'For her', husband: 'For him' };
+function noteEl(n, plain) {
+  const pl = h('p', 'notepl', n.pl);
+  pl.lang = 'pl';
+  return h('article', 'kindnote', !plain && h('p', 'kicker', FOR[n.to]), h('p', 'noteen', n.en), pl);
+}
+/** Tonight's notes: a sealed envelope for each reader, or the note once it is open. */
+function tonightNotes(who) {
+  const box = h('section', 'kindbox', h('h3', 'kindhead', 'A kind word for good night'));
+  const row = h('div', 'envelopes');
+  const notes = h('div', 'kindnotes');
+  notes.setAttribute('aria-live', 'polite');
+  for (const w of who) {
+    if (kind.isOpen(S, w)) { notes.append(noteEl(kind.open(S, kindData, w))); continue; }
+    const b = h('button', 'envelope', smallSvg(ENVELOPE, ''), h('span', '', FOR[w]));
+    b.type = 'button';
+    b.setAttribute('aria-label', FOR[w] + ', open the note');
+    b.onclick = () => {
+      const n = kind.open(S, kindData, w);
+      if (!n) return;
+      save();
+      const el = noteEl(n);
+      b.remove();
+      if (!row.children.length) row.remove();
+      notes.append(el);
+      el.scrollIntoView({ block: 'nearest', behavior: reduce() ? 'auto' : 'smooth' });
+    };
+    row.append(b);
+  }
+  if (row.children.length) box.append(row);
+  box.append(notes);
+  return box;
+}
+function kindScreen() {
+  const s = screen('listscreen');
+  s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Kind words')));
+  const box = h('div', 'setbox postbox');
+  box.append(h('p', 'odesc', 'Every finished night brings a new note for her and one for him. The ones you opened stay here.'));
+  const who = kind.readers(S);
+  const waiting = S.kind.tonight ? who.filter(w => !kind.isOpen(S, w) && kind.byId(kindData, S.kind.tonight[w])) : [];
+  if (waiting.length) box.append(tonightNotes(waiting));
+  for (const w of kind.WHO) {
+    const notes = kind.kept(S, kindData, w);
+    if (notes.length) box.append(h('h3', 'lexgroup', `${FOR[w]} (${notes.length})`), ...notes.map(n => noteEl(n, true)));
+  }
+  s.append(box);
   return s;
 }
 
@@ -1321,14 +1389,12 @@ function goodnightScreen() {
   if (closed) {
     s.append(h('p', 'sub', anyCaseLeft() ? 'Another case is waiting on the shelf, whenever you are ready.' : 'That was the last case for now. More are being written.'));
   }
-  if (S.settings.haiku) {
-    if (!tonight || tonight.key !== nk()) {
-      const pick = hk.goodnightPick(S, haikuData);
-      tonight = { key: nk(), id: pick ? pick.id : null };
-      if (pick) { hk.recordShown(S, pick.id); save(); }
-    }
-    const x = hk.byId(haikuData, tonight.id);
-    if (x) s.append(h('div', 'gnhaiku', h('div', 'slipja', ...x.ja.map(t => h('p', '', t))), h('div', 'slipen', ...x.en.map(t => h('p', '', t))), h('p', 'sub', x.poet)));
+  const who = kind.readers(S);
+  if (kindData.length && who.length) {
+    kind.prepare(S, kindData, nk());
+    if (who.length === 1) kind.open(S, kindData, who[0]);   // one reader: no envelope to open first
+    save();
+    s.append(tonightNotes(who));
   }
   s.append(btn('Menu', () => go('title'), 'link'));
   s.addEventListener('pointerdown', () => { if (view === 'goodnight') startVeil(true); });
@@ -1339,6 +1405,7 @@ function startVeil(restart) {
   if (restart) { $veil.classList.remove('go'); $veil.style.opacity = '0'; }
   void $veil.offsetWidth;
   $veil.style.opacity = '';
+  $veil.classList.toggle('slow', !!$app.querySelector('.kindbox'));   // time to read the note
   $veil.classList.add('go');
 }
 
@@ -1443,12 +1510,12 @@ function lexItem(r, redraw) {
   const learned = !!r.learned;
   const mark = btn(learned ? '✓ Learned' : 'Mark as learned', () => { lex.setLearned(S, r.word, !learned); save(); redraw(); }, 'link lmark');
   mark.setAttribute('aria-pressed', String(learned));
-  return h('article', 'lexitem' + (learned ? ' learned' : '') + (r.story ? ' story' : ''),
+  return h('article', 'lexitem' + (learned ? ' learned' : '') + (r.story || r.card ? ' story' : ''),
     h('div', 'lhead', h('b', '', r.word), r.type ? h('span', 'pos', r.type) : null),
     r.def ? h('p', 'def', r.def) : null,
     r.ex ? h('p', 'ex', '“' + r.ex + '”') : null,
     r.pl ? h('p', 'pl', h('span', 'tag', 'PL'), r.pl) : null,
-    h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.story ? 'From the story' : r.hunt ? 'From a word hunt' : r.self ? 'Found yourself' : 'Helped'}.`),
+    h('p', 'from', `${cs ? cs.title : r.case}, night ${r.night + 1}. ${r.story ? 'From the story' : r.card ? 'From a postcard' : r.hunt ? 'From a word hunt' : r.self ? 'Found yourself' : 'Helped'}.`),
     h('div', 'lexbtns', mark, practiseBtn(r.word, 'lmark'),
       btn('Too simple, hide', () => { lex.hide(S, r.word); save(); redraw(); }, 'link lmark')));
 }
@@ -1724,7 +1791,7 @@ function settingsScreen() {
     choice('Text size', 'Larger text if you read in the dark.', 'size', [[0, 'Small'], [1, 'Medium'], [2, 'Large']]),
     choice('Dimming', 'How much each page dims as the night goes on.', 'dim', [[0, 'Off'], [0.5, 'Gentle'], [1, 'Normal']]),
     toggle('Light the letters of a word', 'Tap a blank and the wheel lights the letters it uses. Other letters fade.', 'letters'),
-    haikuData.length > 0 && toggle('Haiku at good night', 'Shows one of your unsealed haiku on the last screen of the night.', 'haiku'),
+    kindData.length > 0 && choice('A kind word for good night', 'Miłe słowo na dobranoc: a short warm note on the last screen of the night. Who is it for?', 'kind', [['both', 'Wife and husband'], ['wife', 'Wife'], ['husband', 'Husband'], ['off', 'Off']]),
     toggle('I am not sleeping, play next', 'Opens the next night right away.', 'override'));
 
   box.append(inkShop());
@@ -1773,7 +1840,9 @@ async function init() {
   S.night = Math.max(0, Math.min(S.night, c.nights.length - 1));
   S.page = Math.max(0, Math.min(S.page, c.nights[S.night].pages.length - 1));
   try { alsoWords = await loadAlsoWords(); } catch (e) { /* unlisted words then count as a miss */ }
-  try { const hj = await getJSON('data/haiku.json'); if (Array.isArray(hj.haiku)) haikuData = hj.haiku; } catch (e) { /* the haiku shelf stays hidden */ }
+  // A broken entry is left out; without the file the feature stays hidden.
+  try { factData = (await getJSON('data/facts.json')).facts.filter(x => !facts.validate(x).length); } catch (e) { factData = []; }
+  try { kindData = (await getJSON('data/kind.json')).notes.filter(x => !kind.validate(x).length); } catch (e) { kindData = []; }
   save();
   view = ['intro', 'page', 'plate', 'theory', 'solution', 'closed'].includes(S.screen) ? S.screen : 'title';
   render();

@@ -4,7 +4,7 @@ export const ECONOMY = Object.freeze({
   earn: Object.freeze({ word: 2, noHelp: 1, bonus: 4, extra: 1, page: 1, night: 4 }),
   cost: Object.freeze({ translation: 2, letter: 3, word: 8 }),
   cosmetic: Object.freeze({ ink: 20, stamp: 25 }),   // one-off prices in the Ink shop
-  haiku: Object.freeze({ price: 20, table: 6 }),   // one slip costs 20 ◆; six sealed slips lie on the table
+  postcard: 20,   // opening one postcard (js/facts.js)
   hunt: Object.freeze({ target: 10, min: 8, word: 2, helped: 1, finish: 3 }),   // word hunt (DESIGN.md, "Word hunt")
   safetyBelow: 3    // below this balance, one letter per page is free
 });

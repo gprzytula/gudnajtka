@@ -43,13 +43,13 @@
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/plate.jpg" alt="The case picture of the lighthouse, with a short caption" width="200"></td>
-    <td align="center"><img src="docs/screenshots/haiku.jpg" alt="The haiku shelf with six sealed slips and the haiku you own" width="200"></td>
-    <td align="center"><img src="docs/screenshots/slip.jpg" alt="An unsealed haiku with Japanese, romaji, English, Polish and what it may mean" width="200"></td>
+    <td align="center"><img src="docs/screenshots/postcards.jpg" alt="Postcards: six country tiles with stamps, and the postcards already open" width="200"></td>
+    <td align="center"><img src="docs/screenshots/kind.jpg" alt="The good night screen with a kind note in English and Polish" width="200"></td>
   </tr>
   <tr>
     <td align="center"><b>The case picture</b><br>it grows a little each night</td>
-    <td align="center"><b>Haiku shelf</b><br>spend spare ink on poems</td>
-    <td align="center"><b>A haiku slip</b><br>Japanese, English, Polish</td>
+    <td align="center"><b>Postcards</b><br>true stories for the dinner table</td>
+    <td align="center"><b>A kind word</b><br>a warm note for her and for him</td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/goodnight.png" alt="The good night screen with a cliffhanger, fading to black" width="200"></td>
@@ -91,7 +91,8 @@
 | 📚 **Lexicon** | Every word you meet, with search, sorting and a "learned" mark. |
 | 🖼️ **Case picture** | Every case grows a small picture as you go, three pieces a night, and you see the whole picture when the case is closed. |
 | 🌱 **A short first case** | New players start with "The Pumpkin Cup", a one-night mini mystery, so they reach a first ending in one sitting. Then the five-night cases follow. |
-| 🌸 **Haiku shelf** | Six sealed haiku slips, one per mood, to unseal with ink, from a book of 58 classics. Each shows the Japanese, romaji, English and Polish, with a short note on what it may mean. |
+| 💌 **Postcards** | 96 true, checked stories about Japan, Poland, South Korea, the USA, Switzerland and Thailand, to open with ink and tell at dinner. Each is in English and Polish, with a question to ask at the table and its source. |
+| 💛 **A kind word for good night** | Miłe słowo na dobranoc: after every finished night, a short warm note for the wife and one for the husband, in English and Polish. Free, and the ones you opened are kept. |
 | 🔎 **Word hunt** | A side mode with no story: one letter wheel from a night you have already read, and 8 to 10 hidden words to find from the letters alone. The same always-visible meanings, Polish and letter hints as the logbook, and no clock. |
 | 🔁 **Review words** | An optional little warm-up of up to 5 words, starting the day after you find them: first the meaning, later the word itself from its Polish or from a sentence with a gap. Remembered words come back after 1, 3, 7, 14 and 30 days. No scores, no streaks. |
 | 🕯️ **Dimming pages** | Every page is a bit darker than the last, with slow, gentle animations. They switch off if your phone asks for reduced motion. |
@@ -127,7 +128,7 @@ node tools/check-cases.mjs       # check every case
 
 ## 🕯️ Add a case
 
-Cases are plain JSON files that are written ahead of time, so the app itself never needs a server or an API key. The rules (a fair twist, fair clues, simple B1 American English, accurate Polish) are in [docs/WRITING-CASES.md](docs/WRITING-CASES.md), and the file format is in [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md). A checker (`tools/check-cases.mjs`) catches broken puzzles before they go live, and Claude Code skills speed up the work: [`write-case`](.claude/skills/write-case/SKILL.md) writes a whole case (story, picture and captions), and [`write-haiku`](.claude/skills/write-haiku/SKILL.md) adds poems to the haiku book.
+Cases are plain JSON files that are written ahead of time, so the app itself never needs a server or an API key. The rules (a fair twist, fair clues, simple B1 American English, accurate Polish) are in [docs/WRITING-CASES.md](docs/WRITING-CASES.md), and the file format is in [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md). A checker (`tools/check-cases.mjs`) catches broken puzzles before they go live, and Claude Code skills speed up the work: [`write-case`](.claude/skills/write-case/SKILL.md) writes a whole case (story, picture and captions), and [`write-facts`](.claude/skills/write-facts/SKILL.md) adds postcards and goodnight notes.
 
 ## 🫖 Behind the scenes
 
@@ -137,7 +138,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step and no npm packages,
 |---|---|
 | [DESIGN.md](DESIGN.md) | How the app works: screens, look, ink, saved data, offline |
 | [docs/WRITING-CASES.md](docs/WRITING-CASES.md) | How to write a case |
-| [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md) | JSON formats of cases, pictures and haiku |
+| [docs/CASE-FORMAT.md](docs/CASE-FORMAT.md) | JSON formats of cases, pictures, postcards and goodnight notes |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | What is next |
 | [CLAUDE.md](CLAUDE.md) | Guide for working on this repo with Claude Code |
 

@@ -1,12 +1,13 @@
 import { ECONOMY } from './economy.js';
 import { PLACES } from './progress.js';
+import { CHOICES as KIND_CHOICES, WHO } from './kind.js';
 
 let KEY = 'nightlog.v1';
 export function setKey(k) { KEY = k; }
 
 export function defaults() {
   return {
-    v: 6,
+    v: 7,
     ink: ECONOMY.start,
     case: null, night: 0, page: 0,
     screen: 'new',            // new | intro | page | theory | solution | goodnight
@@ -22,11 +23,12 @@ export function defaults() {
     done: [],                 // finished case ids
     nightClosed: {},          // "case/night": true
     unlockAt: null,           // ms timestamp, next night opens after this
-    settings: { pl: false, dim: 1, size: 1, override: false, haiku: false, letters: false },
+    settings: { pl: false, dim: 1, size: 1, override: false, kind: 'both', letters: false },
     closed: {},               // caseId: summary written when the case is closed (see cosmetics.js)
     cosmetics: { owned: [], ink: 'sepia', stamp: 'plain' },   // bought looks (added in v2)
     plates: {},               // caseId: how many picture pieces have already been shown (added in v3)
-    haiku: { owned: [], lastShown: [] },   // unsealed haiku ids, and recent good-night haiku (added in v3)
+    facts: { owned: [], gift: 0 },   // opened postcard ids; gift = ink given back for the haiku of v3 to v6 (added in v7)
+    kind: { got: [], tonight: null },   // goodnight notes: ids already read, oldest first; tonight = { key, wife, husband, open } (added in v7)
     hunt: { cur: null, done: [] },  // word hunt: the hunt under way, and page keys already hunted (added in v4)
     parked: {}                // caseId: { night, page, screen, unlockAt } of begun cases that are not the current one (added in v6)
   };
@@ -69,8 +71,34 @@ function cleanParked(p) {
 }
 
 // Shape normalisation shared by load() and parseBackup(). Returns a clean state or null.
-export const VERSION = 6;
-const VERSIONS = [1, 2, 3, 4, 5, 6];
+export const VERSION = 7;
+const VERSIONS = [1, 2, 3, 4, 5, 6, 7];
+
+const ids = (a, max = 2000) => Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && x.length < 40))].slice(0, max) : [];
+
+/** Known settings with a usable value; anything else takes its default. */
+function cleanSettings(x) {
+  const base = defaults().settings;
+  const out = { ...base };
+  for (const k of Object.keys(base)) if (isObj(x) && typeof x[k] === typeof base[k]) out[k] = x[k];
+  if (![0, 1, 2].includes(out.size)) out.size = base.size;
+  if (!(out.dim >= 0 && out.dim <= 1)) out.dim = base.dim;
+  if (!KIND_CHOICES.includes(out.kind)) out.kind = base.kind;
+  return out;
+}
+function cleanKind(k) {
+  const o = isObj(k) ? k : {}, t = o.tonight;
+  const id = (x) => typeof x === 'string' && x.length < 40 ? x : null;
+  const ok = isObj(t) && typeof t.key === 'string' && t.key.length < 120;
+  return { got: ids(o.got), tonight: ok ? { key: t.key, wife: id(t.wife), husband: id(t.husband), open: WHO.filter(w => Array.isArray(t.open) && t.open.includes(w)) } : null };
+}
+
+// v6 -> v7: the haiku shelf is gone. Each unsealed haiku gives its price back as ink.
+const HAIKU_PRICE = 20;
+function haikuRefund(d) {
+  const owned = isObj(d.haiku) ? ids(d.haiku.owned) : [];
+  return owned.filter(x => /^h\d{2,3}$/.test(x)).length * HAIKU_PRICE;
+}
 
 // v4 -> v5: extra words stay out of review unless the player adds them. Older entries do not say
 // what they were, but only extras (and some story words, which are flagged) have no example sentence.
@@ -87,7 +115,8 @@ export function sanitise(d) {
   for (const k of Object.keys(base)) {
     if (k in d && (kind(d[k]) === kind(base[k]) || base[k] === null || d[k] === null)) s[k] = d[k];
   }
-  s.settings = { ...base.settings, ...(d.settings && typeof d.settings === 'object' && !Array.isArray(d.settings) ? d.settings : {}) };
+  s.settings = cleanSettings(d.settings);
+  if (!Number.isFinite(s.ink) || s.ink < 0) s.ink = base.ink;
   s.v = VERSION;
   const cz = d.cosmetics && typeof d.cosmetics === 'object' && !Array.isArray(d.cosmetics) ? d.cosmetics : {};
   s.cosmetics = {
@@ -98,9 +127,10 @@ export function sanitise(d) {
   const pl = d.plates && typeof d.plates === 'object' && !Array.isArray(d.plates) ? d.plates : {};
   s.plates = {};
   for (const [k, v] of Object.entries(pl)) if (Number.isInteger(v) && v >= 0 && v <= 99) s.plates[k] = v;
-  const hk = d.haiku && typeof d.haiku === 'object' && !Array.isArray(d.haiku) ? d.haiku : {};
-  const ids = (a) => Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && x.length < 40))].slice(0, 500) : [];
-  s.haiku = { owned: ids(hk.owned), lastShown: ids(hk.lastShown).slice(-7) };
+  const fc = isObj(d.facts) ? d.facts : {};
+  s.facts = { owned: ids(fc.owned), gift: Number.isInteger(fc.gift) && fc.gift > 0 ? fc.gift : 0 };
+  s.kind = cleanKind(d.kind);
+  if (d.v < 7) { s.facts.gift = haikuRefund(d); s.ink += s.facts.gift; }
   s.hunt = cleanHunt(d.hunt);
   s.parked = cleanParked(d.parked);
   if (d.v < 5) s.lexicon = markExtras(s.lexicon);

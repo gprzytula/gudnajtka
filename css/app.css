@@ -29,6 +29,7 @@ p { margin: 0; }
 #layer > * { pointer-events: auto; }
 #veil { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 9; }
 #veil.go { opacity: .94; transition: opacity 14s linear 6s; }
+#veil.go.slow { transition-delay: 30s; }
 .nojs { padding: 2rem; }
 
 .screen { flex: 1; display: flex; flex-direction: column; min-height: 0; animation: settle 800ms cubic-bezier(.22, .61, .36, 1) both; position: relative; }
@@ -397,26 +398,45 @@ button.danger { border-color: #b4553d; color: #e8a58f; }
 .platecap { max-width: 26em; margin-bottom: 8px; }
 .platecap h2 { margin: .6em 0 0; }
 
-/* haiku shelf and slips */
-.haikubox { gap: 10px; align-items: stretch; }
-.slips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 6px 0; }
-.slip { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 6px; min-height: 96px; padding: 14px 6px 10px; border-radius: 10px; background: linear-gradient(var(--paper), var(--paper2)); }
-.slip.on { border-color: var(--hi); background: rgba(217, 163, 92, .14); }
-.slipseal { font-size: 1.5rem; color: #c9694a; border: 2px solid #c9694a; border-radius: 4px; padding: 0 6px; line-height: 1.4; }
-.slipseason { text-align: center; line-height: 1.25; font-size: .85rem; letter-spacing: .08em; color: var(--dim); font-style: italic; }
-.mine { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 2px; width: 100%; padding: 10px 16px; border-radius: 12px; background: linear-gradient(var(--paper), var(--paper2)); }
-.minejp { font-size: 1.05rem; color: var(--ink); }
-.mineen { font-size: .9rem; color: var(--dim); font-style: italic; }
-.slipscreen { overflow-y: auto; }
-.slipja { font-size: 1.5rem; line-height: 1.7; color: var(--hi); margin: .8em 0 .2em; }
-.sliprom { font-style: italic; color: var(--dim); line-height: 1.6; margin-bottom: 1em; }
-.slipen { font-size: 1.1rem; line-height: 1.7; color: var(--ink); margin-bottom: .6em; }
-.slippl { font-size: .98rem; line-height: 1.6; color: var(--dim); }
-.slipscreen .lexgroup { margin-top: 1.6em; }
-.gnhaiku { margin: 1.4em 0 .4em; animation: fade 1200ms 1500ms ease-out both; }
-.gnhaiku .slipja { font-size: 1.15rem; margin: 0; }
-.gnhaiku .slipen { font-size: .98rem; margin: .3em 0 0; }
-.haikubox .shopinfo { padding: 0; align-items: stretch; }
+/* postcards */
+.postbox { gap: 10px; align-items: stretch; }
+.postbox .shopinfo { padding: 0; align-items: stretch; }
+.postbox .giftnote { color: var(--ink); }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 6px 0; }
+.tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 4px; border-radius: 10px; border-color: var(--line); background: linear-gradient(var(--paper), var(--paper2)); }
+.tile.on { border-color: var(--hi); background: rgba(217, 163, 92, .14); }
+.poststamp { display: block; width: 62px; flex: none; padding: 4px; border: 2px dotted var(--dim); border-radius: 3px; background: linear-gradient(var(--paper2), #17110b); }
+.tilename { margin-top: 4px; font-size: .92rem; line-height: 1.2; text-align: center; }
+.tilecount { font-size: .82rem; font-style: italic; color: var(--dim); }
+.postlist { display: flex; flex-direction: column; gap: 10px; }
+.mine { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 2px; width: 100%; padding: 10px 16px; border-radius: 12px; border-color: var(--line); background: linear-gradient(var(--paper), var(--paper2)); }
+.minetitle { font-size: 1.05rem; color: var(--ink); }
+.minesub { font-size: .88rem; color: var(--dim); font-style: italic; }
+.postscreen { padding: 20px 16px; }
+.postcard { width: 100%; max-width: 30em; margin-bottom: 18px; padding: 16px 18px 12px; text-align: left; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(var(--paper), var(--paper2)); }
+.posthead { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.posthead .kicker { line-height: 1.6; }
+.postcard h2 { margin: .3em 0 .5em; }
+.posttext { font-size: 1.08rem; line-height: 1.7; color: var(--ink); }
+.askhead { margin-top: 1.2em; }
+.postask { margin-top: .3em; font-style: italic; line-height: 1.6; color: var(--hi); }
+.postpl { margin-top: 1.4em; padding-top: 1.2em; border-top: 1px dashed var(--line); font-size: 1rem; line-height: 1.65; color: var(--amber); }
+.postpl h3 { margin-bottom: .4em; font-size: 1.1rem; color: var(--amber); }
+.postpl .postask { margin-top: .7em; color: var(--amber); }
+.postsource { margin-top: 1.4em; font-size: .82rem; line-height: 1.4; color: var(--dim); overflow-wrap: anywhere; }
+
+/* a kind word for good night */
+.kindbox { width: 100%; max-width: 30em; margin: 1.2em 0 .6em; animation: fade 1200ms 900ms ease-out both; }
+.kindhead { font-size: 1.05rem; font-style: italic; color: var(--amber); }
+.envelopes { display: flex; justify-content: center; gap: 14px; margin-top: 12px; }
+.envelope { display: flex; flex-direction: column; align-items: center; gap: 0; min-width: 116px; padding: 6px 14px 12px; border-radius: 12px; border-color: var(--line); background: linear-gradient(var(--paper), var(--paper2)); }
+.envelope .plate { width: 66px; }
+.kindnotes { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.kindnotes:empty { display: none; }
+.kindnote { padding: 14px 18px 16px; text-align: left; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(var(--paper), var(--paper2)); animation: fade 1200ms ease-out both; }
+.noteen { margin-top: .4em; font-size: 1.05rem; line-height: 1.65; color: var(--ink); }
+.kindnote > .noteen:first-child { margin-top: 0; }
+.notepl { margin-top: .8em; padding-top: .8em; border-top: 1px dashed var(--line); font-size: .98rem; line-height: 1.6; color: var(--amber); }
 
 /* word hunt: the page's words as empty slots, in two columns so the wheel stays in view */
 .huntbox { padding-bottom: 12px; }

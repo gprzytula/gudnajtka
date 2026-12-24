@@ -1,4 +1,4 @@
-# Case, picture and haiku formats
+# Case, picture, postcard and note formats
 
 The JSON formats and limits. `node tools/check-cases.mjs` enforces them (CI runs it too). How to write the text: [WRITING-CASES.md](WRITING-CASES.md).
 
@@ -67,24 +67,32 @@ Across cases: a core or bonus word may come back only 10 or more cases later (`R
 - Shapes: `path`, `circle`, `ellipse`, `rect` (`x`, `y`, `w`, `h`), `line`, `polyline`, `polygon`, with numeric attributes. No text, groups, transforms or colours.
 - Class `c`: `ink` (bright stroke), `ink2` (dim solid fill), `wash` (faint fill), `glow` (bright warm fill). Optional `sw` = stroke width of an `ink` shape (default 1.8).
 
-## Haiku: `data/haiku.json`
+## Postcards: `data/facts.json`
 
 ```json
-{ "haiku": [{
-  "id": "h01", "season": "spring", "theme": "still",
-  "ja": ["古池や", "蛙飛びこむ", "水の音"],
-  "romaji": ["furuike ya", "kawazu tobikomu", "mizu no oto"],
-  "en": ["An old pond.", "A frog jumps in.", "The sound of water."],
-  "pl": ["Stary staw.", "Żaba wskakuje.", "Plusk wody."],
-  "poet": "Matsuo Bashō", "life": "1644 to 1694",
-  "kigo": "frog (spring)",
-  "meaning": "The pond is still and silent. ...",
-  "glossary": { "pond": { "def": "A small area of still water.", "pl": "staw" } }
+{ "facts": [{
+  "id": "jp01", "country": "jp", "topic": "food",
+  "en": { "title": "...", "text": "...", "ask": "...?" },
+  "pl": { "title": "...", "text": "...", "ask": "...?" },
+  "glossary": { "queue": { "def": "A line of people who are waiting.", "pl": "kolejka" } },
+  "source": { "name": "Shown on the postcard", "url": "https://..." }
 }] }
 ```
 
-- `id`: `h` plus 2 or 3 digits, unique. Three lines in each of `ja`, `romaji`, `en`, `pl`. `meaning`: at most 60 words. `glossary` is optional.
-- `season`: spring, summer, autumn, winter. `theme`: roads, still, creatures, kind, sky, last (`THEMES` in `js/haiku.js`).
+- `country`: jp, pl, kr, us, ch, th. `id`: the country and 2 or 3 digits. `topic`: a key of `TOPICS` in `js/facts.js`.
+- `title`: at most 45 characters. `text`: 25 to 75 words. `ask`: one question, at most 25 words. `glossary` is optional; its words stand in the English text.
+- `source.url` is for the people who check the facts; the app shows only the name.
+- The order in the file is the order in which a country's postcards open.
+
+## Goodnight notes: `data/kind.json`
+
+```json
+{ "notes": [{ "id": "w01", "to": "wife", "en": "...", "pl": "..." }] }
+```
+
+- `to`: wife (ids `w01`...) or husband (ids `h01`...). `en` and `pl`: 12 to 45 words each.
+
+Ids of postcards and notes are in saved progress: never reuse or rename one. To correct an entry, change its text.
 
 ## Word lists
 
