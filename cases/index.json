@@ -1,4 +1,26 @@
 {
+  "groups": [
+    {
+      "id": "christmas",
+      "title": "Christmas"
+    },
+    {
+      "id": "office",
+      "title": "Office"
+    },
+    {
+      "id": "party",
+      "title": "Party"
+    },
+    {
+      "id": "country",
+      "title": "Countryside"
+    },
+    {
+      "id": "road",
+      "title": "Road trip"
+    }
+  ],
   "cases": [
     {
       "id": "demo",
@@ -214,25 +236,25 @@
       "id": "xmasmarket",
       "file": "xmasmarket.json",
       "title": "The Star of Pennyfold Market",
-      "season": "winter",
       "plate": "xmasmarket.plate.json",
-      "teaser": "At the biggest Christmas market in Colorado, somebody steals an old cookie cutter."
+      "teaser": "At the biggest Christmas market in Colorado, somebody steals an old cookie cutter.",
+      "group": "christmas"
     },
     {
       "id": "icepond",
       "file": "icepond.json",
       "title": "The Bell of Frostmere Pond",
-      "season": "winter",
       "plate": "icepond.plate.json",
-      "teaser": "The bell by the skating pond is gone. Without it, says the old man, nobody may go on the ice."
+      "teaser": "The bell by the skating pond is gone. Without it, says the old man, nobody may go on the ice.",
+      "group": "christmas"
     },
     {
       "id": "carolchoir",
       "file": "carolchoir.json",
       "title": "The Carol Book",
-      "season": "winter",
       "plate": "carolchoir.plate.json",
-      "teaser": "Every December, somebody robs the nicest houses in town. This year, a book of carols disappears, too."
+      "teaser": "Every December, somebody robs the nicest houses in town. This year, a book of carols disappears, too.",
+      "group": "christmas"
     },
     {
       "id": "apiary",
@@ -252,9 +274,9 @@
       "id": "office",
       "file": "office.json",
       "title": "Per My Last Email",
-      "season": "winter",
       "plate": "office.plate.json",
-      "teaser": "The office party is over, and the vice president is dead next to the printer."
+      "teaser": "The office party is over, and the vice president is dead next to the printer.",
+      "group": "office"
     }
   ]
 }

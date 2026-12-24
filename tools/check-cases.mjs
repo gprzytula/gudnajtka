@@ -249,6 +249,8 @@ if (index) {
   const ids = new Set();
   for (const entry of index.cases || []) {
     for (const f of ["id", "file", "title"]) if (!nonEmpty(entry[f])) fail("index.json", `case entry missing ${f}`);
+    if (entry.season !== undefined) fail(entry.id, '"season" is not used any more: use "group"');
+    if (entry.group !== undefined && !(index.groups || []).some((g) => g.id === entry.group && nonEmpty(g.title))) fail(entry.id, `unknown group "${entry.group}" (see "groups" in index.json)`);
     if (ids.has(entry.id)) fail("index.json", `duplicate case id "${entry.id}"`);
     ids.add(entry.id);
     if (!FILE_RE.test(entry.file || "")) { fail("index.json", `file name "${entry.file}" must match ${FILE_RE}`); continue; }

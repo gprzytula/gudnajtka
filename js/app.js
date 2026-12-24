@@ -156,9 +156,12 @@ async function loadAlsoWords() {
   if (!r.ok) throw new Error('also-words ' + r.status);
   return new Set((await r.text()).toUpperCase().split(/\s+/).filter(Boolean));
 }
+let caseGroups = [];   // [{ id, title }], from the index
+const groupNote = (c) => { const g = caseGroups.find(x => x.id === c.group); return g ? `${g.title} · ` : ''; };
 async function loadCases() {
   if (devCase) return [await getJSON(devCase)];
   const idx = await getJSON('cases/index.json');
+  caseGroups = (idx.groups || []).filter(g => g.id && g.title);
   const out = [];
   for (const e of idx.cases) {
     if (!/^[\w\-.]+\.json$/.test(e.file)) continue;
@@ -169,7 +172,7 @@ async function loadCases() {
         if (!plate.validatePlate(p, plate.layerCount(c)).length) c.plateData = p;   // a bad picture is simply left out
       } catch (err) { /* no picture: the case plays without the Plate page */ }
     }
-    if (e.season === 'winter') c.season = 'winter';   // a seasonal case may be opened out of order
+    if (caseGroups.some(g => g.id === e.group)) c.group = e.group;   // a case in a group may be opened out of order
     c.teaser = e.teaser || '';
     out.push(c);
   }
@@ -1354,12 +1357,13 @@ function chooseScreen() {
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'The next case')));
   const list = h('div', 'shelf');
   const card = (c, place) => h('section', 'shelfcase', h('h3', '', c.title),
-    h('p', 'kicker', place ? placeNote(c, place) : `${c.season ? 'Winter case · ' : ''}${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'}`), ...openParts(c, place));
+    h('p', 'kicker', place ? placeNote(c, place) : `${groupNote(c)}${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'}`), ...openParts(c, place));
   const begun = cases.filter(c => prog.isWaiting(S, c));
   const fresh = prog.choices(S, cases);
   if (begun.length) list.append(h('h3', 'lexgroup', 'Already begun'), ...begun.map(c => card(c, prog.placeOf(S, c))));
   if (fresh.length) list.append(h('h3', 'lexgroup', fresh.length > 1 ? 'Choose the one you like' : 'A new case'), ...fresh.map(c => card(c, null)));
   if (fresh.length > 1) list.append(h('p', 'sub', 'The others stay on the shelf for later.'));
+  list.append(btn('See all cases', () => { shelfGroup = null; go('shelf'); }, 'link'));
   s.append(list);
   return s;
 }
@@ -1409,18 +1413,35 @@ function readScreen() {
 }
 
 // ---------------------------------------------------------------- case shelf
+let shelfGroup = null;   // the open group; null = the one of the current case
 function shelfScreen() {
   const s = screen('listscreen');
   s.append(h('header', 'bar', btn('‹ Menu', () => go('title'), 'link menu'), h('h2', 'ltitle', 'Cases')));
   const list = h('div', 'shelf');
   const closedNow = S.done.includes(S.case);
-  for (const c of cases) {
+  const shelves = prog.shelves(caseGroups, cases);
+  if (shelfGroup === null) shelfGroup = (cases.find(c => c.id === S.case) || {}).group || '';
+  const open = shelves.find(g => g.id === shelfGroup) || shelves[0];
+  if (shelves.length > 1) {
+    const chips = h('div', 'sorts');
+    chips.setAttribute('role', 'group');
+    chips.setAttribute('aria-label', 'Groups of cases');
+    for (const g of shelves) {
+      const b = btn(g.title, () => { shelfGroup = g.id; go('shelf'); }, 'chip' + (g === open ? ' on' : ''));
+      b.setAttribute('aria-pressed', String(g === open));
+      chips.append(b);
+    }
+    s.append(chips);
+    const shut = open.cases.filter(c => S.done.includes(c.id)).length;
+    s.append(h('p', 'sub', `${open.cases.length} ${open.cases.length === 1 ? 'case' : 'cases'}, ${shut} closed.${open.id ? ' Open them in any order.' : ''}`));
+  }
+  for (const c of open.cases) {
     const done = S.done.includes(c.id);
     const cur = c.id === S.case && !done;
     const place = !done && !cur && prog.placeOf(S, c);
     const note = done ? 'Closed' : cur ? (S.screen === 'new' ? 'Not yet begun' : `Night ${S.night + 1} of ${c.nights.length}`) : place ? placeNote(c, place) : 'Waiting';
     const row = h('section', 'shelfcase' + (done ? ' closed' : '') + (cur ? ' current' : ''),
-      h('h3', '', c.title), h('p', 'kicker', `${c.season ? 'Winter case · ' : ''}${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'} · ${note}`));
+      h('h3', '', c.title), h('p', 'kicker', `${c.nights.length} ${c.nights.length === 1 ? 'night' : 'nights'} · ${note}`));
     if (c.plateData && (done || cur || place)) {
       const n = plate.piecesEarned(S, c.id, c);
       if (n > 0) row.append(h('div', 'platebox thumb', plateSvg(c.plateData, n, 99).svg));

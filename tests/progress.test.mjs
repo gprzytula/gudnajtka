@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as store from '../js/store.js';
-import { placeOf, isWaiting, switchTo, choices, canOpen } from '../js/progress.js';
+import { placeOf, isWaiting, switchTo, choices, canOpen, shelves } from '../js/progress.js';
 import { notes } from '../js/notebook.js';
 
-const mk = (id, season) => ({ id, season, suspects: [{ id: 'ann', name: 'Ann', line: 'A baker.' }],
+const mk = (id, group) => ({ id, group, suspects: [{ id: 'ann', name: 'Ann', line: 'A baker.' }],
   nights: Array.from({ length: 5 }, () => ({ pages: Array.from({ length: 3 }, (_, i) => ({ bonus: { word: 'CLUE' + 'ABC'[i], line: 'Line ' + i } })) })) });
-const cases = [mk('demo'), mk('a'), mk('b'), mk('c'), mk('d'), mk('w', 'winter'), mk('e')];
+const cases = [mk('demo'), mk('a'), mk('b'), mk('c'), mk('d'), mk('w', 'christmas'), mk('e')];
 const by = (id) => cases.find(c => c.id === id);
 const at = (o) => Object.assign(store.defaults(), o);
 const ids = (l) => l.map(c => c.id);
@@ -48,7 +48,7 @@ test('a parked place outside the case file is moved inside it', () => {
   assert.deepEqual(placeOf(S, by('a')), { night: 4, page: 2, screen: 'page', unlockAt: null });
 });
 
-test('choices: the next cases in order, then skipped ones, then winter cases', () => {
+test('choices: the next cases in order, then skipped ones, then cases from the groups', () => {
   const S = at({ case: 'a', screen: 'goodnight', done: ['a'] });
   assert.deepEqual(ids(choices(S, cases)), ['b', 'c', 'd']);
   S.case = 'c'; S.done = ['a', 'c'];
@@ -56,7 +56,7 @@ test('choices: the next cases in order, then skipped ones, then winter cases', (
   assert.deepEqual(ids(choices(S, cases, 9)), ['d', 'e', 'demo', 'b', 'w']);
 });
 
-test('finishing a winter case does not move the regular order forward', () => {
+test('finishing a case from a group does not move the regular order forward', () => {
   const S = at({ case: 'w', screen: 'goodnight', done: ['demo', 'w'] });
   assert.deepEqual(ids(choices(S, cases)), ['a', 'b', 'c']);
 });
@@ -91,4 +91,10 @@ test('notebook: only clues that were found and suspicions from earlier nights', 
   assert.deepEqual(n.suspicions, [{ night: 0, name: 'Not sure yet' }]);
   assert.deepEqual(notes(S, by('a'), 2).suspicions, [{ night: 0, name: 'Not sure yet' }, { night: 1, name: 'Ann' }]);
   assert.deepEqual(n.suspects, [{ name: 'Ann', line: 'A baker.' }]);
+});
+
+test('the shelves: main cases first, then the groups in index order, without empty ones', () => {
+  const groups = [{ id: 'office', title: 'Office' }, { id: 'christmas', title: 'Christmas' }];
+  assert.deepEqual(shelves(groups, cases).map(g => [g.id, ids(g.cases)]),
+    [['', ['demo', 'a', 'b', 'c', 'd', 'e']], ['christmas', ['w']]]);
 });
