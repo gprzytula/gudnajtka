@@ -114,7 +114,7 @@
 
 ## 🧁 Run it on your computer
 
-You only need [Node.js](https://nodejs.org). There is nothing to install.
+You only need [Node.js](https://nodejs.org) 22 or newer. There are no packages to install.
 
 ```
 node tools/serve.mjs

@@ -33,6 +33,7 @@ What is still open: `docs/ROADMAP.md`.
 
 ## Working on the app
 
+- Needs Node 22 or newer, and nothing else.
 - Run it: `node tools/serve.mjs`, then http://127.0.0.1:8765/. With `?case=tests/dev-case.json`, progress is kept apart from real progress.
 - Test in a browser at 375x812 and 360x640. Service worker behaviour (offline, install, update) can only be seen on a real Android phone: tell the user what to try, do not log it.
 - For visual work use the `frontend-design:frontend-design` skill, inside the candle-lit logbook look.
