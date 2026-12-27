@@ -13,7 +13,7 @@
   },
   "nights": [
     {
-      "intro": "It is a hot Saturday in June, near Boise, Idaho. Your old friend Josh and his wife, Kelsey, are going to have a baby. Today they are giving a party to find out if it is a boy or a girl. At three o'clock a little cannon on the lawn will shoot colored powder: blue for a boy, pink for a girl. You are a detective, but today you have one job, and it is the potato chips. You take it very seriously. Forty guests are coming, and you brought four bags. You already feel nervous.",
+      "intro": "It is a hot Saturday in late August, near Boise, Idaho. Your old friend Josh and his wife, Kelsey, are going to have a baby. Today they are giving a party to find out if it is a boy or a girl. At three o'clock a little cannon on the lawn will shoot colored powder: blue for a boy, pink for a girl. You are a detective, but today you have one job, and it is the potato chips. You take it very seriously. Forty guests are coming, and you brought four bags. You already feel nervous.",
       "cliffhanger": "Forty people count down to zero. The cannon goes “poof,” and the cloud is green.",
       "plate": { "title": "The big lawn", "text": "The garden is wide and warm. In the middle of the lawn stands a small cannon on two wheels, pointing at the sky. Behind it is Grandpa Earl’s workshop, with one door and one window. A string of paper flags hangs from the roof to a tall tree. Nobody knows the secret yet." },
       "pages": [
@@ -40,7 +40,7 @@
         },
         {
           "wheel": "DSILOE",
-          "text": "Grandpa Earl showed me his workshop behind the cannon. He had worked in the garden, so his hands and shirt were {SOILED} with black dirt. He had just {OILED} the lock on the door, so it did not squeak anymore. In the corner stood the safe, with a thick iron door, as {SOLID} as a rock. “My old gold coins are in there,” he said. “Seventy thousand dollars, for the baby.” Then he checked his watch. It was half past one. Outside, wet children were going down a plastic {SLIDE} into a little pool.",
+          "text": "Grandpa Earl showed me his workshop behind the cannon. He had worked in the garden, so his hands and shirt were {SOILED} with black dirt. He had just {OILED} the workshop door, so it did not squeak anymore. In the corner stood the safe, with a thick iron door, as {SOLID} as a rock. “My old gold coins are in there,” he said. “Seventy thousand dollars, for the baby.” Then he checked his watch. It was half past one. Outside, wet children were going down a plastic {SLIDE} into a little pool.",
           "words": {
             "SOILED": { "type": "adjective", "def": "dirty", "ex": "He changed his soiled shirt.", "pl": "ubrudzony" },
             "OILED": { "type": "verb", "def": "put oil on something so it moves well", "ex": "Dad oiled the bike chain.", "pl": "naoliwił" },
@@ -74,7 +74,7 @@
             "RATING": { "type": "noun", "def": "a mark that says how good something is", "ex": "The film has a high rating.", "pl": "ocena" },
             "TRAIN": { "type": "noun", "def": "cars pulled along rails", "ex": "The train was late.", "pl": "pociąg" }
           },
-          "bonus": { "word": "RAIN", "line": "There was no sign of rain, and the frosting on the gifts began to melt.", "type": "noun", "def": "water that falls from the sky", "ex": "The rain stopped.", "pl": "deszcz" },
+          "bonus": { "word": "RAIN", "line": "There was no sign of rain, and the frosting on the cupcakes began to melt.", "type": "noun", "def": "water that falls from the sky", "ex": "The rain stopped.", "pl": "deszcz" },
           "extras": {
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
@@ -134,14 +134,14 @@
         },
         {
           "wheel": "ESRIVDR",
-          "text": "Marge is Josh’s great-aunt. She wanted to name the baby Horace, and she is still offended. At 2:15 she was running the potato sack race for nine children, in front of everybody. The kids bounced like {RIDERS} on wild horses, and then they jumped into the pool like {DIVERS}, sacks and all. Darcy was at the bakery across town. Her receipt says 2:14, and a camera filmed her. The delivery {DRIVER} was sick, so she had to bring the cake herself. She says it was heavier than the {RIVERS} of Idaho are wide.",
+          "text": "Marge is Josh’s great-aunt. She wanted to name the baby Horace, and she is still offended. At 2:15 she was running the potato sack race for nine children, in front of everybody. The kids bounced like {RIDERS} on wild horses, and then they jumped into the pool like {DIVERS}, sacks and all. Darcy was at the bakery across town. Her receipt says 2:14, and a camera filmed her. The delivery {DRIVER} was sick, so she had to bring the cake herself. She says that it was so heavy that her car almost rolled into one of Idaho’s {RIVERS}.",
           "words": {
             "RIDERS": { "type": "noun", "def": "people who sit on horses or bikes", "ex": "The riders wore helmets.", "pl": "jeźdźcy" },
             "DIVERS": { "type": "noun", "def": "people who jump head first into water", "ex": "The divers jumped in.", "pl": "skoczkowie do wody, nurkowie" },
             "DRIVER": { "type": "noun", "def": "a person who drives a car or truck", "ex": "The bus driver waved.", "pl": "kierowca" },
             "RIVERS": { "type": "noun", "def": "long lines of water that flow", "ex": "Two rivers meet here.", "pl": "rzeki" }
           },
-          "bonus": { "word": "DRIER", "line": "Marge said that the grass was drier than her jokes, and that all the parents had watched her on it.", "type": "adjective", "def": "less wet", "ex": "The towel is drier now.", "pl": "suchszy" },
+          "bonus": { "word": "DRIER", "line": "Marge said that she ran the race on grass drier than her jokes, and all the parents watched.", "type": "adjective", "def": "less wet", "ex": "The towel is drier now.", "pl": "suchszy" },
           "extras": {
             "DIE": { "def": "To stop living.", "pl": "umrzeć" },
             "RED": { "def": "The color of blood.", "pl": "czerwony" },
@@ -228,7 +228,7 @@
         },
         {
           "wheel": "AELNKBT",
-          "text": "I walked over to Dewey’s yard to hear his truck. It cannot make any noise at all. The engine has been out since May, and now it sits on the lawn with flowers in it. His dog sleeps next to it on an old wool {BLANKET}. “That truck has {TAKEN} the blame for every bang in this town!” said Dewey. He kicked the engine and hurt his {ANKLE}. I wrote that down. Then I went back to the snack {TABLE}, because somebody had to guard the chips.",
+          "text": "I walked over to Dewey’s yard to hear his truck. It could not make any noise at all. The engine had been out since May, and now it sat on the lawn with flowers in it. His dog sleeps next to it on an old wool {BLANKET}. “That truck has {TAKEN} the blame for every bang in this town!” said Dewey. He kicked the engine and hurt his {ANKLE}. I wrote that down. Then I went back to the snack {TABLE}, because somebody had to guard the chips.",
           "words": {
             "BLANKET": { "type": "noun", "def": "a warm cover for a bed or a seat", "ex": "I sleep under a blanket.", "pl": "koc" },
             "TAKEN": { "type": "verb", "def": "past form of take", "ex": "Someone has taken my pen.", "pl": "wziął, przyjął" },
@@ -261,7 +261,7 @@
         },
         {
           "wheel": "SGAHIRN",
-          "text": "Uncle Brent was {SHARING} his troubles with me, for free. “My boys always run onto the field through yellow smoke,” he said. “Now I have to buy new cans, because one is missing. Kids lose everything!” He pulled at the last few {HAIRS} on his head. On his fingers were two big gold {RINGS} from games he won long ago. Then he took a handful of my chips and left {GRAINS} of salt all over my notebook.",
+          "text": "Uncle Brent was {SHARING} his troubles with me, for free. “My boys always run onto the field through yellow smoke,” he said. “Now I have to buy a new can, because one is missing. Kids lose everything!” He pulled at the last few {HAIRS} on his head. On his fingers were two big gold {RINGS} from games he won long ago. Then he took a handful of my chips and left {GRAINS} of salt all over my notebook.",
           "words": {
             "SHARING": { "type": "verb", "def": "giving a part of something to another person", "ex": "We are sharing a pizza.", "pl": "dzielący się" },
             "HAIRS": { "type": "noun", "def": "thin threads that grow on your head or body", "ex": "There are hairs on my coat.", "pl": "włosy" },
@@ -307,7 +307,7 @@
             "EMAIL": { "type": "noun", "def": "a letter sent by computer or phone", "ex": "I got your email.", "pl": "e-mail" },
             "LINER": { "type": "noun", "def": "color that you draw around your eyes", "ex": "She uses black eye liner.", "pl": "kredka do oczu, eyeliner" }
           },
-          "bonus": { "word": "MILE", "line": "The bakery is more than a mile away, so Darcy could not run here and back in one minute.", "type": "noun", "def": "a distance of about 1.6 kilometers", "ex": "We walked a mile.", "pl": "mila" },
+          "bonus": { "word": "MILE", "line": "The bakery is more than a mile away, so Darcy could not have run back here in one minute.", "type": "noun", "def": "a distance of about 1.6 kilometers", "ex": "We walked a mile.", "pl": "mila" },
           "extras": {
             "AIM": { "def": "What you want to do or get.", "pl": "cel" },
             "AIR": { "def": "What we breathe.", "pl": "powietrze" },
@@ -366,7 +366,7 @@
         },
         {
           "wheel": "SEAHPCL",
-          "text": "Brent’s white shoes had yellow spots on them. “Mustard,” he said. I have eaten three hot dogs today, and there is only ketchup here. I have complained about this in several {PLACES}. Brent quickly changed the subject. He told me that his bad knee {HEALS} very slowly, and that he got married twice in little wedding {CHAPELS} in Las Vegas. Then he handed me a soft, juicy {PEACH} and asked me to stop looking at his feet.",
+          "text": "Brent’s white shoes had yellow spots on them. “Mustard,” he said. I had eaten three hot dogs that day, and there was only ketchup. I had complained about this in several {PLACES}. Brent quickly changed the subject. He told me that his bad knee {HEALS} very slowly, and that he got married twice in little wedding {CHAPELS} in Las Vegas. Then he handed me a soft, juicy {PEACH} and asked me to stop looking at his feet.",
           "words": {
             "PLACES": { "type": "noun", "def": "parts of an area", "ex": "We saw many places.", "pl": "miejsca" },
             "HEALS": { "type": "verb", "def": "gets healthy again", "ex": "A small cut heals fast.", "pl": "goi się" },
@@ -400,13 +400,13 @@
       ]
     },
     {
-      "intro": "It is seven o’clock, and the sun is going down behind the workshop. The guests are still here, because nobody wants to go home without knowing about the baby. The lemonade is as warm as soup. You have looked at the safe, the grass, the engine and several shoes. You have eaten almost four bags of chips, which were meant for forty people. Josh brings you a chair and a hot dog, with ketchup. It is time to think, and then it is time to talk.",
+      "intro": "It is seven o’clock, and the sun is going down behind the workshop. The guests are still here, because nobody wants to go home without knowing about the baby. The lemonade is as warm as soup. Brent’s cooler is back beside his leg. You have looked at the safe, the grass, the engine and several shoes. You have eaten almost four bags of chips, which were meant for forty people. Josh brings you a chair and a hot dog, with ketchup. It is time to think, and then it is time to talk.",
       "cliffhanger": "“Before you start,” says Earl, “can somebody tell me what color my great-grandchild is?”",
       "plate": { "title": "Evening in the garden", "text": "The evening is soft and orange. Small lights now hang from the tall tree. A sleepy brown dog lies in front of the cannon with its head on its paws. A full moon is coming up over the workshop roof. The tent, the chair and the cake are still there, and everybody is waiting." },
       "pages": [
         {
           "wheel": "NCTRURE",
-          "text": "Brent’s assistant coach told me something in a low voice. Brent bet the team’s bus money on his own team, and they lost. The {CURRENT} balance of the bus fund is four dollars. The boys have a game far away next week, and Brent promised to {RETURN} the money before then. Behind us, somebody turned the {TUNER} on an old radio to the sports news. Josh and Marge stopped fighting about names and agreed on a {TRUCE} until dinner.",
+          "text": "Brent’s assistant coach told me something in a low voice. Brent had bet the team’s bus money on his own team, and they had lost. The {CURRENT} balance of the bus fund was four dollars. The boys had a game far away next week, and Brent had promised to {RETURN} the money before then. Behind us, somebody turned the {TUNER} on an old radio to the sports news. Josh and Marge stopped fighting about names and agreed on a {TRUCE} until dinner.",
           "words": {
             "CURRENT": { "type": "adjective", "def": "happening or true now", "ex": "What is your current address?", "pl": "obecny, aktualny" },
             "RETURN": { "type": "verb", "def": "to give something back", "ex": "Please return the book.", "pl": "zwrócić, oddać" },
@@ -499,6 +499,7 @@
     }
   ],
   "glossary": {
+    "cupcake": { "type": "noun", "def": "a very small cake for one person", "pl": "babeczka" },
     "cannon": { "type": "noun", "def": "a big gun on wheels; here, a machine that shoots colored powder", "pl": "armatka, działo" },
     "dip": { "type": "noun", "def": "a thick sauce that you put food into", "pl": "dip, sos do maczania" },
     "jolly": { "type": "adjective", "def": "happy and loud", "pl": "jowialny, wesoły" },

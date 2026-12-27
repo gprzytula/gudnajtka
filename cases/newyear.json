@@ -9,7 +9,7 @@
   ],
   "solution": {
     "suspect": "julian",
-    "text": "Julian did it, because the wall clock was ten minutes fast.\n\nHe used Walt's ladder to set it ahead. He took the TV cable and asked for the phone basket, so nobody could check. That is why the fireworks and the mother seemed late.\n\nThe party shouted “Happy New Year!” at 11:50. Barrett had found out that there was no ship, and he wanted to tell everybody after midnight. At the real midnight, Julian pushed him into the bathtub with the mirror. Later he set the clock right again.\n\nColette was on the balcony with twelve guests. Ramona was on a recorded call. Walt was stuck in the elevator with a pizza man.\n\nJulian was on the table. Just not at midnight."
+    "text": "Julian did it, and the wall clock helped him. It was ten minutes fast.\n\nHe used Walt's ladder to set it ahead. He took the TV cable and asked for the phone basket, so nobody could check. That is why the fireworks and the mother seemed late.\n\nThe party shouted “Happy New Year!” at 11:50. Barrett had found out that there was no ship, and he wanted to tell everybody after midnight. At the real midnight, Julian pushed him into the bathtub with the mirror. Later he set the clock right again.\n\nColette was on the balcony with twelve guests. Ramona was on a recorded call. Walt was stuck in the elevator with a pizza man.\n\nJulian was on the table. Just not at midnight."
   },
   "nights": [
     {
@@ -66,14 +66,14 @@
         },
         {
           "wheel": "TRTSOU",
-          "text": "Julian Pace, the DJ and Colette's best friend, led the countdown from on top of a table. “When the clock said twelve, I was up here,” he told me. “Ask anybody.” I did not {TRUST} anybody who says that twice. He had a glass of dark {STOUT} in his hand and a plate of smoked {TROUT} next to his foot. He was selling tickets for a summer boat trip, $2,000 each. “I've got two math {TUTORS} on board already,” he said proudly.",
+          "text": "Julian Pace, the DJ and Colette's best friend, led the countdown from on top of a table. “When the clock said twelve, I was up here,” he told me. “Ask anybody. Ask anybody.” I do not {TRUST} anybody who says that twice. He had a glass of dark {STOUT} in his hand and a plate of smoked {TROUT} next to his foot. He was selling tickets for a summer boat trip, $2,000 each. “I've got two math {TUTORS} on board already,” he said proudly.",
           "words": {
             "TRUST": { "type": "verb", "def": "to believe that someone is honest", "ex": "I trust my doctor.", "pl": "ufać" },
             "STOUT": { "type": "noun", "def": "a strong, very dark beer", "ex": "He ordered a glass of stout.", "pl": "stout, ciemne piwo" },
             "TROUT": { "type": "noun", "def": "a fish that lives in rivers and lakes", "ex": "We had trout for dinner.", "pl": "pstrąg" },
             "TUTORS": { "type": "noun", "def": "private teachers who help one student or a few", "ex": "Her tutors help her with math.", "pl": "korepetytorzy" }
           },
-          "bonus": { "word": "TOUR", "line": "Julian offered me a free tour of the ship, as soon as there was one to see.", "type": "noun", "def": "a visit where someone shows you a place", "ex": "We took a tour of the museum.", "pl": "zwiedzanie, wycieczka" },
+          "bonus": { "word": "TOUR", "line": "Julian offered me a free tour of the ship, as soon as the ice on the lake was gone.", "type": "noun", "def": "a visit where someone shows you a place", "ex": "We took a tour of the museum.", "pl": "zwiedzanie, wycieczka" },
           "extras": {
             "OUR": { "def": "belonging to us", "pl": "nasz" },
             "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
@@ -88,12 +88,12 @@
     },
     {
       "intro": "It is two in the morning. The police took Barrett away, gave everybody their phones back and then got stuck in the snow themselves. So the guests are still here, and so is the cake. You sit on the white sofa with your notebook. You need one good time, and you have one: the call to the noise line. The mirror crashed on the recording at exactly 12:00. Everybody agrees that this is very helpful. Everybody also agrees that they were shouting then, so nobody heard it. You eat a small piece of cake and start with the woman downstairs.",
-      "cliffhanger": "“My mother always calls me at midnight,” says a guest by the cake. “This year she was late.”",
+      "cliffhanger": "“I told Mom that she was late,” says the guest by the cake. “Now she is angry. She says that she is never late.”",
       "plate": { "title": "Cake and balloons", "text": "The room has a little more in it now. A round cake with one piece missing sits on a small table. Two big baskets for phones stand by the door. Gold balloons float under the ceiling and move very slowly. Outside, the snow keeps falling on the city." },
       "pages": [
         {
           "wheel": "RLASCOL",
-          "text": "Ramona Escobar lives right under the party. She showed me a long {SCROLL} of paper with four complaints from that night. “First they played Christmas {CAROLS} in December, all of them, badly,” she said. “Tonight I waited until their stupid screaming was over, and then I called.” Her phone showed it: from 11:57 to 12:04. A dog's {COLLAR} hung by her door, but she has no dog. “It's for Barrett,” she said. “The {LOCALS} hate the twentieth floor.”",
+          "text": "Ramona Escobar lives right under the party. She showed me a long {SCROLL} of paper with four complaints from that night. “All December they sang Christmas {CAROLS}, all of them, badly,” she said. “Tonight I waited until their stupid screaming was over, and then I called.” Her phone showed it: from 11:57 to 12:04. A dog's {COLLAR} hung by her door, but she had no dog. “It's for Barrett,” she said. “The {LOCALS} hate the twentieth floor.”",
           "words": {
             "SCROLL": { "type": "noun", "def": "a long roll of paper with writing on it", "ex": "The king read from a scroll.", "pl": "zwój" },
             "CAROLS": { "type": "noun", "def": "happy songs that people sing at Christmas", "ex": "We sing carols every December.", "pl": "kolędy" },
@@ -116,7 +116,7 @@
         },
         {
           "wheel": "ELARNDE",
-          "text": "Walt Dempsey, the doorman, {LEANED} against the wall and held his back. Barrett had tried to get him fired last month. “I {EARNED} this job in twelve years,” he said. Barrett called him a car {DEALER} without any cars. Walt said that he was stuck in the elevator with a pizza man from 11:55 to 12:20. The elevator company has his alarm call. “I didn't {LEARN} anything in there,” he said, “except that pizza gets cold.”",
+          "text": "Walt Dempsey, the doorman, {LEANED} against the wall and held his back. Barrett had tried to get him fired last month. “I {EARNED} this job with twelve years of hard work,” he said. Barrett called him a car {DEALER} without any cars. Walt said that he had been stuck in the elevator with a pizza man from 11:55 to 12:20. The elevator company has his alarm call. “I didn't {LEARN} anything in there,” he said, “except that pizza gets cold.”",
           "words": {
             "LEANED": { "type": "verb", "def": "rested your body against something (past of lean)", "ex": "She leaned on the desk.", "pl": "oparł się" },
             "EARNED": { "type": "verb", "def": "got something by working for it (past of earn)", "ex": "He earned a lot last year.", "pl": "zapracował, zarobił" },
@@ -156,7 +156,7 @@
             "RENTAL": { "type": "noun", "def": "something that you pay to use for a short time", "ex": "Our car is a rental.", "pl": "wypożyczona rzecz, wynajem" },
             "PLANT": { "type": "noun", "def": "a living thing with leaves that grows in soil", "ex": "This plant needs light.", "pl": "roślina" }
           },
-          "bonus": { "word": "REAL", "line": "“Is your mother's phone clock real?” I asked, and she said it was the most real thing in Ohio.", "type": "adjective", "def": "true, not fake", "ex": "Is that a real diamond?", "pl": "prawdziwy" },
+          "bonus": { "word": "REAL", "line": "“Is your mother's clock right?” I asked. She said it showed the only real time in Ohio.", "type": "adjective", "def": "true, not fake", "ex": "Is that a real diamond?", "pl": "prawdziwy" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -189,7 +189,7 @@
       "pages": [
         {
           "wheel": "DRTIPSE",
-          "text": "The television did not work all evening, so nobody could watch the countdown from New York. A cable was missing. Julian had at least nine cables around his neck, over his black-and-white {STRIPED} shirt. He looked like a man who had lost a fight with a giant {SPIDER} in its web. “DJ stuff,” he said. I {TRIED} every button on the TV, and nothing happened. A {PRIEST} from across the hall said a short prayer over it, and that did not help either.",
+          "text": "The television did not work all evening, so nobody could watch a countdown on any channel. A cable was missing. Julian had at least nine cables around his neck, over his black-and-white {STRIPED} shirt. He looked like a man who had lost a fight with a giant {SPIDER} in its web. “DJ stuff,” he said. I {TRIED} every button on the TV, and nothing happened. A {PRIEST} from across the hall said a short prayer over it, and that did not help either.",
           "words": {
             "STRIPED": { "type": "adjective", "def": "with long lines of different colors", "ex": "He wore a striped tie.", "pl": "w paski" },
             "SPIDER": { "type": "noun", "def": "a small animal with eight legs that makes webs", "ex": "There is a spider in the bath.", "pl": "pająk" },
@@ -262,7 +262,7 @@
             "ELASTIC": { "type": "adjective", "def": "able to stretch and go back to its shape", "ex": "The pants have an elastic waist.", "pl": "elastyczny, gumowy" },
             "CASTLE": { "type": "noun", "def": "a large strong building where kings lived", "ex": "We visited an old castle.", "pl": "zamek" }
           },
-          "bonus": { "word": "SITE", "line": "I looked at the site of the old TV cable and saw only an empty hole in the back.", "type": "noun", "def": "the place where something is or happened", "ex": "This is a building site.", "pl": "miejsce, teren" },
+          "bonus": { "word": "SITE", "line": "I checked the back of the TV. At the cable's old site there was only an empty hole.", "type": "noun", "def": "the place where something is or happened", "ex": "This is a building site.", "pl": "miejsce, teren" },
           "extras": {
             "ACE": { "def": "a playing card with one spot; a very good player", "pl": "as" },
             "ACT": { "def": "To do something; a thing that someone does.", "pl": "działać; czyn" },
@@ -295,7 +295,7 @@
       "pages": [
         {
           "wheel": "RMSAREF",
-          "text": "Barrett's coat was in the bedroom. In the pocket I found a photo in one of those silver {FRAMES} that rich people buy, and a list of old taxi {FARES}, all checked twice. Under them was a note from his phone calls. He had called the harbor about a ship called the Golden Wave, the one on Julian's tickets. Barrett's parents were {FARMERS} with twenty cows, so he was careful with money. “It is {SAFER} under my bed than in a bank,” he always said.",
+          "text": "Barrett's coat was in the bedroom. In the pocket I found a photo in one of those silver {FRAMES} that rich people buy, and a list of old taxi {FARES}, all checked twice. Under them was a note about a phone call. He had called the harbor about a ship called the Golden Wave, the one on Julian's tickets. Barrett's parents were {FARMERS} with twenty cows, so he was careful with money. “Money is {SAFER} under my bed than in a bank,” he always said.",
           "words": {
             "FRAMES": { "type": "noun", "def": "borders that hold pictures", "ex": "The photos are in wooden frames.", "pl": "ramki" },
             "FARES": { "type": "noun", "def": "the money that you pay for a ride", "ex": "Bus fares are going up.", "pl": "opłaty za przejazd" },
@@ -322,7 +322,7 @@
         },
         {
           "wheel": "SAKBEST",
-          "text": "Colette was putting away the two empty phone {BASKETS}. “It was such a lovely idea,” she said. “It was Julian's idea, you know. He said people would look at him, not at screens.” She had also made two hundred tiny beef {STEAKS}, still pink in the middle, and nobody had eaten them. She had hired a man on ice {SKATES} to serve drinks on the balcony. He was not a success. “We were like Beauty and the {BEAST}, but without the nice end,” she added, and then she cried a little.",
+          "text": "Colette was putting away the two empty phone {BASKETS}. “It was such a lovely idea,” she said. “It was Julian's idea, you know. He said people would look at him, not at screens.” She had also made two hundred tiny beef {STEAKS}, still pink in the middle, and nobody had eaten them. She had hired a man on ice {SKATES} to serve drinks on the balcony. He was not a success. “Barrett and I were like Beauty and the {BEAST}, but without the happy ending,” she added, and then she cried a little.",
           "words": {
             "BASKETS": { "type": "noun", "def": "containers made of thin pieces of wood or plastic", "ex": "The baskets are full of fruit.", "pl": "kosze, koszyki" },
             "STEAKS": { "type": "noun", "def": "thick pieces of meat, often beef", "ex": "We grilled steaks.", "pl": "steki" },
@@ -428,14 +428,14 @@
         },
         {
           "wheel": "KTSLTEE",
-          "text": "The guests woke up, and Colette filled two {KETTLES} for tea. Outside, {SLEET} was tapping on the glass, half rain and half ice. Somebody was making soup with {LEEKS}, at eight in the morning, in an evening dress. I waited for the room to {SETTLE} down and then asked a simple question. “Who was where when the fireworks started?” They talked about the balcony, the elevator and the cake. I read them every name on my list. After one name, nobody said a word.",
+          "text": "The guests woke up, and Colette filled two {KETTLES} for tea. On the radio, a man warned about more {SLEET}, half rain and half ice. Somebody was making soup with {LEEKS}, at eight in the morning, in an evening dress. I waited for the room to {SETTLE} down and then asked a simple question. “Who was where when the fireworks started?” They talked about the balcony, the elevator and the cake. I read them every name on my list. After one name, nobody said a word.",
           "words": {
             "KETTLES": { "type": "noun", "def": "pots used to boil water", "ex": "Both kettles are full.", "pl": "czajniki" },
             "SLEET": { "type": "noun", "def": "a mix of rain and snow", "ex": "Sleet made the road wet.", "pl": "deszcz ze śniegiem" },
             "LEEKS": { "type": "noun", "def": "long green and white vegetables that taste like onion", "ex": "I put leeks in the soup.", "pl": "pory" },
             "SETTLE": { "type": "verb", "def": "to become calm and quiet", "ex": "Wait for the kids to settle down.", "pl": "uspokoić się, ucichnąć" }
           },
-          "bonus": { "word": "SEEK", "line": "We did not have to seek a witness for long, because there wasn't one.", "type": "verb", "def": "to look for something", "ex": "They seek help.", "pl": "szukać" },
+          "bonus": { "word": "SEEK", "line": "We could seek a witness for that person all day, but there wasn't one.", "type": "verb", "def": "to look for something", "ex": "They seek help.", "pl": "szukać" },
           "extras": {
             "LET": { "def": "To allow someone to do something.", "pl": "pozwalać, pozwolić" },
             "SEE": { "def": "To notice with your eyes.", "pl": "widzieć" },

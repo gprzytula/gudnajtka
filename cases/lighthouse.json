@@ -9,7 +9,7 @@
   ],
   "solution": {
     "suspect": "tobias",
-    "text": "It was Tobias. But he didn't kidnap Elias. They did it together.\n\nEvery month, Mara's boat carried whiskey past Gull Rock. Tobias and Elias had a plan for it. They broke the glass from the inside, and they turned off the light. In the dark, Mara's boat hit the rocks, and forty crates of whiskey fell into the sea. At midnight the wind stopped. The two old friends walked down to the water, side by side, and picked up the crates. Then Tobias rowed the whiskey to Pennick, where there are eleven bars and no questions.\n\nThey made two mistakes. Elias ordered the new glass a week before the old glass broke. And Tobias left straw from the crates in his boat.\n\nDr. Voss didn't leave his hotel, and his canoe had a spider in it. Mara was in the harbor with six workers and a hole in her boat. Doris was playing cards, and she was cheating. Walt, the harbormaster, removed one line from his book for two free bottles.\n\nElias came home on the evening of his own funeral. He stood at the back and listened to all the speeches. He said they were beautiful. Then he asked if there was any cake left.\n\nThere was. The police officer let him finish it."
+    "text": "It was Tobias. But he didn't kidnap Elias. They did it together.\n\nThe government would not pay for the roof, so Elias needed money. Every month, Mara's boat carried whiskey past Gull Rock. Tobias and Elias had a plan for it. They broke the glass from the inside, and they turned off the light. In the dark, Mara's boat hit the rocks, and forty crates of whiskey fell into the sea. At midnight the wind stopped. The two old friends walked down to the water, side by side, and picked up the crates. Then Tobias rowed the whiskey to Pennick, where there are eleven bars and no questions.\n\nThey made two mistakes. Elias ordered the new glass a week before the old glass broke. And Tobias left straw from the crates in his boat.\n\nDr. Voss didn't leave his hotel, and his canoe had a spider in it. Mara was in the harbor with six workers and a hole in her boat. Doris was playing cards, and she was cheating. Walt, the harbormaster, removed one line from his book for two free bottles.\n\nElias came home on the evening of his own funeral. Later, he asked to hear all the speeches again. He said they were beautiful. Then he asked if there was any cake left.\n\nThere was. The police officer let him finish it."
   },
   "nights": [
     {
@@ -105,7 +105,7 @@
             "SPARE": { "type": "verb", "def": "To be able to give something, such as time or money, that you do not need.", "ex": "Can you spare a few minutes to help me?", "pl": "poświęcić, odżałować (czas, pieniądze)" },
             "RISE": { "type": "verb", "def": "To go up or become higher.", "ex": "Prices often rise in the summer.", "pl": "rosnąć, podnosić się" }
           },
-          "bonus": { "word": "PAIR", "line": "In the sink there was a pair of glasses, so somebody had a drink with him that night.", "type": "noun", "def": "Two things of the same kind that are used together.", "ex": "She bought a new pair of boots.", "pl": "para" },
+          "bonus": { "word": "PAIR", "line": "In the sink there was a pair of glasses that smelled of whiskey, so somebody had a drink with him that night.", "type": "noun", "def": "Two things of the same kind that are used together.", "ex": "She bought a new pair of boots.", "pl": "para" },
           "extras": {
             "RAISE": { "def": "To lift something up.", "pl": "podnosić, unosić" },
             "RIPE": { "def": "Ready to be picked and eaten.", "pl": "dojrzały" },
@@ -129,7 +129,7 @@
         },
         {
           "wheel": "ESTLTER",
-          "text": "Doris brings the mail. \"I gave Elias the {LETTER} on Monday,\" she said. \"It was closed. Mostly.\" She told me he read it twice and got very red. Then he said he would {SETTLE} this problem himself, and nobody {ELSE} should talk to him about it. \"He is like his old boat,\" she said. \"Nobody can {STEER} him.\" She also told me who in town is getting divorced. I didn't ask.",
+          "text": "Doris brings the mail. \"I gave Elias the {LETTER} on Monday,\" she said. \"It was closed. Mostly.\" She told me he read it twice and got very red. Then he said he would {SETTLE} this problem himself, without help from anybody {ELSE}. \"He is like his old boat,\" she said. \"Nobody can {STEER} him.\" She also told me who in town is getting divorced. I didn't ask.",
           "words": {
             "LETTER": { "type": "noun", "def": "A written message sent to someone in an envelope.", "ex": "I received a letter from my aunt this morning.", "pl": "list" },
             "ELSE": { "type": "adverb", "def": "Other than the person or thing already mentioned.", "ex": "Is there anything else you need?", "pl": "inny, jeszcze (np. nikt inny)" },
@@ -287,7 +287,7 @@
       "pages": [
         {
           "wheel": "GNTSARE",
-          "text": "Dr. Voss is a {STRANGE} man, but that is not a crime. A spider lives in his canoe, and its web goes from the front to the {STERN}. It was old and perfect, so nobody had moved that canoe. The hotel owner saw him at midnight, asleep in his chair by the {GRATE}, where a small fire was still burning. He told people he was a secret {AGENT}. He sells hotels.",
+          "text": "Dr. Voss is a {STRANGE} man, but that is not a crime. A spider lives in his canoe, and its web goes from the front to the {STERN}. It was old and perfect, so nobody had moved that canoe. On the night of the storm, the hotel owner saw him at midnight, asleep by the {GRATE}, where a small fire was still burning. He told people he was a secret {AGENT}. He sells hotels.",
           "words": {
             "STRANGE": { "type": "adjective", "def": "Unusual or hard to understand.", "ex": "It was strange to see the lamp so dark.", "pl": "dziwny" },
             "STERN": { "type": "noun", "def": "The back end of a boat.", "ex": "She sat in the stern and held the rope.", "pl": "rufa, tył łodzi" },
@@ -327,7 +327,7 @@
             "CRATE": { "type": "noun", "def": "A large box, often made of wood, for carrying goods.", "ex": "A crate of apples stood by the door.", "pl": "skrzynia, skrzynka" },
             "COAST": { "type": "noun", "def": "The land next to the sea.", "ex": "They walked along the coast for hours.", "pl": "wybrzeże" }
           },
-          "bonus": { "word": "COAT", "line": "She was fixing an old coat for Elias, and in the pocket was a card from a shop in Pennick: \"Your new glass is ready.\" The date was a week before the storm.", "type": "noun", "def": "A piece of clothing with sleeves that you wear over other clothes outside.", "ex": "Take your coat; it is cold.", "pl": "płaszcz" },
+          "bonus": { "word": "COAT", "line": "She was fixing an old coat for Elias, and in the pocket was a card from a shop in Pennick: \"Thank you for your order of new glass.\" The date was a week before the storm.", "type": "noun", "def": "A piece of clothing with sleeves that you wear over other clothes outside.", "ex": "Take your coat; it is cold.", "pl": "płaszcz" },
           "extras": {
             "ESCORT": { "def": "To go with someone to protect or guide them.", "pl": "eskortować, odprowadzać" },
             "SECTOR": { "def": "One part of an area, a business or a country.", "pl": "sektor, odcinek" },
@@ -353,7 +353,7 @@
         },
         {
           "wheel": "TLHEERS",
-          "text": "Nobody was home at Tobias's house. The front door was open, so I went in, to {SHELTER} from the rain. It wasn't raining. On the table was a {SHEET} of paper with some math: \"40 crates, 12 bottles in each, $30 a bottle.\" Under it he had written: \"Wait for calm.\" There were muddy shoes by the bed, two different sizes, and {THESE} were not all his. This was not good luck. It was {SHEER} stupidity to leave that paper there.",
+          "text": "Nobody was home at Tobias's house. The front door was open, so I went in, to {SHELTER} from the rain. It wasn't raining. On the table was a {SHEET} of paper with some math: \"40 crates, 12 bottles in each, $30 a bottle.\" Under it he had written: \"Wait for calm.\" There were muddy shoes by the bed, two different sizes, and {THESE} were not all his. I did not have to be clever. It was {SHEER} stupidity to leave that paper there.",
           "words": {
             "SHELTER": { "type": "verb", "def": "To stay in a place that protects you from bad weather or danger.", "ex": "We had to shelter from the storm in a barn.", "pl": "schronić się" },
             "SHEET": { "type": "noun", "def": "A thin flat piece of paper, cloth or other material.", "ex": "He wrote the address on a sheet of paper.", "pl": "kartka, arkusz" },
@@ -383,7 +383,7 @@
       ]
     },
     {
-      "intro": "It is the last night, and you are at the funeral of Elias Marlow. There is no body, but there is a very good cake. The town is here, all of it. Doris is crying. Dr. Voss is measuring the church. Mara came in her good boots, and somebody's seat in the last row is empty. You wrote everything on one piece of paper: a dark light, a lost letter, some straw, and glass that was ordered too early. You keep looking at it. It is almost an answer. Then somebody opens the church door and shouts that there is a light out on the water.",
+      "intro": "It is the last night, and you are at the funeral of Elias Marlow. There is no body, but there is a very good cake. The town is here, all of it. Doris is crying. Dr. Voss is measuring the church. Mara came in her good boots, and somebody's seat in the last row is empty. You wrote everything on one piece of paper: a dead light, a lost letter, some straw, and glass that was ordered too early. You keep looking at it. It is almost an answer. Then somebody opens the church door and shouts that there is a light out on the water.",
       "cliffhanger": "\"Somebody took me away in a boat,\" Elias told us. \"But I can't say who. It was dark.\" He smelled like a bar.",
       "plate": {"title":"The light is back","text":"A small boat is coming home over the flat sea, with one lantern on the front. High above it, the big light of Gull Rock turns again, slow and yellow. On the beach, ninety people in black clothes are waving at a dead man. He is waving back. Someone will have to cancel the flowers."},
       "pages": [
@@ -396,7 +396,7 @@
             "TINGLE": { "type": "noun", "def": "A light, prickling feeling on the skin or inside you.", "ex": "She felt a tingle of excitement.", "pl": "mrowienie, dreszcz" },
             "TINGE": { "type": "noun", "def": "A small amount of a color or a feeling.", "ex": "There was a tinge of green in the sky.", "pl": "odcień, nuta (np. smutku)" }
           },
-          "bonus": { "word": "NIGHT", "line": "The storm came at night, but the new glass was ordered in the morning, seven days before.", "type": "noun", "def": "The dark part of each day, when most people sleep.", "ex": "The village is very quiet at night.", "pl": "noc" },
+          "bonus": { "word": "NIGHT", "line": "The glass broke at night, but the new glass was ordered seven days before.", "type": "noun", "def": "The dark part of each day, when most people sleep.", "ex": "The village is very quiet at night.", "pl": "noc" },
           "extras": {
             "LIGHT": { "def": "The brightness that lets us see; or not heavy.", "pl": "światło; lekki" },
             "THING": { "def": "An object or a fact that you do not name exactly.", "pl": "rzecz" },

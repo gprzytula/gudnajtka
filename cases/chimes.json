@@ -13,9 +13,9 @@
   },
   "nights": [
     {
-      "intro": "You fix clocks and bells in small towns in Vermont. It isn't a job for rich people, but you get a lot of free pie. Three days before Christmas Eve, the pastor of Larkwell called you. The town has a stone tower with six bells, and at midnight on Christmas Eve they all ring together. People come from other states to hear it. But on Thursday morning something was missing. On each rope there is a thick wool grip, to protect the ringer's hands. Somebody had cut the red grip off the rope of the smallest bell. “Who would steal that?” asked the pastor. You said that you had no idea. That was the truth.",
+      "intro": "You fix clocks and bells in small towns in Vermont. It isn't a job for rich people, but you get a lot of free pie. Just before Christmas, the pastor of Larkwell called you. The town has a stone tower with six bells, and at midnight on Christmas Eve they all ring together. People come from other states to hear it. But on Thursday morning something was missing. On each rope there is a thick wool grip, to protect the ringer's hands. Somebody had cut the red grip off the rope of the smallest bell. “Who would steal that?” asked the pastor. You said that you had no idea. That was the truth.",
       "cliffhanger": "I looked at the end of the rope with my lamp. There was a little black burn on it.",
-      "plate": {"title":"Larkwell Tower","text":"The tower stands alone on the white grass, gray and tall, with a steep roof. There are 61 steps inside, and you have counted them all, twice, with a toolbox. The bells are hanging up there in the dark. In three days they have to ring. One of them killed a man last year, the children say. Children say a lot of things."},
+      "plate": {"title":"Larkwell Tower","text":"The tower stands alone on the white grass, gray and tall, with a steep roof. There are 61 steps inside, and you have counted them all, twice, with a toolbox. The bells are hanging up there in the dark. In a few days they have to ring. One of them killed a man last year, the children say. Children say a lot of things."},
       "pages": [
         {
           "wheel": "YLRANE",
@@ -46,7 +46,7 @@
         },
         {
           "wheel": "TLREOW",
-          "text": "Basil keeps his garden tools under the stairs, and I sat down on a {TROWEL}. It hurt. He gave me a wet {TOWEL} and told me not to make a noise. On the wall hangs a list of the ringers, and every person has a {ROLE}. The first name used to be Howard. Last week the pastor {WROTE} “Noah” over it, in new ink. “Good,” said Basil. “The boy is quieter. He hits it like he's sorry.”",
+          "text": "Basil keeps his garden tools under the stairs, and I sat down on a {TROWEL}. It hurt. He gave me a wet {TOWEL} and told me not to make a noise. On the wall hangs a list of the ringers, and every person has a {ROLE}. The first name used to be Howard. Last week the pastor {WROTE} “Noah” over it, in new ink. “Good,” said Basil. “The boy is quieter. He rings it like he's sorry.”",
           "words": {
             "TROWEL": { "type": "noun", "def": "a small tool for digging soil in a garden", "ex": "He dug a hole with a trowel.", "pl": "szpadelek ogrodowy, łopatka" },
             "TOWEL": { "type": "noun", "def": "a cloth for drying things, such as hands or dishes", "ex": "Please hang the towel on the hook.", "pl": "ręcznik, ścierka" },
@@ -72,7 +72,7 @@
         },
         {
           "wheel": "LASYFE",
-          "text": "“You can go up {SAFELY},” said the pastor, “if you don't touch anything.” That's not {EASY} in a room full of ropes. On the walls somebody had painted a {LEAFY} pattern, green and gold, a hundred years ago. The alarm in the tower is {FALSE}. It's only a box with a red light, from a toy store. “We trust people here,” he said. I asked him if he still did. He looked at the bare rope and didn't answer.",
+          "text": "“You can go up {SAFELY},” said the pastor, “if you don't touch anything.” That's not {EASY} in a room full of ropes. On the walls somebody had painted a {LEAFY} pattern, green and gold, a hundred years ago. The alarm in the tower is a {FALSE} one that never rings. It's only a box with a red light, from a toy store. “We trust people here,” he said. I asked him if he still did. He looked at the bare rope and didn't answer.",
           "words": {
             "SAFELY": { "type": "adverb", "def": "without harm or danger", "ex": "Please get home safely.", "pl": "bezpiecznie" },
             "FALSE": { "type": "adjective", "def": "not true, or not right", "ex": "It was a false alarm.", "pl": "fałszywy, błędny" },
@@ -100,14 +100,14 @@
       "pages": [
         {
           "wheel": "PEEDSLA",
-          "text": "The floor of the tower is wet all winter, because the snow comes in under the door. “{PLEASE} take off your shoes!” says a sign, so the ringers stand there in their socks. An old bicycle without {PEDALS} was hanging from the roof, and nobody knows why. I {LEAPED} up when the clock hit nine right above my head. The windows are {SEALED} with paint, so the thief must have used the door. And only three people have a key.",
+          "text": "The floor of the tower is wet all winter, because the snow comes in under the door. “{PLEASE} take off your shoes!” says a sign, so the ringers stand there in their socks. An old bicycle without {PEDALS} was hanging from the roof, and nobody knows why. I {LEAPED} up when the clock struck nine right above my head. The windows are {SEALED} with paint, so the thief must have used the door. And only three people have a key.",
           "words": {
             "PEDALS": { "type": "noun", "def": "the parts you push with your feet to make a bicycle go", "ex": "She pushed the pedals hard to climb the hill.", "pl": "pedały" },
             "PLEASE": { "type": "interjection", "def": "a polite word you say when you ask for something or tell someone to do something", "ex": "Please sit down, the tea is ready.", "pl": "proszę" },
             "SEALED": { "type": "adjective", "def": "closed so that nobody can open it without breaking it", "ex": "The letter was sealed with red wax.", "pl": "zapieczętowany, szczelnie zamknięty" },
             "LEAPED": { "type": "verb", "def": "jumped up or forward quickly (past tense of leap)", "ex": "The cat leaped onto the garden wall.", "pl": "skoczył, podskoczył" }
           },
-          "bonus": { "word": "PALED", "line": "The pastor paled a little when I said the name of the third one, and it was the lady who makes the tea.", "type": "verb", "def": "became less red in the face, often from shock or fear", "ex": "She paled when she saw the broken window.", "pl": "zbladł, zbladła" },
+          "bonus": { "word": "PALED", "line": "The pastor paled a little when he came to the third name: it was the lady who makes the tea.", "type": "verb", "def": "became less red in the face, often from shock or fear", "ex": "She paled when she saw the broken window.", "pl": "zbladł, zbladła" },
           "extras": {
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
             "LAD": { "def": "a boy or young man", "pl": "chłopak" },
@@ -201,7 +201,7 @@
             "RIOTS": { "type": "noun", "def": "large, bright groups of color or plants", "ex": "The lake was full of riots of blue flowers.", "pl": "feerie, feeria barw" },
             "STOUT": { "type": "adjective", "def": "thick, strong and solid", "ex": "He carried a stout wooden box up the stairs.", "pl": "masywny, krzepki" }
           },
-          "bonus": { "word": "TOUR", "line": "The church gives a tour of the tower every Friday, and since last Christmas Agnes has never gone on it.", "type": "noun", "def": "a visit around a place, with someone showing you things", "ex": "We took a tour of the old factory.", "pl": "wycieczka, zwiedzanie" },
+          "bonus": { "word": "TOUR", "line": "The church gives a tour of the tower every Friday, and since last Christmas Agnes hasn't gone on it once.", "type": "noun", "def": "a visit around a place, with someone showing you things", "ex": "We took a tour of the old factory.", "pl": "wycieczka, zwiedzanie" },
           "extras": {
             "OUR": { "def": "belonging to us", "pl": "nasz" },
             "OUT": { "def": "Not inside.", "pl": "na zewnątrz, poza" },
@@ -222,7 +222,7 @@
         },
         {
           "wheel": "EROCSPS",
-          "text": "There are {SCORES} of old wires in the tower, and most of them go nowhere. To find the right one is a slow {PROCESS}. I had to {CROSS} the bell room on one wooden beam, with my eyes closed, and that wasn't smart. “Is this in the {SCOPE} of your job?” the pastor called from below. “I'm only paying for a clock man!” I called back that it was free. I had just seen that one wire was much newer than the rest.",
+          "text": "There are {SCORES} of old wires in the tower, and most of them go nowhere. Finding the right one is a slow {PROCESS}. I had to {CROSS} the bell room on one wooden beam, with my eyes closed, and that wasn't smart. “Is this in the {SCOPE} of your job?” the pastor called from below. “I'm only paying for a clock man!” I called back that it was free. I had just seen that one wire was much newer than the rest.",
           "words": {
             "PROCESS": { "type": "noun", "def": "a series of steps done to reach a result", "ex": "The process of applying for a passport takes a few weeks.", "pl": "proces, przebieg" },
             "SCORES": { "type": "noun", "def": "groups of twenty, or a very large number of things", "ex": "Scores of people came to the summer fair.", "pl": "dwudziestki, mnóstwo" },
@@ -280,7 +280,7 @@
     {
       "intro": "It is the fourth evening, and it's snowing. You know a lot about bells, but you know a little about power, too, because old towers are full of bad wires. In the last few hours you have been on the roof, under the roof and once almost off the roof. You found something up there, where the ropes come out. It was a short piece of thin copper wire. It doesn't belong to a bell. It doesn't belong to a clock. You put it in an envelope and went down for some soup. Agnes made it. She asked you if you were always so thorough.",
       "cliffhanger": "“I saw Howard's hands at the funeral,” said Lorna's landlady. “There was a black line across both of them. I thought it was from the work.”",
-      "plate": {"title":"Two stones","text":"Two old gravestones stand by the wall, and there is a newer one that you can't see from here. A bucket is waiting next to the flower bed. The lamp is shining on the snow. Agnes comes here every Sunday, people say. She doesn't bring flowers. She just looks at it, to make sure."},
+      "plate": {"title":"Two stones","text":"Two old gravestones stand by the wall, and there is a newer one that you can't see from here. A bucket is waiting next to the flower bed. The lamp is shining on the snow. Agnes comes here every Sunday, people say. She doesn't bring flowers. She just looks at the newer one, to make sure."},
       "pages": [
         {
           "wheel": "NREHATO",
@@ -420,7 +420,7 @@
         },
         {
           "wheel": "ETLREBM",
-          "text": "Noah will ring the {TREBLE} tonight. That's the smallest bell, and it goes first. His hands began to {TREMBLE} when he saw the crowd. “I'm not a {REBEL},” he said, “but I'd rather be at home.” I went down to the basement and read the old power {METER}. The church writes down the numbers every day. On last Christmas Eve, at midnight, there was one big jump. It was much too big for some lamps. I pulled out the plug behind Howard's chair and put it in my pocket.",
+          "text": "Noah will ring the {TREBLE} tonight. That's the smallest bell, and it goes first. His hands began to {TREMBLE} when he saw the crowd. “I'm not a {REBEL},” he said, “but I'd rather be at home.” I went down to the basement and read the old power {METER}. The church writes down the numbers every day. Last Christmas Eve, there was one big jump. It was much too big for some lamps. I pulled out the plug behind Howard's chair and put it in my pocket.",
           "words": {
             "TREMBLE": { "type": "verb", "def": "to shake a little, often because you are nervous or cold", "ex": "My hands began to tremble when I spoke.", "pl": "drżeć" },
             "TREBLE": { "type": "noun", "def": "the highest bell in a set of bells", "ex": "The treble rang out clearly above the others.", "pl": "najwyższy dzwon (dyszkant)" },
@@ -451,7 +451,7 @@
             "THINK": { "type": "verb", "def": "to use your mind to form ideas or decide something", "ex": "I need some time to think before I answer.", "pl": "myśleć" },
             "NIGHT": { "type": "noun", "def": "the dark time between evening and morning", "ex": "The stars were bright in the clear night.", "pl": "noc" }
           },
-          "bonus": { "word": "SKIN", "line": "A dry skin doesn't carry power very well, my old boss used to say, but a wet one is perfect.", "type": "noun", "def": "the outer layer that covers the body", "ex": "Cold air made my skin feel tight.", "pl": "skóra" },
+          "bonus": { "word": "SKIN", "line": "Dry skin doesn't carry power very well, my old boss used to say, but when it's wet, it's perfect.", "type": "noun", "def": "the outer layer that covers the body", "ex": "Cold air made my skin feel tight.", "pl": "skóra" },
           "extras": {
             "GIN": { "def": "a strong clear alcoholic drink", "pl": "dżin" },
             "HIS": { "def": "Belonging to him.", "pl": "jego" },

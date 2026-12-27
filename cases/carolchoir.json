@@ -14,12 +14,12 @@
   "nights": [
     {
       "intro": "You are a police officer in Thistledown, Vermont, and December is always a bad month. Not for you. For everybody with silver spoons. Every year before Christmas somebody robs the nicest houses in town. There were six last year, and nobody has ever seen a thing. You were looking at the list on Tuesday morning when the phone rang. It was old Mrs. Pym from the church. Somebody had taken her carol book. It's a big old thing, with all the Christmas songs in it, and she has used it for forty years. “I have real thieves to catch, Mrs. Pym,” you said nicely. She was quiet for a moment. Then she said, “And I have cookies.” So you went.",
-      "cliffhanger": "The door of the cupboard was locked, and the window was shut. There was a silver cup next to the book. The thief had left the silver.",
+      "cliffhanger": "The door of the cupboard was locked, and the window was shut. There had been a silver cup next to the book, and it was still there. The thief had left the silver.",
       "plate": {"title":"The church","text":"The church stands on the white green with its tall tower, and snow is lying around its walls. The windows are warm. It looks like the cards that people send in December. You have seen it every day of your life. In your experience, bad people like pretty places, too. They just don't stay for the singing."},
       "pages": [
         {
           "wheel": "ESLPTA",
-          "text": "“I {SLEPT} so badly,” said Mrs. Pym. “I dreamed that I forgot all the words.” The book is as big as a pizza, and it has dried flower {PETALS} between the pages. The cover was held together with {PASTE} and hope. It weighs twelve pounds, at the very {LEAST}, so nobody runs away with it under one arm. “Is it worth any money?” I asked. “No,” she said. “But everything I know about this town is in there.” I said that it was a lovely thought.",
+          "text": "“I {SLEPT} so badly,” said Mrs. Pym. “I dreamed that I forgot all the words.” The book was as big as a pizza, with dried flower {PETALS} between the pages. The cover was held together with {PASTE} and hope. It weighs twelve pounds, at the very {LEAST}, so nobody runs away with it under one arm. “Is it worth any money?” I asked. “No,” she said. “But everything I know about this town is in there.” I said that it was a lovely thought.",
           "words": {
             "PETALS": { "type": "noun", "def": "the thin, soft, colored parts of a flower", "ex": "Pink petals fell from the rose in the wind.", "pl": "płatek, płatki" },
             "PASTE": { "type": "noun", "def": "a soft, thick, sticky substance used to stick paper or card together", "ex": "She spread a little paste on the back of the label.", "pl": "klej, pasta klejąca" },
@@ -140,7 +140,7 @@
         },
         {
           "wheel": "ETTSLRA",
-          "text": "The windows {RATTLE} when the wind comes from the mountain, and Ivo the organist plays louder. “I'd like to {ALTER} everything,” he said. “New songs! Drums!” On Monday he was playing the piano in the Fox Inn until eleven, and everybody in there remembers him. They were in a very happy {STATE}. The {LATEST} he ever goes to bed is four in the morning. “I hate that old book,” he said. “But I'd never steal it. It has coffee on it from my grandfather.”",
+          "text": "The windows {RATTLE} when the wind comes from the mountain, and Ivo the organist plays louder. “I'd like to {ALTER} everything,” he said. “New songs! Drums!” On Monday he was playing the piano in the Fox Inn until eleven, and everybody in there remembers him. They were in a very happy {STATE}. “The {LATEST} I ever go to bed,” he told me, “is four in the morning.” “I hate that old book,” he said. “But I'd never steal it. It has coffee on it from my grandfather.”",
           "words": {
             "LATEST": { "type": "adjective", "def": "last in time; the most recent one", "ex": "The latest news came on the radio.", "pl": "ostatni, najpóźniejszy" },
             "RATTLE": { "type": "verb", "def": "to shake and make a loud, quick knocking sound", "ex": "The window began to rattle in the wind.", "pl": "grzechotać, dzwonić" },
@@ -209,7 +209,7 @@
       "pages": [
         {
           "wheel": "GETHRFI",
-          "text": "{EIGHT} houses in three years, always the best ones, and always the right drawer. A {FREIGHT} train went by, and I couldn't hear my own thoughts. I got the {FRIGHT} of my life when a man in black stood behind me. It was Anselm, who leads the choir in Larkfield. We didn't have a {FIGHT}, but it was close. “Your children sing the slow songs too slowly,” he said. “They make them longer. Why would anybody do that?” On Monday he was with his own choir until ten. Thirty people can prove it.",
+          "text": "{EIGHT} houses before this one, in three years, always the best ones, and always the right drawer. A {FREIGHT} train went by, and I couldn't hear my own thoughts. I got the {FRIGHT} of my life when a man in black stood behind me. It was Anselm, who leads the choir in Larkfield. We didn't have a {FIGHT}, but it was close. “Your children sing the slow songs too slowly,” he said. “They make them longer. Why would anybody do that?” On Monday he was with his own choir until ten. Thirty people can prove it.",
           "words": {
             "EIGHT": { "type": "number", "def": "the number 8", "ex": "We waited for eight minutes.", "pl": "osiem, ósma (godzina)" },
             "FREIGHT": { "type": "noun", "def": "goods that are carried by train, truck or ship", "ex": "The truck carried freight to the port.", "pl": "ładunek, towary" },
@@ -263,7 +263,7 @@
         },
         {
           "wheel": "LFAEHSS",
-          "text": "I had a {FALSE} idea about this case from the beginning. I thought that somebody wanted the songs. The cover of a book is only a {HASSLE} when you want to read what's in it. Sometimes, late in the evening, I get {FLASHES} of clear thinking, and then I fall asleep. There was a {SLASH} in the snow behind number 12, from a sharp little boot heel. It led from the kitchen door to the front of the house. It didn't go to a car. It went back to the choir.",
+          "text": "I had a {FALSE} idea about this case from the beginning. I thought that somebody wanted the songs. If you only want to read what's in a book, the cover is just a {HASSLE}. Sometimes, late in the evening, I get {FLASHES} of clear thinking, and then I fall asleep. Behind number 12, every step had left a {SLASH}, a long thin cut, in the snow, from a sharp little boot heel. The steps led from the kitchen door to the front of the house. They didn't go to a car. They went back to the choir.",
           "words": {
             "FLASHES": { "type": "noun", "def": "short, sudden moments of something, like light or an idea", "ex": "He has flashes of real talent.", "pl": "przebłyski" },
             "FALSE": { "type": "adjective", "def": "not true or not real; wrong", "ex": "The map gave a false idea of the road.", "pl": "fałszywy, mylny" },
@@ -326,7 +326,7 @@
         },
         {
           "wheel": "LCIETAR",
-          "text": "There was an {ARTICLE} in the newspaper: “CHRISTMAS THIEF IS BACK. POLICE ARE SINGING.” It had a photo of me with my mouth open. I followed the {TRAIL} of the three small wheels again, through the gate and across the yard. In a wooden {CRATE} by the school door were blue paint, flowers and a bill from a shop: “Gold scale for {RETAIL} use, very exact.” What does a school need that for? In math class, maybe, I told myself. I have a very kind head, and it's a problem at work.",
+          "text": "There was an {ARTICLE} in the newspaper: “CHRISTMAS THIEF IS BACK. POLICE ARE SINGING.” It had a photo of me with my mouth open. I followed the {TRAIL} of the three small wheels again, through the gate and across the yard. In a wooden {CRATE} by the school door were blue paint, flowers and a bill from a shop: “Gold scale for {RETAIL} use, very exact.” What does a school need that for? In math class, maybe, I told myself. I always think the best of people, and it's a problem at work.",
           "words": {
             "ARTICLE": { "type": "noun", "def": "a piece of writing in a newspaper or magazine", "ex": "She read an article about birds.", "pl": "artykuł" },
             "RETAIL": { "type": "noun", "def": "the business of selling things to people in shops", "ex": "He has worked in retail since he was young.", "pl": "handel detaliczny" },
@@ -359,7 +359,7 @@
         },
         {
           "wheel": "LDEACPP",
-          "text": "I {PACED} up and down in my kitchen. In my head they were still singing. On the first day, on the second day, on the third day. I {PLACED} a map of the town on the table, and I put a red pin on every house that was robbed. Then I put a blue pin where the choir had sung the long one. A child had lost a {PEDAL} from the trike, and it was still in my pocket. When I was finished, I looked at the map. I had nine red pins and nine blue ones. Nobody {CLAPPED}.",
+          "text": "I {PACED} up and down in my kitchen. In my head they were still singing. On the first day, on the second day, on the third day. I {PLACED} a map of the town on the table, and I put a red pin on every house that was robbed. Then I put a blue pin where the choir had sung the long one. A child had lost a {PEDAL} from a trike, and I still had it in my pocket. When I was finished, I looked at the map. I had nine red pins and nine blue ones. Nobody {CLAPPED}.",
           "words": {
             "CLAPPED": { "type": "verb", "def": "hit your hands together to show you like something", "ex": "The audience clapped at the end of the song.", "pl": "klaskali" },
             "PLACED": { "type": "verb", "def": "put something carefully in a certain place", "ex": "She placed the cup on the table.", "pl": "położyła" },
@@ -387,8 +387,8 @@
       ]
     },
     {
-      "intro": "It is Thursday, the day of the concert, and the book is back! It was lying on the organ this morning in a brand-new cover, with braided ribbon and dried flowers on it. The children had each drawn a picture for the last page. “To Mrs. Pym, thank you for forty years!” She cried so much that Walter had to bring a bucket. It was a surprise from the school, they say. So nobody stole anything, and you can close the case. You sat down in the last row with the book, just to hold it. You had never really looked inside. You opened it at “Jingle Bells.” Next to the notes were Mrs. Pym's little notes. You stopped humming.",
-      "cliffhanger": "“Number 9,” it said, in her sweet round writing. “Old Tom. Can't hear well. Keeps his money in the piano. Loves the long songs.”",
+      "intro": "It is Thursday, the day of the concert, and the book is back! It was lying on the organ this morning in a brand-new cover, with braided ribbon and dried flowers on it. The children had each drawn a picture for the last page. “To Mrs. Pym, thank you for forty years!” She cried so much that Walter had to bring a bucket. It was a surprise from the school, they say. So nobody stole anything, and you can close the case. You sat down in the last row with the book, just to hold it. You had never really looked inside. You opened it at “Jingle Bells.” Next to the music were Mrs. Pym's little notes. You stopped humming.",
+      "cliffhanger": "“Number 9,” said the book, in Mrs. Pym's sweet round writing. “Old Tom. Can't hear well. Keeps his money in the piano. Loves the long songs.”",
       "plate": {"title":"The school","text":"Across the green is the school, with warm lamps in its windows. Two thin lines go through the snow, from the ramp to the gate, and a little trike is standing there. The gate is open. Somebody has been working late all week, with paste, flowers and a very sharp pencil. In an hour the whole town will be in the church."},
       "pages": [
         {
@@ -424,7 +424,7 @@
         },
         {
           "wheel": "BDAEDRI",
-          "text": "The {BRAIDED} ribbon on the cover had a gold thread in it, a real one. I once saw it on a dress in a photo, on the list of things that were {RAIDED} from number 4. The {BRIDE} had cried for a week. I felt {DREAD} in my stomach, cold and heavy. Everybody in the church loves the person who did this. The children were putting on their red hats. “After the concert we'll sing at three more houses,” somebody said. “The big ones, on the hill. We'll do all twelve days.”",
+          "text": "The {BRAIDED} ribbon on the cover had a gold thread in it, a real one. I had seen it on a dress, in a photo of the things taken when number 4 was {RAIDED}. The {BRIDE} had cried for a week. I felt {DREAD} in my stomach, cold and heavy. Everybody in the church loves the person who did this. The children were putting on their red hats. “After the concert we'll sing at three more houses,” somebody said. “The big ones, on the hill. We'll do all twelve days.”",
           "words": {
             "BRAIDED": { "type": "adjective", "def": "woven together from three or more long strands", "ex": "She wore a braided belt with red thread.", "pl": "pleciony, splatany" },
             "RAIDED": { "type": "verb", "def": "went into a place quickly to take things", "ex": "The children raided the biscuit tin.", "pl": "splądrował, najechał" },
@@ -457,7 +457,7 @@
         },
         {
           "wheel": "TKREHNI",
-          "text": "I'm not a great {THINKER}. I'm a man who likes cookies. Children love to {TINKER} with things, and one of them had put a bell on the {TRIKE}, so you could hear it from far away. On Monday night somebody had taken that bell off and put it in a drawer. The children came in with {THEIR} lanterns, two by two, and the whole church stood up. It was so beautiful that I had to look at the floor. Then I looked at the kitchen door. The song has twelve days. I only needed about seven.",
+          "text": "I'm not a great {THINKER}. I'm a man who likes cookies. Children love to {TINKER} with things, and one of them had put a bell on the {TRIKE}, so you could hear it from far away. On Monday night somebody had taken that bell off and put it in a drawer. The children came in with {THEIR} lanterns, two by two, and the whole church stood up. It was so beautiful that I had to look at the floor. Then I looked at the kitchen door. The song has twelve days. I only needed about seven of them to get to that door.",
           "words": {
             "THINKER": { "type": "noun", "def": "a person who thinks carefully about things", "ex": "She is a deep thinker who asks good questions.", "pl": "myśliciel" },
             "TINKER": { "type": "verb", "def": "to work on something to fix or change it, often for fun", "ex": "He likes to tinker with old radios.", "pl": "majstrować, grzebać" },

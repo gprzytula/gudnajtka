@@ -15,7 +15,7 @@
     {
       "intro": "You live in Seattle, and you haven't visited your grandpa since Easter. Then he called you on Wednesday morning, and he said only two words: “They're gone.” So you drove for five hours to his apple farm. You thought it was the cows. It was six apples. But they aren't normal apples. They come from Old Bess, the oldest tree in the county, and they have won the big contest nine times. He picked them on Tuesday and put them in the cold shed, on a white cloth. Now the shelf is empty. Grandpa is sitting next to it in his good hat, and he won't eat.",
       "cliffhanger": "On the empty shelf there was a small yellow spot. I touched it, and my finger stuck to the wood.",
-      "plate": {"title":"The farm","text":"The farm lies under a gray sky, with fog between the trees. One small window is warm. Red apples are hanging everywhere, thousands of them, and any of them would make a good pie. But Grandpa doesn't want any of them. He wants the six. You make him a sandwich, and he gives it to the dog."},
+      "plate": {"title":"The farm","text":"The farm lies under a gray sky, with fog between the trees. One small window is warm. There are still red apples on many trees, and any of them would make a good pie. But Grandpa doesn't want any of them. He wants the six. You make him a sandwich, and he gives it to the dog."},
       "pages": [
         {
           "wheel": "SCPALE",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "intro": "It is the second evening. You are sleeping in your old bed, and your feet stick out. Grandpa told you the whole story at dinner. He wasn't going to win with those apples this year. He was going to give them away. On Sunday he wanted to visit Abel Rowe, his best friend, who lives at the end of the lane. They haven't spoken for thirty years, because of a fence. “Abel gave me the first branch of Old Bess,” said Grandpa. “I'm eighty-one. It's time.” But he won't go without the apples. He is that kind of man. You are, too, and you know it.",
+      "intro": "It is the second evening. You are sleeping in your old bed, and your feet stick out. Grandpa told you the whole story at dinner. He wasn't going to take those apples to the contest this year. He was going to give them away. On Sunday he wanted to visit Abel Rowe, his best friend, who lives at the end of the lane. They haven't spoken for thirty years, because of a fence. “Abel gave me the first branch of Old Bess,” said Grandpa. “I'm eighty-one. It's time.” But he won't go without the apples. He is that kind of man. You are, too, and you know it.",
       "cliffhanger": "“Who knew about Sunday?” I asked. “I told everybody at the farm store on Monday,” said Grandpa. “I was so happy.”",
       "plate": {"title":"Old Bess","text":"The cold shed stands across the grass, and its roof is wet. Next to it is Old Bess. She is a hundred and ten years old, and she leans a little, like Grandpa. A few small apples are still shining on her branches. He looks at them every morning and shakes his head. They aren't good enough for Abel."},
       "pages": [
@@ -133,7 +133,7 @@
             "SPENT": { "type": "verb", "def": "Past tense of spend: used time or money on something.", "ex": "We spent the afternoon at the beach.", "pl": "spędził (lata), spędziła" },
             "PLANTS": { "type": "noun", "def": "Living things that grow in soil, such as young trees and flowers.", "ex": "We water the plants every morning.", "pl": "sadzonki, rośliny" }
           },
-          "bonus": { "word": "LAST", "line": "“He was at the last window when I drove past,” said Grandpa, “but that was four or five years ago.”", "type": "adjective", "def": "The one just before this one in time.", "ex": "We went to the sea last summer.", "pl": "ostatni, zeszły" },
+          "bonus": { "word": "LAST", "line": "“The last time I saw him at his window,” said Grandpa, “was four or five years ago.”", "type": "adjective", "def": "The one just before this one in time.", "ex": "We went to the sea last summer.", "pl": "ostatni, zeszły" },
           "extras": {
             "ANT": { "def": "A very small insect that lives in groups.", "pl": "mrówka" },
             "APE": { "def": "A large animal like a monkey, without a tail.", "pl": "małpa człekokształtna" },
@@ -191,13 +191,13 @@
       ]
     },
     {
-      "intro": "It is the third evening. In the city, six apples cost four dollars. Here, people are locking their doors. A man at the gas station told you that it was the Russians. You have started a list on the back of a feed bag. The apples disappeared on Tuesday night, between eleven and four. Pepper, the dog, was sleeping in front of the shed. He barks at birds, at the wind and at his own tail. That night he didn't bark at all. You ask him about it. He puts his head on your foot, and he looks a little guilty.",
+      "intro": "It is the third evening. In the city, six apples cost four dollars. Here, people are locking their doors. A man at the gas station told you that it was the Russians. You have started a list on the back of a feed bag. The apples disappeared on Tuesday night, between eleven and midnight. Pepper, the dog, was sleeping in front of the shed. He barks at birds, at the wind and at his own tail. That night he didn't bark at all. You ask him about it. He puts his head on your foot, and he looks a little guilty.",
       "cliffhanger": "“I see Abel's lamp from my window,” said Callum. “On at seven, off at ten. Every night. You could set your watch by it.”",
       "plate": {"title":"The lane","text":"The sky is clear tonight, and a pale moon is standing over the trees. A long lane goes past the fence and down to the last cottage. That's where Abel lives. His light is on. You wave, just in case. Nobody waves back, but it is ten o'clock, and then the light goes out."},
       "pages": [
         {
           "wheel": "RBDESUH",
-          "text": "Somebody had {RUSHED} past the big plant by the shed and broken two branches. I {BRUSHED} the dead leaves away, and there was a thin line in the mud, from a wheel. Grandpa grows {HERBS} there, and it smelled like pizza. At the gate, a tall boy from the church stopped me, as if he were an {USHER} at a wedding. “You're late for the prayer,” he said. They were praying for the apples. Forty people came.",
+          "text": "Somebody had {RUSHED} past the big plant by the shed and broken two branches. I {BRUSHED} the dead leaves away, and there was a thin line in the mud, from a wheel. Grandpa grows {HERBS} there, so the air smelled like pizza. At the gate, a tall boy from the church stopped me, as if he were an {USHER} at a wedding. “You're late for the prayer,” he said. They were praying for the apples. Forty people came.",
           "words": {
             "RUSHED": { "type": "verb", "def": "Past tense of rush: moved very fast because you are in a hurry.", "ex": "He rushed to the station to catch the train.", "pl": "pospieszył, pobiegł" },
             "BRUSHED": { "type": "verb", "def": "Past tense of brush: moved something away with a light touch.", "ex": "She brushed the snow off her coat.", "pl": "strząsnął, zmiótł" },
@@ -280,12 +280,12 @@
     },
     {
       "intro": "It is the fourth evening, and you have become a farmer. You have fed the pigs, repaired a gate and fallen off a ladder. Grandpa ate half an egg today, so things are getting better. You asked him again why he doesn't just walk over to Abel. It's only half a mile. “I went last spring,” he said, very quietly. “I stood in front of the door. Ola came out and said he was asleep. I went in the fall, too. He was asleep again.” He looked at his hands. “He never slept much before,” he said. You gave him the other half of the egg.",
-      "cliffhanger": "Grandpa showed me Abel's Christmas cards. “Four years ago he learned to write nicely,” he said. “He never could before.”",
+      "cliffhanger": "Grandpa showed me Abel's Christmas cards. “Four years ago his handwriting got pretty,” he said. “Before that, you couldn't read it.”",
       "plate": {"title":"The beehives","text":"Two white beehives stand on the grass by the house, and the bees are asleep. Someone has planted flowers behind them, in a long, neat bed. A round bush next to the shed looks as if somebody has walked through it. The evening is slow and quiet. Pepper is sleeping again. He has a hard job."},
       "pages": [
         {
           "wheel": "PAGNRID",
-          "text": "Water was running into the {DRAIN} by the road, and it was orange with leaves. Old curtains were {DRAPING} over the fence of the last cottage, as if somebody wanted to hide the garden. I felt {DARING}, so I climbed up and looked over it. I saw high grass, a dead tomato and a chair with moss on it. My heart was making a {RAPID} noise, like a small drum. If Abel sits in the garden, he hasn't done it for a very long time.",
+          "text": "Water was running into the {DRAIN} by the road, and it was orange with leaves. Old curtains were {DRAPING} the fence of the last cottage, as if somebody wanted to hide the garden. I felt {DARING}, so I climbed up and looked over it. I saw high grass, a dead tomato and a chair with moss on it. My heart was making a {RAPID} noise, like a small drum. If Abel sits in the garden, he hasn't done it for a very long time.",
           "words": {
             "DRAPING": { "type": "verb", "def": "Hanging loosely over something, like a soft cloth.", "ex": "A warm blanket was draping over the back of the sofa.", "pl": "okrywając, spowijając" },
             "DARING": { "type": "adjective", "def": "Brave, and ready to take a risk.", "ex": "It was a daring jump from the top of the wall.", "pl": "śmiały, odważny" },
@@ -318,7 +318,7 @@
         },
         {
           "wheel": "RCELFIK",
-          "text": "The {CLERK} at the county office was bored, and she let me {RIFLE} through the old papers in her boxes. I found the map with the fence. Grandpa was wrong. The fence is in the right place. The lamp started to {FLICKER}, so I read faster. Abel Rowe is ninety-three, it said, and he gets a check every month. “He must be a {RELIC},” said the woman, “like my computer.” In four years he hasn't been to a doctor once. “He eats a lot of honey,” I said.",
+          "text": "The {CLERK} at the county office was bored, and she let me {RIFLE} through the old papers in her boxes. I found the map with the fence. Grandpa was wrong. The fence is in the right place. The lamp started to {FLICKER}, so I read faster. Another paper said that Abel Rowe is ninety-three and gets a check every month. “He must be a {RELIC},” said the woman, “like my computer.” In four years he hasn't been to a doctor once. “He eats a lot of honey,” I said.",
           "words": {
             "RELIC": { "type": "noun", "def": "An old object that is kept because it is important from the past.", "ex": "The museum has a relic from an old sailing ship.", "pl": "relikt, pamiątka" },
             "CLERK": { "type": "noun", "def": "A person who works in an office and helps people with papers and tickets.", "ex": "The clerk gave me a form to sign.", "pl": "urzędnik, urzędniczka" },
@@ -374,7 +374,7 @@
     },
     {
       "intro": "It is Saturday. Tomorrow is Sunday, the day of the visit, and there are still no apples. You have asked everybody in the valley, and everybody has a nice story. You could buy six apples at the store and put them on the white cloth. You thought about it for a minute. Grandpa would know before he opened his eyes. So you walk through the wet grass with a cup of coffee and look at the ground, because that is where the truth usually is. There are two thin lines there. You follow them, past the shed, past the bush, all the way to the lane.",
-      "cliffhanger": "I knocked on Abel's door for ten minutes. At seven o'clock exactly, the lamp went on. But nobody was in the room.",
+      "cliffhanger": "At seven o'clock exactly, Abel's lamp went on, and I looked in at the window: the room was empty.",
       "plate": {"title":"The last cottage","text":"Two thin lines go over the wet grass, from the shed to the lane. A small cart is standing there, with thin wheels. At the end of the lane is Abel's cottage, and one window is warm and yellow. It looks as if somebody is home. The mailbox is empty. The grass in front of the door is very high."},
       "pages": [
         {
@@ -429,7 +429,7 @@
         },
         {
           "wheel": "ARVEGEA",
-          "text": "An {AVERAGE} man of ninety-three opens his door in three minutes. I waited for ten. Car wheels had made a mark on the {VERGE}, where Ola stops every day, but there was no path from there to the house. She doesn't go in. She goes around the house, to the bees. “Grandpa,” I said in the evening, with a {GRAVE} face, “I think you should sit down.” He was already sitting. “If it's about the fence, I {AGREE},” he said. “I was wrong.”",
+          "text": "An {AVERAGE} man of ninety-three opens his door in three minutes. I waited for ten. Cart wheels had made a mark on the {VERGE}, where Ola stops every day, but there was no path from there to the house. She doesn't go in. She goes around the house, to the bees. “Grandpa,” I said in the evening, with a {GRAVE} face, “I think you should sit down.” He was already sitting. “If it's about the fence, I {AGREE},” he said. “I was wrong.”",
           "words": {
             "AVERAGE": { "type": "noun", "def": "The normal or typical level; the middle point of a set of amounts.", "ex": "Her test score was about the average for the class.", "pl": "przeciętny poziom, średnia" },
             "GRAVE": { "type": "adjective", "def": "Serious and sad.", "ex": "The news made her face grave for the rest of the day.", "pl": "poważny, smutny" },
